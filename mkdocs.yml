@@ -1,7 +1,7 @@
-site_name: WYF的个人网站
+site_name: CinnamoFan
 site_url: https://ryan1702.github.io/
 site_author: WYF
-site_description: WYF的个人网站
+site_description: CinnamoFan（肉桂凡卷）· 吴悠凡（WYF）的个人学习站点
 
 nav:
   - 首页: index.md
@@ -280,7 +280,7 @@ theme:
 
 edit_uri: edit/main/docs/
 repo_url: https://github.com/Ryan1702/Ryan1702.github.io/
-repo_name: Ryan1702.github.io
+repo_name: CinnamoFan
 copyright: Copyright &copy; 2026 吴悠凡 · 内容 CC BY 4.0 · 代码 MIT
 
 extra:

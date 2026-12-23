@@ -2,7 +2,7 @@
 
 <img src="./docs/img/logo.png" width="110" alt="站点 Logo" />
 
-# WYF 的个人网站
+# CinnamoFan
 
 **厦门大学马来西亚分校 · 计算机科学与技术**
 
@@ -11,7 +11,7 @@
 [![MkDocs](https://img.shields.io/badge/MkDocs-Material-526CFE?style=flat-square)](https://squidfunk.github.io/mkdocs-material/)
 [![许可](https://img.shields.io/badge/%E5%86%85%E5%AE%B9-CC%20BY%204.0-lightgrey?style=flat-square)](https://creativecommons.org/licenses/by/4.0/deed.zh)
 
-个人学习站点 —— 课内笔记 · 算法竞赛 · 教学资料 · 刷题合集
+肉桂凡卷 · 吴悠凡的个人学习站点 —— 课内笔记 · 算法竞赛 · 教学资料 · 刷题合集
 
 ### [👉 在线访问](https://ryan1702.github.io/)
 
