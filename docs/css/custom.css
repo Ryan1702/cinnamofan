@@ -39,9 +39,9 @@
     --md-default-bg-color: #0f172a;
     --md-default-fg-color: #e6eef8;
     --md-default-fg-color--light: #9fb3cc;
-    --md-primary-fg-color: #1a2d4a;
-    --md-primary-fg-color--light: #2b4a78;
-    --md-primary-fg-color--dark: #111f36;
+    --md-primary-fg-color: #5BA4F5;
+    --md-primary-fg-color--light: #8CC4FF;
+    --md-primary-fg-color--dark: #3A82D8;
     --md-primary-bg-color: #f0f6ff;
     --md-accent-fg-color: #F497BE;
     --md-accent-fg-color--transparent: rgba(244, 151, 190, 0.16);
@@ -140,22 +140,45 @@ body[data-md-color-scheme="slate"]::before {
     border-bottom: 1px solid rgba(124, 192, 255, 0.14);
 }
 
-/* 顶部 Logo 圆形柔光框 */
+[data-md-color-scheme="slate"] .md-nav--primary .md-nav__title[for="__drawer"] {
+    background: linear-gradient(120deg, #132238 0%, #1B3252 60%, #223E66 100%) !important;
+    color: #f0f6ff;
+}
+
+/* 顶部 Logo 圆形柔光框与精准居中 */
+.md-header__button.md-logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.25rem;
+}
+
 .md-header__button.md-logo img,
 .md-header__button.md-logo svg {
+    width: 1.7rem;
+    height: 1.7rem;
+    object-fit: cover;
+    display: block;
     border-radius: 50%;
     box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.55);
 }
 
-/* 激活 Tab 的胶囊高亮 */
+/* 激活 Tab 的胶囊高亮与精准上下左右居中 */
 .md-tabs__item {
-    padding-top: 0.25rem;
-    padding-bottom: 0.25rem;
+    display: flex;
+    align-items: center;
+    height: 2.4rem;
+    padding: 0;
 }
 
 .md-tabs__link {
-    margin-top: 0.3rem;
-    padding: 0.32rem 0.72rem;
+    margin-top: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 1.75rem;
+    padding: 0 0.85rem;
+    line-height: 1;
     border-radius: 999px;
     transition: background-color 0.18s ease, opacity 0.18s ease;
 }
@@ -334,13 +357,37 @@ body[data-md-color-scheme="slate"]::before {
     border-left-color: #7CC0FF;
 }
 
-/* 任务清单复选框配色 */
+/* 任务清单复选框配色与垂直居中 */
+.md-typeset .task-list-control .task-list-indicator::before {
+    top: 0.22em;
+}
+
 .md-typeset .task-list-control [type="checkbox"]:checked + .task-list-indicator::before {
     background-color: #4A90E2;
 }
 
 [data-md-color-scheme="slate"] .md-typeset .task-list-control [type="checkbox"]:checked + .task-list-indicator::before {
     background-color: #7CC0FF;
+}
+
+/* 全站内联图标 / twemoji 统一对齐基准 */
+.md-typeset .twemoji {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    vertical-align: -0.16em;
+    line-height: 1;
+}
+
+.md-typeset .twemoji svg {
+    display: block;
+    width: 1.125em;
+    height: 1.125em;
+}
+
+.md-typeset .twemoji.lg svg {
+    width: 1.45em;
+    height: 1.45em;
 }
 
 /* 全站表格占满宽度 + 圆角表头 + 斑马纹 */
@@ -389,8 +436,8 @@ body[data-md-color-scheme="slate"]::before {
 .page-teaching .md-typeset ol > li {
     counter-increment: prob;
     position: relative;
-    padding: 0.22em 0.5em 0.22em 2.3em;
-    margin: 0.42em 0;
+    padding: 0.28rem 0.55rem 0.28rem 2.25rem;
+    margin: 0.38rem 0;
     border-radius: 8px;
     transition: background-color 0.15s ease;
 }
@@ -398,14 +445,16 @@ body[data-md-color-scheme="slate"]::before {
 .page-teaching .md-typeset ol > li::before {
     content: counter(prob);
     position: absolute;
-    left: 0.12em;
-    top: 0.26em;
-    width: 1.6em;
-    height: 1.6em;
-    line-height: 1.6em;
-    text-align: center;
-    font-size: 0.78em;
+    left: 0.3rem;
+    top: 0.38rem;
+    width: 1.45rem;
+    height: 1.45rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.72rem;
     font-weight: 800;
+    line-height: 1;
     color: #357AD4;
     background: rgba(74, 144, 226, 0.16);
     border-radius: 50%;
@@ -504,35 +553,136 @@ body[data-md-color-scheme="slate"]::before {
     opacity: 1;
 }
 
+.md-typeset .grid.cards > ul > li > p:first-child {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0;
+    line-height: 1.4;
+}
+
+.md-typeset .grid.cards > ul > li > p:first-child .twemoji {
+    flex: 0 0 auto;
+    vertical-align: middle;
+    color: var(--md-typeset-a-color);
+}
+
+.md-typeset .grid.cards > ul > li > p:last-child {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem;
+    margin-bottom: 0;
+}
+
 .md-typeset .grid.cards > ul > li > p:last-child a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.32em;
+    line-height: 1.4;
     font-weight: 700;
 }
 
-/* 按钮圆角胶囊风 */
+.md-typeset .grid.cards > ul > li > p:last-child a .twemoji {
+    vertical-align: middle;
+    flex: 0 0 auto;
+}
+
+.md-typeset .grid.cards > ul > li > p:last-child a .twemoji svg {
+    width: 1.05em;
+    height: 1.05em;
+}
+
+/* 按钮圆角胶囊风：统一天蓝系悬停动效、深浅双模式高对比度、图标精准居中 */
 .md-typeset .md-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45em;
+    line-height: 1.25;
     border-radius: 999px;
-    padding: 0.55em 1.35em;
+    padding: 0.62em 1.45em;
     margin: 4px 8px 4px 0;
     font-weight: 600;
-    transition: transform 0.16s ease, box-shadow 0.16s ease, opacity 0.16s ease;
+    transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
 }
 
-.md-typeset .md-button:hover {
-    transform: translateY(-1px);
+.md-typeset .md-button .twemoji {
+    vertical-align: middle;
+    flex: 0 0 auto;
 }
 
+.md-typeset .md-button .twemoji svg {
+    width: 1.15em;
+    height: 1.15em;
+}
+
+/* 次按钮（如「浏览算法大全」）— 日间模式 */
+.md-typeset .md-button:not(.md-button--primary) {
+    background: rgba(255, 255, 255, 0.92);
+    color: #2F6FC1;
+    border: 1.5px solid rgba(74, 144, 226, 0.48);
+    box-shadow: 0 4px 12px rgba(74, 144, 226, 0.10);
+}
+
+.md-typeset .md-button:not(.md-button--primary):hover,
+.md-typeset .md-button:not(.md-button--primary):focus {
+    transform: translateY(-2px);
+    background: rgba(74, 144, 226, 0.13);
+    color: #1F5CAB;
+    border-color: #4A90E2;
+    box-shadow: 0 10px 22px rgba(74, 144, 226, 0.22);
+}
+
+/* 次按钮 — 夜间模式 */
+[data-md-color-scheme="slate"] .md-typeset .md-button:not(.md-button--primary) {
+    background: rgba(30, 48, 78, 0.80);
+    color: #A8D5FF;
+    border: 1.5px solid rgba(124, 192, 255, 0.50);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+}
+
+[data-md-color-scheme="slate"] .md-typeset .md-button:not(.md-button--primary):hover,
+[data-md-color-scheme="slate"] .md-typeset .md-button:not(.md-button--primary):focus {
+    transform: translateY(-2px);
+    background: rgba(96, 165, 250, 0.24);
+    color: #ffffff;
+    border-color: #93C5FD;
+    box-shadow: 0 10px 24px rgba(96, 165, 250, 0.30);
+}
+
+/* 主按钮（如「进入教学资料」）— 日间模式 */
 .md-typeset .md-button--primary {
-    background: linear-gradient(120deg, #4A90E2 0%, #6AAEFF 100%);
-    border-color: transparent;
+    background: linear-gradient(120deg, #4A90E2 0%, #66ACFC 100%);
+    border: 1.5px solid transparent;
     color: #ffffff;
     box-shadow: 0 6px 16px rgba(74, 144, 226, 0.28);
 }
 
-.md-typeset .md-button--primary:hover {
-    background: linear-gradient(120deg, #3A80D4 0%, #589FF8 100%);
+.md-typeset .md-button--primary:hover,
+.md-typeset .md-button--primary:focus {
+    transform: translateY(-2px);
+    background: linear-gradient(120deg, #2F78D1 0%, #4E98F5 100%);
     border-color: transparent;
     color: #ffffff;
-    box-shadow: 0 8px 20px rgba(74, 144, 226, 0.36);
+    box-shadow: 0 10px 24px rgba(74, 144, 226, 0.42);
+}
+
+/* 主按钮 — 夜间模式 */
+[data-md-color-scheme="slate"] .md-typeset .md-button--primary {
+    background: linear-gradient(120deg, #3B82F6 0%, #60A5FA 100%);
+    border: 1.5px solid transparent;
+    color: #ffffff;
+    box-shadow: 0 6px 18px rgba(59, 130, 246, 0.34);
+}
+
+[data-md-color-scheme="slate"] .md-typeset .md-button--primary:hover,
+[data-md-color-scheme="slate"] .md-typeset .md-button--primary:focus {
+    transform: translateY(-2px);
+    background: linear-gradient(120deg, #5294FF 0%, #7BB8FF 100%);
+    border-color: transparent;
+    color: #ffffff;
+    box-shadow: 0 10px 26px rgba(96, 165, 250, 0.48);
 }
 
 /* ----- 8. 首页 Hero / 数据条 / 快捷胶囊 ----- */
@@ -624,11 +774,14 @@ body[data-md-color-scheme="slate"]::before {
     line-height: 1.7;
 }
 
-.cf-hero__actions {
+.cf-hero__actions,
+.cf-hero__actions > p {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 0.65rem;
+    align-items: center;
+    gap: 0.85rem;
+    margin: 0;
 }
 
 .cf-hero__actions .md-button {
@@ -677,24 +830,46 @@ body[data-md-color-scheme="slate"]::before {
 .cf-quick {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.6rem;
-    margin-top: 0.8rem;
+    align-items: center;
+    gap: 0.65rem;
+    margin: 0.8rem 0 0;
+}
+
+.cf-quick > p {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.65rem;
+    margin: 0;
 }
 
 .md-typeset .cf-quick a {
     display: inline-flex;
     align-items: center;
-    gap: 0.35rem;
-    padding: 0.42rem 0.95rem;
+    justify-content: center;
+    gap: 0.42em;
+    padding: 0.46rem 1rem;
     border-radius: 999px;
     font-size: 0.84rem;
     font-weight: 600;
+    line-height: 1.3;
     text-decoration: none;
     color: var(--cf-heading-text);
     background: var(--cf-card-bg);
     border: 1px solid var(--cf-card-border);
     box-shadow: var(--cf-shadow);
     transition: transform 0.16s ease, background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+.md-typeset .cf-quick a .twemoji {
+    vertical-align: middle;
+    flex: 0 0 auto;
+    color: var(--md-typeset-a-color);
+}
+
+.md-typeset .cf-quick a .twemoji svg {
+    width: 1.15em;
+    height: 1.15em;
 }
 
 .md-typeset .cf-quick a:hover {
@@ -845,6 +1020,7 @@ html:has(.lock-gate):not(.unlocked) .md-sidebar--secondary {
     height: 3rem;
     margin-bottom: 0.85rem;
     font-size: 1.35rem;
+    line-height: 1;
     border-radius: 50%;
     background: var(--cf-tint-strong);
 }
