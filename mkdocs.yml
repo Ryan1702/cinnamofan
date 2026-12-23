@@ -1,5 +1,5 @@
 site_name: WYF的个人网站
-site_url: https://ryan1702.github.io/first-website/
+site_url: https://ryan1702.github.io/
 site_author: WYF
 site_description: WYF的个人网站
 
@@ -279,8 +279,8 @@ theme:
     repo: fontawesome/brands/github
 
 edit_uri: edit/main/docs/
-repo_url: https://github.com/ryan1702/first-website/
-repo_name: first-website
+repo_url: https://github.com/Ryan1702/Ryan1702.github.io/
+repo_name: Ryan1702.github.io
 copyright: Copyright &copy; 2026 吴悠凡 · 内容 CC BY 4.0 · 代码 MIT
 
 extra:

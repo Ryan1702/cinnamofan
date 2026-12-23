@@ -6,14 +6,14 @@
 
 **厦门大学马来西亚分校 · 计算机科学与技术**
 
-[![网站](https://img.shields.io/badge/%E7%BD%91%E7%AB%99-%E5%9C%A8%E7%BA%BF%E8%AE%BF%E9%97%AE-2ea44f?style=flat-square)](https://ryan1702.github.io/first-website/)
-[![部署](https://github.com/Ryan1702/first-website/actions/workflows/PublishMySite.yml/badge.svg)](https://github.com/Ryan1702/first-website/actions/workflows/PublishMySite.yml)
+[![网站](https://img.shields.io/badge/%E7%BD%91%E7%AB%99-%E5%9C%A8%E7%BA%BF%E8%AE%BF%E9%97%AE-2ea44f?style=flat-square)](https://ryan1702.github.io/)
+[![部署](https://github.com/Ryan1702/Ryan1702.github.io/actions/workflows/PublishMySite.yml/badge.svg)](https://github.com/Ryan1702/Ryan1702.github.io/actions/workflows/PublishMySite.yml)
 [![MkDocs](https://img.shields.io/badge/MkDocs-Material-526CFE?style=flat-square)](https://squidfunk.github.io/mkdocs-material/)
 [![许可](https://img.shields.io/badge/%E5%86%85%E5%AE%B9-CC%20BY%204.0-lightgrey?style=flat-square)](https://creativecommons.org/licenses/by/4.0/deed.zh)
 
 个人学习站点 —— 课内笔记 · 算法竞赛 · 教学资料 · 刷题合集
 
-### [👉 在线访问](https://ryan1702.github.io/first-website/)
+### [👉 在线访问](https://ryan1702.github.io/)
 
 </div>
 
@@ -29,10 +29,10 @@
 
 | 板块 | 内容 | 入口 |
 | :--- | :--- | :--- |
-| **课内学习** | 学习计划、离散数学、反腐败、专业写作、链表与栈笔记 | [进入](https://ryan1702.github.io/first-website/in-school/) |
-| **课外学习** | C++ 基础、算法大全、题解 | [进入](https://ryan1702.github.io/first-website/out-school/) |
-| **教学资料** | PDF 讲义、PPT 课件、刷题合集与题解、历年考题、STL / 双指针 / 图论代码 | [进入](https://ryan1702.github.io/first-website/teaching/) |
-| **个人介绍** | 学习经历、专业技能、竞赛奖项、个人喜好 | [进入](https://ryan1702.github.io/first-website/about/) |
+| **课内学习** | 学习计划、离散数学、反腐败、专业写作、链表与栈笔记 | [进入](https://ryan1702.github.io/in-school/) |
+| **课外学习** | C++ 基础、算法大全、题解 | [进入](https://ryan1702.github.io/out-school/) |
+| **教学资料** | PDF 讲义、PPT 课件、刷题合集与题解、历年考题、STL / 双指针 / 图论代码 | [进入](https://ryan1702.github.io/teaching/) |
+| **个人介绍** | 学习经历、专业技能、竞赛奖项、个人喜好 | [进入](https://ryan1702.github.io/about/) |
 
 ## 🛠 技术栈
 
@@ -45,7 +45,7 @@
 ## 📁 目录结构
 
 ```text
-first-website/
+Ryan1702.github.io/
 ├── mkdocs.yml                  # 站点配置与导航
 ├── docs/                       # 全部内容
 │   ├── index.md                # 首页
@@ -87,7 +87,7 @@ git commit -m "更新内容"
 git push origin main   # 推送后自动触发 Actions → gh-pages
 ```
 
-部署状态见上方徽章，或查看 [Actions 记录](https://github.com/Ryan1702/first-website/actions)。
+部署状态见上方徽章，或查看 [Actions 记录](https://github.com/Ryan1702/Ryan1702.github.io/actions)。
 
 ## 📄 许可协议
 
