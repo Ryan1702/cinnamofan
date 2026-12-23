@@ -19,8 +19,8 @@
     --md-typeset-a-color: #357AD4;
     --md-code-bg-color: #f4f8fe;
 
-    --cf-surface: rgba(255, 255, 255, 0.90);
-    --cf-card-bg: rgba(255, 255, 255, 0.94);
+    --cf-surface: #f8fbff;
+    --cf-card-bg: #ffffff;
     --cf-card-border: rgba(74, 144, 226, 0.18);
     --cf-card-border-hover: rgba(74, 144, 226, 0.45);
     --cf-tint: rgba(74, 144, 226, 0.06);
@@ -48,8 +48,8 @@
     --md-typeset-a-color: #7CC0FF;
     --md-code-bg-color: #162135;
 
-    --cf-surface: rgba(15, 23, 42, 0.88);
-    --cf-card-bg: rgba(26, 40, 66, 0.68);
+    --cf-surface: #0f172a;
+    --cf-card-bg: #162238;
     --cf-card-border: rgba(124, 192, 255, 0.16);
     --cf-card-border-hover: rgba(124, 192, 255, 0.42);
     --cf-tint: rgba(124, 192, 255, 0.07);
@@ -64,39 +64,26 @@
     --cf-scrollbar-thumb-hover: rgba(124, 192, 255, 0.48);
 }
 
-/* ----- 2. 全局背景壁纸与毛玻璃主容器 ----- */
+/* ----- 2. 纯净云朵底色与禁用页面上下回弹拽动 ----- */
 html {
-    background-color: #eef6ff;
+    background-color: #f8fbff;
+    overscroll-behavior: none;
+    overscroll-behavior-y: none;
+}
+
+:root:has(body[data-md-color-scheme="slate"]) {
+    background-color: #0f172a;
 }
 
 body {
-    background: transparent !important;
-}
-
-body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    z-index: -1;
-    pointer-events: none;
-    background: url("../img/2.webp") center / cover no-repeat;
-    transition: filter 0.35s ease;
-}
-
-body[data-md-color-scheme="slate"]::before {
-    filter: brightness(0.28) saturate(0.75) blur(1px);
-}
-
-[data-md-color-scheme="default"] .md-container {
     background-color: var(--cf-surface) !important;
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
+    overscroll-behavior: none;
+    overscroll-behavior-y: none;
 }
 
+[data-md-color-scheme="default"] .md-container,
 [data-md-color-scheme="slate"] .md-container {
     background-color: var(--cf-surface) !important;
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
 }
 
 /* 细柔云朵风滚动条 */
@@ -284,6 +271,7 @@ body[data-md-color-scheme="slate"]::before {
         max-height: none;
         overflow-y: auto;
         overflow-x: hidden;
+        overscroll-behavior: contain;
         margin: 0 0.2rem;
         position: static;
     }
