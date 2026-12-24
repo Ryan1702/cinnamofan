@@ -185,101 +185,120 @@ body {
     opacity: 0.85;
 }
 
-/* ----- 4. 侧边栏：透明背景、取消标题 sticky、避免压到底栏 ----- */
-.md-sidebar--primary .md-nav__title,
-.md-sidebar--primary .md-nav_title,
-.md-sidebar--primary .md-nav__item--section > .md-nav__link,
-.md-sidebar--primary .md-nav__link.md-nav__link--active {
-    position: static !important;
-    top: auto !important;
-    transform: none !important;
-    background: transparent !important;
-    background-color: transparent !important;
-    background-image: none !important;
-    box-shadow: none !important;
-}
-
-[data-md-color-scheme="slate"] .md-sidebar--primary .md-nav__title,
-[data-md-color-scheme="slate"] .md-sidebar--primary .md-nav_title,
-[data-md-color-scheme="slate"] .md-sidebar--primary .md-nav__item--section > .md-nav__link,
-[data-md-color-scheme="slate"] .md-sidebar--primary .md-nav__link.md-nav__link--active {
-    background: transparent !important;
-    background-color: transparent !important;
-    background-image: none !important;
-}
-
-.md-sidebar--secondary .md-sidebar__scrollwrap,
-.md-sidebar--secondary .md-sidebar__inner {
-    position: static !important;
-    top: auto !important;
-}
-
-.md-sidebar--secondary .md-nav__title,
-.md-sidebar--secondary .md-nav_title,
-.md-sidebar--secondary .md-nav--secondary .md-nav__title,
-.md-sidebar--secondary .md-nav__item--section > .md-nav__link,
-.md-sidebar--secondary .md-nav__link,
-.md-sidebar--secondary .md-nav__link.md-nav__link--active {
-    position: static !important;
-    top: auto !important;
-    transform: none !important;
-    background: transparent !important;
-    background-color: transparent !important;
-    background-image: none !important;
-    box-shadow: none !important;
-}
-
-[data-md-color-scheme="slate"] .md-sidebar--secondary .md-sidebar__scrollwrap,
-[data-md-color-scheme="slate"] .md-sidebar--secondary .md-sidebar__inner,
-[data-md-color-scheme="slate"] .md-sidebar--secondary .md-nav__title,
-[data-md-color-scheme="slate"] .md-sidebar--secondary .md-nav_title,
-[data-md-color-scheme="slate"] .md-sidebar--secondary .md-nav--secondary .md-nav__title,
-[data-md-color-scheme="slate"] .md-sidebar--secondary .md-nav__item--section > .md-nav__link,
-[data-md-color-scheme="slate"] .md-sidebar--secondary .md-nav__link,
-[data-md-color-scheme="slate"] .md-sidebar--secondary .md-nav__link.md-nav__link--active {
-    position: static !important;
-    top: auto !important;
-    background: transparent !important;
-    background-color: transparent !important;
-    background-image: none !important;
-    box-shadow: none !important;
-}
-
-@media screen and (min-width: 76.25em) {
-    .md-sidebar {
-        position: sticky;
-        top: var(--wyf-header-h, 4.8rem);
-        height: calc(100vh - var(--wyf-header-h, 4.8rem) - var(--wyf-footer-h, 0px));
-        max-height: 100%;
+/* ----- 4. 左右侧边栏：透明标题、精确可用高度、彻底消除底部截断与压底栏 ----- */
+/* 右侧目录（桌面端 >= 60em / 960px 即出现） */
+@media screen and (min-width: 60em) {
+    .md-sidebar--secondary:not([hidden]) {
+        position: sticky !important;
+        top: var(--wyf-header-h, 4.8rem) !important;
+        height: calc(100vh - var(--wyf-header-h, 4.8rem) - var(--wyf-footer-vis, 0px)) !important;
+        max-height: 100% !important;
         align-self: flex-start;
-        display: flex;
-        flex-direction: column;
-        overflow: hidden;
-        box-sizing: border-box;
+        display: flex !important;
+        flex-direction: column !important;
+        padding: 0.9rem 0 0 !important;
+        overflow: hidden !important;
+        box-sizing: border-box !important;
     }
 
     @supports (height: 100dvh) {
-        .md-sidebar {
-            height: calc(100dvh - var(--wyf-header-h, 4.8rem) - var(--wyf-footer-h, 0px));
+        .md-sidebar--secondary:not([hidden]) {
+            height: calc(100dvh - var(--wyf-header-h, 4.8rem) - var(--wyf-footer-vis, 0px)) !important;
         }
     }
 
-    .md-sidebar__scrollwrap {
-        flex: 1 1 auto;
-        min-height: 0;
-        height: auto;
-        max-height: none;
-        overflow-y: auto;
-        overflow-x: hidden;
+    .md-sidebar--secondary .md-sidebar__scrollwrap {
+        flex: 1 1 0% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: 100% !important;
+        overflow-y: auto !important;
+        overflow-x: hidden !important;
         overscroll-behavior: contain;
-        margin: 0 0.2rem;
-        position: static;
+        position: static !important;
+        top: auto !important;
+        margin: 0 0.2rem !important;
     }
 
-    .md-sidebar__inner {
-        position: static;
-        max-height: none;
-        overflow: visible;
+    .md-sidebar--secondary .md-sidebar__inner {
+        position: static !important;
+        top: auto !important;
+        height: auto !important;
+        max-height: none !important;
+        overflow: visible !important;
+        padding-bottom: 2.5rem !important;
+    }
+
+    .md-sidebar--secondary .md-nav__title,
+    .md-sidebar--secondary .md-nav_title,
+    .md-sidebar--secondary .md-nav--secondary .md-nav__title,
+    .md-sidebar--secondary .md-nav__item--section > .md-nav__link,
+    .md-sidebar--secondary .md-nav__link,
+    .md-sidebar--secondary .md-nav__link.md-nav__link--active {
+        position: static !important;
+        top: auto !important;
+        transform: none !important;
+        background: transparent !important;
+        background-color: transparent !important;
+        background-image: none !important;
+        box-shadow: none !important;
+    }
+}
+
+/* 左侧导航栏（桌面端 >= 76.25em / 1220px；窄屏保留 Material 原生抽屉） */
+@media screen and (min-width: 76.25em) {
+    .md-sidebar--primary:not([hidden]) {
+        position: sticky !important;
+        top: var(--wyf-header-h, 4.8rem) !important;
+        height: calc(100vh - var(--wyf-header-h, 4.8rem) - var(--wyf-footer-vis, 0px)) !important;
+        max-height: 100% !important;
+        align-self: flex-start;
+        display: flex !important;
+        flex-direction: column !important;
+        padding: 0.9rem 0 0 !important;
+        overflow: hidden !important;
+        box-sizing: border-box !important;
+    }
+
+    @supports (height: 100dvh) {
+        .md-sidebar--primary:not([hidden]) {
+            height: calc(100dvh - var(--wyf-header-h, 4.8rem) - var(--wyf-footer-vis, 0px)) !important;
+        }
+    }
+
+    .md-sidebar--primary .md-sidebar__scrollwrap {
+        flex: 1 1 0% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: 100% !important;
+        overflow-y: auto !important;
+        overflow-x: hidden !important;
+        overscroll-behavior: contain;
+        position: static !important;
+        top: auto !important;
+        margin: 0 0.2rem !important;
+    }
+
+    .md-sidebar--primary .md-sidebar__inner {
+        position: static !important;
+        top: auto !important;
+        height: auto !important;
+        max-height: none !important;
+        overflow: visible !important;
+        padding-bottom: 2.5rem !important;
+    }
+
+    .md-sidebar--primary .md-nav__title,
+    .md-sidebar--primary .md-nav_title,
+    .md-sidebar--primary .md-nav__item--section > .md-nav__link,
+    .md-sidebar--primary .md-nav__link.md-nav__link--active {
+        position: static !important;
+        top: auto !important;
+        transform: none !important;
+        background: transparent !important;
+        background-color: transparent !important;
+        background-image: none !important;
+        box-shadow: none !important;
     }
 }
 
