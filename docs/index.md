@@ -50,7 +50,7 @@ hide:
 
     ---
 
-    学习计划、离散数学、专业写作、反腐败，以及编程实践的链表与栈笔记
+    离散数学、专业写作、反腐败，以及编程实践的链表与栈笔记
 
     [:octicons-arrow-right-24: 进入课内学习](in-school/index.md)
 
@@ -58,7 +58,7 @@ hide:
 
     ---
 
-    从零开始的 C++ 基础（18 篇）、算法竞赛学习计划、95 篇算法大全模板与题解
+    从零开始的 C++ 基础（18 篇）、95 篇算法大全模板与精选竞赛题解
 
     [:octicons-arrow-right-24: 进入课外学习](out-school/index.md)
 
@@ -87,8 +87,8 @@ hide:
 [:material-file-pdf-box: PDF 讲义](teaching/讲义/index.md)
 [:material-presentation-play: PPT 课件](teaching/课件/index.md)
 [:material-file-document-outline: 历年考题](teaching/历年考题/index.md)
-[:material-database-outline: STL 代码](teaching/STL/01-vector.md)
-[:material-graph-outline: 图论代码](teaching/图论/01-邻接表存图.md)
-[:material-language-cpp: C++ 基础](out-school/C++/01简单输出.md)
-[:material-calendar-check-outline: 课内计划](in-school/plan.md)
+[:material-database-outline: STL 代码](teaching/STL/index.md)
+[:material-arrow-left-right: 双指针题解](teaching/双指针/index.md)
+[:material-graph-outline: 图论代码](teaching/图论/index.md)
+[:material-language-cpp: C++ 基础](out-school/C++/index.md)
 </div>

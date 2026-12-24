@@ -1,19 +1,4 @@
----
-search:
-  exclude: true
----
-
 # 2023 年试卷题解
-
-<div class="lock-gate" data-password="chenzhuoyingzhan">
-
-<strong>本页需要密码才能查看。</strong>
-
-<input id="lock-pass" type="password" placeholder="输入访问密码" autocomplete="off" />
-<button id="lock-btn" type="button">解锁</button>
-<p id="lock-msg"></p>
-
-</div>
 
 原卷：[2023 年考题](../../final/2023.pdf)
 

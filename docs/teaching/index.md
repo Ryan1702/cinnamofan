@@ -1,6 +1,6 @@
 # 教学资料
 
-这里整理我给学生准备的全部教学资料：按天推进的刷题合集与题解、PDF 讲义、PPT 课件、历年期末考题，以及 STL、双指针与图论的代码笔记。
+这里整理我给学生准备的全部教学资料：按天推进的刷题合集与题解、PDF 讲义、PPT 课件、历年期末考题与题解，以及 STL、双指针与图论的代码笔记。
 
 ## 刷题与讲义
 
@@ -20,7 +20,7 @@
 
     精选 25 道典型题目，逐题给出题意分析、解题思路与带详细注释的 C++ 代码
 
-    [:octicons-arrow-right-24: 从 Day 11 开始](题解/P2249-查找.md)
+    [:octicons-arrow-right-24: 浏览目录](题解/index.md)
 
 -   :material-file-pdf-box:{ .lg .middle } __PDF 讲义__
 
@@ -50,7 +50,7 @@
 
     `vector`、`string`、`stack`、`queue`、`deque`、`list`、`priority_queue`、`set`、`map` 与常用算法函数
 
-    [:octicons-arrow-right-24: 开始查阅](STL/01-vector.md)
+    [:octicons-arrow-right-24: 浏览目录](STL/index.md)
 
 -   :material-arrow-left-right:{ .lg .middle } __双指针题解__
 
@@ -58,7 +58,7 @@
 
     七道经典双指针题目，包含题面、思路分析与完整代码
 
-    [:octicons-arrow-right-24: 开始查阅](双指针/01-两数之和计数.md)
+    [:octicons-arrow-right-24: 浏览目录](双指针/index.md)
 
 -   :material-graph-outline:{ .lg .middle } __图论代码__
 
@@ -66,28 +66,20 @@
 
     邻接表存图、DFS / BFS、连通块、树的基础信息、并查集、拓扑排序与 Kruskal
 
-    [:octicons-arrow-right-24: 开始查阅](图论/01-邻接表存图.md)
+    [:octicons-arrow-right-24: 浏览目录](图论/index.md)
 
 </div>
 
-## 考题与保密区
+## 历年考题
 
 <div class="grid cards" markdown>
 
--   :material-file-document-outline:{ .lg .middle } __历年考题__
+-   :material-file-document-outline:{ .lg .middle } __历年考题与题解（2022–2025）__
 
     ---
 
-    2022–2025 年期末上机考题 PDF 汇总，建议先限时独立完成
+    2022–2025 年期末上机考题 PDF 原卷与完整试卷题解，均可直接查看
 
-    [:octicons-arrow-right-24: 查看考题](历年考题/index.md)
-
--   :material-lock-outline:{ .lg .middle } __保密资料__
-
-    ---
-
-    2022–2025 年试卷详细题解，按年份独立设置访问密码
-
-    [:octicons-arrow-right-24: 进入解锁](保密/index.md)
+    [:octicons-arrow-right-24: 考题总览](历年考题/index.md) · [2025](历年考题/2025/index.md) · [2024](历年考题/2024/index.md) · [2023](历年考题/2023/index.md) · [2022](历年考题/2022/index.md)
 
 </div>

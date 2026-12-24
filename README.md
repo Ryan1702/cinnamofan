@@ -29,7 +29,7 @@
 
 | 板块 | 内容 | 入口 |
 | :--- | :--- | :--- |
-| **课内学习** | 学习计划、离散数学、反腐败、专业写作、链表与栈笔记 | [进入](https://ryan1702.github.io/cinnamofan/in-school/) |
+| **课内学习** | 离散数学、反腐败、专业写作、链表与栈笔记 | [进入](https://ryan1702.github.io/cinnamofan/in-school/) |
 | **课外学习** | C++ 基础、算法大全、题解 | [进入](https://ryan1702.github.io/cinnamofan/out-school/) |
 | **教学资料** | PDF 讲义、PPT 课件、刷题合集与题解、历年考题、STL / 双指针 / 图论代码 | [进入](https://ryan1702.github.io/cinnamofan/teaching/) |
 | **个人介绍** | 学习经历、专业技能、竞赛奖项、个人喜好 | [进入](https://ryan1702.github.io/cinnamofan/about/) |
