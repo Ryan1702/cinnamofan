@@ -8,286 +8,156 @@ nav:
   - 个人介绍: about.md
   - 教学资料:
     - teaching/index.md
-    - 刷题合集: teaching/刷题合集/index.md
-    - 刷题题解（Day 11–20）:
-      - teaching/题解/index.md
-      - Day 11 二分查找与二分答案:
-        - teaching/题解/day11/index.md
-        - P2249 查找: teaching/题解/P2249-查找.md
-        - P1873 砍树: teaching/题解/P1873-砍树.md
-        - P1577 切绳子: teaching/题解/P1577-切绳子.md
-      - Day 12 双指针:
-        - teaching/题解/day12/index.md
-        - P1638 逛画展: teaching/题解/P1638-逛画展.md
-        - P1102 A-B 数对: teaching/题解/P1102-A-B数对.md
-      - Day 13 STL 容器:
-        - teaching/题解/day13/index.md
-        - P5266 学籍管理: teaching/题解/P5266-学籍管理.md
-        - P5250 木材仓库: teaching/题解/P5250-木材仓库.md
-        - P1090 合并果子: teaching/题解/P1090-合并果子.md
-      - Day 14 单调栈与单调队列:
-        - teaching/题解/day14/index.md
-        - P5788 单调栈: teaching/题解/P5788-单调栈.md
-        - P1886 滑动窗口: teaching/题解/P1886-滑动窗口.md
-      - Day 15 并查集与最小生成树:
-        - teaching/题解/day15/index.md
-        - P3367 并查集: teaching/题解/P3367-并查集.md
-        - P1111 修复公路: teaching/题解/P1111-修复公路.md
-      - Day 16 前缀和:
-        - teaching/题解/day16/index.md
-        - P8218 求区间和: teaching/题解/P8218-求区间和.md
-        - P2004 领地选择: teaching/题解/P2004-领地选择.md
-      - Day 17 差分:
-        - teaching/题解/day17/index.md
-        - P2367 语文成绩: teaching/题解/P2367-语文成绩.md
-        - P3397 地毯: teaching/题解/P3397-地毯.md
-      - Day 18 栈与链表:
-        - teaching/题解/day18/index.md
-        - P1739 括号匹配: teaching/题解/P1739-表达式括号匹配.md
-        - P1449 后缀表达式: teaching/题解/P1449-后缀表达式.md
-        - P1160 队列安排: teaching/题解/P1160-队列安排.md
-      - Day 19 动态规划:
-        - teaching/题解/day19/index.md
-        - P1115 最大子段和: teaching/题解/P1115-最大子段和.md
-        - P1048 采药: teaching/题解/P1048-采药.md
-        - P1352 没有上司的舞会: teaching/题解/P1352-没有上司的舞会.md
-      - Day 20 图的遍历:
-        - teaching/题解/day20/index.md
-        - P1443 马的遍历: teaching/题解/P1443-马的遍历.md
-        - P1596 Lake Counting: teaching/题解/P1596-LakeCounting.md
-        - P5318 查找文献: teaching/题解/P5318-查找文献.md
-    - 讲义: teaching/讲义/index.md
-    - 课件: teaching/课件/index.md
-    - 历年考题:
-      - teaching/历年考题/index.md
-      - 2025 年试卷题解: teaching/历年考题/2025/index.md
-      - 2024 年试卷题解: teaching/历年考题/2024/index.md
-      - 2023 年试卷题解: teaching/历年考题/2023/index.md
-      - 2022 年试卷题解: teaching/历年考题/2022/index.md
-    - STL 代码:
-      - teaching/STL/index.md
-      - vector 动态数组: teaching/STL/01-vector.md
-      - string 字符串: teaching/STL/02-string.md
-      - stack 栈: teaching/STL/03-stack.md
-      - queue 队列: teaching/STL/04-queue.md
-      - deque 双端队列: teaching/STL/05-deque.md
-      - list 双向链表: teaching/STL/06-list.md
-      - priority_queue 优先队列: teaching/STL/07-priority-queue.md
-      - set 集合: teaching/STL/08-set.md
-      - map 映射: teaching/STL/09-map.md
-      - 常用算法函数: teaching/STL/10-tools.md
-    - 双指针题解:
-      - teaching/双指针/index.md
-      - 两数之和计数: teaching/双指针/01-两数之和计数.md
-      - 连续子段和为 k 的个数: teaching/双指针/02-连续子段和为k的个数.md
-      - 判断回文串: teaching/双指针/03-判断回文串.md
-      - 移除数组中的零: teaching/双指针/04-移除数组中的零.md
-      - 合并两个有序数组: teaching/双指针/05-合并两个有序数组.md
-      - 有序数组去重: teaching/双指针/06-有序数组去重.md
-      - 无重复字符的最长子串: teaching/双指针/07-无重复字符的最长子串.md
-    - 图论代码:
-      - teaching/图论/index.md
-      - 邻接表存图: teaching/图论/01-邻接表存图.md
-      - DFS 深度优先搜索: teaching/图论/02-DFS深度优先搜索.md
-      - 连通块计数: teaching/图论/03-连通块计数.md
-      - BFS 广度优先搜索: teaching/图论/04-BFS广度优先搜索.md
-      - 树的基础信息: teaching/图论/05-树的基础信息.md
-      - 并查集: teaching/图论/06-并查集.md
-      - 拓扑排序: teaching/图论/07-拓扑排序.md
-      - Kruskal 最小生成树: teaching/图论/08-Kruskal最小生成树.md
-  - 课内学习:
-    - in-school/index.md
-    - 大一下:
-      - in-school/大一下/index.md
-      - 离散数学:
-        - in-school/大一下/离散数学/index.md
-        - 期中复习: in-school/大一下/离散数学/期中复习.md
-      - 反腐败:
-        - in-school/大一下/反腐败/index.md
-        - 小测复习: in-school/大一下/反腐败/小测复习.md
-      - 专业写作:
-        - in-school/大一下/专业写作/index.md
-        - 小测复习: in-school/大一下/专业写作/小测复习.md
-      - 编程实践:
-        - in-school/大一下/编程实践/index.md
-        - 链表:
-          - in-school/大一下/编程实践/链表/index.md
-          - SLL单向链表: in-school/大一下/编程实践/链表/SLL单向链表.md
-          - DLL双向链表: in-school/大一下/编程实践/链表/DLL双向链表.md
-        - 栈:
-          - in-school/大一下/编程实践/栈/index.md
-          - 数组实现栈: in-school/大一下/编程实践/栈/数组实现栈.md
-          - 链表实现栈: in-school/大一下/编程实践/栈/链表实现栈.md
-  - 课外学习:
-    - out-school/index.md
-    - C++基础:
-      - out-school/C++/index.md
-      - 优先级顺序: out-school/C++/优先级顺序.md
-      - 简单输出: out-school/C++/01简单输出.md
-      - 数据类型介绍: out-school/C++/02数据类型介绍.md
-      - 输入输出C风格: out-school/C++/03-1输入输出C风格.md
-      - 输入输出C++风格: out-school/C++/03-2输入输出C++风格.md
-      - 常量: out-school/C++/04常量.md
-      - 作用域: out-school/C++/05作用域.md
-      - 自加和自减运算符: out-school/C++/06自加和自减运算符.md
-      - 条件语句与逻辑判断: out-school/C++/07条件语句与逻辑判断.md
-      - 位运算与三目运算符: out-school/C++/08位运算与三目运算符.md
-      - 循环语句: out-school/C++/09循环语句.md
-      - 一维数组与二维数组: out-school/C++/10一维数组与二维数组.md
-      - 函数与数学函数: out-school/C++/11函数与数学函数.md
-      - 简单递归函数: out-school/C++/12简单递归函数.md
-      - 字符数组: out-school/C++/13字符数组.md
-      - 字符串: out-school/C++/14字符串.md
-      - 结构体: out-school/C++/15结构体.md
-      - 练习题1: out-school/C++/练习题1.md
-    - 算法竞赛:
-      - out-school/algorithms/index.md
-      - 算法大全:
-        - out-school/algorithms/算法大全/index.md
-        - 高精度:
-          - out-school/algorithms/算法大全/高精度/index.md
-          - 高精度加法: out-school/algorithms/算法大全/高精度/加法.md
-          - 高精度减法: out-school/algorithms/算法大全/高精度/减法.md
-          - 高精度乘法: out-school/algorithms/算法大全/高精度/乘法.md
-          - 高精度除法（高精度除以低精度）: out-school/algorithms/算法大全/高精度/除法1.md
-          - 高精度除法（高精度除以高精度）: out-school/algorithms/算法大全/高精度/除法2.md
-        - 排序算法:
-          - out-school/algorithms/算法大全/排序/index.md
-          - 冒泡排序: out-school/algorithms/算法大全/排序/冒泡排序.md
-          - 选择排序: out-school/algorithms/算法大全/排序/选择排序.md
-          - 插入排序: out-school/algorithms/算法大全/排序/插入排序.md
-          - 归并排序: out-school/algorithms/算法大全/排序/归并排序.md
-          - 快速排序: out-school/algorithms/算法大全/排序/快速排序.md
-          - 基数排序: out-school/algorithms/算法大全/排序/基数排序.md
-          - 堆排序: out-school/algorithms/算法大全/排序/堆排序.md
-        - 二分:
-          - out-school/algorithms/算法大全/二分/index.md
-          - 二分答案: out-school/algorithms/算法大全/二分/二分答案.md
-        - 搜索:
-          - out-school/algorithms/算法大全/搜索/index.md
-          - 记忆化搜索: out-school/algorithms/算法大全/搜索/记忆化搜索.md
-        - DP:
-          - out-school/algorithms/算法大全/DP/index.md
-          - 背包问题:
-            - out-school/algorithms/算法大全/DP/背包/index.md
-            - 01背包: out-school/algorithms/算法大全/DP/背包/01背包.md
-            - 01背包k优解: out-school/algorithms/算法大全/DP/背包/01背包k优解.md
-            - 01背包方案以及方案数: out-school/algorithms/算法大全/DP/背包/01背包方案以及方案数.md
-            - 01背包最优方案数: out-school/algorithms/算法大全/DP/背包/01背包最优方案数.md
-            - 完全背包: out-school/algorithms/算法大全/DP/背包/完全背包.md
-            - 多重背包: out-school/algorithms/算法大全/DP/背包/多重背包.md
-            - 多重背包单调队列优化: out-school/algorithms/算法大全/DP/背包/多重背包单调队列优化.md
-          - 其他:
-            - out-school/algorithms/算法大全/DP/其他/index.md
-            - 区间DP: out-school/algorithms/算法大全/DP/区间DP.md
-            - 最长不下降子序列: out-school/algorithms/算法大全/DP/最长不下降子序列.md
-        - 字符串:
-          - out-school/algorithms/算法大全/字符串/index.md
-          - 字符串哈希: out-school/algorithms/算法大全/字符串/字符串哈希.md
-          - KMP: out-school/algorithms/算法大全/字符串/KMP.md
-          - 扩展KMP: out-school/algorithms/算法大全/字符串/扩展KMP.md
-          - 马拉车算法: out-school/algorithms/算法大全/字符串/马拉车算法.md
-          - Trie: out-school/algorithms/算法大全/字符串/Trie.md
-          - Trie最大异或对: out-school/algorithms/算法大全/字符串/Trie最大异或对.md
-          - AC自动机: out-school/algorithms/算法大全/字符串/AC自动机.md
-        - 数据结构:
-          - out-school/algorithms/算法大全/数据结构/index.md
-          - ST表: out-school/algorithms/算法大全/数据结构/ST表.md
-          - 单调栈: out-school/algorithms/算法大全/数据结构/单调栈.md
-          - 单调队列: out-school/algorithms/算法大全/数据结构/单调队列.md
-          - 线段树: out-school/algorithms/算法大全/数据结构/线段树.md
-          - 树状数组点修区查: out-school/algorithms/算法大全/数据结构/树状数组点修区查.md
-          - 树状数组区修点查: out-school/algorithms/算法大全/数据结构/树状数组区修点查.md
-          - 树状数组区修区查: out-school/algorithms/算法大全/数据结构/树状数组区修区查.md
-          - 平衡树: out-school/algorithms/算法大全/数据结构/平衡树.md
-        - 数学:
-          - out-school/algorithms/算法大全/数学/index.md
-          - 快速幂: out-school/algorithms/算法大全/数学/快速幂.md
-          - 矩阵快速幂: out-school/algorithms/算法大全/数学/矩阵快速幂.md
-          - 高斯消元: out-school/algorithms/算法大全/数学/高斯消元.md
-          - 线性筛: out-school/algorithms/算法大全/数学/线性筛.md
-          - 欧几里得算法求GCD: out-school/algorithms/算法大全/数学/欧几里得算法求GCD.md
-          - 扩展欧几里得: out-school/algorithms/算法大全/数学/扩展欧几里得.md
-          - 欧拉函数: out-school/algorithms/算法大全/数学/欧拉函数.md
-          - 欧拉定理: out-school/algorithms/算法大全/数学/欧拉定理.md
-          - 乘法逆元: out-school/algorithms/算法大全/数学/乘法逆元.md
-          - 中国剩余定理: out-school/algorithms/算法大全/数学/中国剩余定理.md
-          - 整除分块: out-school/algorithms/算法大全/数学/整除分块.md
-          - 组合数: out-school/algorithms/算法大全/数学/组合数.md
-          - 错位排列: out-school/algorithms/算法大全/数学/错位排列.md
-          - 康托展开: out-school/algorithms/算法大全/数学/康托展开.md
-          - 斯特林数: out-school/algorithms/算法大全/数学/斯特林数.md
-          - 卡特兰数: out-school/algorithms/算法大全/数学/卡特兰数.md
-          - 放球问题: out-school/algorithms/算法大全/数学/放球问题.md
-          - 卢卡斯定理: out-school/algorithms/算法大全/数学/卢卡斯定理.md
-        - 图论:
-          - out-school/algorithms/算法大全/图论/index.md
-          - 树上问题:
-            - out-school/algorithms/算法大全/图论/树上问题/index.md
-            - 树的直径: out-school/algorithms/算法大全/图论/树的直径.md
-            - 树的中心: out-school/algorithms/算法大全/图论/树的中心.md
-            - 树的重心:
-              - out-school/algorithms/算法大全/图论/树上问题/树的重心/index.md
-              - DFS: out-school/algorithms/算法大全/图论/树的重心DFS.md
-              - 换根DP: out-school/algorithms/算法大全/图论/树的重心换根DP.md
-            - 最小生成树:
-              - out-school/algorithms/算法大全/图论/树上问题/最小生成树/index.md
-              - Kruskal: out-school/algorithms/算法大全/图论/Kruskal.md
-              - Prim: out-school/algorithms/算法大全/图论/Prim.md
-            - 树上启发式合并: out-school/algorithms/算法大全/图论/树上启发式合并.md
-            - 树上启发式合并2: out-school/algorithms/算法大全/图论/树上启发式合并2.md
-            - 最近公共祖先:
-              - out-school/algorithms/算法大全/图论/树上问题/最近公共祖先/index.md
-              - LCA倍增算法: out-school/algorithms/算法大全/图论/LCA倍增算法.md
-              - LCA树链剖分: out-school/algorithms/算法大全/图论/LCA树链剖分.md
-              - LCA的RMQ算法: out-school/algorithms/算法大全/图论/LCA的RMQ算法.md
-              - LCA的Tarjan算法: out-school/algorithms/算法大全/图论/LCA的Tarjan算法.md
-            - 树链剖分:
-              - out-school/algorithms/算法大全/图论/树上问题/树链剖分/index.md
-              - 重链剖分: out-school/algorithms/算法大全/图论/重链剖分.md
-              - 长链剖分: out-school/algorithms/算法大全/图论/长链剖分.md
-          - 图上问题:
-            - out-school/algorithms/算法大全/图论/图上问题/index.md
-            - 图的存储: out-school/algorithms/算法大全/图论/图的存储.md
-            - 最短路算法:
-              - out-school/algorithms/算法大全/图论/图上问题/最短路算法/index.md
-              - Floyd: out-school/algorithms/算法大全/图论/Floyd.md
-              - Dijkstra: out-school/algorithms/算法大全/图论/Dijkstra.md
-              - Bellman-ford: out-school/algorithms/算法大全/图论/Bellman-ford.md
-              - SPFA: out-school/algorithms/算法大全/图论/SPFA.md
-              - Johnson: out-school/algorithms/算法大全/图论/Johnson.md
-            - 2-SAT: out-school/algorithms/算法大全/图论/2-SAT.md
-            - 二分图:
-              - out-school/algorithms/算法大全/图论/图上问题/二分图/index.md
-              - 二分图判定: out-school/algorithms/算法大全/图论/二分图判定.md
-              - 二分图最大匹配: out-school/algorithms/算法大全/图论/二分图最大匹配.md
-              - 二分图最大匹配网络流解法: out-school/algorithms/算法大全/图论/二分图最大匹配网络流解法.md
-              - 二分图最大权完美匹配DFS: out-school/algorithms/算法大全/图论/二分图最大权完美匹配DFS.md
-              - 二分图最大权完美匹配BFS: out-school/algorithms/算法大全/图论/二分图最大权完美匹配BFS.md
-            - Tarjan算法:
-              - out-school/algorithms/算法大全/图论/图上问题/Tarjan算法/index.md
-              - 强连通分量: out-school/algorithms/算法大全/图论/强连通分量.md
-              - 割点: out-school/algorithms/算法大全/图论/割点.md
-              - 割边: out-school/algorithms/算法大全/图论/割边.md
-              - 点双连通分量: out-school/algorithms/算法大全/图论/点双连通分量.md
-              - 边双连通分量: out-school/algorithms/算法大全/图论/边双连通分量.md
-            - 圆方树: out-school/algorithms/算法大全/图论/圆方树.md
-            - 基环树: out-school/algorithms/算法大全/图论/基环树.md
-            - 拓扑排序: out-school/algorithms/算法大全/图论/拓扑排序.md
-            - 网络流:
-              - out-school/algorithms/算法大全/图论/图上问题/网络流/index.md
-              - 最大流Dinic算法: out-school/algorithms/算法大全/图论/最大流Dinic算法.md
-              - 最大流EK算法: out-school/algorithms/算法大全/图论/最大流EK算法.md
-              - 最小割Dinic算法: out-school/algorithms/算法大全/图论/最小割Dinic算法.md
-              - 费用流EK算法: out-school/algorithms/算法大全/图论/费用流EK算法.md
-            - 欧拉回路: out-school/algorithms/算法大全/图论/欧拉回路.md
-      - 题解:
-        - out-school/algorithms/题解/index.md
-        - 企鹅: out-school/algorithms/题解/企鹅.md
-        - 取石子: out-school/algorithms/题解/取石子.md
-        - 老虎机: out-school/algorithms/题解/老虎机.md
-        - 青青草原扛把子: out-school/algorithms/题解/青青草原扛把子.md
-        - 限号出行: out-school/algorithms/题解/限号出行.md
+    - 课程 PPT 课件: teaching/courseware/index.md
+  - 算法大全:
+    - algorithms/index.md
+    - 基础算法:
+      - algorithms/基础算法/index.md
+      - 排序:
+        - algorithms/基础算法/排序/index.md
+        - 冒泡排序: algorithms/基础算法/排序/冒泡排序.md
+        - 选择排序: algorithms/基础算法/排序/选择排序.md
+        - 插入排序: algorithms/基础算法/排序/插入排序.md
+        - 快速排序: algorithms/基础算法/排序/快速排序.md
+        - 归并排序: algorithms/基础算法/排序/归并排序.md
+        - 堆排序: algorithms/基础算法/排序/堆排序.md
+        - 基数排序: algorithms/基础算法/排序/基数排序.md
+      - 高精度:
+        - algorithms/基础算法/高精度/index.md
+        - 高精度加法: algorithms/基础算法/高精度/加法.md
+        - 高精度减法: algorithms/基础算法/高精度/减法.md
+        - 高精度乘法: algorithms/基础算法/高精度/乘法.md
+        - 高精度除法（高精度除以低精度）: algorithms/基础算法/高精度/除法1.md
+        - 高精度除法（高精度除以高精度）: algorithms/基础算法/高精度/除法2.md
+      - 二分与搜索:
+        - algorithms/基础算法/二分与搜索/index.md
+        - 二分答案: algorithms/基础算法/二分与搜索/二分答案.md
+        - 记忆化搜索: algorithms/基础算法/二分与搜索/记忆化搜索.md
+    - 动态规划:
+      - algorithms/动态规划/index.md
+      - 线性与区间DP:
+        - algorithms/动态规划/线性与区间DP/index.md
+        - 最长不下降子序列: algorithms/动态规划/线性与区间DP/最长不下降子序列.md
+        - 区间DP: algorithms/动态规划/线性与区间DP/区间DP.md
+      - 背包:
+        - algorithms/动态规划/背包/index.md
+        - 01背包: algorithms/动态规划/背包/01背包.md
+        - 完全背包: algorithms/动态规划/背包/完全背包.md
+        - 多重背包: algorithms/动态规划/背包/多重背包.md
+        - 多重背包单调队列优化: algorithms/动态规划/背包/多重背包单调队列优化.md
+        - 01背包方案以及方案数: algorithms/动态规划/背包/01背包方案以及方案数.md
+        - 01背包最优方案数: algorithms/动态规划/背包/01背包最优方案数.md
+        - 01背包k优解: algorithms/动态规划/背包/01背包k优解.md
+    - 数据结构:
+      - algorithms/数据结构/index.md
+      - 单调栈: algorithms/数据结构/单调栈.md
+      - 单调队列: algorithms/数据结构/单调队列.md
+      - ST表: algorithms/数据结构/ST表.md
+      - 树状数组点修区查: algorithms/数据结构/树状数组点修区查.md
+      - 树状数组区修点查: algorithms/数据结构/树状数组区修点查.md
+      - 树状数组区修区查: algorithms/数据结构/树状数组区修区查.md
+      - 线段树: algorithms/数据结构/线段树.md
+      - 平衡树: algorithms/数据结构/平衡树.md
+    - 字符串:
+      - algorithms/字符串/index.md
+      - 字符串哈希: algorithms/字符串/字符串哈希.md
+      - KMP: algorithms/字符串/KMP.md
+      - 扩展KMP: algorithms/字符串/扩展KMP.md
+      - 马拉车算法: algorithms/字符串/马拉车算法.md
+      - Trie: algorithms/字符串/Trie.md
+      - Trie最大异或对: algorithms/字符串/Trie最大异或对.md
+      - AC自动机: algorithms/字符串/AC自动机.md
+    - 数学:
+      - algorithms/数学/index.md
+      - 数论:
+        - algorithms/数学/数论/index.md
+        - 快速幂: algorithms/数学/数论/快速幂.md
+        - 线性筛: algorithms/数学/数论/线性筛.md
+        - 欧几里得算法求GCD: algorithms/数学/数论/欧几里得算法求GCD.md
+        - 扩展欧几里得: algorithms/数学/数论/扩展欧几里得.md
+        - 欧拉函数: algorithms/数学/数论/欧拉函数.md
+        - 欧拉定理: algorithms/数学/数论/欧拉定理.md
+        - 乘法逆元: algorithms/数学/数论/乘法逆元.md
+        - 中国剩余定理: algorithms/数学/数论/中国剩余定理.md
+        - 整除分块: algorithms/数学/数论/整除分块.md
+      - 组合数学:
+        - algorithms/数学/组合数学/index.md
+        - 组合数: algorithms/数学/组合数学/组合数.md
+        - 卢卡斯定理: algorithms/数学/组合数学/卢卡斯定理.md
+        - 错位排列: algorithms/数学/组合数学/错位排列.md
+        - 康托展开: algorithms/数学/组合数学/康托展开.md
+        - 卡特兰数: algorithms/数学/组合数学/卡特兰数.md
+        - 斯特林数: algorithms/数学/组合数学/斯特林数.md
+        - 放球问题: algorithms/数学/组合数学/放球问题.md
+      - 线性代数:
+        - algorithms/数学/线性代数/index.md
+        - 矩阵快速幂: algorithms/数学/线性代数/矩阵快速幂.md
+        - 高斯消元: algorithms/数学/线性代数/高斯消元.md
+    - 图论:
+      - algorithms/图论/index.md
+      - 树上问题:
+        - algorithms/图论/树上问题/index.md
+        - 树的性质:
+          - algorithms/图论/树上问题/树的性质/index.md
+          - 树的直径: algorithms/图论/树上问题/树的性质/树的直径.md
+          - 树的中心: algorithms/图论/树上问题/树的性质/树的中心.md
+          - 树的重心DFS: algorithms/图论/树上问题/树的性质/树的重心DFS.md
+          - 树的重心换根DP: algorithms/图论/树上问题/树的性质/树的重心换根DP.md
+        - 最小生成树:
+          - algorithms/图论/树上问题/最小生成树/index.md
+          - Kruskal: algorithms/图论/树上问题/最小生成树/Kruskal.md
+          - Prim: algorithms/图论/树上问题/最小生成树/Prim.md
+        - 最近公共祖先:
+          - algorithms/图论/树上问题/最近公共祖先/index.md
+          - LCA倍增算法: algorithms/图论/树上问题/最近公共祖先/LCA倍增算法.md
+          - LCA树链剖分: algorithms/图论/树上问题/最近公共祖先/LCA树链剖分.md
+          - LCA的RMQ算法: algorithms/图论/树上问题/最近公共祖先/LCA的RMQ算法.md
+          - LCA的Tarjan算法: algorithms/图论/树上问题/最近公共祖先/LCA的Tarjan算法.md
+        - 树链剖分与启发式合并:
+          - algorithms/图论/树上问题/树链剖分与启发式合并/index.md
+          - 重链剖分: algorithms/图论/树上问题/树链剖分与启发式合并/重链剖分.md
+          - 长链剖分: algorithms/图论/树上问题/树链剖分与启发式合并/长链剖分.md
+          - 树上启发式合并: algorithms/图论/树上问题/树链剖分与启发式合并/树上启发式合并.md
+          - 树上启发式合并2: algorithms/图论/树上问题/树链剖分与启发式合并/树上启发式合并2.md
+      - 图上问题:
+        - algorithms/图论/图上问题/index.md
+        - 基础:
+          - algorithms/图论/图上问题/基础/index.md
+          - 图的存储: algorithms/图论/图上问题/基础/图的存储.md
+          - 拓扑排序: algorithms/图论/图上问题/基础/拓扑排序.md
+          - 欧拉回路: algorithms/图论/图上问题/基础/欧拉回路.md
+        - 最短路:
+          - algorithms/图论/图上问题/最短路/index.md
+          - Dijkstra: algorithms/图论/图上问题/最短路/Dijkstra.md
+          - Bellman-ford: algorithms/图论/图上问题/最短路/Bellman-ford.md
+          - SPFA: algorithms/图论/图上问题/最短路/SPFA.md
+          - Floyd: algorithms/图论/图上问题/最短路/Floyd.md
+          - Johnson: algorithms/图论/图上问题/最短路/Johnson.md
+        - 连通性与Tarjan:
+          - algorithms/图论/图上问题/连通性与Tarjan/index.md
+          - 强连通分量: algorithms/图论/图上问题/连通性与Tarjan/强连通分量.md
+          - 2-SAT: algorithms/图论/图上问题/连通性与Tarjan/2-SAT.md
+          - 割点: algorithms/图论/图上问题/连通性与Tarjan/割点.md
+          - 割边: algorithms/图论/图上问题/连通性与Tarjan/割边.md
+          - 点双连通分量: algorithms/图论/图上问题/连通性与Tarjan/点双连通分量.md
+          - 边双连通分量: algorithms/图论/图上问题/连通性与Tarjan/边双连通分量.md
+        - 二分图:
+          - algorithms/图论/图上问题/二分图/index.md
+          - 二分图判定: algorithms/图论/图上问题/二分图/二分图判定.md
+          - 二分图最大匹配: algorithms/图论/图上问题/二分图/二分图最大匹配.md
+          - 二分图最大匹配网络流解法: algorithms/图论/图上问题/二分图/二分图最大匹配网络流解法.md
+          - 二分图最大权完美匹配DFS: algorithms/图论/图上问题/二分图/二分图最大权完美匹配DFS.md
+          - 二分图最大权完美匹配BFS: algorithms/图论/图上问题/二分图/二分图最大权完美匹配BFS.md
+        - 网络流:
+          - algorithms/图论/图上问题/网络流/index.md
+          - 最大流EK算法: algorithms/图论/图上问题/网络流/最大流EK算法.md
+          - 最大流Dinic算法: algorithms/图论/图上问题/网络流/最大流Dinic算法.md
+          - 最小割Dinic算法: algorithms/图论/图上问题/网络流/最小割Dinic算法.md
+          - 费用流EK算法: algorithms/图论/图上问题/网络流/费用流EK算法.md
+        - 特殊图:
+          - algorithms/图论/图上问题/特殊图/index.md
+          - 基环树: algorithms/图论/图上问题/特殊图/基环树.md
+          - 圆方树: algorithms/图论/图上问题/特殊图/圆方树.md
 
 theme:
   name: material

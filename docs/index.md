@@ -13,32 +13,32 @@ hide:
 # CinnamoFan {.cf-hero__title}
 
 厦门大学马来西亚分校 · 计算机科学与技术<br>
-收录课内笔记、算法竞赛模板与教学资料，陪你一起刷题、写代码、慢慢进步。
+收录 95 篇算法竞赛模板与零基础 C++ 教学课件，陪你一起刷题、写代码、慢慢进步。
 { .cf-hero__subtitle }
 
 <div class="cf-hero__actions" markdown>
-[:material-presentation: 进入教学资料](teaching/index.md){ .md-button .md-button--primary }
-[:material-code-braces: 浏览算法大全](out-school/index.md){ .md-button }
+[:material-code-braces: 进入算法大全](algorithms/index.md){ .md-button .md-button--primary }
+[:material-presentation-play: 进入教学资料](teaching/index.md){ .md-button }
 </div>
 
 </div>
 
 <div class="cf-stats">
   <div class="cf-stat">
-    <span class="cf-stat__num">190+</span>
-    <span class="cf-stat__label">站内笔记文档</span>
-  </div>
-  <div class="cf-stat">
-    <span class="cf-stat__num">26 讲</span>
-    <span class="cf-stat__label">算法 PDF 讲义</span>
-  </div>
-  <div class="cf-stat">
     <span class="cf-stat__num">95 篇</span>
     <span class="cf-stat__label">算法竞赛模板</span>
   </div>
   <div class="cf-stat">
-    <span class="cf-stat__num">25 篇</span>
-    <span class="cf-stat__label">Day 11–20 精讲题解</span>
+    <span class="cf-stat__num">6 大</span>
+    <span class="cf-stat__label">知识体系板块</span>
+  </div>
+  <div class="cf-stat">
+    <span class="cf-stat__num">1 讲</span>
+    <span class="cf-stat__label">全新 C++ 课程 PPT</span>
+  </div>
+  <div class="cf-stat">
+    <span class="cf-stat__num">C++17</span>
+    <span class="cf-stat__label">统一规范排版</span>
   </div>
 </div>
 
@@ -46,27 +46,19 @@ hide:
 
 <div class="grid cards" markdown>
 
--   :material-school:{ .lg .middle } __课内学习__
+-   :material-code-braces:{ .lg .middle } __算法大全__
 
     ---
 
-    离散数学、专业写作、反腐败，以及编程实践的链表与栈笔记
+    按基础算法、动态规划、数据结构、字符串、数学、图论六大板块系统整理，95 篇模板统一规范排版
 
-    [:octicons-arrow-right-24: 进入课内学习](in-school/index.md)
+    [:octicons-arrow-right-24: 进入算法大全](algorithms/index.md)
 
--   :material-code-braces:{ .lg .middle } __课外学习__
-
-    ---
-
-    从零开始的 C++ 基础（18 篇）、95 篇算法大全模板与精选竞赛题解
-
-    [:octicons-arrow-right-24: 进入课外学习](out-school/index.md)
-
--   :material-presentation:{ .lg .middle } __教学资料__
+-   :material-presentation-play:{ .lg .middle } __教学资料__
 
     ---
 
-    按天刷题合集与精讲题解、26 讲 PDF 讲义、PPT 课件、历年考题及 STL / 双指针 / 图论代码
+    全新重制的零基础 C++ 算法教学 PPT 课件，后续各讲与配套资料将持续补充
 
     [:octicons-arrow-right-24: 进入教学资料](teaching/index.md)
 
@@ -83,12 +75,11 @@ hide:
 ## 常用直达
 
 <div class="cf-quick" markdown>
-[:material-checkbox-marked-circle-outline: 刷题合集](teaching/刷题合集/index.md)
-[:material-file-pdf-box: PDF 讲义](teaching/讲义/index.md)
-[:material-presentation-play: PPT 课件](teaching/课件/index.md)
-[:material-file-document-outline: 历年考题](teaching/历年考题/index.md)
-[:material-database-outline: STL 代码](teaching/STL/index.md)
-[:material-arrow-left-right: 双指针题解](teaching/双指针/index.md)
-[:material-graph-outline: 图论代码](teaching/图论/index.md)
-[:material-language-cpp: C++ 基础](out-school/C++/index.md)
+[:material-sort-ascending: 基础算法](algorithms/基础算法/index.md)
+[:material-grid: 动态规划](algorithms/动态规划/index.md)
+[:material-database-outline: 数据结构](algorithms/数据结构/index.md)
+[:material-format-letter-case: 字符串](algorithms/字符串/index.md)
+[:material-sigma: 数学](algorithms/数学/index.md)
+[:material-graph-outline: 图论](algorithms/图论/index.md)
+[:material-presentation-play: 课程 PPT 课件](teaching/courseware/index.md)
 </div>

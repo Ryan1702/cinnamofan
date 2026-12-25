@@ -11,7 +11,7 @@
 [![MkDocs](https://img.shields.io/badge/MkDocs-Material-526CFE?style=flat-square)](https://squidfunk.github.io/mkdocs-material/)
 [![许可](https://img.shields.io/badge/%E5%86%85%E5%AE%B9-CC%20BY%204.0-lightgrey?style=flat-square)](https://creativecommons.org/licenses/by/4.0/deed.zh)
 
-肉桂凡卷 · 吴悠凡的个人学习站点 —— 课内笔记 · 算法竞赛 · 教学资料 · 刷题合集
+肉桂凡卷 · 吴悠凡的个人学习站点 —— 算法大全模板 · 零基础 C++ 教学课件
 
 ### [👉 在线访问](https://ryan1702.github.io/cinnamofan/)
 
@@ -21,7 +21,7 @@
 
 ## 📖 这是什么
 
-用 [MkDocs](https://www.mkdocs.org/) + [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/) 搭建的静态站点，收录我大学期间的课内笔记、课外算法学习记录，以及给学生准备的讲义、课件、刷题合集与题解、历年考题，还有 STL、双指针与图论的代码笔记。
+用 [MkDocs](https://www.mkdocs.org/) + [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/) 搭建的静态站点，收录按六大板块系统整理并统一格式化的 95 篇算法竞赛模板，以及全新重制的零基础 C++ 算法教学 PPT 课件。历史旧资料仍完整保留在仓库的 `archive/` 目录中，仅从网页下架。
 
 推送到 `main` 分支后，GitHub Actions 会自动构建并发布到 `gh-pages` 分支，站点实时更新。
 
@@ -29,9 +29,8 @@
 
 | 板块 | 内容 | 入口 |
 | :--- | :--- | :--- |
-| **课内学习** | 离散数学、反腐败、专业写作、链表与栈笔记 | [进入](https://ryan1702.github.io/cinnamofan/in-school/) |
-| **课外学习** | C++ 基础、算法大全、题解 | [进入](https://ryan1702.github.io/cinnamofan/out-school/) |
-| **教学资料** | PDF 讲义、PPT 课件、刷题合集与题解、历年考题、STL / 双指针 / 图论代码 | [进入](https://ryan1702.github.io/cinnamofan/teaching/) |
+| **算法大全** | 95 篇 C++ 算法竞赛模板（基础算法 / 动态规划 / 数据结构 / 字符串 / 数学 / 图论），统一规范排版 | [进入](https://ryan1702.github.io/cinnamofan/algorithms/) |
+| **教学资料** | 全新零基础 C++ 算法教学 PPT 课件（持续更新） | [进入](https://ryan1702.github.io/cinnamofan/teaching/) |
 | **个人介绍** | 学习经历、专业技能、竞赛奖项、个人喜好 | [进入](https://ryan1702.github.io/cinnamofan/about/) |
 
 ## 🛠 技术栈
@@ -47,15 +46,18 @@
 ```text
 cinnamofan/
 ├── mkdocs.yml                  # 站点配置与导航
-├── docs/                       # 全部内容
+├── docs/                       # 网站发布内容
 │   ├── index.md                # 首页
 │   ├── about.md                # 个人介绍
-│   ├── 404.md                  # 404 页面
 │   ├── css/custom.css          # 自定义样式
 │   ├── img/                    # 图片资源
-│   ├── in-school/              # 课内学习
-│   ├── out-school/             # 课外学习（C++ / 算法大全 / 题解）
-│   └── teaching/               # 教学资料（讲义 / 课件 / 刷题合集 / 历年考题 / STL / 双指针）
+│   ├── algorithms/             # 算法大全（95 篇模板，六大板块）
+│   └── teaching/courseware/    # 新版零基础 C++ 课程 PPT 课件
+├── archive/                    # 已下架的历史旧文件（不参与建站）
+│   ├── in-school/              # 原课内学习
+│   ├── out-school/             # 原课外学习（C++ / 题解 / 旧索引）
+│   └── teaching/               # 原教学资料（含旧 ppt/、PDF/LaTeX、考题等）
+├── scripts/                    # 课程 PPTX 生成与自动化体检工具
 ├── .github/
 │   ├── workflows/              # 自动部署工作流
 │   └── social-preview.png      # 分享链接缩略图
