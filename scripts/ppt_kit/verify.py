@@ -1,17 +1,21 @@
-"""PPTX 自动化体检脚本（9 项硬性检查）：
+"""PPTX 自动化体检脚本（11 项硬性检查）：
 1. 标准 16:9 画布尺寸 (12192000 x 6858000 EMU)
 2. 字体白名单（仅限 Hiragino Sans GB 与 Menlo）
 3. Menlo run 内零 CJK 字符
 4. 零小于 10 pt 的字号
-5. 零 Unicode 上标字符（必须使用原生 OpenXML baseline="30000" 上标）
+5. 零 Unicode 上标字符（必须使用原生 OpenXML baseline="30000" / "-25000" 上下标）
 6. 零字面 `**` Markdown 残留
 7. 边界守卫：内容页所有非页脚元素必须在 x ∈ [0, 1280] 且 y + h <= 668（绝不压到页脚线）
 8. 文本框溢出 & 卡片越界估算检查（提前拦截字超出方框！）
 9. 代码高亮对齐守卫：全课件零 `<a:spAutoFit/>`，且每个 CODE_HL 高亮条与对应行号框/代码框/注释框高度误差 ≤ 0.5 px、视觉微调偏移 ∈ [0.0, 1.6] px
+10. 字形覆盖守卫（macOS）：验证每个 run 的所有非空白字符均真实存在于其声明字体的 cmap 表中（零缺字回落 / 零 emoji 替代）
+11. 原始未渲染公式守卫：零残留 `_{` / `^{`、零未渲染数学下标（如 `t_A`, `T_i`, `log_2`, `(1101)_2`）、零未渲染上标（如 `10^i`, `a^b`）
 """
 
 import math
+import os
 import re
+import struct
 import sys
 import xml.etree.ElementTree as ET
 import zipfile
@@ -28,6 +32,63 @@ NS = {
 ALLOWED_FONTS = {"Hiragino Sans GB", "Menlo"}
 CJK_RE = re.compile(r"[\u3000-\u303f\u3400-\u9fff\uff00-\uffef]")
 UNI_SUP_RE = re.compile(r"[\u2070\u00b9\u00b2\u00b3\u2074-\u2079\u207f]")
+FONT_FILES = {
+    "Hiragino Sans GB": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+    "Menlo": "/System/Library/Fonts/Menlo.ttc",
+}
+CPP_SNAKE_ALLOW = {
+    "lower_bound", "upper_bound", "sync_with_stdio", "stable_sort",
+    "priority_queue", "__builtin_popcount", "builtin_popcount",
+    "size_t", "qpow_rec", "qpow_iterative", "next_permutation",
+    "push_back", "make_pair", "long_long", "max_element", "min_element",
+    "bit_width", "INT_MAX", "INT_MIN", "LLONG_MAX", "LLONG_MIN",
+    "unordered_map", "unordered_set", "is_same",
+    "push_front", "pop_front", "pop_back", "emplace_back",
+    "prev_permutation", "to_string", "nth_element", "is_sorted",
+    "make_tuple", "ios_base", "partial_sum", "adjacent_difference",
+    "UINT64_MAX", "INT64_MAX",
+}
+
+
+def _load_font_cmaps():
+    cmaps = {}
+    for fam, path in FONT_FILES.items():
+        if not os.path.exists(path):
+            continue
+        with open(path, "rb") as f:
+            data = f.read()
+        off = struct.unpack(">I", data[12:16])[0] if data[:4] == b"ttcf" else 0
+        num_tables = struct.unpack(">H", data[off + 4:off + 6])[0]
+        cmap_off = None
+        for i in range(num_tables):
+            t_off = off + 12 + i * 16
+            if data[t_off:t_off + 4] == b"cmap":
+                cmap_off = struct.unpack(">I", data[t_off + 8:t_off + 12])[0]
+                break
+        if cmap_off is None:
+            continue
+        num_sub = struct.unpack(">H", data[cmap_off + 2:cmap_off + 4])[0]
+        cps = set()
+        for i in range(num_sub):
+            rec = cmap_off + 4 + i * 8
+            _, _, sub_off = struct.unpack(">HHI", data[rec:rec + 8])
+            st = cmap_off + sub_off
+            fmt = struct.unpack(">H", data[st:st + 2])[0]
+            if fmt == 4:
+                seg_x2 = struct.unpack(">H", data[st + 6:st + 8])[0]
+                seg = seg_x2 // 2
+                ends = struct.unpack(f">{seg}H", data[st + 14:st + 14 + seg_x2])
+                starts = struct.unpack(f">{seg}H", data[st + 16 + seg_x2:st + 16 + 2 * seg_x2])
+                for s_c, e_c in zip(starts, ends):
+                    if s_c != 0xFFFF:
+                        cps.update(range(s_c, e_c + 1))
+            elif fmt == 12:
+                n_grp = struct.unpack(">I", data[st + 12:st + 16])[0]
+                for g in range(n_grp):
+                    s_c, e_c, _ = struct.unpack(">III", data[st + 16 + g * 12:st + 28 + g * 12])
+                    cps.update(range(s_c, e_c + 1))
+        cmaps[fam] = cps
+    return cmaps
 
 
 def _char_width_px(ch: str, sz_px: float, is_code: bool, is_sup: bool) -> float:
@@ -112,7 +173,7 @@ def _estimate_text_height(txBody, box_w: float) -> float:
             sz_px = (int(rPr.get("sz", 1200)) / 100.0) / 0.75 if rPr is not None else 16.0
             if sz_px > max_sz:
                 max_sz = sz_px
-            is_sup = rPr is not None and rPr.get("baseline") is not None and int(rPr.get("baseline", 0)) > 0
+            is_sup = rPr is not None and rPr.get("baseline") is not None and int(rPr.get("baseline", 0)) != 0
             lat = rPr.find("a:latin", NS) if rPr is not None else None
             is_code = lat is not None and lat.get("typeface") == "Menlo"
             for ch in txt:
@@ -160,6 +221,9 @@ def verify_pptx(path: str) -> bool:
         boundary_issues = []
         overflow_issues = []
         code_align_issues = []
+        raw_formula_issues = []
+        missing_glyphs = {}
+        font_cmaps = _load_font_cmaps()
 
         for idx, sn in enumerate(slide_names, 1):
             is_cover = (idx == 1)
@@ -190,6 +254,15 @@ def verify_pptx(path: str) -> bool:
                             run_fams.add(tf)
                 if "Menlo" in run_fams and CJK_RE.search(txt):
                     cjk_in_menlo.append((sn, txt[:40]))
+                lat_el = rPr.find("a:latin", NS)
+                decl_fam = lat_el.get("typeface") if lat_el is not None else None
+                if decl_fam in font_cmaps and txt:
+                    cmap = font_cmaps[decl_fam]
+                    for ch in txt:
+                        if ch in ("\t", "\n", "\r", " "):
+                            continue
+                        if ord(ch) not in cmap:
+                            missing_glyphs.setdefault((decl_fam, ch, f"U+{ord(ch):04X}"), set()).add(sn)
 
             # Collect cards for containment checks & shapes for Check 9
             cards = []
@@ -248,6 +321,51 @@ def verify_pptx(path: str) -> bool:
                     if est_bot > card_bot - 6.0:
                         overflow_issues.append((sn, f"card overflow est_bot={est_bot:.1f} vs card_bot={card_bot:.1f} | {full_txt[:28]!r}"))
 
+            # Collect code-box rectangles (light blue #F3F8FF CODE_BG rects) so Check 11 skips literal code/output inside code boxes
+            code_boxes = []
+            for sp in root.findall(".//p:spTree/p:sp", NS):
+                xf = _get_xfrm(sp)
+                if xf is None:
+                    continue
+                spPr = sp.find("p:spPr", NS)
+                if spPr is not None:
+                    solid = spPr.find("a:solidFill", NS)
+                    srgb = solid.find("a:srgbClr", NS) if solid is not None else None
+                    if srgb is not None and srgb.get("val", "").upper() == "F3F8FF" and xf[2] >= 180 and xf[3] >= 40:
+                        code_boxes.append(xf)
+
+            # Check 11: Zero unrendered raw math formulas in prose / tables (skip code boxes)
+            for node in root.findall(".//p:spTree/p:sp", NS) + root.findall(".//a:tc", NS):
+                txBody = node.find("p:txBody", NS) if node.tag.endswith("sp") else node.find("a:txBody", NS)
+                if txBody is None:
+                    continue
+                if node.tag.endswith("sp"):
+                    nxf = _get_xfrm(node)
+                    if nxf is not None and any(
+                        cb[0] - 2 <= nxf[0] and nxf[0] + nxf[2] <= cb[0] + cb[2] + 4
+                        and cb[1] - 2 <= nxf[1] and nxf[1] + nxf[3] <= cb[1] + cb[3] + 2
+                        for cb in code_boxes
+                    ):
+                        continue
+                for p in txBody.findall("a:p", NS):
+                    full = "".join((t.text or "") for t in p.findall(".//a:t", NS)).strip()
+                    if not full:
+                        continue
+                    if ".cpp" in full or ".txt" in full:
+                        continue
+                    if "_{" in full or "^{" in full:
+                        raw_formula_issues.append((sn, f"unparsed brace: {full[:44]!r}"))
+                    for m in re.finditer(r"[A-Za-z0-9)\]]+(?:_[A-Za-z0-9]+)+", full):
+                        tok = m.group(0)
+                        if tok in CPP_SNAKE_ALLOW or tok.startswith("__"):
+                            continue
+                        raw_formula_issues.append((sn, f"raw sub {tok!r} in {full[:44]!r}"))
+                    for m in re.finditer(r"\S\^\S", full):
+                        tok = m.group(0)
+                        if tok in ("、^、", "'^'", "`^`", "|^~"):
+                            continue
+                        raw_formula_issues.append((sn, f"raw sup {tok!r} in {full[:44]!r}"))
+
             # Check 9: Zero <a:spAutoFit/> anywhere + CODE_HL bar alignment with ln_tb/cd_tb/cmt_tb
             sp_autofits = root.findall(".//a:spAutoFit", NS)
             if sp_autofits:
@@ -295,6 +413,12 @@ def verify_pptx(path: str) -> bool:
         report(7, not boundary_issues, "All content shapes strictly inside bounds & above footer", "Boundary/footer violations", boundary_issues)
         report(8, not overflow_issues, "Zero estimated textbox/card overflows", "Potential textbox/card overflows", overflow_issues)
         report(9, not code_align_issues, "Zero spAutoFit & all code highlight bars aligned with code/line-number/comment rows", "Code row/highlight alignment or spAutoFit issues", code_align_issues)
+        glyph_items = [(k, sorted(v)) for k, v in sorted(missing_glyphs.items())]
+        if font_cmaps:
+            report(10, not glyph_items, "All glyphs natively present in declared macOS font cmaps (zero fallback/emoji)", "Missing glyphs in declared font", glyph_items)
+        else:
+            print("[SKIP] 10. macOS font files not found locally for cmap check")
+        report(11, not raw_formula_issues, "Zero unrendered raw math formulas (all superscripts/subscripts natively rendered)", "Unrendered raw math formulas found", raw_formula_issues)
 
     return ok
 

@@ -12,7 +12,7 @@ from pptx.oxml.ns import nsdecls, qn
 from . import theme as T
 
 # CJK 与全角字符检测（绝不能放进 Menlo run）
-_CJK_RE = re.compile(r"([\u3000-\u303f\u3400-\u9fff\uff00-\uffef\u2014\u2018-\u201d\u2026\u00b7\u2190-\u21ff\u2260-\u2265\u00d7\u00f7\u2212\u221a\u2264\u2265]+)")
+_CJK_RE = re.compile(r"([\u3000-\u303f\u3400-\u9fff\uff00-\uffef\u2014\u2018-\u201d\u2026\u00b7\u2190-\u2193\u2260-\u2265\u00d7\u00f7\u221a\u2264\u2265]+)")
 # 简单 C++ 词法高亮
 _CPP_KW = {
     "if", "else", "for", "while", "do", "switch", "case", "break", "continue",
@@ -21,7 +21,9 @@ _CPP_KW = {
 }
 _CPP_TYPE = {
     "int", "long", "double", "float", "char", "bool", "void", "string", "ll",
+    "unsigned", "ull",
     "vector", "stack", "queue", "deque", "set", "map", "pair", "priority_queue",
+    "unordered_map", "unordered_set", "multiset", "greater",
     "size_t", "auto",
 }
 _CPP_TOK_RE = re.compile(
@@ -29,8 +31,12 @@ _CPP_TOK_RE = re.compile(
 )
 
 
-# 原生上标解析：匹配 10^{10} / 10^8 / n^2 / 2^n，避免误伤 C++ 异或 `a ^ b`
-_SUP_RE = re.compile(r"(?<=[A-Za-z0-9)\]])\^(?:\{([^}]+)\}|([0-9nkm]))")
+# 原生上标/下标解析：
+# - 上标：10^{10} / 10^8 / 10^i / a^b / n^2 / (a^{b/2})^2（避免误伤 C++ 异或 `a ^ b`）
+# - 下标：显式花括号 t_{A} / T_{i} / g_{1} / (1101)_{2} / log_{2}（绝不误伤 lower_bound 等 C++ 标识符）
+_SCRIPT_RE = re.compile(
+    r"(?<=[A-Za-z0-9)\]])(?:(\^)(?:\{([^}]+)\}|([0-9A-Za-z])(?![A-Za-z0-9_]))|(_)\{([^}]+)\})"
+)
 
 
 def _set_run_font(
@@ -41,6 +47,7 @@ def _set_run_font(
     bold: bool = False,
     italic: bool = False,
     superscript: bool = False,
+    script: Optional[str] = None,
 ):
     run.font.name = family
     run.font.size = T.pt(size_px)
@@ -54,8 +61,10 @@ def _set_run_font(
             rPr.remove(el)
         new_el = parse_xml(f'<{tag} {nsdecls("a")} typeface="{family}"/>')
         rPr.append(new_el)
-    if superscript:
+    if script == "sup" or superscript:
         rPr.set("baseline", "30000")
+    elif script == "sub":
+        rPr.set("baseline", "-25000")
     # 设置 noProof 避免 PowerPoint 下方波浪线干扰
     rPr.set("dirty", "0")
 
@@ -70,9 +79,9 @@ def _emit_text_with_sup(
     latin_family: str,
     force_code: bool = False,
 ):
-    """按原生上标和 CJK/ASCII 双字体规则写入 run（Menlo 绝不混中文）."""
+    """按原生上下标和 CJK/ASCII 双字体规则写入 run（Menlo 绝不混中文）."""
     pos = 0
-    for m in _SUP_RE.finditer(text):
+    for m in _SCRIPT_RE.finditer(text):
         if m.start() > pos:
             normal = text[pos:m.start()]
             for seg in _CJK_RE.split(normal):
@@ -82,14 +91,19 @@ def _emit_text_with_sup(
                 r.text = seg
                 fam = T.F_CN if _CJK_RE.fullmatch(seg) else (T.F_CODE if force_code else latin_family)
                 _set_run_font(r, fam, size_px, color, bold=bold, italic=italic)
-        sup_txt = m.group(1) if m.group(1) is not None else m.group(2)
-        for seg in _CJK_RE.split(sup_txt):
+        if m.group(1) == "^":
+            scr_txt = m.group(2) if m.group(2) is not None else m.group(3)
+            scr_kind = "sup"
+        else:
+            scr_txt = m.group(5)
+            scr_kind = "sub"
+        for seg in _CJK_RE.split(scr_txt):
             if not seg:
                 continue
             r = p.add_run()
             r.text = seg
             fam = T.F_CN if _CJK_RE.fullmatch(seg) else (T.F_CODE if force_code else latin_family)
-            _set_run_font(r, fam, size_px, color, bold=bold, italic=italic, superscript=True)
+            _set_run_font(r, fam, size_px, color, bold=bold, italic=italic, script=scr_kind)
         pos = m.end()
     if pos < len(text):
         tail = text[pos:]
@@ -287,7 +301,7 @@ def add_circle(
 def _est_text_line_w(text: str, size_px: float) -> float:
     """估算单行文本渲染宽度（px），用于判断是否需要行距 1.0 以实现真正垂直居中."""
     clean = re.sub(r"\*\*|`", "", text)
-    clean = _SUP_RE.sub(lambda m: (m.group(1) or m.group(2)), clean)
+    clean = _SCRIPT_RE.sub(lambda m: (m.group(2) or m.group(3) or m.group(5) or ""), clean)
     w = 0.0
     for ch in clean:
         if _CJK_RE.match(ch):
@@ -402,8 +416,10 @@ def add_bullets(
                 )
                 rb = p.add_run()
                 rb.text = bullet_char.strip()
-                _set_run_font(rb, T.F_CN, max(14.5, size - 1.0), bullet_color, bold=True)
-                rb._r.get_or_add_rPr().set("baseline", "6000")
+                # U+25B8 ▸ 仅在 Menlo 中有原生字形，切到 Menlo 避免 macOS 字体回落/emoji 替代
+                b_fam = T.F_CODE if bullet_char.strip() == "▸" else T.F_CN
+                _set_run_font(rb, b_fam, max(14.5, size - 1.0), bullet_color, bold=True)
+                rb._r.get_or_add_rPr().set("baseline", "4000")
                 rb_tab = p.add_run()
                 rb_tab.text = "\t"
                 _set_run_font(rb_tab, T.F_CN, size, bullet_color, bold=False)
@@ -548,7 +564,8 @@ def add_badge_num(slide, cx: float, cy: float, num: str, tone: str = "sky", r: f
     _set_line_spacing(p, 1.0)
     run = p.add_run()
     run.text = str(num)
-    _set_run_font(run, T.F_CODE if str(num).isascii() else T.F_CN, size, tn["text"], bold=True)
+    use_code = str(num).isascii() or str(num) == "−"
+    _set_run_font(run, T.F_CODE if use_code else T.F_CN, size, tn["text"], bold=True)
     return shp
 
 
@@ -984,7 +1001,11 @@ def add_array_strip(
     indices: Optional[Sequence[str]] = None,
     tones: Optional[Sequence[str]] = None,
     size: float = 18,
+    center_in: Optional[Tuple[float, float]] = None,
 ):
+    if center_in is not None and items:
+        total_w = len(items) * cell_w + (len(items) - 1) * gap
+        x = center_in[0] + (center_in[1] - total_w) / 2.0
     for i, val in enumerate(items):
         cx = x + i * (cell_w + gap)
         tkey = tones[i] if tones else "white"

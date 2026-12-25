@@ -33,7 +33,7 @@ hide:
     <span class="cf-stat__label">知识体系板块</span>
   </div>
   <div class="cf-stat">
-    <span class="cf-stat__num">1 讲</span>
+    <span class="cf-stat__num">30 讲</span>
     <span class="cf-stat__label">全新 C++ 课程 PPT</span>
   </div>
   <div class="cf-stat">
@@ -58,7 +58,7 @@ hide:
 
     ---
 
-    全新重制的零基础 C++ 算法教学 PPT 课件，后续各讲与配套资料将持续补充
+    全新重制的 30 讲零基础 C++17 算法教学 PPTX 课件（共 581 页），含完整可编译代码与手推图解
 
     [:octicons-arrow-right-24: 进入教学资料](teaching/index.md)
 
