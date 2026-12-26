@@ -21,7 +21,7 @@
 
 ## 📖 这是什么
 
-用 [MkDocs](https://www.mkdocs.org/) + [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/) 搭建的静态站点，收录按六大板块系统整理并统一格式化的 95 篇算法竞赛模板，以及全新重制的零基础 C++ 算法教学 PPT 课件。历史旧资料仍完整保留在仓库的 `archive/` 目录中，仅从网页下架。
+用 [MkDocs](https://www.mkdocs.org/) + [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/) 搭建的静态站点，收录按六大板块系统整理并统一格式化的 95 篇算法竞赛模板，以及全新重制的 30 讲（共 1,249 页）零基础 C++17 算法教学课件（同时提供在线浏览 PDF 与下载 PPTX）。历史旧资料仍完整保留在仓库的 `archive/` 目录中，仅从网页下架。
 
 推送到 `main` 分支后，GitHub Actions 会自动构建并发布到 `gh-pages` 分支，站点实时更新。
 
@@ -30,7 +30,7 @@
 | 板块 | 内容 | 入口 |
 | :--- | :--- | :--- |
 | **算法大全** | 95 篇 C++ 算法竞赛模板（基础算法 / 动态规划 / 数据结构 / 字符串 / 数学 / 图论），统一规范排版 | [进入](https://ryan1702.github.io/cinnamofan/algorithms/) |
-| **教学资料** | 全新零基础 C++ 算法教学 PPT 课件（持续更新） | [进入](https://ryan1702.github.io/cinnamofan/teaching/) |
+| **教学资料** | 全套 30 讲（共 1,249 页）零基础 C++17 算法教学课件，支持网页在线浏览 PDF 与下载可编辑 PPTX | [进入](https://ryan1702.github.io/cinnamofan/teaching/) |
 | **个人介绍** | 学习经历、专业技能、竞赛奖项、个人喜好 | [进入](https://ryan1702.github.io/cinnamofan/about/) |
 
 ## 🛠 技术栈
@@ -46,18 +46,19 @@
 ```text
 cinnamofan/
 ├── mkdocs.yml                  # 站点配置与导航
+├── PPTX_DESIGN_SPEC.md         # 独立通用 PPTX 视觉与排版规范（仅存仓库，不发布至网页）
 ├── docs/                       # 网站发布内容
 │   ├── index.md                # 首页
 │   ├── about.md                # 个人介绍
 │   ├── css/custom.css          # 自定义样式
 │   ├── img/                    # 图片资源
 │   ├── algorithms/             # 算法大全（95 篇模板，六大板块）
-│   └── teaching/courseware/    # 新版零基础 C++ 课程 PPT 课件
+│   └── teaching/courseware/    # 新版零基础 C++ 课程课件（30 讲 PDF + PPTX，共 1,249 页）
 ├── archive/                    # 已下架的历史旧文件（不参与建站）
 │   ├── in-school/              # 原课内学习
 │   ├── out-school/             # 原课外学习（C++ / 题解 / 旧索引）
 │   └── teaching/               # 原教学资料（含旧 ppt/、PDF/LaTeX、考题等）
-├── scripts/                    # 课程 PPTX 生成与自动化体检工具
+├── scripts/                    # 课程 PPTX 生成与 11 项自动化体检工具
 ├── .github/
 │   ├── workflows/              # 自动部署工作流
 │   └── social-preview.png      # 分享链接缩略图
@@ -66,7 +67,7 @@ cinnamofan/
 └── .gitignore
 ```
 
-> 讲义目录下的 LaTeX 源文件（`.tex` / `.synctex.gz` / `.sty`）不纳入版本控制，只保留构建好的 PDF。
+> `PPTX_DESIGN_SPEC.md`、`archive/` 与 `scripts/` 仅保存在 GitHub 仓库中，不参与建站发布，网页端只展示最新课件与算法模板。
 
 ## 🚀 本地预览
 

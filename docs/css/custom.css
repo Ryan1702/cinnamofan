@@ -1016,13 +1016,13 @@ body {
     box-shadow: 0 10px 24px rgba(74, 144, 226, 0.22);
 }
 
-/* ----- 12. 课程课件在线浏览 / 下载按钮组 ----- */
-.cf-pill-btn {
+/* ----- 12. 课程课件在线浏览 / 下载按钮组（统一浅蓝云朵悬停体系） ----- */
+.md-typeset a.cf-pill-btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 0.3rem;
-    padding: 0.28rem 0.68rem;
+    padding: 0.30rem 0.72rem;
     border-radius: 999px;
     font-size: 0.78rem;
     font-weight: 600;
@@ -1030,14 +1030,14 @@ body {
     text-decoration: none !important;
     white-space: nowrap;
     vertical-align: middle;
-    transition: all 0.18s ease;
+    transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
 }
 
-.cf-pill-btn + .cf-pill-btn {
+.md-typeset a.cf-pill-btn + a.cf-pill-btn {
     margin-left: 0.38rem;
 }
 
-.cf-pill-btn .twemoji {
+.md-typeset a.cf-pill-btn .twemoji {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -1045,66 +1045,79 @@ body {
     height: 1.05em;
     line-height: 1;
     margin: 0;
+    vertical-align: middle;
 }
 
-.cf-pill-btn .twemoji svg {
+.md-typeset a.cf-pill-btn .twemoji svg {
     display: block;
     width: 1.05em;
     height: 1.05em;
 }
 
-[data-md-color-scheme="default"] .cf-pill-btn--pdf {
-    background: #EBF4FF;
-    border: 1px solid rgba(74, 144, 226, 0.35);
+/* 日间模式：双按钮同属天蓝家族，柔和提亮与微浮，无黑白翻转突兀感 */
+[data-md-color-scheme="default"] .md-typeset a.cf-pill-btn--pdf {
+    background: rgba(74, 144, 226, 0.13);
+    border: 1px solid rgba(74, 144, 226, 0.36);
     color: #2563EB;
+    box-shadow: 0 2px 6px rgba(74, 144, 226, 0.08);
 }
 
-[data-md-color-scheme="default"] .cf-pill-btn--pdf:hover {
-    background: #4A90E2;
+[data-md-color-scheme="default"] .md-typeset a.cf-pill-btn--pdf:hover,
+[data-md-color-scheme="default"] .md-typeset a.cf-pill-btn--pdf:focus {
+    background: rgba(74, 144, 226, 0.24);
     border-color: #4A90E2;
+    color: #1D4ED8;
+    transform: translateY(-1.5px);
+    box-shadow: 0 5px 14px rgba(74, 144, 226, 0.22);
+}
+
+[data-md-color-scheme="default"] .md-typeset a.cf-pill-btn--pptx {
+    background: rgba(255, 255, 255, 0.94);
+    border: 1px solid rgba(74, 144, 226, 0.34);
+    color: #2F6FC1;
+    box-shadow: 0 2px 6px rgba(74, 144, 226, 0.06);
+}
+
+[data-md-color-scheme="default"] .md-typeset a.cf-pill-btn--pptx:hover,
+[data-md-color-scheme="default"] .md-typeset a.cf-pill-btn--pptx:focus {
+    background: rgba(74, 144, 226, 0.14);
+    border-color: #4A90E2;
+    color: #1D4ED8;
+    transform: translateY(-1.5px);
+    box-shadow: 0 5px 14px rgba(74, 144, 226, 0.18);
+}
+
+/* 夜间模式：同步统一星空浅蓝层次与高对比度悬停 */
+[data-md-color-scheme="slate"] .md-typeset a.cf-pill-btn--pdf {
+    background: rgba(96, 165, 250, 0.18);
+    border: 1px solid rgba(124, 192, 255, 0.42);
+    color: #A8D5FF;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.20);
+}
+
+[data-md-color-scheme="slate"] .md-typeset a.cf-pill-btn--pdf:hover,
+[data-md-color-scheme="slate"] .md-typeset a.cf-pill-btn--pdf:focus {
+    background: rgba(96, 165, 250, 0.30);
+    border-color: #93C5FD;
     color: #ffffff;
-    transform: translateY(-1px);
-    box-shadow: 0 4px 12px rgba(74, 144, 226, 0.25);
+    transform: translateY(-1.5px);
+    box-shadow: 0 5px 14px rgba(96, 165, 250, 0.28);
 }
 
-[data-md-color-scheme="slate"] .cf-pill-btn--pdf {
-    background: rgba(91, 164, 245, 0.16);
-    border: 1px solid rgba(124, 192, 255, 0.35);
-    color: #93CCFF;
+[data-md-color-scheme="slate"] .md-typeset a.cf-pill-btn--pptx {
+    background: rgba(30, 48, 78, 0.72);
+    border: 1px solid rgba(124, 192, 255, 0.34);
+    color: #A8D5FF;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
 }
 
-[data-md-color-scheme="slate"] .cf-pill-btn--pdf:hover {
-    background: #5BA4F5;
-    border-color: #5BA4F5;
-    color: #0b1628;
-    transform: translateY(-1px);
-    box-shadow: 0 4px 12px rgba(91, 164, 245, 0.28);
-}
-
-[data-md-color-scheme="default"] .cf-pill-btn--pptx {
-    background: #ffffff;
-    border: 1px solid rgba(74, 144, 226, 0.28);
-    color: #415A77;
-}
-
-[data-md-color-scheme="default"] .cf-pill-btn--pptx:hover {
-    background: #F4F8FE;
-    border-color: #4A90E2;
-    color: #2563EB;
-    transform: translateY(-1px);
-}
-
-[data-md-color-scheme="slate"] .cf-pill-btn--pptx {
-    background: rgba(255, 255, 255, 0.04);
-    border: 1px solid rgba(124, 192, 255, 0.24);
-    color: #cbd5e1;
-}
-
-[data-md-color-scheme="slate"] .cf-pill-btn--pptx:hover {
-    background: rgba(124, 192, 255, 0.14);
-    border-color: #7CC0FF;
-    color: #f0f6ff;
-    transform: translateY(-1px);
+[data-md-color-scheme="slate"] .md-typeset a.cf-pill-btn--pptx:hover,
+[data-md-color-scheme="slate"] .md-typeset a.cf-pill-btn--pptx:focus {
+    background: rgba(96, 165, 250, 0.22);
+    border-color: #93C5FD;
+    color: #ffffff;
+    transform: translateY(-1.5px);
+    box-shadow: 0 5px 14px rgba(96, 165, 250, 0.24);
 }
 
 .md-typeset table td:last-child:has(.cf-pill-btn) {
@@ -1117,7 +1130,7 @@ body {
         white-space: normal;
     }
 
-    .cf-pill-btn + .cf-pill-btn {
+    .md-typeset a.cf-pill-btn + a.cf-pill-btn {
         margin-left: 0;
         margin-top: 0.3rem;
     }

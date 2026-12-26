@@ -3,7 +3,7 @@
 全新重制的 **CinnamoFan · C++ 算法零基础课程** 配套课件（全套 **30 讲，共 1,249 页**），统一采用天空浅蓝白主题、macOS 零回落双字体（`Hiragino Sans GB` + `Menlo`）、Vim `=` 规范排版与通过 C++17 零警告编译验证的完整代码。
 
 !!! tip "浏览与下载说明"
-    每讲均同时提供两种格式：**点击「在线浏览」**直接在新标签页打开高清矢量 PDF（无需下载，支持翻页与选中复制代码）；**点击「PPTX」**下载可编辑源文件用于课堂放映或二次修改。
+    每讲均同时提供两种格式：点击 **在线浏览** 可直接在新标签页打开高清矢量 PDF（无需下载，支持翻页与选中复制代码）；点击 **PPTX** 可下载可编辑源文件，用于课堂放映或二次修改。
 
 ## 模块一：算法入门与编程思维（第 01–05 讲）
 
@@ -63,4 +63,4 @@
 | :---: | :--- | :---: | :--- | :---: |
 | 第 28 讲 | 基础数论 | 45 页 | 洛谷 P3383《线性筛素数》、质因数分解、P1029《GCD 与 LCM》 | [:material-file-pdf-box: 在线浏览](28-基础数论.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](28-基础数论.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
 | 第 29 讲 | 进阶数论与组合计数 | 57 页 | 洛谷 P3811《乘法逆元》、组合数取模、P1962《斐波那契数列》 | [:material-file-pdf-box: 在线浏览](29-进阶数论与组合计数.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](29-进阶数论与组合计数.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
-| 第 30 讲 | 上机考试与竞赛实战指南 | 46 页 | 随机对拍三件套、考场综合建模示范与选型速查 | [:material-file-pdf-box: 在线浏览](30-上机考试与竞赛实战指南.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](30-上机考试与竞赛实战指南.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 30 讲 | 上机考试与竞赛实战指南 | 46 页 | 随机对拍四件套、考场综合建模示范与选型速查 | [:material-file-pdf-box: 在线浏览](30-上机考试与竞赛实战指南.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](30-上机考试与竞赛实战指南.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
