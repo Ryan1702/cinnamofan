@@ -1016,8 +1016,111 @@ body {
     box-shadow: 0 10px 24px rgba(74, 144, 226, 0.22);
 }
 
-/* ----- 12. 移动端适配 ----- */
+/* ----- 12. 课程课件在线浏览 / 下载按钮组 ----- */
+.cf-pill-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.3rem;
+    padding: 0.28rem 0.68rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    line-height: 1.2;
+    text-decoration: none !important;
+    white-space: nowrap;
+    vertical-align: middle;
+    transition: all 0.18s ease;
+}
+
+.cf-pill-btn + .cf-pill-btn {
+    margin-left: 0.38rem;
+}
+
+.cf-pill-btn .twemoji {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.05em;
+    height: 1.05em;
+    line-height: 1;
+    margin: 0;
+}
+
+.cf-pill-btn .twemoji svg {
+    display: block;
+    width: 1.05em;
+    height: 1.05em;
+}
+
+[data-md-color-scheme="default"] .cf-pill-btn--pdf {
+    background: #EBF4FF;
+    border: 1px solid rgba(74, 144, 226, 0.35);
+    color: #2563EB;
+}
+
+[data-md-color-scheme="default"] .cf-pill-btn--pdf:hover {
+    background: #4A90E2;
+    border-color: #4A90E2;
+    color: #ffffff;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(74, 144, 226, 0.25);
+}
+
+[data-md-color-scheme="slate"] .cf-pill-btn--pdf {
+    background: rgba(91, 164, 245, 0.16);
+    border: 1px solid rgba(124, 192, 255, 0.35);
+    color: #93CCFF;
+}
+
+[data-md-color-scheme="slate"] .cf-pill-btn--pdf:hover {
+    background: #5BA4F5;
+    border-color: #5BA4F5;
+    color: #0b1628;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(91, 164, 245, 0.28);
+}
+
+[data-md-color-scheme="default"] .cf-pill-btn--pptx {
+    background: #ffffff;
+    border: 1px solid rgba(74, 144, 226, 0.28);
+    color: #415A77;
+}
+
+[data-md-color-scheme="default"] .cf-pill-btn--pptx:hover {
+    background: #F4F8FE;
+    border-color: #4A90E2;
+    color: #2563EB;
+    transform: translateY(-1px);
+}
+
+[data-md-color-scheme="slate"] .cf-pill-btn--pptx {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(124, 192, 255, 0.24);
+    color: #cbd5e1;
+}
+
+[data-md-color-scheme="slate"] .cf-pill-btn--pptx:hover {
+    background: rgba(124, 192, 255, 0.14);
+    border-color: #7CC0FF;
+    color: #f0f6ff;
+    transform: translateY(-1px);
+}
+
+.md-typeset table td:last-child:has(.cf-pill-btn) {
+    white-space: nowrap;
+}
+
+/* ----- 13. 移动端适配 ----- */
 @media screen and (max-width: 44.9375em) {
+    .md-typeset table td:last-child:has(.cf-pill-btn) {
+        white-space: normal;
+    }
+
+    .cf-pill-btn + .cf-pill-btn {
+        margin-left: 0;
+        margin-top: 0.3rem;
+    }
     .cf-hero {
         padding: 1.7rem 1rem 1.4rem;
     }
