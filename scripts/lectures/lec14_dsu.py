@@ -1,4 +1,4 @@
-"""生成第 14 讲 PPTX：并查集（CinnamoFan 天空浅蓝白主题，18 页）."""
+"""生成第 14 讲 PPTX：并查集（CinnamoFan 天空浅蓝白主题，30 页课堂投影大字版）."""
 
 import os
 import sys
@@ -11,6 +11,7 @@ from ppt_kit import theme as T
 from ppt_kit.components import (
     add_array_strip,
     add_arrow,
+    add_badge_num,
     add_badge_title_row,
     add_blank_slide,
     add_bullets,
@@ -28,7 +29,7 @@ from ppt_kit.components import (
     new_deck,
 )
 
-TOTAL = 18
+TOTAL = 30
 LABEL = "CinnamoFan · C++ 算法零基础课程 · 第 14 讲"
 OUT_PATH = os.path.join(ROOT, "docs", "teaching", "courseware", "14-并查集.pptx")
 LOGO_PATH = os.path.join(ROOT, "scripts", "ppt_kit", "assets", "logo_circle.png")
@@ -75,8 +76,10 @@ P3367_CODE = [
     "        cin >> z >> x >> y;",
     "        if (z == 1)",
     "            Merge(x, y);",
+    "        else if (Find(x) == Find(y))",
+    "            cout << \"Y\\n\";",
     "        else",
-    "            cout << (Find(x) == Find(y) ? 'Y' : 'N') << '\\n';",
+    "            cout << \"N\\n\";",
     "    }",
     "    return 0;",
     "}",
@@ -103,6 +106,17 @@ P1111_CODE = [
     "        return x;",
     "    return fa[x] = Find(fa[x]);",
     "}",
+    "bool Merge(int x, int y)",
+    "{",
+    "    int fx = Find(x), fy = Find(y);",
+    "    if (fx == fy)",
+    "        return false;",
+    "    if (sz[fx] < sz[fy])",
+    "        swap(fx, fy);",
+    "    fa[fy] = fx;",
+    "    sz[fx] += sz[fy];",
+    "    return true;",
+    "}",
     "int main()",
     "{",
     "    ios::sync_with_stdio(false);",
@@ -125,19 +139,13 @@ P1111_CODE = [
     "    int cnt = n;",
     "    for (int i = 1; i <= m; i++)",
     "    {",
-    "        int fx = Find(e[i].u), fy = Find(e[i].v);",
-    "        if (fx != fy)",
+    "        if (!Merge(e[i].u, e[i].v))",
+    "            continue;",
+    "        cnt--;",
+    "        if (cnt == 1)",
     "        {",
-    "            if (sz[fx] < sz[fy])",
-    "                swap(fx, fy);",
-    "            fa[fy] = fx;",
-    "            sz[fx] += sz[fy];",
-    "            cnt--;",
-    "            if (cnt == 1)",
-    "            {",
-    "                cout << e[i].t << '\\n';",
-    "                return 0;",
-    "            }",
+    "            cout << e[i].t << '\\n';",
+    "            return 0;",
     "        }",
     "    }",
     "    cout << -1 << '\\n';",
@@ -146,17 +154,61 @@ P1111_CODE = [
 ]
 
 
-def _draw_node(slide, cx, cy, r, label, tone="sky", size=17):
+def _draw_node(slide, cx, cy, r, label, tone="sky", size=18):
     tn = T.TONES[tone]
-    shp = add_circle(slide, cx, cy, r, fill=tn["fill"], border=tn["strong"], border_w=2.0)
-    tf = shp.text_frame
-    tf.word_wrap = False
-    tf.vertical_anchor = MSO_ANCHOR.MIDDLE
-    tf.margin_left = tf.margin_right = tf.margin_top = tf.margin_bottom = T.px(0)
-    p = tf.paragraphs[0]
-    p.alignment = PP_ALIGN.CENTER
-    add_text(slide, cx - r, cy - r, 2 * r, 2 * r, str(label), size=size, color=tn["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE, line_spacing=1.0)
+    shp = add_circle(slide, cx, cy, r, fill=tn["fill"], border=tn["strong"], border_w=2.2)
+    add_text(
+        slide, cx - r, cy - r, 2 * r, 2 * r, str(label),
+        size=size, color=tn["text"], bold=True,
+        align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+        latin_family=T.F_CODE, line_spacing=1.0,
+    )
     return shp
+
+
+def _add_pitfall_card(slide, x, y, w, h, num, title, trigger, wrong, right, motto, tone="pink"):
+    """结构化四栏避坑卡：触发原因 / 错误写法 / 正确写法 / 自检口诀."""
+    add_card(slide, x, y, w, h, tone="white", radius=14, accent_left=T.TONES[tone]["strong"])
+    add_badge_title_row(slide, x + 22, y + 10, w - 44, num, title, tone=tone, r=16, num_size=16, title_size=21.5)
+
+    band_y = y + 52
+    band_h = h - 64
+    specs = [
+        ("触发原因", trigger, "slate", 252),
+        ("错误写法", wrong, "pink", 268),
+        ("正确写法", right, "mint", 316),
+        ("自检口诀", motto, "amber", 232),
+    ]
+    cx = x + 22
+    gap = 12
+    for label, body, btone, bw in specs:
+        tn = T.TONES[btone]
+        add_rect(slide, cx, band_y, bw, band_h, fill=tn["fill"], border=tn["border"], border_w=1.2, radius=10)
+        add_rect(slide, cx, band_y, bw, 28, fill=tn["border"], border=None, radius=8)
+        add_rect(slide, cx, band_y + 16, bw, 12, fill=tn["border"], border=None)
+        add_text(
+            slide, cx + 10, band_y, bw - 20, 28, label,
+            size=16, color=tn["text"], bold=True, valign=MSO_ANCHOR.MIDDLE, align=PP_ALIGN.CENTER, line_spacing=1.0,
+        )
+        add_text(
+            slide, cx + 10, band_y + 30, bw - 20, band_h - 34, body,
+            size=16.5, color=T.TEXT, valign=MSO_ANCHOR.MIDDLE, align=PP_ALIGN.CENTER, line_spacing=1.22,
+            code_color=tn["text"],
+        )
+        cx += bw + gap
+
+
+def _add_dual_cards(slide, x, y, w, h, gap, top_spec, bot_spec):
+    """代码页右侧上下堆叠双卡片：消除右侧空白，每卡 23-24 px 标题 + 20 px 要点."""
+    h1 = (h - gap) / 2.0
+    for idx, (num, title, items, tone) in enumerate([top_spec, bot_spec]):
+        cy = y + idx * (h1 + gap)
+        add_card(slide, x, cy, w, h1, tone="white", radius=16, accent_left=T.TONES[tone]["strong"])
+        add_badge_title_row(slide, x + 20, cy + 16, w - 36, num, title, tone=tone, r=19, num_size=17, title_size=22.5)
+        add_bullets(
+            slide, x + 24, cy + 66, w - 44, h1 - 78, items,
+            size=19.5, bullet_color=T.TONES[tone]["strong"], space_after=8, line_spacing=1.28,
+        )
 
 
 def slide_01_cover(prs):
@@ -169,151 +221,163 @@ def slide_01_cover(prs):
 
     if os.path.exists(LOGO_PATH):
         s.shapes.add_picture(LOGO_PATH, T.px(68), T.px(88), width=T.px(92), height=T.px(92))
-    add_chip(s, 178, 118, 250, 34, "CinnamoFan · 第 14 讲", tone="sky", size=15)
+    add_chip(s, 178, 115, 272, 40, "CinnamoFan · 第 14 讲", tone="sky", size=17)
 
-    add_text(s, 72, 224, 640, 110, "并查集", size=58, color=T.TEXT, bold=True, line_spacing=1.15)
-    add_text(s, 72, 344, 620, 34, "Disjoint Set Union (DSU) / Union-Find", size=20, color=T.PRIMARY, latin_family=T.F_CODE)
-    add_rect(s, 72, 398, 110, 6, fill=T.PRIMARY, border=None, radius=3)
-    add_text(s, 72, 424, 620, 70, "只用 `fa[]` 和 `sz[]` 两个数组，就能把动态合并与\n连通性查询压到惊人的近似 **`O(1)`**！", size=18.5, color=T.TEXT_SUB, line_spacing=1.55)
+    add_text(s, 72, 222, 620, 108, "并查集", size=62, color=T.TEXT, bold=True, line_spacing=1.1)
+    add_text(s, 72, 342, 620, 36, "Disjoint Set Union (DSU) / Union-Find", size=22, color=T.PRIMARY, latin_family=T.F_CODE)
+    add_rect(s, 72, 398, 120, 6, fill=T.PRIMARY, border=None, radius=3)
+    add_text(
+        s, 72, 424, 620, 82,
+        "只用 `fa[]` 和 `sz[]` 两个数组，就能把动态合并与\n连通性查询压到惊人的近似 **`O(1)`**！",
+        size=21, color=T.TEXT_SUB, line_spacing=1.45,
+    )
 
-    add_chip(s, 72, 536, 152, 38, "路径压缩", tone="sky", size=15)
-    add_chip(s, 238, 536, 156, 38, "按大小合并", tone="mint", size=15)
-    add_chip(s, 408, 536, 152, 38, "判环与连通块", tone="violet", size=15)
+    add_chip(s, 72, 536, 152, 42, "路径压缩", tone="sky", size=17)
+    add_chip(s, 238, 536, 164, 42, "按大小合并", tone="mint", size=17)
+    add_chip(s, 416, 536, 176, 42, "判环与连通块", tone="violet", size=17)
 
-    add_text(s, 72, 642, 600, 30, "C++ 算法零基础课程  ·  作者：Wu Youfan (Ryan1702)", size=15, color=T.TEXT_MUTED)
+    add_text(s, 72, 640, 620, 32, "C++ 算法零基础课程  ·  作者：Wu Youfan (Ryan1702)", size=16.5, color=T.TEXT_MUTED)
 
     # 右侧预览卡：压缩后的星形树（先画箭头再画圆）
-    add_card(s, 742, 138, 470, 446, tone="white", radius=22, accent_top=T.PRIMARY, border_w=1.6)
-    add_text(s, 774, 166, 406, 28, "本讲核心结构预览", size=17, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER)
-    add_text(s, 774, 204, 406, 24, "路径压缩后：所有点直接指向根老大 `1`", size=15, color=T.TEXT_SUB, bold=True, align=PP_ALIGN.CENTER)
+    add_card(s, 738, 134, 478, 462, tone="white", radius=22, accent_top=T.PRIMARY, border_w=1.6)
+    add_text(s, 766, 162, 422, 32, "本讲核心结构预览", size=21, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER)
+    add_text(s, 766, 204, 422, 28, "路径压缩后：全员直指根老大 `1`", size=18, color=T.TEXT_SUB, bold=True, align=PP_ALIGN.CENTER)
 
-    # 背景箭头
-    add_arrow(s, 862, 336, 956, 274, color=T.PRIMARY, width_px=2.2)
-    add_arrow(s, 977, 330, 977, 282, color=T.PRIMARY, width_px=2.2)
-    add_arrow(s, 1092, 336, 998, 274, color=T.PRIMARY, width_px=2.2)
-    # 节点
-    _draw_node(s, 977, 260, 24, "1", tone="amber", size=18)
-    _draw_node(s, 850, 350, 22, "2", tone="sky", size=16)
-    _draw_node(s, 977, 350, 22, "3", tone="sky", size=16)
-    _draw_node(s, 1104, 350, 22, "4", tone="sky", size=16)
+    add_arrow(s, 860, 342, 954, 278, color=T.PRIMARY, width_px=2.6)
+    add_arrow(s, 977, 336, 977, 288, color=T.PRIMARY, width_px=2.6)
+    add_arrow(s, 1094, 342, 1000, 278, color=T.PRIMARY, width_px=2.6)
+    _draw_node(s, 977, 264, 26, "1", tone="amber", size=20)
+    _draw_node(s, 848, 358, 24, "2", tone="sky", size=18)
+    _draw_node(s, 977, 358, 24, "3", tone="sky", size=18)
+    _draw_node(s, 1106, 358, 24, "4", tone="sky", size=18)
 
-    add_rect(s, 782, 404, 390, 86, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["border"], border_w=1.3, radius=14)
-    add_text(s, 796, 412, 362, 70, "`return fa[x] = Find(fa[x]);`\n双优化单次摊还 **`O(α(n))` ≈ `O(1)`！**", size=15.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.5)
-
-    add_chip(s, 786, 516, 382, 38, "配套：洛谷 P3367 模板 & P1111 修复公路", tone="amber", size=14)
+    add_rect(s, 774, 412, 406, 94, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["border"], border_w=1.4, radius=14)
+    add_text(
+        s, 788, 422, 378, 74,
+        "`return fa[x] = Find(fa[x]);`\n双优化摊还 **`O(α(n))` ≈ `O(1)`**",
+        size=18, color=T.TONES["mint"]["text"], bold=True,
+        align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.42,
+    )
+    add_chip(s, 774, 526, 406, 44, "洛谷 P3367 模板 & P1111 修复公路", tone="amber", size=16.5)
 
 
 def slide_02_roadmap(prs):
     s = add_blank_slide(prs)
-    add_header(s, "01 · 学习地图", "这一讲学完，你能掌握什么？")
+    add_header(s, "01 · 学习地图", "这一讲学完，你能掌握什么？", kicker_size=18, title_size=38)
 
     cards = [
-        ("01", "动态连通块与森林表示", "学会用 `fa[x]` 数组表示一棵棵“帮派树”，\n用根结点作为整个集合的唯一代表。", "sky", 64, 158),
-        ("02", "路径压缩 + 按大小合并", "彻底理解两项黄金优化如何把 `O(n)` 退化链\n压扁成近似常数 **`O(α(n))`** 的神速查询！", "violet", 656, 158),
-        ("03", "无向图判环与连通分量", "只用 `Find(u) == Find(v)` 就能秒判成环，\n维护 `cnt` 和 `sz[]` 实时掌握图的结构。", "mint", 64, 348),
-        ("04", "两大经典题 AC", "手推并写出洛谷 P3367（【模板】并查集）\n与 P1111（修复公路 / Kruskal 启蒙）。", "amber", 656, 348),
+        ("01", "动态连通块与森林", "用 `fa[x]` 数组维护一棵棵帮派树，\n以根结点 `fa[x] == x` 作唯一代表。", "sky", 64, 156),
+        ("02", "路径压缩与按大小合并", "彻底看懂两项优化如何把 `O(n)` 长链\n压扁成近似常数 **`O(α(n))`**！", "violet", 656, 156),
+        ("03", "连通分量与无向图判环", "实时维护 `cnt` 和 `sz[]` 统计块信息，\n连边前用 `Find(u) == Find(v)` 判环。", "mint", 64, 348),
+        ("04", "两大经典题完整 AC", "手推并写出洛谷 P3367（并查集模板）\n与 P1111（修复公路 / 排序+并查集）。", "amber", 656, 348),
     ]
     for num, title, desc, tone, x, y in cards:
-        add_card(s, x, y, 560, 162, tone="white", radius=16, accent_left=T.TONES[tone]["strong"])
-        add_badge_title_row(s, x + 26, y + 26, 506, num, title, tone=tone, r=18, num_size=15, title_size=21)
-        add_text(s, x + 76, y + 76, 456, 68, desc, size=16.5, color=T.TEXT_SUB, line_spacing=1.5)
+        add_card(s, x, y, 560, 166, tone="white", radius=16, accent_left=T.TONES[tone]["strong"])
+        add_badge_title_row(s, x + 26, y + 22, 508, num, title, tone=tone, r=19, num_size=17, title_size=23.5)
+        add_text(s, x + 78, y + 76, 454, 72, desc, size=20, color=T.TEXT_SUB, line_spacing=1.38)
 
-    add_callout(s, 64, 550, 1152, 72, "地位定位：并查集是竞赛里**代码最短、性价比最高**的数据结构之一，也是后续最小生成树（Kruskal）的核心引擎！", tone="sky", size=17.5)
-    add_footer(s, 2, TOTAL, LABEL)
+    add_callout(
+        s, 64, 548, 1152, 86,
+        "课程定位：并查集是竞赛里**代码最短、性价比最高**的数据结构之一，也是最小生成树 Kruskal 的核心引擎！",
+        tone="sky", size=21,
+    )
+    add_footer(s, 2, TOTAL, LABEL, size=15)
 
 
 def slide_03_problem_intuition(prs):
     s = add_blank_slide(prs)
-    add_header(s, "02 · 动态连通块直觉", "不断“交朋友 / 修公路”，怎么快速回答“是不是一伙人”？")
+    add_header(s, "02 · 动态连通块直觉", "不断交朋友，怎么快速判同组？", kicker_size=18, title_size=38)
 
-    add_card(s, 64, 160, 560, 260, tone="pink", radius=16, accent_top=T.TONES["pink"]["strong"])
-    add_text(s, 94, 186, 500, 30, "朴素染色法：数组 `col[i]` 存所属团队号", size=19.5, color=T.TONES["pink"]["text"], bold=True)
-    add_bullets(s, 94, 234, 500, 162, [
-        "查询 `x, y` 是否同组：比较 `col[x] == col[y]` → **`O(1)`**。",
-        "合并 `x, y` 两组：把所有 `col[i] == col[y]` 的人全改成 `col[x]`！",
-        "每次合并都要扫一遍数组 **`O(n)`** → `m = 10^{6}` 必超时！",
-    ], size=16.5, bullet_color=T.TONES["pink"]["strong"], space_after=12)
+    add_card(s, 64, 156, 560, 290, tone="pink", radius=16, accent_top=T.TONES["pink"]["strong"])
+    add_text(s, 92, 180, 504, 34, "朴素染色法：数组 `col[i]` 存组号", size=23.5, color=T.TONES["pink"]["text"], bold=True)
+    add_bullets(s, 92, 232, 504, 198, [
+        "查同组：比较 `col[x] == col[y]`，**`O(1)`**。",
+        "合并两组：扫全数组改所有 `col[i]`，**`O(n)`**。",
+        "遇到 `m = 10^{6}` 次合并直接超时 TLE！",
+    ], size=20.5, bullet_color=T.TONES["pink"]["strong"], space_after=16, line_spacing=1.34)
 
-    add_card(s, 656, 160, 560, 260, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
-    add_text(s, 686, 186, 500, 30, "并查集绝招：别改全员编号，让老大认老大！", size=19.5, color=T.TONES["mint"]["text"], bold=True)
-    add_bullets(s, 686, 234, 500, 162, [
-        "每个团队选一个**代表元（根老大）**，其他人只记住自己的**上级 `fa[x]`**。",
-        "**合并（Union / Merge）**：只改**一个指针** `fa[fy] = fx`！",
-        "**查询（Find）**：顺着上级一路往上找老大，看两人老大是否相同！",
-    ], size=16.5, bullet_color=T.TONES["mint"]["strong"], space_after=12)
+    add_card(s, 656, 156, 560, 290, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_text(s, 684, 180, 504, 34, "并查集绝招：只让老大认老大！", size=23.5, color=T.TONES["mint"]["text"], bold=True)
+    add_bullets(s, 684, 232, 504, 198, [
+        "每组选一个**根老大**，其余人只存上级 `fa[x]`。",
+        "**合并**：只改**一个指针** `fa[fy] = fx`！",
+        "**查询**：顺着 `fa[]` 找根，比两人老大是否相同。",
+    ], size=20.5, bullet_color=T.TONES["mint"]["strong"], space_after=16, line_spacing=1.34)
 
-    add_callout(s, 64, 460, 1152, 162, "名字由来：**并（Union）** 合并两个集合；**查（Find）** 查询元素属于哪个集合；**集（Set）** 互不相交的若干集合。\n核心权衡：把合并从修改一整群人变成**修改一个根结点指向**，配合两大优化后**并和查几乎都是 `O(1)`！**", tone="sky", size=17.5)
-    add_footer(s, 3, TOTAL, LABEL)
+    add_callout(
+        s, 64, 480, 1152, 152,
+        "名字由来：**并（Union）**合并两个集合 · **查（Find）**查询所属代表元 · **集（Set）**互不相交的集合。\n核心权衡：把合并从修改一整群人变成**修改一个根指向**，加优化后并和查几乎都是 **`O(1)`**！",
+        tone="sky", size=20.5,
+    )
+    add_footer(s, 3, TOTAL, LABEL, size=15)
 
 
 def slide_04_forest_representation(prs):
     s = add_blank_slide(prs)
-    add_header(s, "02 · 森林表示法", "用 `fa[]` 数组表示森林：根结点的标志是 **`fa[x] == x`**")
+    add_header(s, "02 · 森林表示法", "用 `fa[]` 表示森林，根满足 `fa[x] == x`", kicker_size=18, title_size=38)
 
-    # 左侧：两棵树的森林示意图（先画箭头再画圆）
-    add_card(s, 64, 158, 592, 306, tone="white", radius=16, accent_top=T.PRIMARY)
-    add_text(s, 92, 170, 536, 26, "两个连通块：`{1, 2, 3, 4}` 与 `{5, 6}`", size=17, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER)
+    # 左：两棵树的森林示意图（先画箭头再画圆）
+    add_card(s, 64, 152, 560, 310, tone="white", radius=16, accent_top=T.PRIMARY)
+    add_text(s, 88, 168, 512, 30, "两个连通块：`{1, 2, 3, 4}` 与 `{5, 6}`", size=19.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER)
 
-    # 左树箭头（指向父亲）
-    add_arrow(s, 176, 314, 230, 270, color=T.PRIMARY, width_px=2.2)
-    add_arrow(s, 314, 314, 260, 270, color=T.PRIMARY, width_px=2.2)
-    add_arrow(s, 162, 396, 162, 352, color=T.PRIMARY, width_px=2.2)
-    # 右树箭头
-    add_arrow(s, 514, 316, 514, 278, color=T.TONES["mint"]["strong"], width_px=2.2)
-    # 自环文字提示
-    add_text(s, 185, 202, 120, 22, "根 `fa[1]=1`", size=14, color=T.TONES["amber"]["text"], bold=True, align=PP_ALIGN.CENTER)
-    add_text(s, 454, 202, 120, 22, "根 `fa[5]=5`", size=14, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER)
-    # 节点
-    _draw_node(s, 245, 254, 22, "1", tone="amber", size=17)
-    _draw_node(s, 162, 330, 22, "2", tone="sky", size=16)
-    _draw_node(s, 328, 330, 22, "3", tone="sky", size=16)
-    _draw_node(s, 162, 418, 22, "4", tone="sky", size=16)
-    _draw_node(s, 514, 254, 22, "5", tone="mint", size=17)
-    _draw_node(s, 514, 338, 22, "6", tone="mint", size=16)
+    add_arrow(s, 174, 326, 226, 280, color=T.PRIMARY, width_px=2.6)
+    add_arrow(s, 310, 326, 258, 280, color=T.PRIMARY, width_px=2.6)
+    add_arrow(s, 160, 404, 160, 362, color=T.PRIMARY, width_px=2.6)
+    add_arrow(s, 496, 330, 496, 288, color=T.TONES["mint"]["strong"], width_px=2.6)
 
-    # 右侧：初始化代码
+    add_text(s, 172, 206, 140, 26, "根 `fa[1]=1`", size=16.5, color=T.TONES["amber"]["text"], bold=True, align=PP_ALIGN.CENTER)
+    add_text(s, 426, 206, 140, 26, "根 `fa[5]=5`", size=16.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER)
+
+    _draw_node(s, 242, 262, 24, "1", tone="amber", size=19)
+    _draw_node(s, 160, 338, 22, "2", tone="sky", size=18)
+    _draw_node(s, 324, 338, 22, "3", tone="sky", size=18)
+    _draw_node(s, 160, 424, 22, "4", tone="sky", size=18)
+    _draw_node(s, 496, 262, 24, "5", tone="mint", size=19)
+    _draw_node(s, 496, 352, 22, "6", tone="mint", size=18)
+
+    # 右：初始化代码（大字 >= 18.0）
     add_code_box(
-        s, 686, 158, 530,
+        s, 650, 152, 566,
         [
             "int fa[Maxn + 5], sz[Maxn + 5];",
-            "// 初始时，每个人自己就是一个集合",
+            "// 初始每人独立成集合",
             "for (int i = 1; i <= n; i++)",
             "{",
-            "    fa[i] = i; // 自己是自己的根老大",
-            "    sz[i] = 1; // 初始集合大小都是 1",
+            "    fa[i] = i;",
+            "    sz[i] = 1;",
             "}",
         ],
         title="dsu_init.cpp", hl_lines=[5, 6],
-        size_px=14.6, line_h_px=27.0, head_h=30, pad_y=12,
+        size_px=18.5, line_h_px=30.0, head_h=36, pad_y=12, title_size=16, h=310,
     )
 
-    add_card(s, 64, 488, 1152, 148, tone="sky", radius=16)
-    add_text(s, 94, 502, 1088, 24, "对应的 `fa[]` 数组（下标 `x` 存它的直接上级）：", size=16, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER)
+    add_card(s, 64, 486, 1152, 162, tone="sky", radius=16)
+    add_text(s, 92, 502, 1096, 28, "对应的 `fa[]` 数组（下标 `x` 存储直接上级编号）：", size=19.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER)
     add_array_strip(
-        s, 0, 560, ["1", "1", "1", "2", "5", "5"],
-        cell_w=96, cell_h=46, gap=16,
-        indices=["x = 1 (根)", "x = 2", "x = 3", "x = 4", "x = 5 (根)", "x = 6"],
-        tones=["amber", "sky", "sky", "sky", "mint", "mint"], size=20,
-        center_in=(64, 1152),
+        s, 0, 568, ["1", "1", "1", "2", "5", "5"],
+        cell_w=108, cell_h=52, gap=22,
+        indices=["x=1(根)", "x=2", "x=3", "x=4", "x=5(根)", "x=6"],
+        tones=["amber", "sky", "sky", "sky", "mint", "mint"],
+        size=22, index_size=16.5, center_in=(64, 1152),
     )
-    add_footer(s, 4, TOTAL, LABEL)
+    add_footer(s, 4, TOTAL, LABEL, size=15)
 
 
-def slide_05_naive_problem(prs):
+def slide_05_naive_code(prs):
     s = add_blank_slide(prs)
-    add_header(s, "03 · 朴素版与隐患", "不加优化会怎样？—— 退化成一根长链，查询变 **`O(n)`**！")
+    add_header(s, "03 · 朴素版实现", "先写出最简朴素版，看看哪里会炸", kicker_size=18, title_size=38)
 
     add_code_box(
-        s, 64, 158, 560,
+        s, 64, 152, 668,
         [
-            "// 朴素 Find：一步步往上爬",
+            "// 朴素 Find：沿上级一步步爬到根",
             "int Find(int x)",
             "{",
             "    while (fa[x] != x)",
             "        x = fa[x];",
             "    return x;",
             "}",
-            "// 朴素 Merge：随便挂",
+            "// 朴素 Merge：随便挂在另一边下面",
             "void Merge(int x, int y)",
             "{",
             "    int fx = Find(x), fy = Find(y);",
@@ -322,56 +386,109 @@ def slide_05_naive_problem(prs):
             "}",
         ],
         title="dsu_naive.cpp", hl_lines=[4, 5, 13],
-        size_px=14.0, line_h_px=20.2, head_h=26, pad_y=8,
+        size_px=18.5, line_h_px=29.0, head_h=36, pad_y=12, title_size=16, h=490,
     )
 
-    # 右侧：长链退化图
-    add_card(s, 656, 158, 560, 326, tone="pink", radius=16, accent_top=T.TONES["pink"]["strong"])
-    add_text(s, 686, 182, 500, 28, "最坏情况：连续合并 `1←2`, `2←3`, `3←4`, `4←5`", size=17.5, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER)
+    _add_dual_cards(
+        s, 758, 152, 458, 490, 20,
+        ("1", "能跑通的核心逻辑", [
+            "`Find` 只要 `fa[x] != x` 就一直往上跳。",
+            "`Merge` 先找两边根 `fx, fy`，再连起来。",
+            "正确性没问题：同组两点的根必相同。",
+        ], "sky"),
+        ("2", "潜伏的性能炸弹", [
+            "查询完没有记住根，下次还得从头爬。",
+            "合并没看树高，容易把高树挂到矮树下。",
+            "树高失控就会从 `O(1)` 跌回 **`O(n)`**！",
+        ], "pink"),
+    )
+    add_footer(s, 5, TOTAL, LABEL, size=15)
 
-    # 横向长链箭头（先画箭头）
-    xs = [734, 834, 934, 1034, 1134]
-    for i in range(4):
-        add_arrow(s, xs[i + 1] - 24, 290, xs[i] + 24, 290, color=T.TONES["pink"]["strong"], width_px=2.4)
-    for idx, x in enumerate(xs):
-        _draw_node(s, x, 290, 22, str(idx + 1), tone="amber" if idx == 0 else "pink", size=17)
 
-    add_text(s, 686, 344, 500, 116, "每次调用 `Find(5)` 都要走：`5 → 4 → 3 → 2 → 1`\n当 `n = 2 × 10^{5}` 排成一条长链后，\n做 `m = 10^{6}` 次查询就是 **`O(n × m) = 2 × 10^{11}`**！\n**必须压缩树高！**", size=15.5, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.5)
-
-    add_callout(s, 64, 518, 1152, 106, "拯救方案只有两招，各只需加 **1~2 行代码**：\n① **路径压缩**（查的时候顺手拍扁树）   +   ② **按大小合并**（合的时候矮树挂到高树下）！", tone="mint", size=17.5)
-    add_footer(s, 5, TOTAL, LABEL)
-
-
-def slide_06_path_compression(prs):
+def slide_06_chain_counterexample(prs):
     s = add_blank_slide(prs)
-    add_header(s, "03 · 优化一：路径压缩", "顺手牵羊：`Find(5)` 走过一趟，全路径直接认老大 `1`！")
+    add_header(s, "03 · 长链退化反例", "连续合并造出长链，朴素版退化成 `O(n)`！", kicker_size=18, title_size=38)
 
-    # 上方对比卡片：左 BEFORE，右 AFTER（箭头先画）
-    add_card(s, 64, 158, 520, 260, tone="pink", radius=16)
-    add_text(s, 88, 180, 472, 26, "压缩前：`Find(5)` 要跳 4 步", size=17, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER)
+    # 上方：5 点长链图
+    add_card(s, 64, 152, 1152, 186, tone="pink", radius=16, accent_top=T.TONES["pink"]["strong"])
+    add_text(s, 96, 168, 1088, 30, "反例构造（配合第 5 页 `fa[fy] = fx`）：倒序调用 `Merge(4, 5)` · `Merge(3, 4)` · `Merge(2, 3)` · `Merge(1, 2)`", size=18.5, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER)
+
+    xs = [240, 440, 640, 840, 1040]
+    for i in range(4):
+        add_arrow(s, xs[i + 1] - 30, 260, xs[i] + 30, 260, color=T.TONES["pink"]["strong"], width_px=3.0)
+    for idx, x in enumerate(xs):
+        _draw_node(s, x, 260, 26, str(idx + 1), tone="amber" if idx == 0 else "pink", size=20)
+    add_text(s, 170, 294, 140, 26, "根 `1`", size=17, color=T.TONES["amber"]["text"], bold=True, align=PP_ALIGN.CENTER)
+    add_text(s, 860, 294, 290, 26, "`Find(5)` 必走 4 步!", size=17, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER)
+
+    # 中间：对比表（3 行数据）
+    add_table(
+        s, 64, 360, 1152, 174,
+        headers=["操作顺序", "每次合并后的 `fa[1..5]`", "此时树高", "`Find(5)` 跳转路径"],
+        rows=[
+            ["`Merge(4, 5)` 后", "`[1, 2, 3, 4, 4]`", "`2`", "`5 → 4`"],
+            ["`Merge(3, 4)` 后", "`[1, 2, 3, 3, 4]`（挂到 `3` 下）", "`3`", "`5 → 4 → 3`"],
+            ["再并 `2-3, 1-2`", "**`[1, 1, 2, 3, 4]`（彻底成链）**", "**`5`**", "`5 → 4 → 3 → 2 → 1`"],
+        ],
+        col_widths=[220, 412, 130, 390],
+        header_size=19.5, cell_size=18.5,
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
+        row_tones=[None, "amber", "pink"],
+    )
+
+    add_callout(
+        s, 64, 558, 1152, 92,
+        "灾难后果：`n = 2 × 10^{5}` 成链后做 `m = 10^{6}` 次 `Find(n)`，总步数 ≈ **`2 × 10^{11}`** 必超时！\n拯救只需要两招：**① 路径压缩（查时拍扁）  +  ② 按大小合并（合时小挂大）**！",
+        tone="mint", size=20.5,
+    )
+    add_footer(s, 6, TOTAL, LABEL, size=15)
+
+
+def slide_07_path_compression_visual(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "03 · 优化一：路径压缩", "顺手牵羊：`Find(5)` 把沿途全连到根 `1`", kicker_size=18, title_size=38)
+
+    # 左：压缩前
+    add_card(s, 64, 160, 520, 344, tone="pink", radius=16, accent_top=T.TONES["pink"]["strong"])
+    add_text(s, 88, 184, 472, 32, "压缩前：链长 `4`（每次重爬）", size=21.5, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER)
+
     xs = [128, 224, 320, 416, 512]
     for i in range(4):
-        add_arrow(s, xs[i + 1] - 24, 294, xs[i] + 24, 294, color=T.TONES["pink"]["strong"], width_px=2.2)
+        add_arrow(s, xs[i + 1] - 26, 326, xs[i] + 26, 326, color=T.TONES["pink"]["strong"], width_px=2.6)
     for idx, x in enumerate(xs):
-        _draw_node(s, x, 294, 21, str(idx + 1), tone="amber" if idx == 0 else "pink", size=16)
-    add_text(s, 88, 356, 472, 42, "链长 `4`：下一次查 `5` 还得重走 4 步！", size=15, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+        _draw_node(s, x, 326, 24, str(idx + 1), tone="amber" if idx == 0 else "pink", size=19)
+    add_text(s, 88, 404, 472, 68, "调用 `Find(5)` 经过 `5 → 4 → 3 → 2 → 1`\n若不改 `fa[]`，下次查 `5` 仍跳 **4 步**！", size=18.5, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.35)
 
-    add_arrow(s, 600, 288, 676, 288, color=T.PRIMARY, width_px=3.6)
+    # 中间大箭头
+    add_arrow(s, 598, 332, 682, 332, color=T.PRIMARY, width_px=4.2)
 
-    add_card(s, 696, 158, 520, 260, tone="mint", radius=16)
-    add_text(s, 720, 180, 472, 26, "压缩后：沿途 `2, 3, 4, 5` 全连根 `1`！", size=17, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER)
-    add_arrow(s, 796, 320, 938, 260, color=T.TONES["mint"]["strong"], width_px=2.2)
-    add_arrow(s, 902, 320, 945, 266, color=T.TONES["mint"]["strong"], width_px=2.2)
-    add_arrow(s, 1008, 320, 967, 266, color=T.TONES["mint"]["strong"], width_px=2.2)
-    add_arrow(s, 1114, 320, 974, 260, color=T.TONES["mint"]["strong"], width_px=2.2)
-    _draw_node(s, 956, 246, 22, "1", tone="amber", size=17)
+    # 右：压缩后
+    add_card(s, 696, 160, 520, 344, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_text(s, 720, 184, 472, 32, "压缩后：全员直指根老大 `1`！", size=21.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER)
+
+    add_arrow(s, 796, 356, 938, 286, color=T.TONES["mint"]["strong"], width_px=2.6)
+    add_arrow(s, 902, 356, 945, 294, color=T.TONES["mint"]["strong"], width_px=2.6)
+    add_arrow(s, 1008, 356, 967, 294, color=T.TONES["mint"]["strong"], width_px=2.6)
+    add_arrow(s, 1114, 356, 974, 286, color=T.TONES["mint"]["strong"], width_px=2.6)
+    _draw_node(s, 956, 272, 25, "1", tone="amber", size=20)
     for idx, bx in enumerate([796, 902, 1008, 1114], start=2):
-        _draw_node(s, bx, 336, 20, str(idx), tone="mint", size=16)
-    add_text(s, 720, 372, 472, 34, "以后查 `2, 3, 4, 5` 全部只要 **1 步**！", size=15, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+        _draw_node(s, bx, 376, 23, str(idx), tone="mint", size=19)
+    add_text(s, 720, 422, 472, 54, "`fa[2]=fa[3]=fa[4]=fa[5]=1`\n以后查这 4 个点全部只要 **1 步**！", size=18.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.35)
 
-    # 下方核心代码 + 讲解
+    add_callout(
+        s, 64, 536, 1152, 104,
+        "核心洞察：反正都已经顺着路径走过一遍、找到了真根老大 `1`，**顺手把沿途每个人的 `fa[]` 全改成 `1`**，\n几乎不增加任何额外时间，却彻底消灭了未来所有重复跳跃！",
+        tone="sky", size=20.5,
+    )
+    add_footer(s, 7, TOTAL, LABEL, size=15)
+
+
+def slide_08_find_recursive_code(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "03 · 优化一：递归代码", "逐行追踪 `Find(x)` 递归回溯与写回过程", kicker_size=18, title_size=38)
+
     add_code_box(
-        s, 64, 444, 540,
+        s, 64, 156, 560,
         [
             "int Find(int x)",
             "{",
@@ -381,44 +498,98 @@ def slide_06_path_compression(prs):
             "}",
         ],
         title="find_compress.cpp", hl_lines=[5],
-        size_px=15.0, line_h_px=24.0, head_h=28, pad_y=10,
+        size_px=19.0, line_h_px=31.0, head_h=38, pad_y=14, title_size=16, h=256,
     )
 
-    add_card(s, 636, 444, 580, 198, tone="sky", radius=16)
-    add_text(s, 666, 466, 520, 28, "逐字读懂神奇的一行：`return fa[x] = Find(fa[x]);`", size=17.5, color=T.PRIMARY_DARK, bold=True)
-    add_bullets(s, 666, 506, 520, 120, [
-        "先递归求出最顶上的真根老大 `Find(fa[x])`。",
-        "再把返回值**直接赋给 `fa[x]`**（回溯时沿途全改指向根）。",
-        "最后把这个根继续向上返回。**一行代码，完成查找 + 拍扁！**",
-    ], size=15.5, bullet_color=T.PRIMARY, space_after=8)
-    add_footer(s, 6, TOTAL, LABEL)
+    add_card(s, 64, 434, 560, 206, tone="sky", radius=16, accent_left=T.PRIMARY)
+    add_text(s, 90, 456, 508, 32, "读懂神奇第 5 行的 3 个动作", size=22.5, color=T.PRIMARY_DARK, bold=True)
+    add_bullets(s, 90, 500, 508, 128, [
+        "先递归：调用 `Find(fa[x])` 拿到真根。",
+        "再写回：赋给 **`fa[x]`** 完成路径压缩。",
+        "后返回：把真根继续交给上一层！",
+    ], size=19.5, bullet_color=T.PRIMARY, space_after=8, line_spacing=1.3)
+
+    add_text(s, 654, 156, 562, 30, "调用 `Find(5)` 时的递归与回溯追踪表", size=20.5, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER)
+    add_table(
+        s, 654, 198, 562, 338,
+        headers=["递归层", "入参 `x`", "触底/返回", "顺手改写 `fa[x]`"],
+        rows=[
+            ["第 1 层", "`5`", "等 `Find(4)`", "回溯改 `fa[5] = 1`"],
+            ["第 2 层", "`4`", "等 `Find(3)`", "回溯改 `fa[4] = 1`"],
+            ["第 3 层", "`3`", "等 `Find(2)`", "回溯改 `fa[3] = 1`"],
+            ["第 4 层", "`2`", "等 `Find(1)`", "回溯改 `fa[2] = 1`"],
+            ["触底层", "`1`", "**直接返 `1`**", "根不变 `fa[1] = 1`"],
+        ],
+        col_widths=[108, 96, 154, 204],
+        header_size=19, cell_size=18.5,
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
+        row_tones=[None, None, None, "sky", "mint"],
+    )
+
+    add_callout(
+        s, 654, 558, 562, 82,
+        "写回发生在**递归回溯阶段**：\n从最顶的 `fa[2]` 一路改到 `fa[5]`！",
+        tone="mint", size=19,
+    )
+    add_footer(s, 8, TOTAL, LABEL, size=15)
 
 
-def slide_07_union_by_size(prs):
+def slide_09_union_by_size_visual(prs):
     s = add_blank_slide(prs)
-    add_header(s, "03 · 优化二：按大小合并", "永远把**小树挂到大树下面**，并顺带维护 `sz[]`！")
+    add_header(s, "03 · 优化二：按大小合并", "为什么必须“小树挂大树”？图示一目了然", kicker_size=18, title_size=38)
 
-    add_card(s, 64, 158, 560, 268, tone="white", radius=16, accent_top=T.TONES["mint"]["strong"])
-    add_text(s, 92, 180, 504, 26, "正确合并：小树 `{5, 6}` (`sz=2`) → 挂到大根 `1` (`sz=4`)", size=15.6, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER)
+    # 左：错误合并（大挂小，树高 +1）
+    add_card(s, 64, 156, 560, 356, tone="pink", radius=16, accent_top=T.TONES["pink"]["strong"])
+    add_text(s, 88, 178, 512, 30, "糟糕：大树(`sz=4`) 挂到小树(`sz=2`) 下", size=20.5, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER)
 
-    # 左大树 + 虚线合并箭头（先画线）
-    add_arrow(s, 212, 314, 250, 266, color=T.PRIMARY, width_px=2.0)
-    add_arrow(s, 308, 314, 270, 266, color=T.PRIMARY, width_px=2.0)
-    add_arrow(s, 200, 384, 200, 344, color=T.PRIMARY, width_px=2.0)
-    add_arrow(s, 452, 384, 452, 344, color=T.TONES["mint"]["strong"], width_px=2.0)
-    add_arrow(s, 434, 314, 282, 258, color=T.TONES["amber"]["strong"], width_px=2.6)
+    add_arrow(s, 236, 300, 314, 258, color=T.TONES["pink"]["strong"], width_px=2.8)
+    add_arrow(s, 338, 308, 338, 268, color=T.PRIMARY, width_px=2.2)
+    add_arrow(s, 178, 374, 208, 328, color=T.PRIMARY, width_px=2.2)
+    add_arrow(s, 266, 374, 236, 328, color=T.PRIMARY, width_px=2.2)
+    add_arrow(s, 168, 434, 168, 398, color=T.PRIMARY, width_px=2.2)
 
-    _draw_node(s, 260, 252, 22, "1", tone="amber", size=17)
-    _draw_node(s, 200, 326, 20, "2", tone="sky", size=15)
-    _draw_node(s, 320, 326, 20, "3", tone="sky", size=15)
-    _draw_node(s, 200, 392, 20, "4", tone="sky", size=15)
-    _draw_node(s, 452, 326, 20, "5", tone="mint", size=15)
-    _draw_node(s, 452, 392, 20, "6", tone="mint", size=15)
+    _draw_node(s, 338, 246, 22, "5", tone="amber", size=18)
+    _draw_node(s, 338, 320, 20, "6", tone="pink", size=17)
+    _draw_node(s, 222, 312, 22, "1", tone="sky", size=18)
+    _draw_node(s, 168, 384, 20, "2", tone="sky", size=17)
+    _draw_node(s, 276, 384, 20, "3", tone="sky", size=17)
+    _draw_node(s, 168, 444, 20, "4", tone="sky", size=17)
 
-    add_text(s, 338, 240, 180, 36, "树高依然是 **3**！\n`sz[1] = 4 + 2 = 6`", size=14.2, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.3)
+    add_text(s, 310, 388, 286, 86, "树高从 `3` 暴涨到 **`4`**！\n每这样挂一次，\n整棵大树集体变深 **1 层**！", size=18.5, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.35)
+
+    # 右：正确合并（小挂大，树高不变）
+    add_card(s, 656, 156, 560, 356, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_text(s, 680, 178, 512, 30, "正确：小树(`sz=2`) 挂到大树(`sz=4`) 下", size=20.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER)
+
+    add_arrow(s, 778, 306, 818, 260, color=T.PRIMARY, width_px=2.2)
+    add_arrow(s, 884, 306, 844, 260, color=T.PRIMARY, width_px=2.2)
+    add_arrow(s, 766, 372, 766, 336, color=T.PRIMARY, width_px=2.2)
+    add_arrow(s, 1060, 372, 1060, 336, color=T.TONES["mint"]["strong"], width_px=2.2)
+    add_arrow(s, 1038, 304, 856, 250, color=T.TONES["amber"]["strong"], width_px=3.0)
+
+    _draw_node(s, 832, 244, 23, "1", tone="amber", size=18)
+    _draw_node(s, 766, 318, 21, "2", tone="sky", size=17)
+    _draw_node(s, 898, 318, 21, "3", tone="sky", size=17)
+    _draw_node(s, 766, 388, 21, "4", tone="sky", size=17)
+    _draw_node(s, 1060, 318, 21, "5", tone="mint", size=17)
+    _draw_node(s, 1060, 388, 21, "6", tone="mint", size=17)
+
+    add_text(s, 680, 424, 512, 70, "树高依然稳稳是 **`3`**！\n更新大根大小 **`sz[1] = 4 + 2 = 6`**！", size=18.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.32)
+
+    add_callout(
+        s, 64, 540, 1152, 98,
+        "直觉记忆：小公司并入大公司，员工改名人数最少！\n合并前先比 **`sz[fx] < sz[fy]`**，不够大就 **`swap(fx, fy)`**，确保 `fx` 永远是大树根！",
+        tone="amber", size=20.5,
+    )
+    add_footer(s, 9, TOTAL, LABEL, size=15)
+
+
+def slide_10_union_by_size_code(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "03 · 优化二：代码与证明", "按大小合并代码与 `log_{2} n` 树高证明", kicker_size=18, title_size=38)
 
     add_code_box(
-        s, 656, 158, 560,
+        s, 64, 152, 650,
         [
             "void Merge(int x, int y)",
             "{",
@@ -427,146 +598,134 @@ def slide_07_union_by_size(prs):
             "        return;",
             "    if (sz[fx] < sz[fy])",
             "        swap(fx, fy);",
-            "    fa[fy] = fx;    // 小根挂到大根下",
+            "    fa[fy] = fx; // 小根挂到大根下",
             "    sz[fx] += sz[fy];",
             "}",
         ],
         title="merge_by_size.cpp", hl_lines=[6, 7, 8, 9],
-        size_px=14.2, line_h_px=22.0, head_h=26, pad_y=8,
+        size_px=18.5, line_h_px=30.5, head_h=36, pad_y=12, title_size=16, h=365,
     )
 
-    add_callout(s, 64, 464, 1152, 164, "为什么“小挂大”能稳稳控制树高？\n每当某个结点所在的树高 `+1`，它所属集合的大小**至少翻倍（`× 2`）**！\n一个大小为 `n` 的集合最多只能翻倍 **`log_{2} n`** 次 → 就算不用路径压缩，树高也永远 **`≤ log_{2} n`**！\n顺带福利：想知道 `x` 所在连通块有多少个点？直接读 **`sz[Find(x)]`**，**`O(1)`**！", tone="sky", size=16.8)
-    add_footer(s, 7, TOTAL, LABEL)
+    add_callout(
+        s, 64, 540, 650, 96,
+        "顺带福利：查点 `x` 所在连通块有多少人？\n直接读 **`sz[Find(x)]`**，复杂度 **`O(1)`**！",
+        tone="mint", size=20,
+    )
+
+    _add_dual_cards(
+        s, 740, 152, 476, 484, 20,
+        ("1", "为何树高 ≤ `log_{2} n`？", [
+            "节点所在树高每增加 **`1`**，说明被挂进了**不小于自己**的树。",
+            "所属集合大小**至少翻倍（`× 2`）**！",
+            "`n` 个点最多翻倍 **`log_{2} n`** 次。",
+        ], "violet"),
+        ("2", "维护 `sz[]` 的两条铁律", [
+            "初始化每个点必须设 **`sz[i] = 1`**。",
+            "只有 **`fx != fy`** 才累加 `sz[fx]`，\n否则大小会虚胖翻倍！",
+            "只有根结点的 `sz[root]` 是准确的。",
+        ], "sky"),
+    )
+    add_footer(s, 10, TOTAL, LABEL, size=15)
 
 
-def slide_08_complexity(prs):
+def slide_11_complexity(prs):
     s = add_blank_slide(prs)
-    add_header(s, "03 · 复杂度全景", "路径压缩 + 按大小合并，到底有多快？")
+    add_header(s, "03 · 复杂度分析", "四种写法横向对比与 `O(α(n))` 的威力", kicker_size=18, title_size=38)
 
     add_table(
-        s, 64, 166, 1152, 316,
-        headers=["实现版本", "单次最坏/摊还复杂度", "处理 `n = 2×10^{5}, m = 10^{6}`", "代码增量"],
+        s, 64, 158, 1152, 336,
+        headers=["并查集版本", "单次最坏/摊还", "`n = 2×10^{5}, m = 10^{6}`", "代码增量"],
         rows=[
-            ["朴素版（无优化）", "最坏 **`O(n)`**", "可能退化超时 TLE", "基础 8 行"],
-            ["仅按大小合并（或按秩）", "最坏 **`O(log n)`**", "约 `1.8 × 10^{7}` 次，稳过", "多 3 行 + `sz[]`"],
-            ["仅路径压缩", "摊还 `O(log n)`（极快）", "通常稳过，极个别构造卡", "只改 1 行"],
-            ["**路径压缩 + 按大小合并**", "**摊还 `O(α(n))`**", "**≈ `O(1)`，毫秒级通过！**", "双优化 12 行"],
+            ["朴素版（无优化）", "最坏 **`O(n)`**", "可能退化成链，**超时 TLE**", "基础写法"],
+            ["仅按大小合并", "最坏 **`O(log n)`**", "约 `1.8 × 10^{7}` 次，稳过", "多 `sz[]` 与 3 行"],
+            ["仅路径压缩", "摊还 `O(log n)`", "均摊极快，极少数数据可卡", "只改 1 行递归"],
+            ["**路径压缩 + 按大小合并**", "**摊还 `O(α(n))`**", "**≈ `O(1)`，毫秒级 AC！**", "双优化仅 12 行"],
         ],
-        col_widths=[320, 260, 352, 220],
-        header_size=15.8, cell_size=15.5,
+        col_widths=[320, 240, 362, 230],
+        header_size=20, cell_size=19,
         aligns=[PP_ALIGN.LEFT, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
         row_tones=["pink", None, "sky", "mint"],
     )
 
-    add_callout(s, 64, 514, 1152, 114, "什么是反阿克曼函数 **`α(n)`**？\n它增长慢到不可思议：即使 `n = 10^{80}`（全宇宙原子的总数！），**`α(n) ≤ 4`**！\n所以在任何算法竞赛中，双优化并查集的单次操作时间都可以放心当作**常数 `O(1)`**！", tone="violet", size=17.2)
-    add_footer(s, 8, TOTAL, LABEL)
+    add_callout(
+        s, 64, 522, 1152, 122,
+        "什么是反阿克曼函数 **`α(n)`**？（增长慢到离谱，常数级！）\n就算 `n = 10^{80}`（全宇宙原子的总数！），**`α(n) ≤ 4`**；竞赛题里双优化并查集的单次操作放心视为 **`O(1)`**！",
+        tone="violet", size=20.5,
+    )
+    add_footer(s, 11, TOTAL, LABEL, size=15)
 
 
-def slide_09_p3367_intro(prs):
+def slide_12_components_count(prs):
     s = add_blank_slide(prs)
-    add_header(s, "04 · 例题 1 题意", "洛谷 P3367：【模板】并查集（`n ≤ 2×10^{5}, m ≤ 10^{6}`）")
+    add_header(s, "04 · 经典应用一", "实时统计连通分量计数 `cnt` 与块大小", kicker_size=18, title_size=38)
 
-    add_card(s, 64, 160, 620, 270, tone="white", radius=16, accent_left=T.PRIMARY)
-    add_text(s, 92, 184, 564, 30, "题目操作说明", size=19.5, color=T.TEXT, bold=True)
-    add_bullets(s, 92, 228, 564, 180, [
-        "初始有 `n` 个元素 `1..n`，各自独立成一个集合。",
-        "共 `m` 次操作，每行三个整数 `z, x, y`：",
-        "**`z = 1`**：合并 `x` 和 `y` 所在的集合；",
-        "**`z = 2`**：询问 `x` 和 `y` 是否在同一集合，输出 **`Y`** 或 **`N`**。",
-    ], size=16.5, space_after=11)
-
-    add_card(s, 712, 160, 504, 270, tone="sky", radius=16, accent_top=T.PRIMARY)
-    add_text(s, 740, 184, 448, 30, "官方样例（`n = 4, m = 7`）", size=19.5, color=T.PRIMARY_DARK, bold=True)
     add_code_box(
-        s, 740, 226, 448,
+        s, 64, 152, 650,
         [
-            "4 7      // n=4 个点, m=7 次操作",
-            "2 1 2    // -> N",
-            "1 1 2    // 合并 {1} 与 {2}",
-            "2 1 2    // -> Y",
-            "1 3 4    // 合并 {3} 与 {4}",
-            "2 1 4    // -> N",
-            "1 2 3    // 合并 {1,2} 与 {3,4}",
-            "2 1 4    // -> Y",
+            "int cnt = n; // 初始 n 个独立块",
+            "void Merge(int x, int y)",
+            "{",
+            "    int fx = Find(x), fy = Find(y);",
+            "    if (fx == fy)",
+            "        return;",
+            "    if (sz[fx] < sz[fy])",
+            "        swap(fx, fy);",
+            "    fa[fy] = fx;",
+            "    sz[fx] += sz[fy];",
+            "    cnt--; // 真合并成功才减 1",
+            "}",
         ],
-        title="sample_p3367.txt",
-        size_px=14.0, line_h_px=18.2, head_h=24, pad_y=6, show_ln=False,
+        title="count_components.cpp", hl_lines=[1, 5, 10, 11],
+        size_px=18.0, line_h_px=28.5, head_h=36, pad_y=12, title_size=16, h=402,
     )
 
-    add_callout(s, 64, 466, 1152, 154, "读入与输出提示：`m` 最高达到 **`10^{6}`**！\n务必加上 **`ios::sync_with_stdio(false); cin.tie(0);`** 并使用 **`'\\n'`** 换行（不要用 `endl`，否则每次刷新缓冲区会超时）！", tone="amber", size=17.5)
-    add_footer(s, 9, TOTAL, LABEL)
+    add_callout(
+        s, 64, 576, 650, 72,
+        "不变量：**连通分量数 `cnt` = 当前根老大的个数！**",
+        tone="mint", size=20,
+    )
+
+    _add_dual_cards(
+        s, 740, 152, 476, 496, 20,
+        ("1", "何时减 `cnt`？", [
+            "初始 `n` 个孤立点，`cnt = n`。",
+            "仅 **`fx != fy`** 时两块合为一，执行 **`cnt--`**。",
+            "重复合并同块绝不能减 `cnt`！",
+        ], "sky"),
+        ("2", "随手查询三件套", [
+            "全图是否连通？判断 **`cnt == 1`**。",
+            "`x` 所在块人数？读 **`sz[Find(x)]`**。",
+            "最少再修几条路全连通？答案是 **`cnt - 1`** 条（如 P1536 村村通）。",
+        ], "amber"),
+    )
+    add_footer(s, 12, TOTAL, LABEL, size=15)
 
 
-def slide_10_p3367_trace(prs):
+def slide_13_cycle_detection(prs):
     s = add_blank_slide(prs)
-    add_header(s, "04 · 例题 1 手推", "逐步追踪官方样例：7 次操作的 `fa[]` 与 `sz[]` 变化")
+    add_header(s, "04 · 经典应用二", "无向图判环原理与模板：`Find(u) == Find(v)`", kicker_size=18, title_size=38)
 
-    add_table(
-        s, 64, 158, 1152, 412,
-        headers=["步骤", "操作 `(z, x, y)`", "执行逻辑", "`fa[1..4]`", "`sz[1..4]`", "输出"],
-        rows=[
-            ["初始", "—", "各自为根", "`[1, 2, 3, 4]`", "`[1, 1, 1, 1]`", "—"],
-            ["1", "`2 1 2`", "`Find(1)=1 ≠ Find(2)=2`", "`[1, 2, 3, 4]`", "`[1, 1, 1, 1]`", "**`N`**"],
-            ["2", "`1 1 2`", "大小相等，`fa[2] = 1`", "`[1, 1, 3, 4]`", "`[2, 1, 1, 1]`", "—"],
-            ["3", "`2 1 2`", "`Find(1)=1 == Find(2)=1`", "`[1, 1, 3, 4]`", "`[2, 1, 1, 1]`", "**`Y`**"],
-            ["4", "`1 3 4`", "大小相等，`fa[4] = 3`", "`[1, 1, 3, 3]`", "`[2, 1, 2, 1]`", "—"],
-            ["5", "`2 1 4`", "`Find(1)=1 ≠ Find(4)=3`", "`[1, 1, 3, 3]`", "`[2, 1, 2, 1]`", "**`N`**"],
-            ["6", "`1 2 3`", "`Find(2)=1, Find(3)=3` → `fa[3]=1`", "`[1, 1, 1, 3]`", "`[4, 1, 2, 1]`", "—"],
-            ["7", "`2 1 4`", "`Find(4)` 路径压缩 **`fa[4]=1`**！", "**`[1, 1, 1, 1]`**", "`[4, 1, 2, 1]`", "**`Y`**"],
-        ],
-        col_widths=[74, 168, 344, 232, 224, 110],
-        header_size=15.5, cell_size=14.6,
-        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.LEFT, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
-        row_tones=[None, "pink", "sky", "mint", "sky", "pink", "sky", "mint"],
-    )
+    # 左：三角形判环图
+    add_card(s, 64, 152, 540, 344, tone="white", radius=16, accent_top=T.TONES["pink"]["strong"])
+    add_text(s, 88, 174, 492, 30, "加入虚线新边 `(2, 3)` 的瞬间：成环！", size=20, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER)
 
-    add_callout(s, 64, 594, 1152, 54, "惊喜看**第 7 步**：查询 `Find(4)` 时顺带把 `fa[4]` 从 `3` 改成了 **`1`**！输出序列 **`N, Y, N, Y`** 完全吻合！", tone="mint", size=16.5)
-    add_footer(s, 10, TOTAL, LABEL)
+    add_line(s, 334, 256, 214, 392, color=T.PRIMARY, width_px=3.4)
+    add_line(s, 334, 256, 454, 392, color=T.PRIMARY, width_px=3.4)
+    add_line(s, 214, 392, 454, 392, color=T.TONES["pink"]["strong"], width_px=3.8, dash=True)
+    _draw_node(s, 334, 256, 25, "1", tone="amber", size=20)
+    _draw_node(s, 214, 392, 25, "2", tone="sky", size=20)
+    _draw_node(s, 454, 392, 25, "3", tone="sky", size=20)
+    add_text(s, 88, 434, 492, 44, "已有路径 `2 - 1 - 3`，再连 `(2, 3)` 必成环！", size=18.5, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
 
-
-def slide_11_p3367_code(prs):
-    s = add_blank_slide(prs)
-    add_header(s, "04 · 例题 1 代码", "洛谷 P3367：【模板】并查集 完整 C++17 代码")
-
+    # 右：判环模板代码
     add_code_box(
-        s, 64, 148, 560, P3367_CODE[:20],
-        title="p3367_part1.cpp (1/2)", hl_lines=[9, 13, 14, 18, 19],
-        size_px=13.6, line_h_px=19.2, head_h=24, pad_y=6,
-    )
-    add_code_box(
-        s, 648, 148, 568, P3367_CODE[20:],
-        title="p3367_part2.cpp (2/2)", hl_lines=[3, 4, 9, 10, 19],
-        size_px=13.6, line_h_px=17.4, head_h=24, pad_y=6, start_ln=21,
-    )
-
-    add_callout(s, 64, 594, 1152, 54, "双优化标准模板：建议**整段背熟**！以后写连通块、判环、Kruskal 最小生成树全都直接套这 20 行！", tone="sky", size=16.5)
-    add_footer(s, 11, TOTAL, LABEL)
-
-
-def slide_12_cycle_detection(prs):
-    s = add_blank_slide(prs)
-    add_header(s, "05 · 经典应用一", "无向图判环：连边前先问 **`Find(u) == Find(v)`**")
-
-    add_card(s, 64, 160, 560, 290, tone="white", radius=16, accent_top=T.TONES["pink"]["strong"])
-    add_text(s, 92, 184, 504, 28, "加边 `(2, 3)` 的瞬间：三角形环诞生！", size=18.5, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER)
-
-    # 画三角形（先画边，再画圆）
-    add_line(s, 344, 248, 224, 378, color=T.PRIMARY, width_px=3.0)
-    add_line(s, 344, 248, 464, 378, color=T.PRIMARY, width_px=3.0)
-    add_line(s, 224, 378, 464, 378, color=T.TONES["pink"]["strong"], width_px=3.4, dash=True)
-    _draw_node(s, 344, 248, 23, "1", tone="amber", size=18)
-    _draw_node(s, 224, 378, 23, "2", tone="sky", size=18)
-    _draw_node(s, 464, 378, 23, "3", tone="sky", size=18)
-    add_text(s, 194, 404, 300, 30, "虚线新边 `(2, 3)` 触发判环!", size=14.8, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
-
-    add_code_box(
-        s, 656, 160, 560,
+        s, 632, 152, 584,
         [
             "bool hasCycle = false;",
             "for (int i = 1; i <= m; i++)",
             "{",
             "    int fx = Find(u[i]), fy = Find(v[i]);",
-            "    if (fx == fy) // 已连通，再连必成环!",
+            "    if (fx == fy)",
             "    {",
             "        hasCycle = true;",
             "        break;",
@@ -575,190 +734,545 @@ def slide_12_cycle_detection(prs):
             "}",
         ],
         title="detect_cycle.cpp", hl_lines=[5, 7],
-        size_px=14.2, line_h_px=22.0, head_h=28, pad_y=8,
+        size_px=18.0, line_h_px=26.2, head_h=34, pad_y=11, title_size=16, h=344,
     )
 
-    add_callout(s, 64, 488, 1152, 134, "为什么等价？因为 `u` 和 `v` 若已经在同一个连通块里，说明原图中**已经存在一条 `u ↔ v` 的路径**；\n此时再强行加上边 `(u, v)`，新边就和原有路径首尾相接，**必然形成一个环！**\n（提示：本方法专用于**无向图**；有向图判环需要用拓扑排序或 DFS 三色标记！）", tone="sky", size=16.8)
-    add_footer(s, 12, TOTAL, LABEL)
+    add_callout(
+        s, 64, 524, 1152, 116,
+        "原理等价：连边前若 **`Find(u) == Find(v)`**，说明原图已经存在一条 `u` 到 `v` 的路径；\n再强行加边 `(u, v)` 必然首尾相接形成环！（提示：仅用于**无向图**，有向图判环需拓扑排序或 DFS 三色法！）",
+        tone="sky", size=20.5,
+    )
+    add_footer(s, 13, TOTAL, LABEL, size=15)
 
 
-def slide_13_components_count(prs):
+def slide_14_p3367_intro(prs):
     s = add_blank_slide(prs)
-    add_header(s, "05 · 经典应用二", "实时统计**连通分量个数 `cnt`** 与**集合大小 `sz[]`**")
+    add_header(s, "05 · 例题 1 题意", "洛谷 P3367：【模板】并查集", kicker_size=18, title_size=38)
 
-    add_card(s, 64, 160, 560, 260, tone="white", radius=16, accent_top=T.TONES["mint"]["strong"])
-    add_text(s, 94, 186, 500, 30, "核心不变量：连通分量数 = 根老大个数", size=19.5, color=T.TONES["mint"]["text"], bold=True)
-    add_bullets(s, 94, 234, 500, 164, [
-        "初始 `n` 个孤立点 → **`cnt = n`**（有 `n` 个根）。",
-        "每当一次合并满足 **`fx != fy`**（真的把两块并成一块）：根数减 1 → **`cnt--`**！",
-        "若 `fx == fy`（原本就在一块）：**绝不能减 `cnt`**，也不该改 `sz[]`！",
-    ], size=16.5, bullet_color=T.TONES["mint"]["strong"], space_after=12)
+    add_card(s, 64, 154, 620, 310, tone="white", radius=16, accent_left=T.PRIMARY)
+    add_text(s, 92, 180, 564, 34, "题目要求（`n ≤ 2×10^{5}, m ≤ 10^{6}`）", size=23, color=T.TEXT, bold=True)
+    add_bullets(s, 92, 232, 564, 210, [
+        "初始 `n` 个元素 `1..n`，各自独立成一个集合。",
+        "共 `m` 次操作，每行三个整数 `z, x, y`：",
+        "**`z = 1`**：合并 `x` 和 `y` 所在的集合；",
+        "**`z = 2`**：同集合输出 **`Y`**，否则输出 **`N`**。",
+    ], size=20.5, space_after=12, line_spacing=1.34)
 
     add_code_box(
-        s, 656, 160, 560,
+        s, 712, 154, 504,
         [
-            "int cnt = n; // 初始 n 个连通块",
-            "void Merge(int x, int y)",
-            "{",
-            "    int fx = Find(x), fy = Find(y);",
-            "    if (fx == fy) return;",
-            "    if (sz[fx] < sz[fy]) swap(fx, fy);",
-            "    fa[fy] = fx;",
-            "    sz[fx] += sz[fy];",
-            "    cnt--; // 真正合并成功才减 1!",
-            "}",
+            "4 7   // n=4, m=7",
+            "2 1 2 // -> N",
+            "1 1 2 // 并 {1},{2}",
+            "2 1 2 // -> Y",
+            "1 3 4 // 并 {3},{4}",
+            "2 1 4 // -> N",
+            "1 2 3 // 并两大组",
+            "2 1 4 // -> Y",
         ],
-        title="count_components.cpp", hl_lines=[1, 5, 8, 9],
-        size_px=14.4, line_h_px=21.2, head_h=28, pad_y=8,
+        title="sample_p3367.txt",
+        size_px=18.0, line_h_px=31.0, head_h=36, pad_y=12, show_ln=False, title_size=16, h=310,
     )
 
-    add_callout(s, 64, 464, 1152, 162, "三件套随手查：\n• 全图是否连通？ → 判断 **`cnt == 1`** （**`O(1)`**）\n• 某个点 `x` 所在块有几个点？ → 读取 **`sz[Find(x)]`** （**`O(1)`**）\n• 还需要再修几条路才能全连通？ → **`cnt - 1`** 条！（比如洛谷 P1536 村村通）", tone="mint", size=17.5)
-    add_footer(s, 13, TOTAL, LABEL)
+    add_callout(
+        s, 64, 496, 1152, 140,
+        "快读必背：`m` 最高达到 **`10^{6}`**！\n务必加上 **`ios::sync_with_stdio(false); cin.tie(0);`**，输出换行一律用 **`'\\n'`**，严禁使用 `endl`！",
+        tone="amber", size=21,
+    )
+    add_footer(s, 14, TOTAL, LABEL, size=15)
 
 
-def slide_14_p1111_intro(prs):
+def slide_15_p3367_trace_1(prs):
     s = add_blank_slide(prs)
-    add_header(s, "06 · 例题 2 转化", "洛谷 P1111：修复公路（按时间排序 + 并查集）")
-
-    add_card(s, 64, 158, 620, 260, tone="white", radius=16, accent_left=T.TONES["amber"]["strong"])
-    add_text(s, 92, 182, 564, 30, "题目描述（`n ≤ 1000, m ≤ 10^{5}`）", size=19.5, color=T.TEXT, bold=True)
-    add_bullets(s, 92, 224, 564, 174, [
-        "`n` 个村庄被地震隔断，共有 `m` 条受损公路可修复。",
-        "第 `i` 条公路连接 `(u, v)`，**同时开工**并在第 `t` 时刻修好通车。",
-        "问**最早什么时刻**任意两村庄都能互相到达？若最终仍不连通输出 **`-1`**。",
-    ], size=16.5, bullet_color=T.TONES["amber"]["strong"], space_after=11)
-
-    add_card(s, 712, 158, 504, 260, tone="sky", radius=16, accent_top=T.PRIMARY)
-    add_text(s, 740, 182, 448, 30, "解题思路：按修复时间 `t` 升序“快进”", size=19, color=T.PRIMARY_DARK, bold=True)
-    add_bullets(s, 740, 224, 448, 174, [
-        "1. 把 `m` 条公路按 `t` **从小到大排序**。",
-        "2. 依次模拟每条路修好：用并查集合并 `u` 和 `v`。",
-        "3. 第一次让 **`cnt == 1`** 的那条路的 `t`，就是**最早全部连通的时刻**！",
-    ], size=16, bullet_color=T.PRIMARY, space_after=11)
-
-    add_callout(s, 64, 456, 1152, 166, "隐藏彩蛋：你刚才想出来的思路，其实就是大名鼎鼎的 **Kruskal 最小生成树算法** 的灵魂！\n（按边权升序扫边 + 并查集跳过已连通边，选出的正好是 `n - 1` 条边构成一棵生成树！）\n特别注意边界：如果 **`n == 1`**，原本就已经连通，最早时刻是 **`0`**（而不是 `-1`）！", tone="violet", size=17)
-    add_footer(s, 14, TOTAL, LABEL)
-
-
-def slide_15_p1111_trace(prs):
-    s = add_blank_slide(prs)
-    add_header(s, "06 · 例题 2 手推", "官方样例：`n = 4, m = 4`，按时间排序逐步修路")
+    add_header(s, "05 · 例题 1 手推（1/2）", "样例追踪：初始状态与第 1~3 步", kicker_size=18, title_size=38)
 
     add_table(
-        s, 64, 158, 690, 286,
-        headers=["排序顺序", "公路 `(u, v, t)`", "合并前连通？", "合并后集合", "剩余 `cnt`"],
+        s, 64, 166, 1152, 344,
+        headers=["步骤", "操作 `(z, x, y)`", "执行逻辑", "`fa[1..4]`", "`sz[1..4]`", "输出"],
         rows=[
-            ["初始", "—", "—", "`{1} {2} {3} {4}`", "`4`"],
-            ["第 1 条", "`(4, 2, t=3)`", "否 → 合并", "`{1} {2,4} {3}`", "`3`"],
-            ["第 2 条", "`(1, 3, t=4)`", "否 → 合并", "`{1,3} {2,4}`", "`2`"],
-            ["第 3 条", "`(1, 4, t=5)`", "否 → 合并", "**`{1,2,3,4}`**", "**`1` 达成!**"],
-            ["第 4 条", "`(1, 2, t=6)`", "不执行", "已结束并返回 **`5`**", "—"],
+            ["初始", "—", "各自为根，大小都是 `1`", "`[1, 2, 3, 4]`", "`[1, 1, 1, 1]`", "—"],
+            ["第 1 步", "`2 1 2`", "`Find(1)=1 ≠ Find(2)=2`", "`[1, 2, 3, 4]`", "`[1, 1, 1, 1]`", "**`N`**"],
+            ["第 2 步", "`1 1 2`", "大小相等，将 `fa[2] = 1`", "`[1, 1, 3, 4]`", "`[2, 1, 1, 1]`", "—"],
+            ["第 3 步", "`2 1 2`", "`Find(1)=1 == Find(2)=1`", "`[1, 1, 3, 4]`", "`[2, 1, 1, 1]`", "**`Y`**"],
         ],
-        col_widths=[96, 160, 134, 186, 114],
-        header_size=14.8, cell_size=14.2,
+        col_widths=[108, 178, 340, 218, 218, 90],
+        header_size=19.5, cell_size=18.5,
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.LEFT, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
+        row_tones=[None, "pink", "sky", "mint"],
+    )
+
+    add_callout(
+        s, 64, 540, 1152, 98,
+        "观察第 2 步：当 `sz[1] == sz[2]` 时不触发 `swap`，直接执行 `fa[2] = 1` 并把 **`sz[1]` 更新为 `2`**；\n此时虽然 `sz[2]` 仍旧留着 `1`，但后续永远只会查询根 `sz[1]`，所以**无需清零 `sz[2]`**！",
+        tone="sky", size=20,
+    )
+    add_footer(s, 15, TOTAL, LABEL, size=15)
+
+
+def slide_16_p3367_trace_2(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "05 · 例题 1 手推（2/2）", "样例追踪：第 4~7 步与路径压缩瞬间", kicker_size=18, title_size=38)
+
+    add_table(
+        s, 64, 158, 1152, 336,
+        headers=["步骤", "操作 `(z, x, y)`", "执行逻辑", "`fa[1..4]`", "`sz[1..4]`", "输出"],
+        rows=[
+            ["第 4 步", "`1 3 4`", "大小相等，将 `fa[4] = 3`", "`[1, 1, 3, 3]`", "`[2, 1, 2, 1]`", "—"],
+            ["第 5 步", "`2 1 4`", "`Find(1)=1 ≠ Find(4)=3`", "`[1, 1, 3, 3]`", "`[2, 1, 2, 1]`", "**`N`**"],
+            ["第 6 步", "`1 2 3`", "找根 `1` 与 `3` → `fa[3]=1`", "`[1, 1, 1, 3]`", "`[4, 1, 2, 1]`", "—"],
+            ["第 7 步", "`2 1 4`", "`Find(4)` 压缩 **`fa[4]=1`**", "**`[1, 1, 1, 1]`**", "`[4, 1, 2, 1]`", "**`Y`**"],
+        ],
+        col_widths=[108, 178, 340, 218, 218, 90],
+        header_size=19.5, cell_size=18.5,
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.LEFT, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
+        row_tones=["sky", "pink", "sky", "mint"],
+    )
+
+    add_callout(
+        s, 64, 524, 1152, 116,
+        "高光看**第 7 步**：查询 `Find(4)` 时本来只是想知道 `4` 和 `1` 同不同组，\n路径压缩顺手把 `fa[4]` 从 `3` 改成了 **`1`**！完整输出序列：**`N, Y, N, Y`**！",
+        tone="mint", size=20.5,
+    )
+    add_footer(s, 16, TOTAL, LABEL, size=15)
+
+
+def slide_17_p3367_code_1(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "05 · 例题 1 代码 (1/4)", "P3367 完整代码：全局声明与 `Find(x)`", kicker_size=18, title_size=38)
+
+    add_code_box(
+        s, 64, 152, 680, P3367_CODE[0:10],
+        title="p3367.cpp (1/4 · 全局与 Find)", hl_lines=[4, 7, 9],
+        size_px=19.0, line_h_px=30.0, head_h=36, pad_y=12, start_ln=1, title_size=16, h=360,
+    )
+
+    add_callout(
+        s, 64, 536, 1152, 102,
+        "代码规范：数组多开 **`+ 5`** 防下标越界；函数间不留多余空行；`Find` 递归写回一行搞定路径压缩！",
+        tone="sky", size=20.5,
+    )
+
+    _add_dual_cards(
+        s, 770, 152, 446, 360, 18,
+        ("1", "为什么开 `Maxn + 5`？", [
+            "题目 `n ≤ 2 × 10^{5}`，下标从 `1` 用到 `n`。",
+            "多开 5 格杜绝偶发越界。",
+        ], "sky"),
+        ("2", "递归出口不可少", [
+            "只有根满足 **`fa[x] == x`**。",
+            "漏写 `if` 必无限递归爆栈！",
+        ], "pink"),
+    )
+    add_footer(s, 17, TOTAL, LABEL, size=15)
+
+
+def slide_18_p3367_code_2(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "05 · 例题 1 代码 (2/4)", "P3367 完整代码：`Merge(x, y)` 双优化", kicker_size=18, title_size=38)
+
+    add_code_box(
+        s, 64, 152, 680, P3367_CODE[10:20],
+        title="p3367.cpp (2/4 · Merge)", hl_lines=[3, 4, 6, 7, 8, 9],
+        size_px=19.0, line_h_px=30.0, head_h=36, pad_y=12, start_ln=11, title_size=16, h=360,
+    )
+
+    add_callout(
+        s, 64, 536, 1152, 102,
+        "黄金 10 行模板：以后无论是连通块计数、无向图判环还是 Kruskal，都直接从这 10 行改起！",
+        tone="mint", size=20.5,
+    )
+
+    _add_dual_cards(
+        s, 770, 152, 446, 360, 18,
+        ("1", "先找根，再判重", [
+            "先求 `fx = Find(x), fy = Find(y)`。",
+            "`fx == fy` 立刻 **`return`**！",
+        ], "amber"),
+        ("2", "小树挂到大树下", [
+            "`sz[fx] < sz[fy]` 就交换两人。",
+            "顺序：**先挂 `fa`，再加 `sz`**。",
+        ], "mint"),
+    )
+    add_footer(s, 18, TOTAL, LABEL, size=15)
+
+
+def slide_19_p3367_code_3(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "05 · 例题 1 代码 (3/4)", "P3367 完整代码：快读与初始化", kicker_size=18, title_size=38)
+
+    add_code_box(
+        s, 64, 152, 680, P3367_CODE[20:31],
+        title="p3367.cpp (3/4 · main 初始化)", hl_lines=[3, 4, 9, 10],
+        size_px=18.5, line_h_px=29.0, head_h=36, pad_y=12, start_ln=21, title_size=16, h=379,
+    )
+
+    add_callout(
+        s, 64, 554, 1152, 86,
+        "务必在**任何 `Merge` / `Find` 之前**完成 `1..n` 的初始化，否则所有 `fa[i]` 默认全是 `0`！",
+        tone="amber", size=20.5,
+    )
+
+    _add_dual_cards(
+        s, 770, 152, 446, 379, 18,
+        ("1", "加速输入输出", [
+            "`m ≤ 10^{6}` 数据量巨大。",
+            "关闭同步后 `cin/cout` 与 `scanf` 同速！",
+        ], "sky"),
+        ("2", "初始化双数组", [
+            "`fa[i] = i`（自成一根）。",
+            "`sz[i] = 1`（每块大小 1）。",
+        ], "violet"),
+    )
+    add_footer(s, 19, TOTAL, LABEL, size=15)
+
+
+def slide_20_p3367_code_4(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "05 · 例题 1 代码 (4/4)", "P3367 完整代码：处理 `m` 次操作", kicker_size=18, title_size=38)
+
+    add_code_box(
+        s, 64, 152, 680, P3367_CODE[31:44],
+        title="p3367.cpp (4/4 · 查询循环)", hl_lines=[5, 6, 7, 8, 10],
+        size_px=18.5, line_h_px=28.0, head_h=36, pad_y=12, start_ln=32, title_size=16, h=424,
+    )
+
+    add_callout(
+        s, 64, 594, 1152, 58,
+        "完整 44 行 AC 模板已通过 `g++ -std=c++17 -O2 -Wall -Wextra` 零警告编译及样例测试！",
+        tone="mint", size=20,
+    )
+
+    _add_dual_cards(
+        s, 770, 152, 446, 424, 20,
+        ("1", "查询必须调 `Find`", [
+            "绝不能写 `fa[x] == fa[y]`！",
+            "只有 `Find(x) == Find(y)` 才保证比较的是**真根**。",
+        ], "pink"),
+        ("2", "换行用 `'\\n'`", [
+            "不要用 `endl`，刷新缓冲会慢 **10 倍**。",
+            "`\"Y\\n\"` 与 `\"N\\n\"` 简洁又极速！",
+        ], "mint"),
+    )
+    add_footer(s, 20, TOTAL, LABEL, size=15)
+
+
+def slide_21_p1111_intro(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "06 · 例题 2 转化", "洛谷 P1111：修复公路（排序 + 并查集）", kicker_size=18, title_size=38)
+
+    add_card(s, 64, 154, 576, 306, tone="white", radius=16, accent_left=T.TONES["amber"]["strong"])
+    add_text(s, 92, 178, 520, 34, "题目描述（`n ≤ 1000, m ≤ 10^{5}`）", size=22.5, color=T.TEXT, bold=True)
+    add_bullets(s, 92, 228, 520, 210, [
+        "`n` 个村庄互不连通，有 `m` 条路待修。",
+        "第 `i` 条路连接 `(u, v)`，**同时开工**并在 `t` 时刻修好。",
+        "问最早何时全图连通？始终不连通输出 **`-1`**。",
+    ], size=20.5, bullet_color=T.TONES["amber"]["strong"], space_after=14, line_spacing=1.34)
+
+    add_card(s, 668, 154, 548, 306, tone="sky", radius=16, accent_top=T.PRIMARY)
+    add_text(s, 696, 178, 492, 34, "解题思路：按时间 `t` 升序快进", size=22.5, color=T.PRIMARY_DARK, bold=True)
+    add_bullets(s, 696, 228, 492, 210, [
+        "1. 将 `m` 条公路按 `t` **从小到大排序**。",
+        "2. 依次模拟修好：调用 `Merge(u, v)`。",
+        "3. 首次 **`cnt == 1`** 时那条路的 `t` 即答案！",
+    ], size=20.5, bullet_color=T.PRIMARY, space_after=14, line_spacing=1.34)
+
+    add_callout(
+        s, 64, 492, 1152, 146,
+        "隐藏彩蛋：按边权升序扫边 + 并查集判连通，这就是大名鼎鼎的 **Kruskal 最小生成树算法** 的核心骨架！\n易漏边界：如果 **`n == 1`**，原本就连通，最早时刻是 **`0`**（不能进循环后误输出 `-1`）！",
+        tone="violet", size=20.5,
+    )
+    add_footer(s, 21, TOTAL, LABEL, size=15)
+
+
+def slide_22_p1111_trace(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "06 · 例题 2 手推", "样例：`n = 4, m = 4`，按时间排序逐步修路", kicker_size=18, title_size=38)
+
+    add_table(
+        s, 64, 156, 706, 336,
+        headers=["顺序", "公路 `(u, v, t)`", "合并?", "合并后集合", "`cnt`"],
+        rows=[
+            ["初始", "—", "—", "`{1}{2}{3}{4}`", "`4`"],
+            ["第 1 条", "`(4, 2, t=3)`", "合并", "`{1}{2,4}{3}`", "`3`"],
+            ["第 2 条", "`(1, 3, t=4)`", "合并", "`{1,3}{2,4}`", "`2`"],
+            ["第 3 条", "`(1, 4, t=5)`", "合并", "**`{1,2,3,4}`**", "**`1`**"],
+            ["第 4 条", "`(1, 2, t=6)`", "跳过", "已输出 **`5`**", "—"],
+        ],
+        col_widths=[98, 174, 94, 240, 100],
+        header_size=19, cell_size=18.5,
         aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
         row_tones=[None, "sky", "sky", "mint", "slate"],
     )
 
-    # 右侧：最终连通图
-    add_card(s, 782, 158, 434, 286, tone="white", radius=16, accent_top=T.TONES["mint"]["strong"])
-    add_text(s, 804, 178, 390, 26, "`t = 5` 时刻：刚好形成生成树！", size=16.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER)
+    # 右侧：最终连通生成树图
+    add_card(s, 794, 156, 422, 336, tone="white", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_text(s, 814, 176, 382, 30, "`t = 5`：刚好连成一棵树！", size=19.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER)
 
-    # 边（先画）
-    add_line(s, 900, 260, 900, 382, color=T.PRIMARY, width_px=2.8)          # 1-3 (t=4)
-    add_line(s, 900, 260, 1094, 382, color=T.TONES["mint"]["strong"], width_px=3.2) # 1-4 (t=5)
-    add_line(s, 1094, 260, 1094, 382, color=T.PRIMARY, width_px=2.8)        # 2-4 (t=3)
-    add_line(s, 900, 260, 1094, 260, color=T.TEXT_MUTED, width_px=1.6, dash=True) # 1-2 (t=6)
+    add_line(s, 902, 272, 902, 412, color=T.PRIMARY, width_px=3.2)
+    add_line(s, 902, 272, 1104, 412, color=T.TONES["mint"]["strong"], width_px=3.8)
+    add_line(s, 1104, 272, 1104, 412, color=T.PRIMARY, width_px=3.2)
+    add_line(s, 902, 272, 1104, 272, color=T.TEXT_MUTED, width_px=2.0, dash=True)
 
-    _draw_node(s, 900, 260, 22, "1", tone="amber", size=17)
-    _draw_node(s, 1094, 260, 22, "2", tone="sky", size=17)
-    _draw_node(s, 900, 382, 22, "3", tone="sky", size=17)
-    _draw_node(s, 1094, 382, 22, "4", tone="sky", size=17)
+    _draw_node(s, 902, 272, 24, "1", tone="amber", size=19)
+    _draw_node(s, 1104, 272, 24, "2", tone="sky", size=19)
+    _draw_node(s, 902, 412, 24, "3", tone="sky", size=19)
+    _draw_node(s, 1104, 412, 24, "4", tone="sky", size=19)
 
-    add_text(s, 962, 228, 70, 22, "t=6 不用", size=14, color=T.TEXT_MUTED, bold=True, align=PP_ALIGN.CENTER)
-    add_text(s, 842, 308, 46, 22, "t=4", size=14, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER)
-    add_text(s, 1106, 308, 46, 22, "t=3", size=14, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER)
-    add_text(s, 962, 344, 72, 22, "t=5!", size=14, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER)
+    add_text(s, 944, 232, 118, 28, "t=6 不用", size=16.5, color=T.TEXT_MUTED, bold=True, align=PP_ALIGN.CENTER)
+    add_text(s, 830, 328, 56, 26, "t=4", size=17, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER)
+    add_text(s, 1122, 328, 56, 26, "t=3", size=17, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER)
+    add_text(s, 954, 376, 90, 26, "t=5!", size=18, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER)
 
-    add_callout(s, 64, 476, 1152, 150, "时间复杂度：排序 **`O(m log m)`** + 并查集 **`O(m · α(n))`** → 轻松通过 `m = 10^{5}`！\n如果遍历完所有 `m` 条公路后依然有 `cnt > 1`，说明整个图本来就不连通，输出 **`-1`**！", tone="mint", size=17.5)
-    add_footer(s, 15, TOTAL, LABEL)
+    add_callout(
+        s, 64, 524, 1152, 116,
+        "时间复杂度：排序 **`O(m log m)`** + 并查集 **`O(m · α(n))`**，轻松通过 `m = 10^{5}`！\n若扫完全部 `m` 条边后仍有 `cnt > 1`，说明全图永远不连通，最后输出 **`-1`**！",
+        tone="mint", size=20.5,
+    )
+    add_footer(s, 22, TOTAL, LABEL, size=15)
 
 
-def slide_16_p1111_code(prs):
+def slide_23_p1111_code_1(prs):
     s = add_blank_slide(prs)
-    add_header(s, "06 · 例题 2 代码", "洛谷 P1111：修复公路 完整 C++17 代码")
+    add_header(s, "06 · 例题 2 代码 (1/5)", "P1111 完整代码：`Edge` 结构体与 `cmp`", kicker_size=18, title_size=38)
 
     add_code_box(
-        s, 64, 136, 558, P1111_CODE[:28],
-        title="p1111_part1.cpp (1/2)", hl_lines=[11, 13, 19],
-        size_px=13.5, line_h_px=14.8, head_h=24, pad_y=10,
-    )
-    add_code_box(
-        s, 646, 136, 570, P1111_CODE[28:],
-        title="p1111_part2.cpp (2/2)", hl_lines=[1, 2, 6, 12, 16, 22, 23, 25],
-        size_px=13.5, line_h_px=13.4, head_h=24, pad_y=9, start_ln=29,
+        s, 64, 148, 680, P1111_CODE[0:14],
+        title="p1111.cpp (1/5 · 结构与排序)", hl_lines=[7, 11, 13],
+        size_px=18.0, line_h_px=27.0, head_h=34, pad_y=11, start_ln=1, title_size=16, h=438,
     )
 
-    add_callout(s, 64, 610, 1152, 48, "完整包含：`struct Edge` 按 `t` 排序 · `n == 1` 特判输出 `0` · 首次 `cnt == 1` 立刻输出 · 无解输出 `-1`！", tone="amber", size=16.5)
-    add_footer(s, 16, TOTAL, LABEL)
+    add_callout(
+        s, 64, 600, 1152, 58,
+        "按修复时间 **`a.t < b.t`** 升序排序，`const Edge &` 传引用零拷贝更快！",
+        tone="sky", size=19.5,
+    )
+
+    _add_dual_cards(
+        s, 770, 148, 446, 438, 20,
+        ("1", "为什么分开定义上限？", [
+            "村庄数 `n ≤ 1000` (`Maxn`)。",
+            "公路数 `m ≤ 10^{5}` (`Maxm`)。",
+            "混用会开小 `e[]` 直接 RE！",
+        ], "amber"),
+        ("2", "结构体打包三元组", [
+            "`u, v, t` 绑在一起排序。",
+            "`sort` 时三条信息始终同步移动，绝不乱序。",
+        ], "sky"),
+    )
+    add_footer(s, 23, TOTAL, LABEL, size=15)
 
 
-def slide_17_pitfalls(prs):
+def slide_24_p1111_code_2(prs):
     s = add_blank_slide(prs)
-    add_header(s, "07 · 避坑清单", "并查集最常见的 6 个低级 Bug")
+    add_header(s, "06 · 例题 2 代码 (2/5)", "P1111 完整代码：`Find` 与 `bool Merge`", kicker_size=18, title_size=38)
 
-    pitfalls = [
-        ("1", "忘记初始化 `fa[]` / `sz[]`", "漏写 `fa[i] = i; sz[i] = 1;`，结果 `Find` 全都卡死返回 `0`！", "pink"),
-        ("2", "直接写 `fa[y] = x`", "大错特错！必须合并**根结点**：`fx = Find(x); fy = Find(y); fa[fy] = fx;`！", "amber"),
-        ("3", "漏写 `if (fx == fy) return;`", "重复合并同一个集合会让 **`sz[fx]` 翻倍**、**`cnt` 多减 1**！", "pink"),
-        ("4", "查询时直接比较 `fa[x] == fa[y]`", "路径压缩并非时刻全部到位，判同组**永远必须用 `Find(x) == Find(y)`**！", "violet"),
-        ("5", "P1111 漏特判 `n == 1` / `-1`", "`n = 1` 时不用修路就是 `0`；全修完还不连通要输出 **`-1`**。", "amber"),
-        ("6", "`m = 10^{6}` 忘关同步 / 用 `endl`", "加 `ios::sync_with_stdio(false); cin.tie(0);` 并用 `'\\n'`。", "sky"),
+    add_code_box(
+        s, 64, 146, 680, P1111_CODE[14:31],
+        title="p1111.cpp (2/5 · Find 与 Merge)", hl_lines=[5, 11, 16],
+        size_px=17.5, line_h_px=26.5, head_h=34, pad_y=10, start_ln=15, title_size=16,
+    )
+
+    _add_dual_cards(
+        s, 770, 146, 446, 504.5, 22,
+        ("1", "返回值升级为 `bool`", [
+            "原本就在同一块 → 返回 **`false`**。",
+            "真正把两块合并 → 返回 **`true`**。",
+            "返回值可直接决定是否 **`cnt--`**！",
+        ], "mint"),
+        ("2", "完全复用双优化模板", [
+            "`Find` 路径压缩一字不改。",
+            "`Merge` 按大小合并只改了返回类型。",
+            "养成把“数据操作”和“业务逻辑”分离的好习惯。",
+        ], "violet"),
+    )
+    add_footer(s, 24, TOTAL, LABEL, size=15)
+
+
+def slide_25_p1111_code_3(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "06 · 例题 2 代码 (3/5)", "P1111 完整代码：快读与读入 `m` 条边", kicker_size=18, title_size=38)
+
+    add_code_box(
+        s, 64, 154, 680, P1111_CODE[31:39],
+        title="p1111.cpp (3/5 · 读入数据)", hl_lines=[3, 4, 8],
+        size_px=18.5, line_h_px=31.0, head_h=36, pad_y=12, start_ln=32, title_size=16, h=308,
+    )
+
+    add_callout(
+        s, 64, 496, 1152, 134,
+        "细节点：读入公路时使用 **`1..m`** 下标，所以后面的排序范围必须严格写成 **`sort(e + 1, e + m + 1, cmp);`**！\n（左闭右开 `[1, m + 1)`，错写成 `e + m` 会漏掉最后一条公路！）",
+        tone="amber", size=20.5,
+    )
+
+    _add_dual_cards(
+        s, 770, 154, 446, 308, 18,
+        ("1", "为什么 1-indexed？", [
+            "村庄编号本身是 `1..n`。",
+            "边数组统一用 `1..m` 更不容易混下标。",
+        ], "sky"),
+        ("2", "读入防超时", [
+            "`m = 10^{5}` 有 `3 × 10^{5}` 个整数。",
+            "快读关同步稳妥不丢分。",
+        ], "mint"),
+    )
+    add_footer(s, 25, TOTAL, LABEL, size=15)
+
+
+def slide_26_p1111_code_4(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "06 · 例题 2 代码 (4/5)", "P1111 完整代码：`n == 1` 特判与初始化", kicker_size=18, title_size=38)
+
+    add_code_box(
+        s, 64, 152, 680, P1111_CODE[39:50],
+        title="p1111.cpp (4/5 · 特判与初始化)", hl_lines=[1, 3, 6, 9, 10],
+        size_px=18.5, line_h_px=29.0, head_h=36, pad_y=12, start_ln=40, title_size=16, h=379,
+    )
+
+    add_callout(
+        s, 64, 554, 1152, 86,
+        "思考：`m = 0` 且 `n = 1` 时，若漏写第 40 行特判，循环 0 次直接输出 **`-1`** 就丢掉边界分了！",
+        tone="pink", size=20.5,
+    )
+
+    _add_dual_cards(
+        s, 770, 152, 446, 379, 18,
+        ("1", "`n == 1` 边界特判", [
+            "只有 1 个村庄无需修路。",
+            "直接输出 **`0`** 并 `return 0;`。",
+        ], "pink"),
+        ("2", "排序与并查集就绪", [
+            "`sort` 按时间升序排好 `e[1..m]`。",
+            "`fa[i] = i; sz[i] = 1;` 初始化完毕。",
+        ], "sky"),
+    )
+    add_footer(s, 26, TOTAL, LABEL, size=15)
+
+
+def slide_27_p1111_code_5(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "06 · 例题 2 代码 (5/5)", "P1111 完整代码：按时间合并与无解输出", kicker_size=18, title_size=38)
+
+    add_code_box(
+        s, 64, 146, 680, P1111_CODE[50:65],
+        title="p1111.cpp (5/5 · 核心贪心循环)", hl_lines=[1, 4, 6, 7, 9, 13],
+        size_px=18.0, line_h_px=27.5, head_h=36, pad_y=12, start_ln=51, title_size=16,
+    )
+
+    _add_dual_cards(
+        s, 770, 146, 446, 472.5, 20,
+        ("1", "为什么用 `continue`？", [
+            "若 `Merge` 返回 `false`，说明两点已连通。",
+            "跳过后不减 `cnt`，代码层级更扁平清晰！",
+        ], "sky"),
+        ("2", "早停 + 无解兜底", [
+            "首次 `cnt == 1` 输出 `e[i].t` 并返回。",
+            "循环正常走完说明还不连通，输出 **`-1`**。",
+        ], "mint"),
+    )
+    add_footer(s, 27, TOTAL, LABEL, size=15)
+
+
+def slide_28_pitfalls_1(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "07 · 避坑卡 (1/2)", "常见避坑卡：初始化与合并逻辑", kicker_size=18, title_size=38)
+
+    _add_pitfall_card(
+        s, 64, 150, 1152, 154, "1", "忘记初始化 `fa[]` 与 `sz[]`",
+        "直接进查询或合并\n全员默认 `fa[i] = 0`",
+        "漏写初始化循环\n`Find` 卡死返 `0`",
+        "`fa[i] = i; sz[i] = 1;`\n(`for i = 1..n`)",
+        "开完数组\n先认自己做老大",
+        tone="pink",
+    )
+    _add_pitfall_card(
+        s, 64, 322, 1152, 154, "2", "合并时直接写 `fa[y] = x`",
+        "没先 `Find` 到根老大\n直接把子结点拆家了",
+        "`fa[y] = x;`\n树结构当场撕裂！",
+        "`fx = Find(x), fy = Find(y);`\n`fa[fy] = fx;`",
+        "合并只认根\n绝不连子孙",
+        tone="amber",
+    )
+    _add_pitfall_card(
+        s, 64, 494, 1152, 154, "3", "漏写 `if (fx == fy) return;`",
+        "对已经同组的两个点\n又重复执行了一次合并",
+        "跳过判重直接加 `sz`\n并盲目 `cnt--`",
+        "`if (fx == fy) return;`\n或返回 `false` 跳过",
+        "同组不合并\n不加大小不减块",
+        tone="violet",
+    )
+    add_footer(s, 28, TOTAL, LABEL, size=15)
+
+
+def slide_29_pitfalls_2(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "07 · 避坑卡 (2/2)", "常见避坑卡：查询、边界与输入输出", kicker_size=18, title_size=38)
+
+    _add_pitfall_card(
+        s, 64, 150, 1152, 154, "4", "查询直接比 `fa[x] == fa[y]`",
+        "合并后并非每次都对\n每个点完成路径压缩",
+        "`if (fa[x] == fa[y])`\n误判同组为不同组",
+        "`if (Find(x) == Find(y))`\n实时拿真根来比",
+        "判同必调 Find\n绝不偷看 fa",
+        tone="pink",
+    )
+    _add_pitfall_card(
+        s, 64, 322, 1152, 154, "5", "P1111 漏特判 `n == 1` 与 `-1`",
+        "`n=1, m=0` 进不去循环\n或全修完还不连通",
+        "直接输出 `-1`\n或忘了写 `-1` 兜底",
+        "特判 `n == 1` 输出 `0` 返回\n循环外 `cout << -1;`",
+        "单点时刻零\n走完还不通返 -1",
+        tone="amber",
+    )
+    _add_pitfall_card(
+        s, 64, 494, 1152, 154, "6", "大输入量忘关同步 / 用 `endl`",
+        "`m = 10^{6}` 次读入\n加几十万次刷新缓冲",
+        "裸写 `cin/cout`\n行尾疯狂写 `endl`",
+        "`sync_with_stdio(false);`\n`cin.tie(0);` + `'\\n'`",
+        "百万数据量\n关同步换 `\\n`",
+        tone="sky",
+    )
+    add_footer(s, 29, TOTAL, LABEL, size=15)
+
+
+def slide_30_preview_summary(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "08 · 进阶预告与题单", "并查集家族拓展路线 & 第 14 讲必刷题单", kicker_size=18, title_size=38)
+
+    # 左：3 张进阶预告卡
+    previews = [
+        ("1", "扩展域 / 种类并查集", "把每个点拆成「朋友域」与「敌人域」，\n解决“敌人的敌人是朋友”（团伙、食物链）。", "violet", 154),
+        ("2", "带权并查集", "在边上附加权值 `dist[x]` 维护相对差值，\n压缩时同步累加权值（银河英雄传说）。", "sky", 292),
+        ("3", "Kruskal 最小生成树", "就是 P1111 的完全体！按边权排序 + 并查集，\n贪心挑 `n - 1` 条边连通全图且总权最小。", "mint", 430),
     ]
-    for idx, (num, title, desc, tone) in enumerate(pitfalls):
-        col = idx % 2
-        row = idx // 2
-        x = 64 + col * 592
-        y = 158 + row * 158
-        add_card(s, x, y, 560, 136, tone="white", radius=14, accent_left=T.TONES[tone]["strong"])
-        add_badge_title_row(s, x + 22, y + 18, 514, num, title, tone=tone, r=16, num_size=14, title_size=19)
-        add_text(s, x + 68, y + 64, 466, 62, desc, size=15.5, color=T.TEXT_SUB, line_spacing=1.45)
-    add_footer(s, 17, TOTAL, LABEL)
+    for num, title, desc, tone, py in previews:
+        add_card(s, 64, py, 560, 122, tone="white", radius=14, accent_left=T.TONES[tone]["strong"])
+        add_badge_title_row(s, 86, py + 14, 516, num, title, tone=tone, r=17, num_size=16, title_size=22)
+        add_text(s, 134, py + 56, 468, 56, desc, size=18.5, color=T.TEXT_SUB, line_spacing=1.28)
 
-
-def slide_18_summary(prs):
-    s = add_blank_slide(prs)
-    add_header(s, "08 · 总结与拓展", "并查集家族进阶路线 & 第 14 讲必刷题单")
-
-    add_card(s, 64, 158, 560, 412, tone="white", radius=16, accent_top=T.PRIMARY)
-    add_text(s, 92, 184, 504, 30, "并查集四层进阶路线", size=20.5, color=T.PRIMARY_DARK, bold=True)
-    add_bullets(s, 92, 232, 504, 316, [
-        "**第 1 层 · 普通并查集（本讲）**：路径压缩 + 按大小合并，动态连通块 / 判环。",
-        "**第 2 层 · 扩展域 / 种类并查集**：处理“敌人的敌人是朋友”（团伙、食物链）。",
-        "**第 3 层 · 带权并查集**：维护到根的距离或相对差值（银河英雄传说）。",
-        "**第 4 层 · 图论引擎**：Kruskal 最小生成树、离线逆序加边删点（星球大战）。",
-    ], size=16.2, space_after=16)
-
-    add_card(s, 656, 158, 560, 412, tone="sky", radius=16, accent_top=T.TONES["mint"]["strong"])
-    add_text(s, 684, 184, 504, 30, "第 14 讲课后必刷题单", size=20.5, color=T.PRIMARY_DARK, bold=True)
+    # 右：课后必刷题单
+    add_card(s, 656, 154, 560, 398, tone="sky", radius=16, accent_top=T.PRIMARY)
+    add_text(s, 684, 174, 504, 34, "第 14 讲课后必刷题单", size=23, color=T.PRIMARY_DARK, bold=True)
     add_table(
-        s, 684, 232, 504, 250,
-        headers=["题号", "题目", "练习重点"],
+        s, 682, 220, 508, 306,
+        headers=["题号", "题目", "核心练法"],
         rows=[
-            ["P3367", "【模板】并查集", "路径压缩 + 按大小合并"],
-            ["P1111", "修复公路", "排序 + `cnt` 判定连通"],
-            ["P1551", "亲戚", "最纯粹的连通性入门"],
-            ["P1536", "村村通", "最少加边数 = `cnt - 1`"],
+            ["P3367", "【模板】并查集", "双优化标准模板"],
+            ["P1111", "修复公路", "排序 + `cnt == 1`"],
+            ["P1551", "亲戚", "连通性入门巩固"],
+            ["P1536", "村村通", "答案 = `cnt - 1`"],
             ["P1892", "团伙", "扩展域并查集入门"],
         ],
-        col_widths=[96, 188, 220],
-        header_size=15.5, cell_size=14.8,
+        col_widths=[104, 184, 220],
+        header_size=19, cell_size=18.5,
         aligns=[PP_ALIGN.CENTER, PP_ALIGN.LEFT, PP_ALIGN.LEFT],
     )
-    add_text(s, 684, 506, 504, 42, "下一讲预告（第 15 讲）：**堆与优先队列**", size=16.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
 
-    add_callout(s, 64, 594, 1152, 56, "背下 12 行并查集模板，你就拥有了把动态连通性问题打到毫秒级的超级武器！", tone="mint", size=17)
-    add_footer(s, 18, TOTAL, LABEL)
+    add_callout(
+        s, 64, 574, 1152, 72,
+        "下一讲预告（第 15 讲）：**堆与优先队列** — 把动态最值查询也打到 **`O(log n)`**！",
+        tone="mint", size=21,
+    )
+    add_footer(s, 30, TOTAL, LABEL, size=15)
 
 
 def build():
@@ -768,20 +1282,32 @@ def build():
         slide_02_roadmap,
         slide_03_problem_intuition,
         slide_04_forest_representation,
-        slide_05_naive_problem,
-        slide_06_path_compression,
-        slide_07_union_by_size,
-        slide_08_complexity,
-        slide_09_p3367_intro,
-        slide_10_p3367_trace,
-        slide_11_p3367_code,
-        slide_12_cycle_detection,
-        slide_13_components_count,
-        slide_14_p1111_intro,
-        slide_15_p1111_trace,
-        slide_16_p1111_code,
-        slide_17_pitfalls,
-        slide_18_summary,
+        slide_05_naive_code,
+        slide_06_chain_counterexample,
+        slide_07_path_compression_visual,
+        slide_08_find_recursive_code,
+        slide_09_union_by_size_visual,
+        slide_10_union_by_size_code,
+        slide_11_complexity,
+        slide_12_components_count,
+        slide_13_cycle_detection,
+        slide_14_p3367_intro,
+        slide_15_p3367_trace_1,
+        slide_16_p3367_trace_2,
+        slide_17_p3367_code_1,
+        slide_18_p3367_code_2,
+        slide_19_p3367_code_3,
+        slide_20_p3367_code_4,
+        slide_21_p1111_intro,
+        slide_22_p1111_trace,
+        slide_23_p1111_code_1,
+        slide_24_p1111_code_2,
+        slide_25_p1111_code_3,
+        slide_26_p1111_code_4,
+        slide_27_p1111_code_5,
+        slide_28_pitfalls_1,
+        slide_29_pitfalls_2,
+        slide_30_preview_summary,
     ]:
         fn(prs)
     os.makedirs(os.path.dirname(OUT_PATH), exist_ok=True)

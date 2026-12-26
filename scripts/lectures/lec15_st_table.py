@@ -1,4 +1,4 @@
-"""生成第 15 讲 PPTX：倍增思想与 ST 表（CinnamoFan 天空浅蓝白主题，17 页）."""
+"""生成第 15 讲 PPTX：倍增思想与 ST 表（CinnamoFan 天空浅蓝白主题，29 页课堂投影大字版）."""
 
 import os
 import sys
@@ -28,7 +28,7 @@ from ppt_kit.components import (
     new_deck,
 )
 
-TOTAL = 17
+TOTAL = 29
 LABEL = "CinnamoFan · C++ 算法零基础课程 · 第 15 讲"
 OUT_PATH = os.path.join(ROOT, "docs", "teaching", "courseware", "15-倍增思想与ST表.pptx")
 LOGO_PATH = os.path.join(ROOT, "scripts", "ppt_kit", "assets", "logo_circle.png")
@@ -70,7 +70,8 @@ P2880_CODE = [
     "#include <bits/stdc++.h>",
     "#define Maxn 50000",
     "using namespace std;",
-    "int stMax[Maxn + 5][18], stMin[Maxn + 5][18], lg[Maxn + 5];",
+    "int stMax[Maxn + 5][18], stMin[Maxn + 5][18];",
+    "int lg[Maxn + 5];",
     "int main()",
     "{",
     "    ios::sync_with_stdio(false);",
@@ -108,6 +109,51 @@ P2880_CODE = [
 ]
 
 
+def _add_dual_cards(slide, x, y, w, h, gap, top_spec, bot_spec, title_size=22.5, body_size=19.5):
+    """代码页右侧上下堆叠双卡片：消除空白，标题 22–24 px、正文 19.5–20 px."""
+    h1 = (h - gap) / 2.0
+    for idx, (num, title, items, tone) in enumerate([top_spec, bot_spec]):
+        cy = y + idx * (h1 + gap)
+        add_card(slide, x, cy, w, h1, tone="white", radius=16, accent_left=T.TONES[tone]["strong"])
+        add_badge_title_row(slide, x + 18, cy + 16, w - 34, num, title, tone=tone, r=19, num_size=17, title_size=title_size)
+        add_bullets(
+            slide, x + 22, cy + 66, w - 40, h1 - 78, items,
+            size=body_size, bullet_color=T.TONES[tone]["strong"], space_after=8, line_spacing=1.28,
+        )
+
+
+def _add_pitfall_card(slide, x, y, w, h, num, title, trigger, wrong, right, motto, tone="pink"):
+    """结构化四栏避坑卡：触发原因 / 错误写法 / 正确写法 / 自检口诀."""
+    add_card(slide, x, y, w, h, tone="white", radius=14, accent_left=T.TONES[tone]["strong"])
+    add_badge_title_row(slide, x + 22, y + 10, w - 44, num, title, tone=tone, r=16, num_size=16, title_size=21.5)
+
+    band_y = y + 52
+    band_h = h - 64
+    specs = [
+        ("触发原因", trigger, "slate", 252),
+        ("错误写法", wrong, "pink", 268),
+        ("正确写法", right, "mint", 316),
+        ("自检口诀", motto, "amber", 232),
+    ]
+    cx = x + 22
+    gap = 12
+    for label, body, btone, bw in specs:
+        tn = T.TONES[btone]
+        add_rect(slide, cx, band_y, bw, band_h, fill=tn["fill"], border=tn["border"], border_w=1.2, radius=10)
+        add_rect(slide, cx, band_y, bw, 28, fill=tn["border"], border=None, radius=8)
+        add_rect(slide, cx, band_y + 16, bw, 12, fill=tn["border"], border=None)
+        add_text(
+            slide, cx + 10, band_y, bw - 20, 28, label,
+            size=16, color=tn["text"], bold=True, valign=MSO_ANCHOR.MIDDLE, align=PP_ALIGN.CENTER, line_spacing=1.0,
+        )
+        add_text(
+            slide, cx + 10, band_y + 30, bw - 20, band_h - 34, body,
+            size=16.5, color=T.TEXT, valign=MSO_ANCHOR.MIDDLE, align=PP_ALIGN.CENTER, line_spacing=1.24,
+            code_color=tn["text"],
+        )
+        cx += bw + gap
+
+
 def slide_01_cover(prs):
     s = add_blank_slide(prs)
     add_circle(s, 1140, 110, 260, fill="#E8F2FF", border=None)
@@ -118,588 +164,1072 @@ def slide_01_cover(prs):
 
     if os.path.exists(LOGO_PATH):
         s.shapes.add_picture(LOGO_PATH, T.px(68), T.px(88), width=T.px(92), height=T.px(92))
-    add_chip(s, 178, 118, 250, 34, "CinnamoFan · 第 15 讲", tone="sky", size=15)
+    add_chip(s, 178, 115, 276, 40, "CinnamoFan · 第 15 讲", tone="sky", size=17)
 
-    add_text(s, 72, 208, 640, 134, "倍增思想与\nST 表", size=52, color=T.TEXT, bold=True, line_spacing=1.22)
-    add_text(s, 72, 366, 620, 34, "Binary Lifting & Sparse Table", size=20, color=T.PRIMARY, latin_family=T.F_CODE)
-    add_rect(s, 72, 418, 110, 6, fill=T.PRIMARY, border=None, radius=3)
-    add_text(s, 72, 444, 620, 64, "用 `2^{j}` 幂次区间提前打表，\n把静态区间最值查询压进 **`O(1)`**！", size=18.5, color=T.TEXT_SUB, line_spacing=1.55)
+    add_text(s, 72, 206, 620, 138, "倍增思想与\nST 表", size=56, color=T.TEXT, bold=True, line_spacing=1.18)
+    add_text(s, 72, 366, 620, 36, "Binary Lifting & Sparse Table", size=22, color=T.PRIMARY, latin_family=T.F_CODE)
+    add_rect(s, 72, 418, 120, 6, fill=T.PRIMARY, border=None, radius=3)
+    add_text(
+        s, 72, 444, 620, 76,
+        "用 `2^{j}` 幂次区间提前打表，\n把静态区间最值查询压进 **`O(1)`**！",
+        size=21, color=T.TEXT_SUB, line_spacing=1.45,
+    )
 
-    add_chip(s, 72, 536, 146, 38, "倍增拆步", tone="sky", size=15)
-    add_chip(s, 232, 536, 158, 38, "ST 表预处理", tone="mint", size=15)
-    add_chip(s, 404, 536, 154, 38, "O(1) RMQ", tone="violet", size=15)
+    add_chip(s, 72, 540, 152, 42, "倍增拆步", tone="sky", size=17)
+    add_chip(s, 238, 540, 172, 42, "ST 表预处理", tone="mint", size=17)
+    add_chip(s, 424, 540, 168, 42, "O(1) RMQ", tone="violet", size=17)
 
-    add_text(s, 72, 642, 600, 30, "C++ 算法零基础课程  ·  作者：Wu Youfan (Ryan1702)", size=15, color=T.TEXT_MUTED)
+    add_text(s, 72, 640, 620, 32, "C++ 算法零基础课程  ·  作者：Wu Youfan (Ryan1702)", size=16.5, color=T.TEXT_MUTED)
 
     # 右侧预览卡：重叠覆盖 [l, r]
-    add_card(s, 742, 138, 470, 446, tone="white", radius=22, accent_top=T.PRIMARY, border_w=1.6)
-    add_text(s, 774, 166, 406, 28, "本讲核心模型预览", size=17, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER)
-    add_text(s, 774, 206, 406, 24, "查询 `[l, r]` = 两段长为 `2^{k}` 的重叠区间取 max", size=14.8, color=T.TEXT_SUB, bold=True, align=PP_ALIGN.CENTER)
+    add_card(s, 732, 132, 484, 464, tone="white", radius=22, accent_top=T.PRIMARY, border_w=1.6)
+    add_text(s, 760, 162, 428, 32, "本讲核心模型预览", size=21, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER)
+    add_text(s, 760, 204, 428, 28, "两段长为 `2^{k}` 的区间重叠取 `max`", size=18, color=T.TEXT_SUB, bold=True, align=PP_ALIGN.CENTER)
 
-    # 背景基准虚线 [l, r]
-    add_line(s, 792, 268, 792, 388, color=T.TEXT_MUTED, width_px=1.4, dash=True)
-    add_line(s, 1162, 268, 1162, 388, color=T.TEXT_MUTED, width_px=1.4, dash=True)
-    # 整段 [l, r]
-    add_rect(s, 792, 256, 370, 30, fill=T.TONES["slate"]["fill"], border=T.TONES["slate"]["border"], radius=8)
-    add_text(s, 792, 256, 370, 30, "目标区间 [l, r]（长度 6，k = 2）", size=14, color=T.TONES["slate"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
-    # 左段 [l, l+3]
-    add_rect(s, 792, 302, 246, 34, fill=T.TONES["sky"]["fill"], border=T.TONES["sky"]["strong"], border_w=1.8, radius=9)
-    add_text(s, 792, 302, 246, 34, "st[l][k]（长 2^{k} = 4）", size=14.2, color=T.TONES["sky"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
-    # 右段 [r-3, r]
-    add_rect(s, 916, 348, 246, 34, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["strong"], border_w=1.8, radius=9)
-    add_text(s, 916, 348, 246, 34, "st[r - 2^{k} + 1][k]（长 4）", size=14.2, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+    # 背景虚线基准（放在前景矩形之前）
+    add_line(s, 782, 272, 782, 404, color=T.TEXT_MUTED, width_px=1.6, dash=True)
+    add_line(s, 1166, 272, 1166, 404, color=T.TEXT_MUTED, width_px=1.6, dash=True)
 
-    add_rect(s, 782, 408, 390, 82, fill=T.TONES["violet"]["fill"], border=T.TONES["violet"]["border"], border_w=1.3, radius=14)
-    add_text(s, 796, 418, 362, 62, "中间重叠也没关系！因为 `max(x, x) = x`\n预处理 `O(n log n)`  ·  查询 **`O(1)`**", size=15, color=T.TONES["violet"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.5)
+    add_rect(s, 782, 256, 384, 34, fill=T.TONES["slate"]["fill"], border=T.TONES["slate"]["border"], radius=9)
+    add_text(s, 782, 256, 384, 34, "目标区间 [l, r]（长度 6，k = 2）", size=16.5, color=T.TONES["slate"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
 
-    add_chip(s, 774, 514, 406, 38, "配套：洛谷 P3865 & P2880 Balanced Lineup", tone="amber", size=13.5)
+    add_rect(s, 782, 308, 256, 38, fill=T.TONES["sky"]["fill"], border=T.TONES["sky"]["strong"], border_w=1.8, radius=9)
+    add_text(s, 782, 308, 256, 38, "st[l][k]（长 2^{k} = 4）", size=16.5, color=T.TONES["sky"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+
+    add_rect(s, 910, 360, 256, 38, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["strong"], border_w=1.8, radius=9)
+    add_text(s, 910, 360, 256, 38, "st[r - 2^{k} + 1][k]", size=16.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+
+    add_rect(s, 768, 422, 412, 92, fill=T.TONES["violet"]["fill"], border=T.TONES["violet"]["border"], border_w=1.3, radius=14)
+    add_text(
+        s, 782, 428, 384, 80,
+        "中间重叠也没关系！`max(x, x) = x`\n预处理 `O(n log n)`  ·  查询 **`O(1)`**",
+        size=17.5, color=T.TONES["violet"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.42,
+    )
+    add_chip(s, 768, 534, 412, 40, "配套：洛谷 P3865 & P2880", tone="amber", size=16.5)
 
 
 def slide_02_roadmap(prs):
     s = add_blank_slide(prs)
-    add_header(s, "01 · 学习地图", "这一讲学完，你能掌握什么？")
+    add_header(s, "01 · 学习地图", "这一讲学完，你能掌握什么？", kicker_size=18, title_size=38)
 
     cards = [
-        ("01", "倍增二进制拆分直觉", "理解为什么任意整数步数 `k` 都能拆成\n最多 `log_{2} k` 次 `2^{j}` 幂次跳跃。", "sky", 64, 158),
-        ("02", "`st[i][j]` 状态定义与递推", "学会把长为 `2^{j}` 的区间对半合并，\n写出零 Bug 的 `O(n log n)` 预处理。", "violet", 656, 158),
-        ("03", "`lg[]` 查表与 `O(1)` 查询", "用两个等长重叠区间严丝合缝盖住 `[l, r]`，\n彻底弄清“幂等律”的适用边界。", "mint", 64, 348),
-        ("04", "两道经典模板题实战", "洛谷 P3865 单表区间最大值 +\nP2880 双表求区间 `max - min` 差值。", "amber", 656, 348),
+        ("01", "倍增二进制拆分", "任意步数 `k` 都能拆成最多\n`log_{2} k` 次 `2^{j}` 幂次跳跃。", "sky", 64, 156),
+        ("02", "幂等律与适用边界", "彻底分清为何 `max/min/gcd`\n能重叠覆盖，而 `sum` 不行。", "violet", 656, 156),
+        ("03", "`st[i][j]` 建表与查询", "对半合并预处理 `O(n log n)`，\n配合 `lg[]` 实现 **`O(1)`** 查询。", "mint", 64, 352),
+        ("04", "两道经典模板题实战", "P3865 单表最大值 + 快读，\nP2880 双表求区间 `max - min`。", "amber", 656, 352),
     ]
     for num, title, desc, tone, x, y in cards:
-        add_card(s, x, y, 560, 162, tone="white", radius=16, accent_left=T.TONES[tone]["strong"])
-        add_badge_title_row(s, x + 26, y + 26, 506, num, title, tone=tone, r=18, num_size=15, title_size=21)
-        add_text(s, x + 76, y + 76, 456, 68, desc, size=17, color=T.TEXT_SUB, line_spacing=1.5)
+        add_card(s, x, y, 560, 174, tone="white", radius=16, accent_left=T.TONES[tone]["strong"])
+        add_badge_title_row(s, x + 24, y + 22, 512, num, title, tone=tone, r=19, num_size=17, title_size=23.5)
+        add_text(s, x + 78, y + 78, 456, 78, desc, size=20.5, color=T.TEXT_SUB, line_spacing=1.38)
 
-    add_callout(s, 64, 550, 1152, 72, "衔接第 7 讲：**前缀和**解决静态区间**求和** `O(1)`，**ST 表**解决静态区间**最值** `O(1)`！", tone="sky", size=18)
-    add_footer(s, 2, TOTAL, LABEL)
+    add_callout(
+        s, 64, 556, 1152, 86,
+        "知识脉络：**前缀和**（第 7 讲）搞定静态区间**求和** `O(1)` → **ST 表**（本讲）搞定静态区间**最值** `O(1)`！",
+        tone="sky", size=20.5,
+    )
+    add_footer(s, 2, TOTAL, LABEL, size=15)
 
 
-def slide_03_binary_lifting(prs):
+def slide_03_binary_lifting_visual(prs):
     s = add_blank_slide(prs)
-    add_header(s, "02 · 倍增直觉", "想往前跳 `13` 步，怎样跳次数最少？")
+    add_header(s, "02 · 倍增直觉", "往前跳 13 步，怎样跳次数最少？", kicker_size=18, title_size=38)
 
-    # 左侧数轴跳跃图（先画底座和虚线，再画跳弧和节点）
-    add_card(s, 64, 158, 680, 356, tone="white", radius=16, accent_top=T.PRIMARY)
-    add_text(s, 92, 184, 624, 30, "只能跳 `1, 2, 4, 8, ...`（`2^{j}` 步），从 `0` 跳到 `13`", size=19, color=T.PRIMARY_DARK, bold=True)
+    add_card(s, 64, 154, 720, 382, tone="white", radius=16, accent_top=T.PRIMARY)
+    add_text(s, 88, 180, 672, 34, "规定每次只能跳 `1, 2, 4, 8, ...`（`2^{j}` 步）", size=22, color=T.PRIMARY_DARK, bold=True)
 
-    # 数轴主线
-    base_y = 390
+    base_y = 414
     x0 = 104
-    step = 45
-    add_line(s, x0, base_y, x0 + 13 * step + 18, base_y, color=T.LINE, width_px=3.0)
-    # 跳跃连线箭头（放在圆点前）
-    jumps = [(0, 8, "+8 (= 2^{3})", "sky", 282, 0), (8, 12, "+4 (= 2^{2})", "mint", 316, 0), (12, 13, "+1 (= 2^{0})", "amber", 352, 16)]
+    step = 48.5
+    # 先画数轴主线与跳跃虚线/箭头（放在圆点和标签下方）
+    add_line(s, x0, base_y, x0 + 13 * step + 18, base_y, color=T.LINE, width_px=3.5)
+
+    jumps = [
+        (0, 8, "+8 (= 2^{3})", "sky", 278, 0),
+        (8, 12, "+4 (= 2^{2})", "mint", 328, 0),
+        (12, 13, "+1 (= 2^{0})", "amber", 374, 24),
+    ]
     for a_pos, b_pos, lbl, tone, jy, dx_chip in jumps:
         xa = x0 + a_pos * step
         xb = x0 + b_pos * step
         col = T.TONES[tone]["strong"]
         add_line(s, xa, base_y, xa, jy, color=col, width_px=2.2, dash=True)
         add_line(s, xb, base_y, xb, jy, color=col, width_px=2.2, dash=True)
-        add_arrow(s, xa, jy, xb, jy, color=col, width_px=2.8)
-        add_chip(s, (xa + xb) / 2 - 56 + dx_chip, jy - 31, 112, 25, lbl, tone=tone, size=13.5)
+        add_arrow(s, xa, jy, xb, jy, color=col, width_px=3.0)
+        cw = 138 if a_pos != 12 else 128
+        cx_chip = max(84, min(754 - cw, (xa + xb) / 2 - cw / 2 + dx_chip))
+        add_chip(s, cx_chip, jy - 34, cw, 28, lbl, tone=tone, size=16)
 
-    # 刻度点
     key_pts = {0: "slate", 8: "sky", 12: "mint", 13: "amber"}
     for i in range(14):
         cx = x0 + i * step
         if i in key_pts:
             tk = key_pts[i]
-            add_circle(s, cx, base_y, 13, fill=T.TONES[tk]["fill"], border=T.TONES[tk]["strong"], border_w=2.2)
-            add_text(s, cx - 18, base_y + 18, 36, 24, str(i), size=14.5, color=T.TONES[tk]["text"], bold=True, align=PP_ALIGN.CENTER, latin_family=T.F_CODE)
+            add_circle(s, cx, base_y, 13.5, fill=T.TONES[tk]["fill"], border=T.TONES[tk]["strong"], border_w=2.4)
+            add_text(s, cx - 18, base_y + 20, 36, 26, str(i), size=16.5, color=T.TONES[tk]["text"], bold=True, align=PP_ALIGN.CENTER, latin_family=T.F_CODE)
         else:
             add_circle(s, cx, base_y, 4.5, fill=T.TEXT_MUTED, border=None)
-            add_text(s, cx - 14, base_y + 18, 28, 24, str(i), size=13.5, color=T.TEXT_MUTED, align=PP_ALIGN.CENTER, latin_family=T.F_CODE)
+            add_text(s, cx - 16, base_y + 20, 32, 26, str(i), size=16, color=T.TEXT_MUTED, align=PP_ALIGN.CENTER, latin_family=T.F_CODE)
 
-    add_text(s, 92, 456, 624, 34, "只需 **3 次**跳跃！若 `k = 10^{9}`，最多也只要 **`30` 次**！", size=16.5, color=T.TEXT_SUB, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+    add_text(s, 88, 480, 672, 34, "只需 **3 次跳跃** 就从 `0` 精确到达 `13`！", size=20.5, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER)
 
-    # 右侧二进制拆分 + 核心代码
-    add_card(s, 770, 158, 446, 356, tone="white", radius=16, accent_top=T.TONES["violet"]["strong"])
-    add_text(s, 796, 184, 394, 30, "本质就是**二进制拆分**", size=19.5, color=T.TONES["violet"]["text"], bold=True)
-    add_text(s, 796, 224, 394, 64, "`13 = (1101)_{2}`\n`= 1×2^{3} + 1×2^{2} + 0×2^{1} + 1×2^{0}`", size=16, color=T.TEXT, bold=True, line_spacing=1.5)
+    # 右侧：二进制拆分卡
+    add_card(s, 808, 154, 408, 382, tone="white", radius=16, accent_top=T.TONES["violet"]["strong"])
+    add_badge_title_row(s, 830, 180, 364, "1", "本质是二进制拆分", tone="violet", r=19, num_size=17, title_size=23)
+    add_rect(s, 832, 240, 360, 108, fill=T.TONES["violet"]["fill"], border=T.TONES["violet"]["border"], radius=12)
+    add_text(
+        s, 844, 250, 336, 88,
+        "`13 = (1101)_{2}`\n`= 8 + 4 + 1`\n`= 2^{3} + 2^{2} + 2^{0}`",
+        size=19.5, color=T.TONES["violet"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.32,
+    )
+    add_bullets(s, 834, 372, 360, 146, [
+        "二进制第 `j` 位是 `1` 就跳 `2^{j}`。",
+        "是 `0` 就直接跳过。",
+        "任何 `k` 拆解结果**唯一**！",
+    ], size=19.5, bullet_color=T.TONES["violet"]["strong"], space_after=10)
+
+    add_callout(
+        s, 64, 560, 1152, 82,
+        "倍增一句话：**提前预处理“走 `2^{j}` 步”的结果，查询时按 `2` 的幂次快速拼装！**",
+        tone="sky", size=21,
+    )
+    add_footer(s, 3, TOTAL, LABEL, size=15)
+
+
+def slide_04_binary_lifting_code(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "02 · 倍增通用模板", "用 4 行代码实现 `O(log k)` 跳跃", kicker_size=18, title_size=38)
+
     add_code_box(
-        s, 796, 308, 394,
+        s, 64, 152, 680,
         [
-            "// k 步跳到哪个位置?",
-            "for (int j = 20; j >= 0; j--)",
+            "// go[x][j]: 从 x 跳 2^j 步到达的位置",
+            "// 预处理: 跳 2^j 步 = 连续跳两次 2^(j-1) 步",
+            "for (int j = 1; j <= 30; j++)",
+            "    for (int i = 1; i <= n; i++)",
+            "        go[i][j] = go[go[i][j - 1]][j - 1];",
+            "// 查询: 从 x 出发跳 k 步到哪里?",
+            "for (int j = 30; j >= 0; j--)",
             "    if ((k >> j) & 1)",
             "        x = go[x][j];",
         ],
-        title="jump_k.cpp", hl_lines=[3, 4],
-        size_px=14.6, line_h_px=26.0, head_h=28, pad_y=12, show_ln=False,
+        title="binary_lifting.cpp", hl_lines=[5, 8, 9],
+        size_px=18.0, line_h_px=31.0, head_h=36, pad_y=14, show_ln=True, title_size=16, h=356,
     )
 
-    add_callout(s, 64, 548, 1152, 76, "倍增思想一句话：**提前算好“走 `2^{j}` 步”的结果，查询时按二进制拼装（或两段重叠覆盖）！**", tone="sky", size=18)
-    add_footer(s, 3, TOTAL, LABEL)
+    _add_dual_cards(
+        s, 770, 152, 446, 356, 18,
+        ("1", "为什么要先预处理 `go`？", [
+            "`2^{j}` 步 = 先跳 `2^{j-1}` 再跳 `2^{j-1}`。",
+            "只用查一次二维数组就翻倍！",
+        ], "sky"),
+        ("2", "复杂度究竟快多少？", [
+            "暴力跳 `k = 10^{9}` 步 → 直接 TLE。",
+            "倍增最多只需 **`30` 次** 判断！",
+        ], "mint"),
+    )
+
+    add_callout(
+        s, 64, 536, 1152, 106,
+        "核心心法记牢：把 **`2^{j}` 拆成两个 `2^{j-1}`**，这就是后面 ST 表 `st[i][j]` 递推的同一套思维！\n无论目标步数 `k` 有多大，预处理 `go[i][j]` 后都能在 **`O(log k)`** 内一步到位。",
+        tone="amber", size=20,
+    )
+    add_footer(s, 4, TOTAL, LABEL, size=15)
 
 
-def slide_04_lifting_family(prs):
+def slide_05_lifting_family(prs):
     s = add_blank_slide(prs)
-    add_header(s, "02 · 倍增全景", "学透这一种思想，打通整套竞赛算法全家桶！")
+    add_header(s, "02 · 倍增算法家族", "学透倍增，打通一整套竞赛算法全家桶", kicker_size=18, title_size=38)
 
     add_table(
-        s, 64, 166, 1152, 326,
-        headers=["算法 / 数据结构", "预处理了什么 `2^{j}` 信息？", "查询方式", "单次查询复杂度"],
+        s, 64, 158, 1152, 344,
+        headers=["算法 / 结构", "预处理什么 `2^{j}` 信息？", "查询怎么拼？", "单次查询"],
         rows=[
-            ["快速幂（第 6 讲）", "`a^{1}, a^{2}, a^{4}, a^{8}, ...`", "按指数 `b` 的二进制位连乘", "`O(log b)`"],
-            ["**ST 表（本讲主角）**", "`st[i][j]` = 区间 `[i, i+2^{j}-1]` 最值", "**两段长为 `2^{k}` 的区间重叠取 max**", "**`O(1)`**"],
-            ["树上倍增 LCA（进阶）", "`fa[u][j]` = 节点 `u` 往上跳 `2^{j}` 步的祖先", "先对齐深度，再从高位到低位齐跳", "`O(log n)`"],
-            ["倍增跳点 / 序列优化", "`go[i][j]` = 从 `i` 贪心跳 `2^{j}` 次终点", "按 `k` 的二进制位依次转移", "`O(log k)`"],
+            ["快速幂（第 6 讲）", "`a^{1}, a^{2}, a^{4}, a^{8}, ...`", "按指数 `b` 二进制位连乘", "`O(log b)`"],
+            ["**ST 表（本讲）**", "`[i, i+2^{j}-1]` 区间最值", "**两段重叠区间取 `max`**", "**`O(1)`**"],
+            ["树上倍增 LCA", "`fa[u][j]` = 向上 `2^{j}` 步祖先", "对齐深度后从高位齐跳", "`O(log n)`"],
+            ["倍增跳点优化", "`go[i][j]` = 跳 `2^{j}` 次终点", "按 `k` 二进制位转移", "`O(log k)`"],
         ],
-        col_widths=[252, 390, 340, 170],
-        header_size=16, cell_size=15.4,
+        col_widths=[252, 384, 346, 170],
+        header_size=19.5, cell_size=18.8,
         aligns=[PP_ALIGN.CENTER, PP_ALIGN.LEFT, PP_ALIGN.LEFT, PP_ALIGN.CENTER],
         row_tones=[None, "mint", None, None],
     )
 
-    add_callout(s, 64, 526, 1152, 102, "发现了吗？**ST 表**甚至比一般倍增更狠！\n因为 `max / min` 允许重叠，不用把长度拆成 `log n` 段，**只要 2 段就够了 → 直接 `O(1)`！**", tone="mint", size=18)
-    add_footer(s, 4, TOTAL, LABEL)
+    add_callout(
+        s, 64, 534, 1152, 108,
+        "惊喜对比：普通倍增查询需要拆成 `log n` 段，是 `O(log n)`；\n**ST 表**利用 `max / min` 允许重叠的特性，**只需 2 段就能盖满区间 → 直接压到 `O(1)`！**",
+        tone="mint", size=20.5,
+    )
+    add_footer(s, 5, TOTAL, LABEL, size=15)
 
 
-def slide_05_rmq_problem(prs):
+def slide_06_rmq_problem(prs):
     s = add_blank_slide(prs)
-    add_header(s, "03 · 问题引入", "静态区间最值（RMQ）：为什么前缀和帮不上忙？")
+    add_header(s, "03 · 问题引入", "静态区间最值（RMQ）：暴力为何扛不住？", kicker_size=18, title_size=38)
 
-    add_card(s, 64, 158, 1152, 128, tone="white", radius=16, accent_top=T.PRIMARY)
-    add_text(s, 92, 174, 1096, 26, "题意：数组 `a[1..n]` **全程不修改**（`n ≤ 10^{5}`），回答 `m ≤ 2 × 10^{6}` 次询问：`max(a[l], a[l+1], ..., a[r])`", size=16.8, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER)
+    add_card(s, 64, 152, 1152, 148, tone="white", radius=16, accent_top=T.PRIMARY)
+    add_text(
+        s, 92, 168, 1096, 32,
+        "给定**全程不变**的数组 `a[1..n]`（`n ≤ 10^{5}`），回答 `m ≤ 2 × 10^{6}` 次区间最大值 `max[l..r]`：",
+        size=20.5, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER,
+    )
     add_array_strip(
-        s, 0, 224, ["3", "1", "5", "4", "2", "8", "6", "7"],
-        cell_w=82, cell_h=44, gap=12,
+        s, 0, 232, ["3", "1", "5", "4", "2", "8", "6", "7"],
+        cell_w=92, cell_h=48, gap=14,
         indices=["1", "2", "3", "4", "5", "6", "7", "8"],
-        tones=["white", "sky", "sky", "sky", "sky", "mint", "white", "white"], size=19,
-        center_in=(64, 1152),
+        tones=["white", "sky", "sky", "sky", "sky", "mint", "white", "white"], size=21,
+        center_in=(64, 1152), index_size=16,
     )
 
-    add_card(s, 64, 314, 560, 226, tone="pink", radius=16, accent_top=T.TONES["pink"]["strong"])
-    add_text(s, 92, 342, 504, 30, "方案 1：暴力遍历 `[l, r]`", size=20, color=T.TONES["pink"]["text"], bold=True)
-    add_bullets(s, 92, 390, 504, 126, [
-        "每次扫一遍 `[l, r]`，单次 `O(n)`。",
-        "总次数 `n × m ≈ 2 × 10^{11}`，**直接 TLE！**",
-        "虽然代码 3 行，但完全扛不住大数据。",
-    ], size=16.5, bullet_color=T.TONES["pink"]["strong"], space_after=10)
+    add_card(s, 64, 326, 560, 212, tone="pink", radius=16, accent_top=T.TONES["pink"]["strong"])
+    add_badge_title_row(s, 88, 348, 512, "×", "方案 1：每次暴力扫 `[l, r]`", tone="pink", r=18, num_size=18, title_size=22.5)
+    add_bullets(s, 92, 404, 504, 118, [
+        "单次查询最坏 **`O(n)`**，代码虽短。",
+        "`n × m ≈ 2 × 10^{11}` 次比较，**必 TLE！**",
+    ], size=20, bullet_color=T.TONES["pink"]["strong"], space_after=12)
 
-    add_card(s, 656, 314, 560, 226, tone="amber", radius=16, accent_top=T.TONES["amber"]["strong"])
-    add_text(s, 684, 342, 504, 30, "方案 2：模仿前缀和？行不通！", size=20, color=T.TONES["amber"]["text"], bold=True)
-    add_bullets(s, 684, 390, 504, 126, [
-        "前缀和能用，因为 `+` 有逆运算 **`-`**。",
-        "但 `max` **没有逆运算**：知道 `max[1..6]=8` 和 `max[1..2]=3`，",
-        "你还是不知道 `max[3..6]` 是多少！",
-    ], size=16.5, bullet_color=T.TONES["amber"]["strong"], space_after=10)
+    add_card(s, 656, 326, 560, 212, tone="amber", radius=16, accent_top=T.TONES["amber"]["strong"])
+    add_badge_title_row(s, 680, 348, 512, "?", "方案 2：照搬前缀和数组？", tone="amber", r=18, num_size=17, title_size=22.5)
+    add_bullets(s, 684, 404, 504, 118, [
+        "前缀和靠的是加法**有逆运算减法**。",
+        "`max` 却**不能反减** → 下一页看反例！",
+    ], size=20, bullet_color=T.TONES["amber"]["strong"], space_after=12)
 
-    add_callout(s, 64, 568, 1152, 68, "破局之道：**ST 表（Sparse Table，稀疏表）**—— 预处理 `O(n log n)`，每次查询 **`O(1)`**！", tone="mint", size=18)
-    add_footer(s, 5, TOTAL, LABEL)
+    add_callout(
+        s, 64, 564, 1152, 78,
+        "破局武器：**ST 表（Sparse Table，稀疏表）** — 预处理 `O(n log n)`，每次查询严格 **`O(1)`**！",
+        tone="mint", size=21,
+    )
+    add_footer(s, 6, TOTAL, LABEL, size=15)
 
 
-def slide_06_st_state(prs):
+def slide_07_why_not_prefix(prs):
     s = add_blank_slide(prs)
-    add_header(s, "03 · 状态定义", "ST 表存什么？以 `i` 为起点、长为 `2^{j}` 的区间最值！")
+    add_header(s, "03 · 前缀和局限", "为什么前缀和能求区间和，却求不了最值？", kicker_size=18, title_size=38)
 
-    # 状态定义条
-    add_callout(s, 64, 152, 1152, 68, "定义：`st[i][j]` = 从下标 `i` 开始，长度为 **`2^{j}`** 的闭区间 **`[i, i + 2^{j} - 1]`** 内的最大值！", tone="sky", size=18.5)
-
-    # 多层覆盖图 (n = 8)
-    add_card(s, 64, 240, 1152, 298, tone="white", radius=16)
-    cell_w = 101
-    gap = 12
-    left_x = 220
-    add_text(s, 78, 266, 130, 30, "j = 0 (长 1)", size=14.2, color=T.TEXT_MUTED, bold=True, align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
-    add_text(s, 78, 324, 130, 30, "j = 1 (长 2)", size=14.2, color=T.TONES["sky"]["text"], bold=True, align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
-    add_text(s, 78, 390, 130, 30, "j = 2 (长 4)", size=14.2, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
-    add_text(s, 78, 448, 130, 30, "j = 3 (长 8)", size=14.2, color=T.TONES["violet"]["text"], bold=True, align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
-
-    # j = 0: 8个单格
-    vals = ["3", "1", "5", "4", "2", "8", "6", "7"]
-    for i in range(8):
-        cx = left_x + i * (cell_w + gap)
-        add_rect(s, cx, 264, cell_w, 34, fill=T.TONES["slate"]["fill"], border=T.TONES["slate"]["border"], radius=7)
-        add_text(s, cx, 264, cell_w, 34, f"a[{i+1}]={vals[i]}", size=14.5, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
-
-    # j = 1: 示例区间
-    segs_j1 = [(0, "st[1][1]=3"), (1, "st[2][1]=5"), (2, "st[3][1]=5"), (4, "st[5][1]=8"), (6, "st[7][1]=7")]
-    for idx_s, (st_i, label) in enumerate(segs_j1):
-        cx = left_x + st_i * (cell_w + gap)
-        w = 2 * cell_w + gap
-        if st_i in (0, 2, 4, 6):
-            add_rect(s, cx, 322, w, 34, fill=T.TONES["sky"]["fill"], border=T.TONES["sky"]["strong"], border_w=1.6, radius=8)
-            add_text(s, cx, 322, w, 34, label, size=14.2, color=T.TONES["sky"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
-    add_text(s, left_x, 362, 8 * cell_w + 7 * gap, 22, "（提示：其实每个起点 i=1..7 都会算，上面只画不重叠的代表格方便阅读）", size=13.5, color=T.TEXT_MUTED, align=PP_ALIGN.CENTER)
-
-    # j = 2: 2 段
-    for st_i, label in ((0, "st[1][2] = max[1..4] = 5"), (4, "st[5][2] = max[5..8] = 8")):
-        cx = left_x + st_i * (cell_w + gap)
-        w = 4 * cell_w + 3 * gap
-        add_rect(s, cx, 388, w, 34, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["strong"], border_w=1.6, radius=8)
-        add_text(s, cx, 388, w, 34, label, size=14.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
-
-    # j = 3: 1 段
-    w8 = 8 * cell_w + 7 * gap
-    add_rect(s, left_x, 446, w8, 34, fill=T.TONES["violet"]["fill"], border=T.TONES["violet"]["strong"], border_w=1.8, radius=8)
-    add_text(s, left_x, 446, w8, 34, "st[1][3] = max[1..8] = 8", size=15, color=T.TONES["violet"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
-
-    add_text(s, 92, 498, 1096, 26, "右端点公式：`i + (1 << j) - 1 ≤ n`（**必须减 1！** 比如 `i = 1, j = 2` 占 `[1, 4]`，右端是 `1 + 4 - 1 = 4`）", size=15.5, color=T.TEXT_SUB, align=PP_ALIGN.CENTER)
-
-    add_callout(s, 64, 558, 1152, 70, "第二维要开多大？`2^{17} = 131072 > 10^{5}`，`2^{20} = 1048576 > 10^{6}` —— 开 `st[Maxn + 5][20]` 稳吃 `n ≤ 10^{6}`！", tone="amber", size=17)
-    add_footer(s, 6, TOTAL, LABEL)
-
-
-def slide_07_st_build(prs):
-    s = add_blank_slide(prs)
-    add_header(s, "04 · 预处理递推", "怎么快速算出 `st[i][j]`？—— 长区间对半拼！")
-
-    # 上方示意图：大区间拆成左右两半
-    add_card(s, 64, 152, 1152, 196, tone="white", radius=16, accent_top=T.PRIMARY)
-    # 整段
-    add_rect(s, 184, 178, 912, 40, fill=T.TONES["violet"]["fill"], border=T.TONES["violet"]["strong"], border_w=2.0, radius=10)
-    add_text(s, 184, 178, 912, 40, "st[i][j]  ：区间 [i,  i + 2^{j} - 1]（长度 2^{j}）", size=16.5, color=T.TONES["violet"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
-    # 分界箭头
-    add_arrow(s, 412, 224, 412, 254, color=T.TONES["sky"]["strong"], width_px=2.5)
-    add_arrow(s, 868, 224, 868, 254, color=T.TONES["mint"]["strong"], width_px=2.5)
-    # 左半段
-    add_rect(s, 184, 260, 448, 42, fill=T.TONES["sky"]["fill"], border=T.TONES["sky"]["strong"], border_w=1.8, radius=10)
-    add_text(s, 184, 260, 448, 42, "st[i][j - 1]  （左半长 2^{j-1}）", size=15.5, color=T.TONES["sky"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
-    # 右半段
-    add_rect(s, 648, 260, 448, 42, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["strong"], border_w=1.8, radius=10)
-    add_text(s, 648, 260, 448, 42, "st[i + 2^{j-1}][j - 1]  （右半长 2^{j-1}）", size=15.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
-
-    add_text(s, 184, 312, 912, 24, "左半末尾 `i + 2^{j-1} - 1`，右半紧接着从 `i + 2^{j-1}` 开始，刚好无缝衔接！", size=15, color=T.TEXT_SUB, align=PP_ALIGN.CENTER)
-
-    # 下方左：代码；右：关键注意点
-    add_code_box(
-        s, 64, 372, 650,
-        [
-            "// 边界: j = 0 时长度为 1，就是原数组本身",
-            "for (int i = 1; i <= n; i++)",
-            "    st[i][0] = a[i];",
-            "// 递推: 必须先枚举 j（从小到大），再枚举 i!",
-            "for (int j = 1; j <= lg[n]; j++)",
-            "    for (int i = 1; i + (1 << j) - 1 <= n; i++)",
-            "        st[i][j] = max(st[i][j - 1],",
-            "                       st[i + (1 << (j - 1))][j - 1]);",
-        ],
-        title="st_build.cpp", hl_lines=[5, 6, 7, 8],
-        size_px=14.4, line_h_px=25.0, head_h=28, pad_y=12, show_ln=False,
+    # 左：前缀和可逆
+    add_card(s, 64, 156, 560, 376, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_badge_title_row(s, 88, 180, 512, "1", "区间求和：可相减（有逆运算）", tone="mint", r=19, num_size=17, title_size=22.5)
+    add_rect(s, 96, 246, 496, 42, fill=T.WHITE, border=T.TONES["mint"]["strong"], border_w=1.8, radius=10)
+    add_text(s, 96, 246, 496, 42, "pre[6] = a[1]+a[2]+a[3]+a[4]+a[5]+a[6]", size=17.5, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
+    add_rect(s, 96, 304, 210, 42, fill=T.TONES["slate"]["fill"], border=T.TONES["slate"]["strong"], border_w=1.8, radius=10)
+    add_text(s, 96, 304, 210, 42, "pre[2] = a[1]+a[2]", size=17.5, color=T.TONES["slate"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
+    add_rect(s, 322, 304, 270, 42, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["strong"], border_w=2.0, radius=10)
+    add_text(s, 322, 304, 270, 42, "目标 [3..6] = 差值!", size=18, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+    add_text(
+        s, 96, 372, 496, 134,
+        "`sum[3..6] = pre[6] - pre[2]`\n\n减法能把 `[1..2]` 的贡献**精确抵消**，\n所以只存前缀就能 `O(1)` 回答任意区间和！",
+        size=19.5, color=T.TEXT, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.35,
     )
 
-    add_card(s, 744, 372, 472, 252, tone="amber", radius=16, accent_left=T.TONES["amber"]["strong"])
-    add_text(s, 774, 398, 412, 30, "两个千万别写反的地方！", size=19.5, color=T.TONES["amber"]["text"], bold=True)
-    add_bullets(s, 774, 444, 412, 166, [
-        "**循环顺序**：必须**外层 `j` 内层 `i`**！因为算 `j` 时要用**所有位置**的 `j - 1`。",
-        "**越界条件**：`i + (1 << j) - 1 <= n`（若 `i` 从 `1` 开始）。",
-        "**优先级坑**：写 **`1 << (j - 1)`**，括号不能省！",
-    ], size=16.2, bullet_color=T.TONES["amber"]["strong"], space_after=12)
-    add_footer(s, 7, TOTAL, LABEL)
-
-
-def slide_08_st_trace(prs):
-    s = add_blank_slide(prs)
-    add_header(s, "04 · 建表手推", "跟着小样例 `a = [3, 1, 5, 4, 2, 8]` 亲手填满 `st[i][j]`")
-
-    add_table(
-        s, 64, 160, 1152, 336,
-        headers=["起点 `i`", "`a[i]`", "`j = 0`（长 1）", "`j = 1`（长 2）", "`j = 2`（长 4）"],
-        rows=[
-            ["`i = 1`", "3", "`st[1][0] = 3`", "`max(3, 1) = 3`", "`max(st[1][1], st[3][1]) = 5`"],
-            ["`i = 2`", "1", "`st[2][0] = 1`", "`max(1, 5) = 5`", "**`max(st[2][1], st[4][1]) = 5`**"],
-            ["`i = 3`", "5", "`st[3][0] = 5`", "`max(5, 4) = 5`", "`max(st[3][1], st[5][1]) = 8`"],
-            ["`i = 4`", "4", "`st[4][0] = 4`", "`max(4, 2) = 4`", "×（`4+4-1=7 > 6` 越界）"],
-            ["`i = 5`", "2", "`st[5][0] = 2`", "`max(2, 8) = 8`", "×（`5+4-1=8 > 6` 越界）"],
-            ["`i = 6`", "8", "`st[6][0] = 8`", "×（`6+2-1=7 > 6` 越界）", "×（越界）"],
-        ],
-        col_widths=[140, 100, 230, 280, 402],
-        header_size=16, cell_size=15.2,
-        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
-        row_tones=[None, "mint", None, None, None, None],
+    # 右：max 不可逆
+    add_card(s, 656, 156, 560, 376, tone="pink", radius=16, accent_top=T.TONES["pink"]["strong"])
+    add_badge_title_row(s, 680, 180, 512, "2", "区间最值：信息丢失无法还原", tone="pink", r=19, num_size=17, title_size=22.5)
+    add_rect(s, 688, 246, 496, 42, fill=T.WHITE, border=T.TONES["pink"]["strong"], border_w=1.8, radius=10)
+    add_text(s, 688, 246, 496, 42, "已知 A: [8, 2, 5, 4]  max[1..2]=8, max[1..4]=8", size=16.5, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+    add_rect(s, 688, 304, 496, 42, fill=T.WHITE, border=T.TONES["pink"]["strong"], border_w=1.8, radius=10)
+    add_text(s, 688, 304, 496, 42, "已知 B: [8, 2, 8, 4]  max[1..2]=8, max[1..4]=8", size=16.5, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+    add_text(
+        s, 688, 372, 496, 134,
+        "前缀最大值完全相同，\n但 A 的 `max[3..4] = 5`，B 的却是 **`8`**！\n**前缀统计丢掉了具体位置 → 无法相减！**",
+        size=19.5, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.35,
     )
 
-    add_callout(s, 64, 526, 1152, 104, "重点看高亮行 `st[2][2]`（区间 `[2, 5] = [1, 5, 4, 2]`）：\n左半 `[2, 3]` 查 `st[2][1] = 5`，右半 `[4, 5]` 查 `st[4][1] = 4`，合并 `max(5, 4) = 5`！\n总表只有 `n × log_{2} n` 个格子，预处理严格 **`O(n log n)`**！", tone="sky", size=17)
-    add_footer(s, 8, TOTAL, LABEL)
+    add_callout(
+        s, 64, 558, 1152, 82,
+        "启发：既然 `max` 不能“减掉多余部分”，那我们干脆**允许两段覆盖重叠**，只要不漏格子就行！",
+        tone="sky", size=20.5,
+    )
+    add_footer(s, 7, TOTAL, LABEL, size=15)
 
 
-def slide_09_query_principle(prs):
+def slide_08_idempotence(prs):
     s = add_blank_slide(prs)
-    add_header(s, "05 · O(1) 查询原理", "两段长为 `2^{k}` 的重叠区间，严丝合缝盖住 `[l, r]`！")
+    add_header(s, "03 · 幂等律直觉", "为什么区间重叠时，`max` 没错而求和错了？", kicker_size=18, title_size=38)
 
-    # 上方示意图
-    add_card(s, 64, 152, 1152, 268, tone="white", radius=16, accent_top=T.TONES["mint"]["strong"])
+    # 上：数组展示 [1, 4] 与 [3, 6] 重叠在 {3, 4}
+    add_card(s, 64, 152, 1152, 156, tone="white", radius=16)
     add_array_strip(
         s, 0, 198, ["3", "1", "5", "4", "2", "8"],
-        cell_w=118, cell_h=46, gap=14,
-        indices=["i=1 (l)", "i=2", "i=3", "i=4", "i=5", "i=6 (r)"],
-        tones=["sky", "sky", "violet", "violet", "mint", "mint"], size=20,
-        center_in=(64, 1152),
+        cell_w=118, cell_h=50, gap=14,
+        indices=["i=1", "i=2", "i=3 (重叠)", "i=4 (重叠)", "i=5", "i=6"],
+        tones=["sky", "sky", "violet", "violet", "mint", "mint"], size=22,
+        center_in=(64, 1152), index_size=16,
     )
-    # 括号横条：对齐 6 个格子 (total = 6*118 + 5*14 = 778, start = 64 + (1152-778)/2 = 251)
-    sx = 251
-    w4 = 4 * 118 + 3 * 14  # 514
-    # 左段 [1..4]
-    add_rect(s, sx, 262, w4, 34, fill=T.TONES["sky"]["fill"], border=T.TONES["sky"]["strong"], border_w=1.8, radius=9)
-    add_text(s, sx, 262, w4, 34, "左段 st[l][k] = [1, 4]（长 2^{2} = 4）", size=15, color=T.TONES["sky"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
-    # 右段 [3..6]
-    rx = sx + 2 * (118 + 14)
-    add_rect(s, rx, 310, w4, 34, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["strong"], border_w=1.8, radius=9)
-    add_text(s, rx, 310, w4, 34, "右段 st[r - 2^{k} + 1][k] = [3, 6]（长 2^{2} = 4）", size=15, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+    add_text(s, 96, 262, 1088, 30, "用左段 **`[1, 4]`** 和右段 **`[3, 6]`** 合并查询 `[1, 6]`，中间 **`5, 4`** 被算了两遍！", size=19, color=T.TEXT_SUB, bold=True, align=PP_ALIGN.CENTER)
 
-    add_text(s, 96, 356, 1088, 54, "为什么一定能盖满？因为 `k = floor(log_{2} len)` 保证 **`2^{k} ≤ len < 2^{k+1} = 2 × 2^{k}`**！\n两段加起来长度 **`2 × 2^{k} > len`**，左端贴死 `l`，右端贴死 `r`，**中间必有重叠，绝无漏格！**", size=15.5, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.45)
+    # 下左：max 可以
+    add_card(s, 64, 332, 560, 210, tone="mint", radius=16, accent_left=T.TONES["mint"]["strong"])
+    add_badge_title_row(s, 88, 354, 512, "√", "`max`：满足幂等律 `op(x, x) = x`", tone="mint", r=18, num_size=18, title_size=22)
+    add_bullets(s, 92, 412, 504, 118, [
+        "`max([1,4]) = 5`，`max([3,6]) = 8`。",
+        "`max(5, 8) = 8`，重复元素**不影响结果**！",
+        "公式：`max(x, x) = x` → **可重叠！**",
+    ], size=19.5, bullet_color=T.TONES["mint"]["strong"], space_after=8)
 
-    # 下方公式代码
-    add_code_box(
-        s, 64, 444, 710,
-        [
-            "int len = r - l + 1;",
-            "int k = lg[len];",
-            "int ans = max(st[l][k], st[r - (1 << k) + 1][k]);",
-        ],
-        title="st_query.cpp", hl_lines=[2, 3],
-        size_px=15.2, line_h_px=28.0, head_h=28, pad_y=12, show_ln=False,
+    # 下右：sum 不行
+    add_card(s, 656, 332, 560, 210, tone="pink", radius=16, accent_left=T.TONES["pink"]["strong"])
+    add_badge_title_row(s, 680, 354, 512, "×", "`sum`：不满足幂等律", tone="pink", r=18, num_size=18, title_size=22)
+    add_bullets(s, 684, 412, 504, 118, [
+        "`sum([1,4]) = 13`，`sum([3,6]) = 19`。",
+        "`13 + 19 = 32 ≠ 23`（多加了 `5+4=9`）！",
+        "公式：`x + x = 2x ≠ x` → **不可重叠！**",
+    ], size=19.5, bullet_color=T.TONES["pink"]["strong"], space_after=8)
+
+    add_callout(
+        s, 64, 568, 1152, 74,
+        "专业术语：**可重复贡献问题** — 只要运算同时满足**结合律**与**幂等律** `f(x, x) = x`，就能用 ST 表！",
+        tone="violet", size=20.5,
     )
-    add_card(s, 800, 444, 416, 136, tone="violet", radius=16)
-    add_text(s, 826, 464, 364, 28, "为什么 `r - (1 << k) + 1`？", size=18, color=T.TONES["violet"]["text"], bold=True)
-    add_text(s, 826, 494, 364, 74, "要使 `[p, r]` 长度恰好等于 `2^{k}`，\n解方程 `r - p + 1 = 2^{k}` →\n**`p = r - 2^{k} + 1`**！", size=15.2, color=T.TEXT, line_spacing=1.42, valign=MSO_ANCHOR.MIDDLE)
-
-    add_callout(s, 64, 598, 1152, 52, "只需 3 行、零循环，每次查询严格 **`O(1)`**！", tone="mint", size=17)
-    add_footer(s, 9, TOTAL, LABEL)
+    add_footer(s, 8, TOTAL, LABEL, size=15)
 
 
-def slide_10_idempotence_and_lg(prs):
+def slide_09_supported_ops(prs):
     s = add_blank_slide(prs)
-    add_header(s, "05 · 适用边界与 lg[]", "哪些运算能用 ST 表？如何极速算 `log_{2}`？")
+    add_header(s, "03 · 适用边界", "哪些区间运算能用 ST 表？一表分清！", kicker_size=18, title_size=38)
 
     add_table(
-        s, 64, 158, 700, 294,
-        headers=["运算类型", "满足 `f(x, x) = x`？", "能否用 ST 表？", "推荐替代方案"],
+        s, 64, 158, 1152, 344,
+        headers=["区间运算", "满足 `f(x, x) = x`？", "能否用 ST 表？", "单次查询 / 推荐替代"],
         rows=[
-            ["`max` / `min`", "**是**", "**可以！**", "ST 表最优（`O(1)`）"],
-            ["`gcd`（最大公约数）", "**是**", "**可以！**", "ST 表（`O(log V)`）"],
-            ["按位与 `&` / 或 `|`", "**是**", "**可以！**", "ST 表（`O(1)`）"],
-            ["区间和 `sum`", "否（`x+x=2x`）", "**不行！**", "前缀和 / 树状数组"],
-            ["按位异或 `a ^ b`", "否（`a ^ a = 0`）", "**不行！**", "前缀异或和"],
+            ["最大值 `max` / 最小值 `min`", "**是**", "**可以**", "ST 表最优，**`O(1)`**"],
+            ["最大公约数 `gcd`", "**是**", "**可以**", "ST 表（`O(log V)`）"],
+            ["按位与 `&` / 按位或 `|`", "**是**", "**可以**", "ST 表，**`O(1)`**"],
+            ["区间和 `sum`", "否（`x + x = 2x`）", "**不行**", "前缀和 / 树状数组"],
+            ["按位异或 `a ^ b`", "否（`a ^ a = 0`）", "**不行**", "前缀异或和（自逆）"],
         ],
-        col_widths=[165, 195, 150, 190],
-        header_size=15.5, cell_size=15,
+        col_widths=[320, 260, 190, 382],
+        header_size=19.5, cell_size=18.8,
         aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
         row_tones=["mint", "mint", "mint", "pink", "pink"],
     )
 
-    add_card(s, 788, 158, 428, 294, tone="white", radius=16, accent_top=T.PRIMARY)
-    add_text(s, 814, 184, 376, 30, "用 `lg[]` 递推代替 `log2()`", size=19.5, color=T.PRIMARY_DARK, bold=True)
+    add_callout(
+        s, 64, 534, 1152, 108,
+        "另一个硬限制：ST 表只支持**静态数组（全程无修改）**！\n只要题目出现“把 `a[p]` 改成 `v`”，预处理表格就全作废 — 请切换第 16 讲的**树状数组 / 线段树**！",
+        tone="amber", size=20.5,
+    )
+    add_footer(s, 9, TOTAL, LABEL, size=15)
+
+
+def slide_10_st_state(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "04 · 状态定义", "`st[i][j]` 存什么？以 `i` 起、长 `2^{j}` 的最值", kicker_size=18, title_size=38)
+
+    add_callout(
+        s, 64, 150, 1152, 68,
+        "定义：**`st[i][j]`** = 从下标 `i` 开始、长度为 **`2^{j}`** 的闭区间 **`[i, i + 2^{j} - 1]`** 内的最大值！",
+        tone="sky", size=21,
+    )
+
+    add_card(s, 64, 238, 1152, 336, tone="white", radius=16)
+    cell_w = 104
+    gap = 12
+    left_x = 246
+
+    row_labels = [
+        ("j = 0 (长 1)", 266, T.TEXT_MUTED),
+        ("j = 1 (长 2)", 330, T.TONES["sky"]["text"]),
+        ("j = 2 (长 4)", 416, T.TONES["mint"]["text"]),
+        ("j = 3 (长 8)", 480, T.TONES["violet"]["text"]),
+    ]
+    for rtxt, ry, rcol in row_labels:
+        add_text(s, 78, ry, 152, 36, rtxt, size=17.5, color=rcol, bold=True, align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
+
+    vals = ["3", "1", "5", "4", "2", "8", "6", "7"]
+    for i in range(8):
+        cx = left_x + i * (cell_w + gap)
+        add_rect(s, cx, 264, cell_w, 40, fill=T.TONES["slate"]["fill"], border=T.TONES["slate"]["border"], radius=8)
+        add_text(s, cx, 264, cell_w, 40, f"a[{i+1}]={vals[i]}", size=16.5, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
+
+    for st_i, label in ((0, "st[1][1] = 3"), (2, "st[3][1] = 5"), (4, "st[5][1] = 8"), (6, "st[7][1] = 7")):
+        cx = left_x + st_i * (cell_w + gap)
+        w = 2 * cell_w + gap
+        add_rect(s, cx, 328, w, 40, fill=T.TONES["sky"]["fill"], border=T.TONES["sky"]["strong"], border_w=1.8, radius=9)
+        add_text(s, cx, 328, w, 40, label, size=17, color=T.TONES["sky"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
+    add_text(s, left_x, 376, 8 * cell_w + 7 * gap, 28, "（注：代码里每个起点 i = 1..7 都会算出，此处仅画互不重叠的代表区间方便观察）", size=16, color=T.TEXT_MUTED, align=PP_ALIGN.CENTER)
+
+    for st_i, label in ((0, "st[1][2] = max[1..4] = 5"), (4, "st[5][2] = max[5..8] = 8")):
+        cx = left_x + st_i * (cell_w + gap)
+        w = 4 * cell_w + 3 * gap
+        add_rect(s, cx, 414, w, 40, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["strong"], border_w=1.8, radius=9)
+        add_text(s, cx, 414, w, 40, label, size=17.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
+
+    w8 = 8 * cell_w + 7 * gap
+    add_rect(s, left_x, 478, w8, 42, fill=T.TONES["violet"]["fill"], border=T.TONES["violet"]["strong"], border_w=2.0, radius=9)
+    add_text(s, left_x, 478, w8, 42, "st[1][3] = max[1..8] = 8", size=18.5, color=T.TONES["violet"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
+
+    add_text(s, 96, 534, 1088, 28, "共 `log_{2} n` 层，每层最多 `n` 个状态 → 总格子数 **`O(n log n)`**！", size=18.5, color=T.TEXT_SUB, bold=True, align=PP_ALIGN.CENTER)
+
+    add_callout(
+        s, 64, 588, 1152, 62,
+        "牢记初始层 `j = 0`：长度 `2^{0} = 1`，所以 **`st[i][0] = a[i]`**！",
+        tone="mint", size=20,
+    )
+    add_footer(s, 10, TOTAL, LABEL, size=15)
+
+
+def slide_11_state_bounds(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "04 · 边界与空间", "右端点为何减 1？第二维数组要开多大？", kicker_size=18, title_size=38)
+
+    add_card(s, 64, 156, 540, 356, tone="white", radius=16, accent_left=T.PRIMARY)
+    add_badge_title_row(s, 88, 180, 492, "1", "闭区间右端点必减 1", tone="sky", r=19, num_size=17, title_size=23)
+    add_rect(s, 90, 240, 488, 72, fill=T.TONES["sky"]["fill"], border=T.TONES["sky"]["border"], radius=12)
+    add_text(s, 104, 246, 460, 60, "区间 `[i,  i + 2^{j} - 1]` 合法条件：\n**`i + (1 << j) - 1 <= n`**", size=19.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.32)
+    add_bullets(s, 92, 336, 488, 160, [
+        "例：`i = 1, j = 2`（长 4）覆盖 `[1, 4]`。",
+        "右端是 `1 + 4 - 1 = 4`，而非 `5`！",
+        "漏减 1 会漏算贴着末尾 `n` 的一段。",
+    ], size=19.5, bullet_color=T.PRIMARY, space_after=10)
+
+    add_card(s, 632, 156, 584, 356, tone="white", radius=16, accent_top=T.TONES["amber"]["strong"])
+    add_badge_title_row(s, 656, 180, 536, "2", "常见 `n` 对应的第二维大小", tone="amber", r=19, num_size=17, title_size=23)
+    add_table(
+        s, 656, 240, 536, 246,
+        headers=["`n` 上限", "最小 `j`", "`2^{j}` 值", "建议数组声明"],
+        rows=[
+            ["`5 × 10^{4}`", "`16`", "`65536`", "`st[Maxn+5][18]`"],
+            ["`1 × 10^{5}`", "`17`", "`131072`", "`st[Maxn+5][20]`"],
+            ["`1 × 10^{6}`", "`20`", "`1048576`", "`st[Maxn+5][21]`"],
+        ],
+        col_widths=[122, 92, 120, 202],
+        header_size=18.5, cell_size=18,
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
+        row_tones=[None, "mint", None],
+    )
+
+    add_callout(
+        s, 64, 540, 1152, 102,
+        "空间核算：P3865 开 `st[100005][20]` 共约 `2 × 10^{6}` 个 `int` ≈ **`8 MB`**，\n远低于常见 128 MB / 512 MB 内存限制，开多 1~2 层完全没压力！",
+        tone="mint", size=20.5,
+    )
+    add_footer(s, 11, TOTAL, LABEL, size=15)
+
+
+def slide_12_st_build_visual(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "04 · 对半合并递推", "怎么算出 `st[i][j]`？长区间对半拼！", kicker_size=18, title_size=38)
+
+    add_card(s, 64, 156, 1152, 336, tone="white", radius=16, accent_top=T.PRIMARY)
+
+    # 先画分界虚线和箭头（前景方块之前）
+    add_line(s, 640, 250, 640, 422, color=T.TEXT_MUTED, width_px=2.0, dash=True)
+    add_arrow(s, 404, 272, 404, 330, color=T.TONES["sky"]["strong"], width_px=3.0)
+    add_arrow(s, 876, 272, 876, 330, color=T.TONES["mint"]["strong"], width_px=3.0)
+
+    # 整段 [i, i + 2^j - 1]
+    add_rect(s, 168, 206, 944, 58, fill=T.TONES["violet"]["fill"], border=T.TONES["violet"]["strong"], border_w=2.2, radius=12)
+    add_text(s, 168, 206, 944, 58, "st[i][j] ：区间 [i,  i + 2^{j} - 1]（总长度 2^{j}）", size=21.5, color=T.TONES["violet"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+
+    # 左半段
+    add_rect(s, 168, 338, 464, 58, fill=T.TONES["sky"]["fill"], border=T.TONES["sky"]["strong"], border_w=2.0, radius=12)
+    add_text(s, 168, 338, 464, 58, "st[i][j - 1]（左半长 2^{j-1}）", size=20, color=T.TONES["sky"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+
+    # 右半段
+    add_rect(s, 648, 338, 464, 58, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["strong"], border_w=2.0, radius=12)
+    add_text(s, 648, 338, 464, 58, "st[i + 2^{j-1}][j - 1]（右半长 2^{j-1}）", size=20, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+
+    add_text(s, 168, 418, 464, 34, "范围：`[i, i + 2^{j-1} - 1]`", size=18.5, color=T.TONES["sky"]["text"], bold=True, align=PP_ALIGN.CENTER)
+    add_text(s, 648, 418, 464, 34, "范围：`[i + 2^{j-1}, i + 2^{j} - 1]`", size=18.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER)
+
+    add_callout(
+        s, 64, 520, 1152, 122,
+        "状态转移方程：\n**`st[i][j] = max(st[i][j - 1], st[i + (1 << (j - 1))][j - 1])`**\n左右两半无缝对接，不漏不重，`O(1)` 算出每一格！",
+        tone="sky", size=21,
+    )
+    add_footer(s, 12, TOTAL, LABEL, size=15)
+
+
+def slide_13_st_build_code(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "04 · 预处理代码", "ST 表建表核心循环与两大高危陷阱", kicker_size=18, title_size=38)
+
     add_code_box(
-        s, 814, 228, 376,
+        s, 64, 152, 700,
         [
+            "// 1. 边界: j = 0 时长度为 1，即原数组",
+            "for (int i = 1; i <= n; i++)",
+            "    st[i][0] = a[i];",
+            "// 2. 递推: 必须外层 j 从小到大，内层 i!",
+            "for (int j = 1; j <= lg[n]; j++)",
+            "    for (int i = 1; i + (1 << j) - 1 <= n; i++)",
+            "    {",
+            "        int p = i + (1 << (j - 1));",
+            "        st[i][j] = max(st[i][j - 1],",
+            "                       st[p][j - 1]);",
+            "    }",
+        ],
+        title="st_build.cpp", hl_lines=[5, 6, 8, 9, 10],
+        size_px=18.0, line_h_px=30.0, head_h=36, pad_y=12, show_ln=True, title_size=16, h=390,
+    )
+
+    _add_dual_cards(
+        s, 788, 152, 428, 390, 18,
+        ("1", "为何必须外层 `j`？", [
+            "算 `st[i][j]` 要用到 **`st[p][j-1]`**。",
+            "先算完所有 `j - 1` 层，转移才合法！",
+        ], "pink"),
+        ("2", "移位优先级陷阱", [
+            "`-` 优先级**高于** `<<`！",
+            "加括号 **`1 << (j - 1)`** 绝对最稳妥。",
+        ], "amber"),
+    )
+
+    add_callout(
+        s, 64, 566, 1152, 76,
+        "小技巧：把 `p = i + (1 << (j - 1))` 单独提出来写，代码短一半、双表复用零出错！",
+        tone="mint", size=20.5,
+    )
+    add_footer(s, 13, TOTAL, LABEL, size=15)
+
+
+def slide_14_st_trace_1(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "04 · 建表手推 (1/2)", "小样例 `a = [3, 1, 5, 4, 2, 8]`：起点 `i = 1..3`", kicker_size=18, title_size=38)
+
+    add_array_strip(
+        s, 0, 186, ["3", "1", "5", "4", "2", "8"],
+        cell_w=108, cell_h=48, gap=14,
+        indices=["i=1", "i=2", "i=3", "i=4", "i=5", "i=6"],
+        tones=["white", "mint", "mint", "mint", "mint", "white"], size=21,
+        center_in=(64, 1152), index_size=16,
+    )
+
+    add_table(
+        s, 64, 260, 1152, 248,
+        headers=["起点 `i`", "`j = 0`（长 1）", "`j = 1`（长 2）", "`j = 2`（长 4）"],
+        rows=[
+            ["`i = 1`", "`st[1][0] = 3`", "`max(3, 1) = 3`", "`max(st[1][1], st[3][1]) = 5`"],
+            ["`i = 2`", "`st[2][0] = 1`", "`max(1, 5) = 5`", "**`max(st[2][1], st[4][1]) = 5`**"],
+            ["`i = 3`", "`st[3][0] = 5`", "`max(5, 4) = 5`", "`max(st[3][1], st[5][1]) = 8`"],
+        ],
+        col_widths=[160, 260, 300, 432],
+        header_size=19.5, cell_size=19,
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
+        row_tones=[None, "mint", None],
+    )
+
+    add_callout(
+        s, 64, 536, 1152, 106,
+        "重点核对高亮行 **`st[2][2]`**（对应区间 `[2, 5] = [1, 5, 4, 2]`）：\n左半 `[2, 3]` 查 `st[2][1] = 5`，右半 `[4, 5]` 查 `st[4][1] = 4` → 合并 **`max(5, 4) = 5`**！",
+        tone="sky", size=20.5,
+    )
+    add_footer(s, 14, TOTAL, LABEL, size=15)
+
+
+def slide_15_st_trace_2(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "04 · 建表手推 (2/2)", "继续填表：起点 `i = 4..6` 与越界检查", kicker_size=18, title_size=38)
+
+    add_array_strip(
+        s, 0, 186, ["3", "1", "5", "4", "2", "8"],
+        cell_w=108, cell_h=48, gap=14,
+        indices=["i=1", "i=2", "i=3", "i=4", "i=5", "i=6"],
+        tones=["white", "white", "white", "sky", "sky", "amber"], size=21,
+        center_in=(64, 1152), index_size=16,
+    )
+
+    add_table(
+        s, 64, 260, 1152, 248,
+        headers=["起点 `i`", "`j = 0`（长 1）", "`j = 1`（长 2）", "`j = 2`（长 4）"],
+        rows=[
+            ["`i = 4`", "`st[4][0] = 4`", "`max(4, 2) = 4`", "×（`4+4-1 = 7 > 6`）"],
+            ["`i = 5`", "`st[5][0] = 2`", "`max(2, 8) = 8`", "×（`5+4-1 = 8 > 6`）"],
+            ["`i = 6`", "`st[6][0] = 8`", "×（`6+2-1 = 7 > 6`）", "×（已越界，跳过）"],
+        ],
+        col_widths=[160, 260, 320, 412],
+        header_size=19.5, cell_size=19,
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
+        row_tones=[None, None, "amber"],
+    )
+
+    add_callout(
+        s, 64, 536, 1152, 106,
+        "只有 `i + (1 << j) - 1 <= n` 的格子才会被填入，整张表最多 **`n × log_{2} n`** 格，\n预处理时间复杂度严格 **`O(n log n)`**！查询时绝不会读到表外的 `×` 格。",
+        tone="mint", size=20.5,
+    )
+    add_footer(s, 15, TOTAL, LABEL, size=15)
+
+
+def slide_16_lg_precompute(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "05 · lg[] 预处理", "怎么极速算出 `floor(log_{2} len)`？", kicker_size=18, title_size=38)
+
+    add_code_box(
+        s, 64, 154, 580,
+        [
+            "// lg[1] 全局数组默认为 0",
             "lg[1] = 0;",
             "for (int i = 2; i <= n; i++)",
             "    lg[i] = lg[i >> 1] + 1;",
         ],
-        title="build_lg.cpp", hl_lines=[3],
-        size_px=14.8, line_h_px=26.0, head_h=28, pad_y=12, show_ln=False,
+        title="build_lg.cpp", hl_lines=[2, 4],
+        size_px=18.5, line_h_px=31.0, head_h=36, pad_y=14, show_ln=True, title_size=16, h=190,
     )
-    add_text(s, 814, 370, 376, 68, "例如：`lg[6] = lg[3] + 1 = 2`！\n比 `<cmath>` 的 `log2()` **快 10 倍**，\n且彻底避开浮点数精度误差！", size=15.2, color=T.TEXT_SUB, line_spacing=1.45)
 
-    add_callout(s, 64, 488, 1152, 132, "记住一个核心词：**可重复贡献问题（幂等律）**！\n只要区间运算满足结合律 + `op(x, x) = x`，两段区间重叠了结果**依然完全正确**，就能放心地用 ST 表 `O(1)` 回答！\n而且注意：ST 表只适合**静态数组**（无修改）；一旦题目要**修改元素**，请直接看第 16 讲的树状数组与线段树！", tone="sky", size=17)
-    add_footer(s, 10, TOTAL, LABEL)
+    add_card(s, 64, 368, 580, 176, tone="sky", radius=16, accent_left=T.PRIMARY)
+    add_badge_title_row(s, 88, 388, 532, "1", "为什么不直接用 `log2(len)`？", tone="sky", r=18, num_size=17, title_size=22)
+    add_bullets(s, 92, 440, 524, 92, [
+        "`<cmath>` 的 `log2` 走浮点运算，**慢约 10 倍**。",
+        "`lg[i]` 纯整数位运算，**零精度误差**！",
+    ], size=19.5, bullet_color=T.PRIMARY, space_after=8)
+
+    add_table(
+        s, 668, 154, 548, 390,
+        headers=["`i`", "`i >> 1`", "递推算式", "`lg[i]`"],
+        rows=[
+            ["`1`", "—", "边界初值", "**`0`**"],
+            ["`2`", "`1`", "`lg[1] + 1`", "**`1`**"],
+            ["`3`", "`1`", "`lg[1] + 1`", "**`1`**"],
+            ["`6`", "`3`", "`lg[3] + 1`", "**`2`**"],
+            ["`8`", "`4`", "`lg[4] + 1`", "**`3`**"],
+        ],
+        col_widths=[100, 128, 210, 110],
+        header_size=19.5, cell_size=19,
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
+        row_tones=[None, None, None, "mint", "sky"],
+    )
+
+    add_callout(
+        s, 64, 568, 1152, 74,
+        "规律：`i` 每右移 1 位（整除 `2`），二进制长度少 1，所以 **`lg[i] = lg[i / 2] + 1`**，严格 `O(n)` 打完！",
+        tone="mint", size=20.5,
+    )
+    add_footer(s, 16, TOTAL, LABEL, size=15)
 
 
-def slide_11_query_trace(prs):
+def slide_17_query_visual(prs):
     s = add_blank_slide(prs)
-    add_header(s, "05 · 查询手推", "在 `a = [3, 1, 5, 4, 2, 8]` 上连查 3 个区间验证公式")
+    add_header(s, "05 · O(1) 查询原理", "两段 `2^{k}` 重叠区间，必能盖满 `[l, r]`！", kicker_size=18, title_size=38)
+
+    add_card(s, 64, 154, 1152, 342, tone="white", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_array_strip(
+        s, 0, 206, ["3", "1", "5", "4", "2", "8"],
+        cell_w=124, cell_h=52, gap=14,
+        indices=["i=1 (l)", "i=2", "i=3", "i=4", "i=5", "i=6 (r)"],
+        tones=["sky", "sky", "violet", "violet", "mint", "mint"], size=22,
+        center_in=(64, 1152), index_size=16,
+    )
+    # 数组总宽 6*124 + 5*14 = 814, start_x = 64 + (1152-814)/2 = 233
+    sx = 233
+    w4 = 4 * 124 + 3 * 14  # 538
+    rx = sx + 2 * (124 + 14)
+
+    # 重叠区间虚线框（先画在前景条之前）
+    add_rect(s, sx, 282, w4, 42, fill=T.TONES["sky"]["fill"], border=T.TONES["sky"]["strong"], border_w=2.0, radius=10)
+    add_text(s, sx, 282, w4, 42, "左段 st[l][k] = [1, 4]（长 2^{2} = 4）", size=18.5, color=T.TONES["sky"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+
+    add_rect(s, rx, 340, w4, 42, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["strong"], border_w=2.0, radius=10)
+    add_text(s, rx, 340, w4, 42, "右段 st[r - 2^{k} + 1][k] = [3, 6]（长 4）", size=18.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+
+    add_rect(s, 116, 404, 1048, 72, fill=T.TONES["violet"]["fill"], border=T.TONES["violet"]["border"], radius=12)
+    add_text(
+        s, 132, 412, 1016, 56,
+        "覆盖证明：取 `k = lg[len]` 必有 **`2^{k} <= len < 2^{k+1} = 2 × 2^{k}`**\n左端贴死 `l`，右端贴死 `r`，两段长度和 **`2 × 2^{k} > len`** → 必重叠、绝无漏格！",
+        size=18.5, color=T.TONES["violet"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.32,
+    )
+
+    add_callout(
+        s, 64, 526, 1152, 116,
+        "不用把长度拆成 `log n` 段！因为**允许重叠**，\n任何长度的 `[l, r]` 都能用**恰好 2 个**已预处理好的区间一次搞定 → 严格 **`O(1)`**！",
+        tone="mint", size=21,
+    )
+    add_footer(s, 17, TOTAL, LABEL, size=15)
+
+
+def slide_18_query_code(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "05 · 查询公式推导", "只需 3 行代码，零循环回答一次最值", kicker_size=18, title_size=38)
+
+    add_code_box(
+        s, 64, 154, 710,
+        [
+            "int len = r - l + 1;",
+            "int k = lg[len];",
+            "int p = r - (1 << k) + 1;",
+            "int ans = max(st[l][k], st[p][k]);",
+        ],
+        title="st_query.cpp", hl_lines=[2, 3, 4],
+        size_px=19.0, line_h_px=34.0, head_h=36, pad_y=16, show_ln=True, title_size=16, h=204,
+    )
+
+    add_card(s, 64, 386, 710, 158, tone="violet", radius=16, accent_left=T.TONES["violet"]["strong"])
+    add_badge_title_row(s, 88, 404, 662, "1", "右段起点为什么是 `r - (1 << k) + 1`？", tone="violet", r=18, num_size=17, title_size=22)
+    add_text(
+        s, 94, 456, 650, 74,
+        "希望闭区间 **`[p, r]`** 的长度恰好等于 `2^{k}`，\n列方程 `r - p + 1 = 2^{k}`  →  解得 **`p = r - 2^{k} + 1`**！",
+        size=20, color=T.TEXT, line_spacing=1.35,
+    )
+
+    add_card(s, 800, 154, 416, 390, tone="white", radius=16, accent_top=T.TONES["amber"]["strong"])
+    add_badge_title_row(s, 824, 180, 368, "2", "边界自动成立！", tone="amber", r=19, num_size=17, title_size=23)
+    add_bullets(s, 828, 246, 360, 272, [
+        "**单点 `[x, x]`**：`len = 1, k = 0`。",
+        "`1 << 0 = 1`，故 **`p = x`**！",
+        "退化为查 **`st[x][0]`** 本身。",
+        "**整段长 `2^{m}`**：两段刚好完全重合，依然正确！",
+    ], size=19.5, bullet_color=T.TONES["amber"]["strong"], space_after=14, line_spacing=1.3)
+
+    add_callout(
+        s, 64, 568, 1152, 74,
+        "查询完全不写 `if` 特判，常数极小 — `2 × 10^{6}` 次询问也能轻松飞过！",
+        tone="mint", size=20.5,
+    )
+    add_footer(s, 18, TOTAL, LABEL, size=15)
+
+
+def slide_19_query_trace(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "05 · 查询手推验证", "在 `a = [3, 1, 5, 4, 2, 8]` 上连查 3 个区间", kicker_size=18, title_size=38)
 
     add_array_strip(
-        s, 0, 182, ["3", "1", "5", "4", "2", "8"],
-        cell_w=104, cell_h=46, gap=14,
+        s, 0, 186, ["3", "1", "5", "4", "2", "8"],
+        cell_w=108, cell_h=48, gap=14,
         indices=["i=1", "i=2", "i=3", "i=4", "i=5", "i=6"],
-        tones=["white", "sky", "sky", "sky", "mint", "mint"], size=20,
-        center_in=(64, 1152),
+        tones=["white", "sky", "sky", "sky", "mint", "mint"], size=21,
+        center_in=(64, 1152), index_size=16,
     )
 
     add_table(
-        s, 64, 256, 1152, 260,
-        headers=["查询 `[l, r]`", "长度 `len`", "`k = lg[len]`", "左段 `st[l][k]`", "右段 `st[r - 2^{k} + 1][k]`", "答案 `max`"],
+        s, 64, 260, 1152, 248,
+        headers=["查询 `[l, r]`", "`len`", "`k`", "左段 `st[l][k]`", "右段 `st[p][k]`", "答案"],
         rows=[
-            ["`[1, 6]`", "`6`", "`2`（`2^{2}=4`）", "`st[1][2] = 5` (`[1,4]`)", "`st[3][2] = 8` (`[3,6]`)", "**`8`** （正确）"],
-            ["`[2, 4]`", "`3`", "`1`（`2^{1}=2`）", "`st[2][1] = 5` (`[2,3]`)", "`st[3][1] = 5` (`[3,4]`)", "**`5`** （正确）"],
-            ["`[5, 5]`", "`1`", "`0`（`2^{0}=1`）", "`st[5][0] = 2` (`[5,5]`)", "`st[5][0] = 2` (`[5,5]`)", "**`2`** （正确）"],
+            ["`[1, 6]`", "`6`", "`2`", "`st[1][2] = 5`", "`st[3][2] = 8`", "**`8`**"],
+            ["`[2, 4]`", "`3`", "`1`", "`st[2][1] = 5`", "`st[3][1] = 5`", "**`5`**"],
+            ["`[5, 5]`", "`1`", "`0`", "`st[5][0] = 2`", "`st[5][0] = 2`", "**`2`**"],
         ],
-        col_widths=[160, 120, 175, 250, 277, 170],
-        header_size=15.5, cell_size=15,
+        col_widths=[168, 108, 108, 310, 310, 148],
+        header_size=19.5, cell_size=19,
         aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
         row_tones=["mint", None, "sky"],
     )
 
-    add_callout(s, 64, 548, 1152, 82, "看 `[5, 5]` 这种单点询问：`len = 1, k = 0, 1 << 0 = 1`，\n左右段都退化为 **`st[5][0]`**，**不用写任何特判**就能自动算对！", tone="amber", size=17.5)
-    add_footer(s, 11, TOTAL, LABEL)
+    add_callout(
+        s, 64, 536, 1152, 106,
+        "逐条核对原数组：`max[1..6] = 8`，`max[2..4] = 5`，`max[5..5] = 2` —— **全部一次命中！**\n注意 `[2, 4]` 的右段起点：`p = 4 - 2^{1} + 1 = 3`，覆盖 `[3, 4]`。",
+        tone="sky", size=20.5,
+    )
+    add_footer(s, 19, TOTAL, LABEL, size=15)
 
 
-def slide_12_p3865_intro(prs):
+def slide_20_p3865_intro(prs):
     s = add_blank_slide(prs)
-    add_header(s, "06 · 例题 1 思路", "洛谷 P3865：【模板】ST 表 && RMQ 问题")
+    add_header(s, "06 · 例题 1 思路", "洛谷 P3865：【模板】ST 表 && RMQ 问题", kicker_size=18, title_size=38)
 
-    add_card(s, 64, 158, 560, 276, tone="white", radius=16, accent_left=T.PRIMARY)
-    add_text(s, 92, 184, 504, 30, "题目要求（经典板子题）", size=20, color=T.TEXT, bold=True)
-    add_bullets(s, 92, 232, 504, 182, [
-        "给定长度为 `n`（`1 ≤ n ≤ 10^{5}`）的整数序列。",
-        "回答 `m`（`1 ≤ m ≤ 2 × 10^{6}`）次询问。",
-        "每次给出 `[l, r]`，输出该区间内的**最大值**。",
-        "元素范围 `0 ≤ a[i] ≤ 10^{9}`，`int` 刚好存得下。",
-    ], size=16.5, space_after=12)
+    add_card(s, 64, 154, 560, 290, tone="white", radius=16, accent_left=T.PRIMARY)
+    add_badge_title_row(s, 88, 176, 512, "1", "题目要求与数据规模", tone="sky", r=18, num_size=17, title_size=22.5)
+    add_bullets(s, 92, 232, 504, 196, [
+        "长度 `n`（`1 <= n <= 10^{5}`）的整数序列。",
+        "`m`（`1 <= m <= 2 × 10^{6}`）次区间最大值询问。",
+        "元素范围 `0 <= a[i] <= 10^{9}`，`int` 够用。",
+        "数组直接读进 **`st[i][0]`**，省掉 `a[]`！",
+    ], size=19.8, space_after=12, line_spacing=1.32)
 
-    add_card(s, 656, 158, 560, 276, tone="pink", radius=16, accent_top=T.TONES["pink"]["strong"])
-    add_text(s, 684, 184, 504, 30, "这题最狠的陷阱：**卡读入！**", size=20, color=T.TONES["pink"]["text"], bold=True)
-    add_bullets(s, 684, 232, 504, 182, [
-        "询问数高达 **`m = 2 × 10^{6}`**！",
-        "直接用 `cin / cout` 不关同步，哪怕 `O(1)` 也会 **TLE**！",
-        "最稳写法：直接上 **`scanf / printf`**（简洁零负担）。",
-        "数组直接读进 **`st[i][0]`**，连 `a[]` 都能省掉！",
-    ], size=16.5, bullet_color=T.TONES["pink"]["strong"], space_after=12)
+    add_card(s, 656, 154, 560, 290, tone="pink", radius=16, accent_top=T.TONES["pink"]["strong"])
+    add_badge_title_row(s, 680, 176, 512, "!", "本题最大陷阱：卡读入！", tone="pink", r=18, num_size=18, title_size=22.5)
+    add_bullets(s, 684, 232, 504, 196, [
+        "询问高达 **`2 × 10^{6}`** 次！",
+        "裸写 `cin / cout` 不关同步，**必 TLE**！",
+        "最稳写法：直接上 **`scanf / printf`**。",
+        "时间：`1.7×10^{6} + 2×10^{6}`，轻松秒过！",
+    ], size=19.8, bullet_color=T.TONES["pink"]["strong"], space_after=12, line_spacing=1.32)
 
-    add_card(s, 64, 464, 1152, 156, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
-    add_text(s, 92, 488, 1096, 28, "复杂度 & 空间核算", size=19, color=T.TONES["mint"]["text"], bold=True)
-    add_text(s, 92, 526, 1096, 72, "• 空间：`st[100005][20]` 约 `2 × 10^{6}` 个 `int` ≈ **`8 MB`**（远低于常见 128 MB / 512 MB 限制）。\n• 时间：预处理 `O(n log n) ≈ 1.7 × 10^{6}` + `m` 次查询 `O(m) = 2 × 10^{6}`，轻松秒过！", size=16.2, color=T.TEXT, line_spacing=1.55)
-    add_footer(s, 12, TOTAL, LABEL)
+    add_card(s, 64, 472, 1152, 168, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_text(s, 92, 492, 1096, 30, "官方样例核对（`n = 8, m = 8`）", size=20.5, color=T.TONES["mint"]["text"], bold=True)
+    add_text(
+        s, 92, 532, 1096, 92,
+        "序列：`a[1..8] = [9, 3, 1, 7, 5, 6, 0, 8]`  ·  空间：`st[100005][20]` 仅约 **`8 MB`**\n8 次查询：`[1,6]→9  [1,5]→9  [2,7]→7  [2,6]→7  [1,8]→9  [4,8]→8  [3,7]→7  [1,8]→9`",
+        size=19, color=T.TEXT, line_spacing=1.48,
+    )
+    add_footer(s, 20, TOTAL, LABEL, size=15)
 
 
-def slide_13_p3865_code(prs):
+def slide_21_p3865_code_1(prs):
     s = add_blank_slide(prs)
-    add_header(s, "06 · 例题 1 代码", "洛谷 P3865：ST 表模板 完整 C++17 代码")
+    add_header(s, "06 · 例题 1 代码 (1/2)", "P3865 完整代码：声明、读入与 `lg[]`", kicker_size=18, title_size=38)
 
     add_code_box(
-        s, 64, 148, 562, P3865_CODE[:16],
-        title="p3865_st.cpp (1/2)", hl_lines=[4, 12, 13, 14, 15, 16],
-        size_px=13.8, line_h_px=22.4, head_h=28, pad_y=10,
-    )
-    add_code_box(
-        s, 646, 148, 570, P3865_CODE[16:],
-        title="p3865_st.cpp (2/2)", hl_lines=[5, 6, 7],
-        size_px=13.8, line_h_px=24.0, head_h=28, pad_y=10, start_ln=17,
+        s, 64, 152, 680, P3865_CODE[0:12],
+        title="p3865_st.cpp (1/2 · 读入与 lg)", hl_lines=[4, 8, 10, 12],
+        size_px=18.5, line_h_px=29.5, head_h=36, pad_y=12, start_ln=1, title_size=16, h=414,
     )
 
-    add_card(s, 646, 464, 570, 96, tone="sky", radius=14)
-    add_text(s, 672, 478, 518, 68, "官方样例 `n = 8, m = 8`：`9 3 1 7 5 6 0 8`\n输出依次：`9, 9, 7, 7, 9, 8, 7, 9` （完全吻合）", size=15.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.5)
+    _add_dual_cards(
+        s, 770, 152, 446, 414, 18,
+        ("1", "为什么不另开 `a[]`？", [
+            "`st[i][0]` 本来就存区间长度 1 的值。",
+            "直接读入更省空间、代码更短！",
+        ], "sky"),
+        ("2", "若有负数怎么办？", [
+            "读入的是**真实元素值**，无需填 `0`。",
+            "负数序列同样完全正确！",
+        ], "mint"),
+    )
 
-    add_callout(s, 64, 582, 1152, 64, "小贴士：如果原题存在负数也没关系！`st[i][0]` 直接读入真实元素值，无需初始化为 0！", tone="mint", size=16.8)
-    add_footer(s, 13, TOTAL, LABEL)
+    add_callout(
+        s, 64, 586, 1152, 62,
+        "先打好 `lg[2..n]`（`lg[1]` 全局默认为 `0`），接下来两重循环直接用 `lg[n]` 作上界！",
+        tone="sky", size=20,
+    )
+    add_footer(s, 21, TOTAL, LABEL, size=15)
 
 
-def slide_14_p2880_intro(prs):
+def slide_22_p3865_code_2(prs):
     s = add_blank_slide(prs)
-    add_header(s, "07 · 例题 2 思路", "洛谷 P2880：Balanced Lineup（双 ST 表求极差）")
+    add_header(s, "06 · 例题 1 代码 (2/2)", "P3865 完整代码：建表与 `O(1)` 查询", kicker_size=18, title_size=38)
 
-    add_card(s, 64, 158, 560, 276, tone="white", radius=16, accent_left=T.TONES["violet"]["strong"])
-    add_text(s, 92, 184, 504, 30, "题目描述（`n ≤ 5 × 10^{4}, q ≤ 1.8 × 10^{5}`）", size=19.2, color=T.TEXT, bold=True)
-    add_bullets(s, 92, 232, 504, 182, [
-        "给出 `n` 头奶牛排成一排的身高 `h[1..n]`。",
-        "`q` 次询问，每次给定区间 `[l, r]`。",
-        "求这个区间内**最高身高 - 最低身高**的差值！",
-        "全程没有身高修改 → **典型静态 RMQ！**",
-    ], size=16.5, bullet_color=T.TONES["violet"]["strong"], space_after=12)
+    add_code_box(
+        s, 64, 152, 720, P3865_CODE[12:26],
+        title="p3865_st.cpp (2/2 · 建表与查询)", hl_lines=[1, 2, 3, 4, 9, 10, 11],
+        size_px=17.8, line_h_px=29.5, head_h=36, pad_y=12, start_ln=13, title_size=16, h=473,
+    )
 
-    add_card(s, 656, 158, 560, 276, tone="sky", radius=16, accent_top=T.PRIMARY)
-    add_text(s, 684, 184, 504, 30, "思路：同时维护两张 ST 表！", size=20, color=T.PRIMARY_DARK, bold=True)
-    add_bullets(s, 684, 232, 504, 182, [
-        "`stMax[i][j]`：区间 `[i, i + 2^{j} - 1]` **最大值**。",
-        "`stMin[i][j]`：区间 `[i, i + 2^{j} - 1]` **最小值**。",
-        "预处理时**同一个二重循环**一起填两张表。",
-        "查询时分别 `O(1)` 算出 `mx`、`mn`，输出 **`mx - mn`**！",
-    ], size=16.5, bullet_color=T.PRIMARY, space_after=12)
+    _add_dual_cards(
+        s, 806, 152, 410, 473, 20,
+        ("1", "建表顺序再检查", [
+            "外层 `j` 从 `1` 到 `lg[n]`。",
+            "内层 `i + (1 << j) - 1 <= n`。",
+        ], "amber"),
+        ("2", "查询三连击", [
+            "算 `k = lg[r - l + 1]`。",
+            "合并 `st[l][k]` 与右段 `max`。",
+        ], "mint"),
+    )
+    add_footer(s, 22, TOTAL, LABEL, size=15)
+
+
+def slide_23_p2880_intro(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "07 · 例题 2 思路", "洛谷 P2880：Balanced Lineup（双表极差）", kicker_size=18, title_size=38)
+
+    add_card(s, 64, 154, 560, 266, tone="white", radius=16, accent_left=T.TONES["violet"]["strong"])
+    add_badge_title_row(s, 88, 176, 512, "1", "题目要求（`n ≤ 5×10^{4}`）", tone="violet", r=18, num_size=17, title_size=22.5)
+    add_bullets(s, 92, 232, 504, 174, [
+        "`n` 头奶牛身高 `h[1..n]`，全程无修改。",
+        "`q <= 1.8 × 10^{5}` 次询问区间 `[l, r]`。",
+        "输出**最高身高 - 最低身高**（极差）！",
+    ], size=20, bullet_color=T.TONES["violet"]["strong"], space_after=12)
+
+    add_card(s, 656, 154, 560, 266, tone="sky", radius=16, accent_top=T.PRIMARY)
+    add_badge_title_row(s, 680, 176, 512, "2", "双 ST 表一次维护", tone="sky", r=18, num_size=17, title_size=22.5)
+    add_bullets(s, 684, 232, 504, 174, [
+        "`stMax[i][j]`：区间最大值。",
+        "`stMin[i][j]`：区间最小值。",
+        "同循环建表，查询分别取 `mx`、`mn` 输出 **`mx - mn`**。",
+    ], size=20, bullet_color=T.PRIMARY, space_after=12)
 
     add_table(
-        s, 64, 462, 1152, 168,
-        headers=["样例序列 `h[1..6]`", "询问 `[l, r]`", "区间元素", "最大值 `mx`", "最小值 `mn`", "极差 `mx - mn`"],
+        s, 64, 444, 1152, 200,
+        headers=["样例 `h[1..6]`", "询问 `[l, r]`", "区间元素", "`mx`", "`mn`", "极差"],
         rows=[
-            ["`[1, 7, 3, 4, 2, 5]`", "`[1, 5]`", "`1, 7, 3, 4, 2`", "7", "1", "**`6`**"],
-            ["`[1, 7, 3, 4, 2, 5]`", "`[4, 6]`", "`4, 2, 5`", "5", "2", "**`3`**"],
-            ["`[1, 7, 3, 4, 2, 5]`", "`[2, 2]`", "`7`", "7", "7", "**`0`**"],
+            ["`[1, 7, 3, 4, 2, 5]`", "`[1, 5]`", "`1, 7, 3, 4, 2`", "`7`", "`1`", "**`6`**"],
+            ["`[1, 7, 3, 4, 2, 5]`", "`[4, 6]`", "`4, 2, 5`", "`5`", "`2`", "**`3`**"],
+            ["`[1, 7, 3, 4, 2, 5]`", "`[2, 2]`", "`7`", "`7`", "`7`", "**`0`**"],
         ],
-        col_widths=[250, 150, 240, 160, 160, 192],
-        header_size=15.5, cell_size=15,
+        col_widths=[252, 160, 270, 140, 140, 190],
+        header_size=19, cell_size=18.5,
         aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
         row_tones=[None, None, "mint"],
     )
-    add_footer(s, 14, TOTAL, LABEL)
+    add_footer(s, 23, TOTAL, LABEL, size=15)
 
 
-def slide_15_p2880_code(prs):
+def slide_24_p2880_code_1(prs):
     s = add_blank_slide(prs)
-    add_header(s, "07 · 例题 2 代码", "洛谷 P2880：Balanced Lineup 完整 C++17 代码")
+    add_header(s, "07 · 例题 2 代码 (1/3)", "P2880 完整代码：双表声明与读入", kicker_size=18, title_size=38)
 
     add_code_box(
-        s, 64, 148, 562, P2880_CODE[:19],
-        title="p2880_lineup.cpp (1/2)", hl_lines=[4, 13, 14, 18, 19],
-        size_px=13.6, line_h_px=20.0, head_h=28, pad_y=8,
+        s, 64, 148, 680, P2880_CODE[0:16],
+        title="p2880_lineup.cpp (1/3 · 双表初始化)", hl_lines=[4, 8, 9, 14, 15],
+        size_px=18.0, line_h_px=27.0, head_h=36, pad_y=12, start_ln=1, title_size=16, h=492,
     )
+
+    _add_dual_cards(
+        s, 770, 148, 446, 492, 20,
+        ("1", "第二维开 `18` 足够", [
+            "`n <= 5 × 10^{4}`，`2^{16} = 65536`。",
+            "两张表合计仅约 **`7.2 MB`**！",
+            "多开到 `20` 也完全不超内存。",
+        ], "violet"),
+        ("2", "快读同步技巧", [
+            "关同步后 `cin/cout` 与 `scanf` 同速。",
+            "两张表的 `j = 0` 层赋相同初值。",
+            "切忌混用 `scanf` 与关同步 `cin`！",
+        ], "sky"),
+    )
+    add_footer(s, 24, TOTAL, LABEL, size=15)
+
+
+def slide_25_p2880_code_2(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "07 · 例题 2 代码 (2/3)", "P2880 完整代码：同步建立双 ST 表", kicker_size=18, title_size=38)
+
     add_code_box(
-        s, 646, 148, 570, P2880_CODE[19:],
-        title="p2880_lineup.cpp (2/2)", hl_lines=[3, 4, 5, 6, 13, 14, 15, 16],
-        size_px=13.6, line_h_px=20.0, head_h=28, pad_y=8, start_ln=20,
+        s, 64, 152, 680, P2880_CODE[16:27],
+        title="p2880_lineup.cpp (2/3 · 同步建表)", hl_lines=[2, 6, 7, 9],
+        size_px=18.5, line_h_px=29.5, head_h=36, pad_y=12, start_ln=17, title_size=16, h=384.5,
     )
 
-    add_callout(s, 64, 594, 1152, 54, "双表模板一通百通！`n = 5 × 10^{4}` 只需第二维开 **`18`**（`2^{16} = 65536`） · 预处理 `O(n log n)` / 查询 **`O(1)`**", tone="mint", size=16.5)
-    add_footer(s, 15, TOTAL, LABEL)
+    _add_dual_cards(
+        s, 770, 152, 446, 384.5, 18,
+        ("1", "共用变量 `p` 更防错", [
+            "`p = i + (1 << (j - 1))` 只算一次。",
+            "`stMax` 与 `stMin` 同用 `p`，不会抄错！",
+        ], "mint"),
+        ("2", "可轻松扩展第三张表", [
+            "想顺便查区间 `gcd`？",
+            "在同一个循环里再加一行即可！",
+        ], "sky"),
+    )
+
+    add_callout(
+        s, 64, 560, 1152, 82,
+        "别忘了先执行第 17–18 行的 **`lg[]` 预处理**，再让 `j` 循环到 `lg[n]`！",
+        tone="amber", size=20.5,
+    )
+    add_footer(s, 25, TOTAL, LABEL, size=15)
 
 
-def slide_16_pitfalls(prs):
+def slide_26_p2880_code_3(prs):
     s = add_blank_slide(prs)
-    add_header(s, "08 · 避坑清单", "写 ST 表最容易翻车的 6 个细节")
+    add_header(s, "07 · 例题 2 代码 (3/3)", "P2880 完整代码：双表查询输出极差", kicker_size=18, title_size=38)
 
-    pitfalls = [
-        ("1", "内外层循环写反", "写成外层 `i` 内层 `j` 会读到**还没算出来的右侧 `st[p][j-1]`**！必须先 `j` 后 `i`。", "pink"),
-        ("2", "右端点漏掉 `- 1`", "预处理循环条件是 `i + (1 << j) - 1 <= n`；漏 `-1` 会少算贴着 `n` 的那一段！", "amber"),
-        ("3", "右段起点漏 `+ 1`", "查询右段是 **`r - (1 << k) + 1`**，漏 `+1` 区间长度多 1 且 `r=n` 时越界。", "pink"),
-        ("4", "对 `sum / xor` 硬上 ST", "重叠区间会把中间元素算两遍！只有 `max/min/gcd/&/|` 才能用 ST 表。", "violet"),
-        ("5", "第二维数组开太小", "`n=10^{5}` 至少开 `18`，`n=10^{6}` 开 `21`；写 `st[Maxn + 5][20]` 可保 `n ≤ 10^{6}`。", "sky"),
-        ("6", "移位优先级与快读", "`i + (1 << (j - 1))` **一定要加括号**！`m = 2×10^{6}` 务必用 `scanf` 或关同步。", "amber"),
-    ]
-    for idx, (num, title, desc, tone) in enumerate(pitfalls):
-        col = idx % 2
-        row = idx // 2
-        x = 64 + col * 592
-        y = 158 + row * 158
-        add_card(s, x, y, 560, 136, tone="white", radius=14, accent_left=T.TONES[tone]["strong"])
-        add_badge_title_row(s, x + 22, y + 18, 514, num, title, tone=tone, r=16, num_size=14, title_size=19)
-        add_text(s, x + 68, y + 64, 466, 62, desc, size=15.5, color=T.TEXT_SUB, line_spacing=1.45)
-    add_footer(s, 16, TOTAL, LABEL)
+    add_code_box(
+        s, 64, 152, 680, P2880_CODE[27:39],
+        title="p2880_lineup.cpp (3/3 · 双表查询)", hl_lines=[5, 6, 7, 8, 9],
+        size_px=18.5, line_h_px=29.0, head_h=36, pad_y=12, start_ln=28, title_size=16, h=408,
+    )
+
+    _add_dual_cards(
+        s, 770, 152, 446, 408, 18,
+        ("1", "查询同样提取 `p`", [
+            "`p = r - (1 << k) + 1` 计算一次。",
+            "先求 `mx` 与 `mn`，再相减 **`mx - mn`**。",
+        ], "mint"),
+        ("2", "输出换行用 `'\\n'`", [
+            "`q` 可达 `1.8 × 10^{5}`，严禁 `endl`！",
+            "单点查询 `[x, x]` 自动输出 `0`。",
+        ], "pink"),
+    )
+
+    add_callout(
+        s, 64, 580, 1152, 64,
+        "两份完整模板已通过 `g++ -std=c++17 -O2 -Wall -Wextra` 零警告编译及随机对拍！",
+        tone="mint", size=20,
+    )
+    add_footer(s, 26, TOTAL, LABEL, size=15)
 
 
-def slide_17_summary(prs):
+def slide_27_pitfalls_1(prs):
     s = add_blank_slide(prs)
-    add_header(s, "09 · 本讲总结", "一页速查 ST 表四行核心模板 & 课后必刷题单")
+    add_header(s, "08 · 避坑卡 (1/2)", "常见避坑卡：建表顺序与区间下标", kicker_size=18, title_size=38)
 
-    add_card(s, 64, 158, 560, 412, tone="white", radius=16, accent_top=T.PRIMARY)
-    add_text(s, 92, 184, 504, 30, "ST 表四行核心速查", size=20.5, color=T.PRIMARY_DARK, bold=True)
-    add_bullets(s, 92, 232, 504, 160, [
+    _add_pitfall_card(
+        s, 64, 150, 1152, 154, "1", "内外层循环写反（先 `i` 后 `j`）",
+        "算 `st[i][j]` 需要用到\n右侧还没算的 `st[p][j-1]`",
+        "外层 `for i = 1..n`\n内层 `for j = 1..lg[n]`",
+        "外层 `for j = 1..lg[n]`\n内层 `for i = 1..n`",
+        "按层往上涨\n先枚举长度 j",
+        tone="pink",
+    )
+    _add_pitfall_card(
+        s, 64, 322, 1152, 154, "2", "预处理右端点漏掉 `- 1`",
+        "闭区间 `[i, i+2^{j}-1]`\n误写为开区间条件",
+        "`i + (1 << j) <= n`\n漏掉贴着末尾的段！",
+        "`i + (1 << j) - 1 <= n`\n精确包含下标 `n`",
+        "起点加长度\n闭区间必减一",
+        tone="amber",
+    )
+    _add_pitfall_card(
+        s, 64, 494, 1152, 154, "3", "查询右段起点漏掉 `+ 1`",
+        "想让右段贴住右端 `r`\n却少加了 1 位偏移",
+        "`st[r - (1 << k)][k]`\n多包 1 格且易越界",
+        "`st[r - (1 << k) + 1][k]`\n长度恰好 `2^{k}`",
+        "右端减长度\n闭区间必加一",
+        tone="violet",
+    )
+    add_footer(s, 27, TOTAL, LABEL, size=15)
+
+
+def slide_28_pitfalls_2(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "08 · 避坑卡 (2/2)", "常见避坑卡：适用条件、数组与快读", kicker_size=18, title_size=38)
+
+    _add_pitfall_card(
+        s, 64, 150, 1152, 154, "4", "对 `sum / xor` 硬上 ST 表",
+        "忽略幂等律条件\n把重叠区间算了两遍",
+        "用 ST 表求区间和\n或区间异或和",
+        "`max/min/gcd/&/|` 用 ST\n`sum/xor` 用前缀和",
+        "重叠不变值\n才敢上 ST 表",
+        tone="pink",
+    )
+    _add_pitfall_card(
+        s, 64, 322, 1152, 154, "5", "第二维太小 / 移位少括号",
+        "`n = 10^{5}` 只开 `[15]`\n或复杂式忘加括号",
+        "`int st[Maxn+5][15];`\n`i + 1 << (j - 1)`",
+        "`int st[Maxn+5][20];`\n`i + (1 << (j - 1))`",
+        "十万开二十\n移位必加括号",
+        tone="amber",
+    )
+    _add_pitfall_card(
+        s, 64, 494, 1152, 154, "6", "大数据量忘加速 I/O",
+        "P3865 询问达 `2×10^{6}`\n裸 `cin/cout` 拖超时",
+        "直接 `cin >> l >> r;`\n行尾疯狂写 `endl`",
+        "直接用 `scanf/printf`\n或关同步 + `'\\n'`",
+        "百万级询问\n快读配 `\\n`",
+        tone="sky",
+    )
+    add_footer(s, 28, TOTAL, LABEL, size=15)
+
+
+def slide_29_summary(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "09 · 总结与题单", "ST 表核心速查卡片 & 课后必刷题单", kicker_size=18, title_size=38)
+
+    add_card(s, 64, 154, 560, 404, tone="white", radius=16, accent_top=T.PRIMARY)
+    add_text(s, 92, 176, 504, 34, "ST 表四步核心速查", size=23, color=T.PRIMARY_DARK, bold=True)
+    add_bullets(s, 92, 224, 504, 174, [
         "**定义**：`st[i][j]` = `[i, i + 2^{j} - 1]` 最值。",
-        "**边界**：`st[i][0] = a[i]`（`1 ≤ i ≤ n`）。",
-        "**对数**：`lg[i] = lg[i >> 1] + 1`（`lg[1] = 0`）。",
-        "**查询**：`k = lg[r - l + 1]`，合并左 `l` 与右 `r - 2^{k} + 1`。",
-    ], size=16.5, space_after=10)
+        "**初值**：`st[i][0] = a[i]`，`lg[1] = 0`。",
+        "**递推**：外 `j` 内 `i`，左 `i` 右 `i + 2^{j-1}`。",
+        "**查询**：`k = lg[len]`，合并 `l` 与 `r-2^{k}+1`。",
+    ], size=19.2, space_after=10, line_spacing=1.28)
     add_code_box(
         s, 92, 412, 504,
         [
-            "st[i][j] = max(st[i][j - 1],",
-            "               st[i + (1 << (j - 1))][j - 1]);",
+            "int p = i + (1 << (j - 1));",
+            "st[i][j] = max(st[i][j - 1], st[p][j - 1]);",
             "ans = max(st[l][k], st[r - (1 << k) + 1][k]);",
         ],
         title="st_cheatsheet.cpp", hl_lines=[3],
-        size_px=13.8, line_h_px=24.0, head_h=26, pad_y=10, show_ln=False,
+        size_px=16.5, line_h_px=26.5, head_h=32, pad_y=10, show_ln=False, title_size=15.5, h=132,
     )
 
-    add_card(s, 656, 158, 560, 412, tone="sky", radius=16, accent_top=T.TONES["mint"]["strong"])
-    add_text(s, 684, 184, 504, 30, "第 15 讲课后必刷题单", size=20.5, color=T.PRIMARY_DARK, bold=True)
+    add_card(s, 656, 154, 560, 404, tone="sky", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_text(s, 684, 176, 504, 34, "第 15 讲课后必刷题单", size=23, color=T.PRIMARY_DARK, bold=True)
     add_table(
-        s, 684, 232, 504, 250,
+        s, 682, 222, 508, 308,
         headers=["题号", "题目", "练习重点"],
         rows=[
             ["P3865", "【模板】ST 表", "单表 max + 快读"],
-            ["P2880", "Balanced Lineup", "双表 max - min 差值"],
+            ["P2880", "Balanced Lineup", "双表求极差"],
             ["P1816", "忠诚", "静态区间最小值"],
-            ["P2251", "质量检测", "定长滑动窗口 min"],
-            ["P4155", "国旗计划（进阶）", "倍增跳点综合应用"],
+            ["P2251", "质量检测", "定长滑窗 min"],
+            ["P4155", "国旗计划", "倍增跳点进阶"],
         ],
-        col_widths=[96, 198, 210],
-        header_size=15.5, cell_size=14.8,
+        col_widths=[100, 198, 210],
+        header_size=19, cell_size=18.2,
         aligns=[PP_ALIGN.CENTER, PP_ALIGN.LEFT, PP_ALIGN.LEFT],
     )
-    add_text(s, 684, 506, 504, 42, "下一讲预告（第 16 讲）：**树状数组与线段树入门**", size=16.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
 
-    add_callout(s, 64, 594, 1152, 56, "掌握静态 `O(1)` RMQ 后，第 16 讲我们把数组“动起来”，解锁**动态修改 + 区间查询**！", tone="mint", size=17)
-    add_footer(s, 17, TOTAL, LABEL)
+    add_callout(
+        s, 64, 578, 1152, 70,
+        "下一讲预告（第 16 讲）：**树状数组与线段树入门** — 解锁“动态修改 + 区间查询”！",
+        tone="mint", size=21,
+    )
+    add_footer(s, 29, TOTAL, LABEL, size=15)
 
 
 def build():
@@ -707,21 +1237,33 @@ def build():
     for fn in [
         slide_01_cover,
         slide_02_roadmap,
-        slide_03_binary_lifting,
-        slide_04_lifting_family,
-        slide_05_rmq_problem,
-        slide_06_st_state,
-        slide_07_st_build,
-        slide_08_st_trace,
-        slide_09_query_principle,
-        slide_10_idempotence_and_lg,
-        slide_11_query_trace,
-        slide_12_p3865_intro,
-        slide_13_p3865_code,
-        slide_14_p2880_intro,
-        slide_15_p2880_code,
-        slide_16_pitfalls,
-        slide_17_summary,
+        slide_03_binary_lifting_visual,
+        slide_04_binary_lifting_code,
+        slide_05_lifting_family,
+        slide_06_rmq_problem,
+        slide_07_why_not_prefix,
+        slide_08_idempotence,
+        slide_09_supported_ops,
+        slide_10_st_state,
+        slide_11_state_bounds,
+        slide_12_st_build_visual,
+        slide_13_st_build_code,
+        slide_14_st_trace_1,
+        slide_15_st_trace_2,
+        slide_16_lg_precompute,
+        slide_17_query_visual,
+        slide_18_query_code,
+        slide_19_query_trace,
+        slide_20_p3865_intro,
+        slide_21_p3865_code_1,
+        slide_22_p3865_code_2,
+        slide_23_p2880_intro,
+        slide_24_p2880_code_1,
+        slide_25_p2880_code_2,
+        slide_26_p2880_code_3,
+        slide_27_pitfalls_1,
+        slide_28_pitfalls_2,
+        slide_29_summary,
     ]:
         fn(prs)
     os.makedirs(os.path.dirname(OUT_PATH), exist_ok=True)

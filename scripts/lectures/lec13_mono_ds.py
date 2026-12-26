@@ -1,4 +1,4 @@
-"""生成第 13 讲 PPTX：单调栈与单调队列（CinnamoFan 天空浅蓝白主题，19 页）."""
+"""生成第 13 讲 PPTX：单调栈与单调队列（CinnamoFan 天空浅蓝白主题，34 页投影大字版）."""
 
 import os
 import sys
@@ -28,35 +28,36 @@ from ppt_kit.components import (
     new_deck,
 )
 
-TOTAL = 19
+TOTAL = 34
 LABEL = "CinnamoFan · C++ 算法零基础课程 · 第 13 讲"
 OUT_PATH = os.path.join(ROOT, "docs", "teaching", "courseware", "13-单调栈与单调队列.pptx")
 LOGO_PATH = os.path.join(ROOT, "scripts", "ppt_kit", "assets", "logo_circle.png")
 
 # =====================================================================
-# 核心完整 C++17 代码（用于幻灯片展示 + 独立提取编译自测）
+# 核心完整 C++17 代码（用于幻灯片分栏展示 + 独立提取编译自测）
 # 严格遵循 Allman 大括号、4 空格缩进、Vim = 空格、函数间不空行
 # =====================================================================
 P5788_CODE = [
     "#include <bits/stdc++.h>",
     "#define Maxn 3000000",
     "using namespace std;",
-    "int a[Maxn + 5], st[Maxn + 5], ans[Maxn + 5];",
-    "int main()",
+    "int n, a[Maxn + 5], st[Maxn + 5], ans[Maxn + 5];",
+    "void solve()",
     "{",
-    "    int n, top = 0;",
-    "    scanf(\"%d\", &n);",
-    "    for (int i = 1; i <= n; i++)",
-    "        scanf(\"%d\", &a[i]);",
+    "    int top = 0;",
     "    for (int i = 1; i <= n; i++)",
     "    {",
     "        while (top > 0 && a[st[top]] < a[i])",
-    "        {",
-    "            ans[st[top]] = i;",
-    "            top--;",
-    "        }",
+    "            ans[st[top--]] = i;",
     "        st[++top] = i;",
     "    }",
+    "}",
+    "int main()",
+    "{",
+    "    scanf(\"%d\", &n);",
+    "    for (int i = 1; i <= n; i++)",
+    "        scanf(\"%d\", &a[i]);",
+    "    solve();",
     "    for (int i = 1; i <= n; i++)",
     "    {",
     "        if (i > 1)",
@@ -68,26 +69,56 @@ P5788_CODE = [
     "}",
 ]
 
+HIST_CODE = [
+    "#include <bits/stdc++.h>",
+    "#define Maxn 100000",
+    "using namespace std;",
+    "typedef long long ll;",
+    "int n, h[Maxn + 5], st[Maxn + 5];",
+    "int main()",
+    "{",
+    "    scanf(\"%d\", &n);",
+    "    for (int i = 1; i <= n; i++)",
+    "        scanf(\"%d\", &h[i]);",
+    "    h[n + 1] = 0;",
+    "    int top = 0;",
+    "    ll ans = 0;",
+    "    for (int i = 1; i <= n + 1; i++)",
+    "    {",
+    "        while (top > 0 && h[st[top]] >= h[i])",
+    "        {",
+    "            int ht = h[st[top]];",
+    "            top--;",
+    "            int w = top > 0 ? i - st[top] - 1 : i - 1;",
+    "            ans = max(ans, 1LL * ht * w);",
+    "        }",
+    "        st[++top] = i;",
+    "    }",
+    "    printf(\"%lld\\n\", ans);",
+    "    return 0;",
+    "}",
+]
+
 P1886_CODE = [
     "#include <bits/stdc++.h>",
     "#define Maxn 1000000",
     "using namespace std;",
     "typedef long long ll;",
+    "int n, k, q[Maxn + 5];",
     "ll a[Maxn + 5];",
-    "int q[Maxn + 5];",
-    "int main()",
+    "void solve(int flag)",
     "{",
-    "    int n, k;",
-    "    scanf(\"%d %d\", &n, &k);",
-    "    for (int i = 1; i <= n; i++)",
-    "        scanf(\"%lld\", &a[i]);",
     "    int hh = 1, tt = 0;",
     "    for (int i = 1; i <= n; i++)",
     "    {",
     "        while (hh <= tt && q[hh] <= i - k)",
     "            hh++;",
-    "        while (hh <= tt && a[q[tt]] >= a[i])",
-    "            tt--;",
+    "        if (flag == 0)",
+    "            while (hh <= tt && a[q[tt]] >= a[i])",
+    "                tt--;",
+    "        else",
+    "            while (hh <= tt && a[q[tt]] <= a[i])",
+    "                tt--;",
     "        q[++tt] = i;",
     "        if (i >= k)",
     "        {",
@@ -97,27 +128,48 @@ P1886_CODE = [
     "        }",
     "    }",
     "    printf(\"\\n\");",
-    "    hh = 1, tt = 0;",
+    "}",
+    "int main()",
+    "{",
+    "    scanf(\"%d %d\", &n, &k);",
     "    for (int i = 1; i <= n; i++)",
-    "    {",
-    "        while (hh <= tt && q[hh] <= i - k)",
-    "            hh++;",
-    "        while (hh <= tt && a[q[tt]] <= a[i])",
-    "            tt--;",
-    "        q[++tt] = i;",
-    "        if (i >= k)",
-    "        {",
-    "            if (i > k)",
-    "                printf(\" \");",
-    "            printf(\"%lld\", a[q[hh]]);",
-    "        }",
-    "    }",
-    "    printf(\"\\n\");",
+    "        scanf(\"%lld\", &a[i]);",
+    "    solve(0);",
+    "    solve(1);",
     "    return 0;",
     "}",
 ]
 
 
+def _add_pitfall_card(s, x, y, w, num, title, tone, cause, wrong, right, check):
+    """结构化 4 段避坑卡：触发原因 / 错误写法 / 正确写法 / 自检口诀."""
+    add_card(s, x, y, w, 502, tone="white", radius=16, accent_top=T.TONES[tone]["strong"])
+    add_badge_title_row(s, x + 18, y + 18, w - 36, num, title, tone=tone, r=19, num_size=17, title_size=22)
+
+    bands = [
+        ("触发原因", cause, "amber", 74, 98),
+        ("错误写法", wrong, "pink", 184, 94),
+        ("正确写法", right, "mint", 290, 94),
+        ("自检口诀", check, "sky", 396, 90),
+    ]
+    for label, body, btone, dy, bh in bands:
+        tn = T.TONES[btone]
+        add_rect(s, x + 16, y + dy, w - 32, bh, fill=tn["fill"], border=tn["border"], border_w=1.2, radius=10)
+        add_text(s, x + 28, y + dy + 8, w - 56, 22, label, size=16.5, color=tn["text"], bold=True, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+        add_text(s, x + 28, y + dy + 32, w - 56, bh - 38, body, size=17.5, color=T.TEXT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.26, code_color=tn["text"])
+
+
+def _hdr(s, kicker, title):
+    add_header(s, kicker, title, kicker_size=18, title_size=38)
+
+
+def _ftr(s, page_no):
+    add_footer(s, page_no, TOTAL, LABEL, size=15)
+
+
+# =====================================================================
+# Slide 01: 封面
+# =====================================================================
 def slide_01_cover(prs):
     s = add_blank_slide(prs)
     add_circle(s, 1140, 110, 260, fill="#E8F2FF", border=None)
@@ -127,559 +179,1102 @@ def slide_01_cover(prs):
     add_rect(s, 960, 0, 320, 6, fill="#F497BE", border=None)
 
     if os.path.exists(LOGO_PATH):
-        s.shapes.add_picture(LOGO_PATH, T.px(68), T.px(88), width=T.px(92), height=T.px(92))
-    add_chip(s, 178, 118, 250, 34, "CinnamoFan · 第 13 讲", tone="sky", size=15)
+        s.shapes.add_picture(LOGO_PATH, T.px(68), T.px(84), width=T.px(94), height=T.px(94))
+    add_chip(s, 180, 110, 276, 40, "CinnamoFan · 第 13 讲", tone="sky", size=17.5)
 
-    add_text(s, 72, 208, 650, 134, "单调栈与\n单调队列", size=52, color=T.TEXT, bold=True, line_spacing=1.22)
-    add_text(s, 72, 366, 620, 34, "Monotonic Stack & Monotonic Queue", size=20, color=T.PRIMARY, latin_family=T.F_CODE)
-    add_rect(s, 72, 418, 110, 6, fill=T.PRIMARY, border=None, radius=3)
-    add_text(s, 72, 444, 620, 64, "主动淘汰“永远不可能成为答案”的元素，\n把最近更大值与滑动窗口最值双双压到 **`O(n)`**！", size=18.5, color=T.TEXT_SUB, line_spacing=1.55)
+    add_text(s, 72, 200, 620, 152, "单调栈与\n单调队列", size=58, color=T.TEXT, bold=True, line_spacing=1.18)
+    add_text(s, 72, 372, 600, 38, "Monotonic Stack & Queue", size=22, color=T.PRIMARY, latin_family=T.F_CODE)
+    add_rect(s, 72, 424, 120, 6, fill=T.PRIMARY, border=None, radius=3)
+    add_text(s, 72, 448, 620, 74, "主动淘汰“永远不会成为答案”的元素，\n把最近界与滑动窗口最值压到 **`O(n)`**！", size=21.5, color=T.TEXT_SUB, line_spacing=1.42)
 
-    add_chip(s, 72, 536, 152, 38, "最近更大/更小", tone="sky", size=15)
-    add_chip(s, 238, 536, 156, 38, "滑动窗口最值", tone="mint", size=15)
-    add_chip(s, 408, 536, 148, 38, "摊还 O(n) 证明", tone="violet", size=15)
+    add_chip(s, 72, 548, 178, 44, "最近更大/更小", tone="sky", size=17)
+    add_chip(s, 266, 548, 176, 44, "滑动窗口最值", tone="mint", size=17)
+    add_chip(s, 458, 548, 182, 44, "摊还 O(n) 证明", tone="violet", size=17)
 
-    add_text(s, 72, 642, 600, 30, "C++ 算法零基础课程  ·  作者：Wu Youfan (Ryan1702)", size=15, color=T.TEXT_MUTED)
+    add_text(s, 72, 642, 620, 32, "C++ 算法零基础课程  ·  Wu Youfan (Ryan1702)", size=17, color=T.TEXT_MUTED)
 
-    # 右侧预览卡：单调栈 + 滑动窗口队头队尾
-    add_card(s, 742, 138, 470, 446, tone="white", radius=22, accent_top=T.PRIMARY, border_w=1.6)
-    add_text(s, 774, 166, 406, 28, "本讲核心模型预览", size=17, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER)
-    add_text(s, 774, 206, 406, 24, "滑动窗口 `k = 3`：队头过期出队，队尾压制出队", size=14.8, color=T.TEXT_SUB, bold=True, align=PP_ALIGN.CENTER)
+    # 右侧预览卡
+    add_card(s, 726, 122, 490, 492, tone="white", radius=22, accent_top=T.PRIMARY, border_w=1.6)
+    add_text(s, 754, 152, 434, 34, "本讲两大核心模型预览", size=23, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+    add_text(s, 754, 198, 434, 30, "滑窗 `k = 3`：队头判过期，队尾判压制", size=18.5, color=T.TEXT_SUB, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
 
     add_array_strip(
-        s, 0, 266, ["1", "3", "-1", "-3", "5", "3"],
-        cell_w=56, cell_h=48, gap=8,
+        s, 0, 276, ["1", "3", "-1", "-3", "5", "3"],
+        cell_w=62, cell_h=54, gap=8,
         indices=["", "", "hh", "tt", "", ""],
-        tones=["slate", "slate", "mint", "sky", "white", "white"], size=18,
-        center_in=(742, 470),
+        tones=["slate", "slate", "mint", "sky", "white", "white"],
+        size=20, index_size=16, center_in=(726, 490),
     )
-    add_text(s, 774, 330, 406, 26, "每个下标**最多入队 1 次、出队 1 次** → **摊还 `O(n)`**", size=15, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER)
+    add_text(s, 754, 350, 434, 34, "每个下标最多进 1 次、出 1 次", size=19, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
 
-    add_rect(s, 782, 382, 390, 96, fill=T.TONES["violet"]["fill"], border=T.TONES["violet"]["border"], border_w=1.3, radius=14)
-    add_text(s, 796, 392, 362, 76, "单调栈：只动栈顶 `top`，求最近更大/更小\n单调队列：队头判过期 `hh++`，队尾判压制 `tt--`", size=14.6, color=T.TONES["violet"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.55)
+    add_rect(s, 760, 404, 422, 118, fill=T.TONES["violet"]["fill"], border=T.TONES["violet"]["border"], border_w=1.4, radius=14)
+    add_text(s, 778, 416, 386, 94, "单调栈：只动栈顶 `top`，找最近界\n单调队列：队头 `hh++` 过期\n队尾 `tt--` 压制淘汰", size=18.5, color=T.TONES["violet"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.34)
 
-    add_chip(s, 786, 514, 382, 38, "配套：洛谷 P5788 单调栈 & P1886 滑动窗口", tone="amber", size=14)
+    add_chip(s, 762, 548, 418, 44, "洛谷 P5788 · LC 84 · 洛谷 P1886", tone="amber", size=17.5)
 
 
+# =====================================================================
+# Slide 02: 学习地图
+# =====================================================================
 def slide_02_roadmap(prs):
     s = add_blank_slide(prs)
-    add_header(s, "01 · 学习地图", "这一讲学完，你能掌握什么？")
+    _hdr(s, "01 · 学习地图", "这一讲学完，你能掌握什么？")
 
     cards = [
-        ("01", "单调栈直觉与不变量", "理解“为什么被挡住的元素永远用不上”，\n学会用栈维护单调序列求最近更大/更小值。", "sky", 64, 158),
-        ("02", "存下标与摊还 O(n) 证明", "掌握为什么栈/队列必须**存下标而非数值**，\n用入栈出栈次数看穿 `for` 套 `while` 的线性本质。", "violet", 656, 158),
-        ("03", "单调队列维护窗口最值", "彻底分清**队头过期**（`q[hh] <= i - k`）与\n**队尾压制**（`a[q[tt]] >= a[i]`）两个动作。", "mint", 64, 348),
-        ("04", "两大模板 AC 与避坑", "手推并写出 P5788（`n ≤ 3×10^{6}`）与\nP1886（`n ≤ 10^{6}`）的完整高速 C++17 代码。", "amber", 656, 348),
+        ("01", "单调栈与 4 种变体", "看穿“被挡住永不出头”的规律，\n打通左/右 × 更小/更大全部写法。", "sky", 64, 154),
+        ("02", "存下标与摊还 O(n) 证明", "牢记为什么栈/队列必须存下标，\n用记账法证明双重循环仍是线性。", "violet", 656, 154),
+        ("03", "直方图与贡献法视野", "掌握最大矩形面积（LC 84）代码，\n建立子数组贡献去重的基本直觉。", "amber", 64, 344),
+        ("04", "单调队列与滑动窗口", "分清队头过期与队尾压制两大动作，\n手推并 AC 洛谷 P5788 与 P1886。", "mint", 656, 344),
     ]
     for num, title, desc, tone, x, y in cards:
-        add_card(s, x, y, 560, 162, tone="white", radius=16, accent_left=T.TONES[tone]["strong"])
-        add_badge_title_row(s, x + 26, y + 26, 506, num, title, tone=tone, r=18, num_size=15, title_size=21)
-        add_text(s, x + 76, y + 76, 456, 68, desc, size=16.5, color=T.TEXT_SUB, line_spacing=1.5)
+        add_card(s, x, y, 560, 168, tone="white", radius=16, accent_left=T.TONES[tone]["strong"])
+        add_badge_title_row(s, x + 26, y + 24, 508, num, title, tone=tone, r=19, num_size=17, title_size=23.5)
+        add_text(s, x + 78, y + 76, 456, 74, desc, size=20, color=T.TEXT_SUB, line_spacing=1.36)
 
-    add_callout(s, 64, 550, 1152, 72, "衔接提示：第 11 讲学了普通栈和队列，本讲给它们装上**“单调性约束”**，就能解锁线性最值神器！", tone="sky", size=17.5)
-    add_footer(s, 2, TOTAL, LABEL)
+    add_callout(s, 64, 548, 1152, 86, "衔接第 11 讲：普通栈和队列加上**单调性约束**，\n就能把许多看似 `O(n^{2})`、`O(nk)` 的最值查询压成 **`O(n)`**！", tone="sky", size=21)
+    _ftr(s, 2)
 
 
-def slide_03_monostack_intuition(prs):
+# =====================================================================
+# Slide 03: 单调栈直觉-问题引入
+# =====================================================================
+def slide_03_ms_intro(prs):
     s = add_blank_slide(prs)
-    add_header(s, "02 · 单调栈直觉", "什么是“最近更大元素”？—— 排队看前方更高的人")
+    _hdr(s, "02 · 单调栈直觉", "什么是“最近更大元素”？—— 排队看前方")
 
-    add_card(s, 64, 160, 560, 266, tone="pink", radius=16, accent_top=T.TONES["pink"]["strong"])
-    add_text(s, 94, 188, 500, 30, "暴力做法：每个人都向右傻傻找一遍", size=19.5, color=T.TONES["pink"]["text"], bold=True)
-    add_bullets(s, 94, 236, 500, 168, [
-        "给定数组 `a[1..n]`，对每个 `i` 求右侧第一个**大于 `a[i]`** 的下标。",
-        "暴力二重循环：外层 `i`，内层 `j = i + 1 .. n` 逐个比。",
-        "复杂度 **`O(n^{2})`**。当 `n = 3 × 10^{6}` 时直接超时！",
-    ], size=16.5, bullet_color=T.TONES["pink"]["strong"], space_after=12)
+    add_card(s, 64, 152, 560, 232, tone="pink", radius=16, accent_top=T.TONES["pink"]["strong"])
+    add_text(s, 92, 174, 504, 32, "暴力做法：每个人都向右扫一遍", size=23, color=T.TONES["pink"]["text"], bold=True)
+    add_bullets(s, 92, 218, 504, 150, [
+        "给定 `a[1..n]`，求右侧首个大于 `a[i]` 的下标。",
+        "外层 `i`、内层 `j = i+1..n` 逐个比。",
+        "时间 **`O(n^{2})`**，`n = 3 × 10^{6}` 直接超时！",
+    ], size=20, bullet_color=T.TONES["pink"]["strong"], space_after=10)
 
-    add_card(s, 656, 160, 560, 266, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
-    add_text(s, 686, 188, 500, 30, "单调栈核心思想：矮的遇到高的，当场记账退场！", size=19.5, color=T.TONES["mint"]["text"], bold=True)
-    add_bullets(s, 686, 236, 500, 168, [
-        "还没找到“右边更高的人”的下标，暂时站在**等待栈 `st`** 里。",
-        "新来一个元素 `a[i]`：栈顶只要比 `a[i]` **矮**，它的答案就一定是 `i`！",
-        "把答案记录下来后立刻 `top--` 弹栈，**它再也不需要参与后续比较！**",
-    ], size=16.5, bullet_color=T.TONES["mint"]["strong"], space_after=12)
+    add_card(s, 656, 152, 560, 232, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_text(s, 684, 174, 504, 32, "单调栈：矮的遇高的，当场记账退场", size=23, color=T.TONES["mint"]["text"], bold=True)
+    add_bullets(s, 684, 218, 504, 150, [
+        "还没找到答案的下标，留在栈 `st` 里等。",
+        "新来 `a[i]`：栈顶只要比它矮，答案就是 `i`。",
+        "记录后立刻 `top--`，不再参加后续比较！",
+    ], size=20, bullet_color=T.TONES["mint"]["strong"], space_after=10)
 
-    # 底部小图：柱状示意图（先画水平基准线，再画柱子）
-    add_card(s, 64, 452, 1152, 190, tone="white", radius=16, accent_left=T.PRIMARY)
-    add_text(s, 94, 466, 540, 26, "示例数组 `[1, 4, 2, 3, 5]`：谁先被弹栈？", size=17, color=T.PRIMARY_DARK, bold=True)
-    base_y = 602
-    add_line(s, 110, base_y, 700, base_y, color=T.TEXT_MUTED, width_px=1.6)
-    bars = [("1", 28, "slate", "被4弹"), ("4", 84, "sky", "被5弹"), ("2", 48, "mint", "被3弹"), ("3", 66, "amber", "被5弹"), ("5", 102, "pink", "留栈=0")]
+    add_card(s, 64, 408, 1152, 240, tone="white", radius=16, accent_left=T.PRIMARY)
+    add_text(s, 94, 424, 620, 32, "示例 `[1, 4, 2, 3, 5]`：谁被谁弹走？", size=22, color=T.PRIMARY_DARK, bold=True)
+
+    base_y = 594
+    add_line(s, 108, base_y, 706, base_y, color=T.TEXT_MUTED, width_px=1.8)
+    bars = [
+        ("1", 34, "slate", "被4弹"),
+        ("4", 94, "sky", "被5弹"),
+        ("2", 52, "mint", "被3弹"),
+        ("3", 74, "amber", "被5弹"),
+        ("5", 116, "pink", "留栈=0"),
+    ]
     for idx, (val, bh, tone, note) in enumerate(bars):
-        bx = 148 + idx * 108
+        bx = 138 + idx * 112
         tn = T.TONES[tone]
-        add_rect(s, bx, base_y - bh, 58, bh, fill=tn["fill"], border=tn["strong"], border_w=1.8, radius=6)
-        add_text(s, bx, base_y - bh + 2, 58, min(bh, 26), val, size=14.5, color=tn["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
-        add_text(s, bx - 14, base_y + 6, 86, 22, note, size=14, color=tn["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+        add_rect(s, bx, base_y - bh, 64, bh, fill=tn["fill"], border=tn["strong"], border_w=1.8, radius=6)
+        add_text(s, bx, base_y - bh + 2, 64, min(bh, 30), val, size=18.5, color=tn["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE, line_spacing=1.0)
+        add_text(s, bx - 16, base_y + 8, 96, 26, note, size=16.5, color=tn["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
 
-    add_rect(s, 742, 480, 444, 134, fill=T.TONES["sky"]["fill"], border=T.TONES["sky"]["border"], radius=12)
-    add_text(s, 764, 494, 400, 106, "观察一个**神奇不变量**：\n因为每个比 `a[i]` 小的都被弹走了，\n栈里从栈底到栈顶的**数值**永远保持：\n**`a[st[1]] ≥ a[st[2]] ≥ ... ≥ a[st[top]]`**", size=15.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.5)
-    add_footer(s, 3, TOTAL, LABEL)
+    add_rect(s, 742, 444, 444, 174, fill=T.TONES["sky"]["fill"], border=T.TONES["sky"]["border"], radius=14)
+    add_text(s, 764, 464, 400, 134, "单调不变量（底 → 顶）：\n每次弹走比 `a[i]` 小的元素后，\n栈内数值永远非严格递减：\n**`a[st[1]] ≥ ... ≥ a[st[top]]`**", size=19.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.4)
+    _ftr(s, 3)
 
 
-def slide_04_monostack_template(prs):
+# =====================================================================
+# Slide 04: 单调栈直觉-核心不变量
+# =====================================================================
+def slide_04_ms_dominance(prs):
     s = add_blank_slide(prs)
-    add_header(s, "02 · 核心模板与存下标", "单调栈标准写法：为什么**必须存下标**？")
+    _hdr(s, "02 · 单调栈直觉", "为什么“被更高挡住”就永不出头？")
+
+    add_card(s, 64, 152, 636, 336, tone="white", radius=16, accent_top=T.PRIMARY)
+    add_text(s, 94, 176, 576, 32, "挡住示意：右侧的人只看得见“近且高”", size=23, color=T.PRIMARY_DARK, bold=True)
+
+    # 先画基准线和视线箭头，再画柱子
+    base_y = 428
+    add_line(s, 102, base_y, 654, base_y, color=T.TEXT_MUTED, width_px=1.8)
+    add_arrow(s, 540, 294, 420, 294, color=T.TONES["pink"]["strong"], width_px=2.6)
+    add_text(s, 412, 258, 140, 30, "向左看被挡!", size=17, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER, line_spacing=1.0)
+
+    pillars = [
+        ("j:3", 78, "slate", "被挡住"),
+        ("i:8", 162, "sky", "更高更近"),
+        ("k:5", 112, "mint", "右侧来者"),
+    ]
+    for idx, (lbl, bh, tone, note) in enumerate(pillars):
+        px = 160 + idx * 174
+        tn = T.TONES[tone]
+        add_rect(s, px, base_y - bh, 82, bh, fill=tn["fill"], border=tn["strong"], border_w=2.0, radius=8)
+        add_text(s, px, base_y - bh + 8, 82, 32, lbl, size=19, color=tn["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE, line_spacing=1.0)
+        add_text(s, px - 18, base_y + 10, 118, 28, note, size=17, color=tn["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+
+    add_card(s, 728, 152, 488, 336, tone="violet", radius=16, accent_top=T.TONES["violet"]["strong"])
+    add_text(s, 758, 176, 428, 32, "淘汰逻辑（只要两条同时成立）", size=23, color=T.TONES["violet"]["text"], bold=True)
+    add_bullets(s, 758, 224, 428, 240, [
+        "**更远**：下标 `j < i`，离未来的 `k` 更远。",
+        "**更矮**：值 `a[j] ≤ a[i]`，实力不如 `i`。",
+        "只要 `i` 还在，未来的 `k` 往左找更大值时，一定会先撞上 **`i`**！",
+        "所以 `j` **永久失去资格**，放心弹栈！",
+    ], size=20, bullet_color=T.TONES["violet"]["strong"], space_after=12)
+
+    add_callout(s, 64, 520, 1152, 114, "双向通用法则：无论是**向左找**还是**向右找**，\n一旦某元素同时“位置更劣”且“数值更劣”，它就**永远不会再成为答案**！", tone="mint", size=21)
+    _ftr(s, 4)
+
+
+# =====================================================================
+# Slide 05: 单调栈模板与存下标
+# =====================================================================
+def slide_05_ms_template(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "02 · 核心模板", "单调栈模板：为什么必须存下标？")
 
     add_code_box(
-        s, 64, 158, 610,
+        s, 64, 154, 676,
         [
             "int st[Maxn + 5], top = 0;",
             "for (int i = 1; i <= n; i++)",
             "{",
-            "    // 栈顶元素比当前值小 → 找到右侧首个更大值",
             "    while (top > 0 && a[st[top]] < a[i])",
             "    {",
             "        ans[st[top]] = i;",
             "        top--;",
             "    }",
-            "    st[++top] = i; // 压入下标，不是 a[i]!",
+            "    st[++top] = i; // 存下标，绝不存 a[i]",
             "}",
-            "// 栈中剩余元素右侧无更大值，ans 保持 0",
+            "// 栈中剩余下标无更大值，ans 保持 0",
         ],
-        title="mono_stack_template.cpp", hl_lines=[5, 7, 10],
-        size_px=14.4, line_h_px=27.0, head_h=30, pad_y=12,
+        title="mono_stack.cpp", hl_lines=[4, 6, 9],
+        size_px=18.0, line_h_px=29.0, head_h=36, pad_y=14, title_size=15.5,
     )
 
-    add_card(s, 704, 152, 512, 260, tone="white", radius=16, accent_top=T.TONES["violet"]["strong"])
-    add_text(s, 734, 174, 452, 28, "铁律：栈和队列里一律**存下标 `i`**！", size=19, color=T.TONES["violet"]["text"], bold=True)
-    add_bullets(s, 734, 214, 452, 186, [
-        "**拿到下标就能查值**：`a[st[top]]` 随时取出数值，零额外成本！",
-        "**反过来不行**：只存值 `a[i]` 就丢掉了位置，既填不了 `ans[pos] = i`，也算不出距离 `i - pos`！",
-        "单调队列同理：只存下标才能判断 **`q[hh] <= i - k`** 是否滑出窗口！",
-    ], size=15.0, bullet_color=T.TONES["violet"]["strong"], space_after=8, line_spacing=1.36)
+    add_card(s, 768, 154, 448, 224, tone="white", radius=16, accent_top=T.TONES["violet"]["strong"])
+    add_text(s, 796, 176, 392, 32, "铁律：栈和队列一律存下标！", size=22.5, color=T.TONES["violet"]["text"], bold=True)
+    add_bullets(s, 796, 220, 392, 148, [
+        "有下标就能查值：`a[st[top]]`。",
+        "只存值就丢了位置，填不了 `ans[pos]`。",
+        "也算不出宽度 `R - L - 1` 与滑窗过期！",
+    ], size=19.5, bullet_color=T.TONES["violet"]["strong"], space_after=10)
 
-    # 右下：栈内单调递减示意（竖向叠放）
-    add_card(s, 704, 428, 512, 212, tone="sky", radius=16)
-    add_text(s, 734, 442, 452, 26, "栈内状态（从底到顶非严格递减）", size=16.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER)
-    slots = [("下标 2", "a[2] = 4", "sky"), ("下标 4", "a[4] = 3", "mint"), ("下标 6", "a[6] = 2", "amber")]
+    add_card(s, 768, 400, 448, 240, tone="sky", radius=16)
+    add_text(s, 794, 418, 396, 30, "栈内状态（底 → 顶非严格递减）", size=20.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, line_spacing=1.0)
+
+    add_arrow(s, 1084, 616, 1084, 472, color=T.PRIMARY, width_px=2.6)
+    add_text(s, 1100, 472, 104, 140, "越靠顶\n值越小\n\n`top` 在\n最上方", size=16.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.28)
+
+    slots = [("st[1] = 2", "a = 4", "sky"), ("st[2] = 4", "a = 3", "mint"), ("st[3] = 6", "a = 2", "amber")]
     for idx, (lbl, val, tone) in enumerate(slots):
-        sy = 578 - idx * 42
-        add_rect(s, 760, sy, 230, 34, fill=T.TONES[tone]["fill"], border=T.TONES[tone]["strong"], border_w=1.6, radius=8)
-        add_text(s, 772, sy, 206, 34, f"{lbl}  →  {val}", size=15, color=T.TONES[tone]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
-    add_arrow(s, 1020, 590, 1020, 496, color=T.PRIMARY, width_px=2.4)
-    add_text(s, 1034, 492, 160, 100, "越靠栈顶\n数值越小\n\n`top` 指向\n最新待匹配项", size=14.2, color=T.PRIMARY_DARK, bold=True, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.3)
-    add_footer(s, 4, TOTAL, LABEL)
+        sy = 576 - idx * 54
+        tn = T.TONES[tone]
+        add_rect(s, 794, sy, 266, 44, fill=tn["fill"], border=tn["strong"], border_w=1.8, radius=9)
+        add_text(s, 804, sy, 246, 44, f"{lbl}  →  {val}", size=18, color=tn["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE, line_spacing=1.0)
+
+    add_callout(s, 64, 560, 676, 80, "核心动作只有两步：**先弹掉被击败的栈顶，再把 `i` 压入栈**！", tone="amber", size=20)
+    _ftr(s, 5)
 
 
-def slide_05_amortized_proof(prs):
-    s = add_blank_slide(prs)
-    add_header(s, "02 · 复杂度证明", "为什么 `for` 里套 `while`，总时间依然只是 **`O(n)`**？")
-
-    # 顶部三步记账卡片 + 箭头（先画箭头）
-    add_arrow(s, 408, 268, 456, 268, color=T.PRIMARY, width_px=3.0)
-    add_arrow(s, 804, 268, 852, 268, color=T.TONES["mint"]["strong"], width_px=3.0)
-
-    steps = [
-        ("入栈总次数", "= n", "每个下标 `1..n` 只在 `for` 循环末尾\n执行一次 **`st[++top] = i`**。", "sky", 64),
-        ("出栈总次数", "≤ n", "只有**已经在栈里**的下标才能被弹出；\n弹出后永久离开，绝不重新入栈！", "mint", 460),
-        ("总操作次数", "≤ 2n", "内层 `while` 每转一圈就少一个元素，\n均摊每个元素耗时 **`O(1)`** → 总 **`O(n)`**！", "violet", 856),
-    ]
-    for title, big, desc, tone, x in steps:
-        add_card(s, x, 164, 340, 212, tone="white", radius=16, accent_top=T.TONES[tone]["strong"])
-        add_text(s, x + 20, 184, 300, 26, title, size=18, color=T.TEXT_SUB, bold=True, align=PP_ALIGN.CENTER)
-        add_text(s, x + 20, 216, 300, 56, big, size=40, color=T.TONES[tone]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
-        add_text(s, x + 20, 286, 300, 74, desc, size=15, color=T.TEXT_SUB, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.45)
-
-    add_card(s, 64, 412, 1152, 224, tone="white", radius=16, accent_left=T.TONES["amber"]["strong"])
-    add_text(s, 94, 434, 1088, 30, "别被“单次最多弹 `n` 个”吓到！—— 这叫**摊还分析（Amortized Analysis）**", size=19.5, color=T.TONES["amber"]["text"], bold=True)
-    add_bullets(s, 94, 480, 1088, 134, [
-        "确实可能在某一步（如 `a = [9, 8, 7, 6, 10]` 走到 `10` 时），内层 `while` 一次性弹掉 4 个元素。",
-        "但那意味着前 4 步里 `while` **一次都没执行**！所有步骤加起来，**总弹出数绝不超过总入栈数 `n`**。",
-        "类比存钱罐：每入栈 1 个元素就往里存 1 枚金币，每次弹栈花掉 1 枚金币，总共只存了 `n` 枚，**最多花 `n` 次！**",
-    ], size=16.5, bullet_color=T.TONES["amber"]["strong"], space_after=10)
-    add_footer(s, 5, TOTAL, LABEL)
-
-
+# =====================================================================
+# Slide 06: 4 种单调栈变体总表
+# =====================================================================
 def slide_06_four_variants(prs):
     s = add_blank_slide(prs)
-    add_header(s, "03 · 一通百通", "单调栈 4 种常见问法速查表（只需改 2 个地方）")
+    _hdr(s, "03 · 一通百通", "4 种单调栈变体总表（左/右 × 更小/更大）")
 
     add_table(
-        s, 64, 166, 1152, 330,
-        headers=["要找的目标", "遍历方向", "`while` 弹栈条件", "栈内单调性（底 → 顶）", "典型题目"],
+        s, 64, 158, 1152, 344,
+        headers=["要找的目标", "查答案时机", "`while` 弹栈条件", "栈内单调性", "代表题"],
         rows=[
-            ["右侧第一个**更大** (`>`)", "正序 `1 → n`", "`a[st[top]] < a[i]`", "非严格递减 (`≥`)", "**洛谷 P5788**"],
-            ["右侧第一个**更小** (`<`)", "正序 `1 → n`", "`a[st[top]] > a[i]`", "非严格递增 (`≤`)", "商品折扣 / 下一个更小"],
-            ["左侧第一个**更大** (`>`)", "正序边弹边查", "`a[st[top]] <= a[i]`", "严格递减 (`>`)", "视野问题 / 接雨水"],
-            ["左侧第一个**更小** (`<`)", "正序边弹边查", "`a[st[top]] >= a[i]`", "严格递增 (`<`)", "最大矩形面积 (LC 84)"],
+            ["右侧首个**更大** (`>`)", "弹栈时填 `ans[st[top]]=i`", "`a[st[top]] < a[i]`", "非严格递减 (`≥`)", "P5788"],
+            ["右侧首个**更小** (`<`)", "弹栈时填 `ans[st[top]]=i`", "`a[st[top]] > a[i]`", "非严格递增 (`≤`)", "商品折扣"],
+            ["左侧首个**更大** (`>`)", "弹完取新栈顶 `st[top]`", "`a[st[top]] <= a[i]`", "严格递减 (`>`)", "发射站"],
+            ["左侧首个**更小** (`<`)", "弹完取新栈顶 `st[top]`", "`a[st[top]] >= a[i]`", "严格递增 (`<`)", "LC 84"],
         ],
-        col_widths=[250, 175, 250, 237, 240],
-        header_size=15.8, cell_size=15.2,
+        col_widths=[274, 294, 244, 210, 130],
+        header_size=19.5, cell_size=18.5,
         aligns=[PP_ALIGN.LEFT, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
         row_tones=["sky", None, "mint", None],
     )
 
-    add_callout(s, 64, 528, 1152, 108, "看懂“**查左边**”的小技巧：正序遍历时，**先弹掉不符合条件的栈顶**，\n此时**新的栈顶 `st[top]`**（若非空）就是左侧第一个满足条件的位置！最后再压入 `i`！", tone="violet", size=17)
-    add_footer(s, 6, TOTAL, LABEL)
+    add_callout(s, 64, 534, 1152, 106, "记忆口诀：**找谁就维护反方向单调**！找更大维护**递减栈**，找更小维护**递增栈**；\n查左边看**弹完的新栈顶**，查右边在**被弹出那一刻**记账！", tone="violet", size=20.5)
+    _ftr(s, 6)
 
 
-def slide_07_p5788_intro(prs):
+# =====================================================================
+# Slide 07: 查左边 vs 查右边 & 严格 vs 非严格
+# =====================================================================
+def slide_07_left_right_tips(prs):
     s = add_blank_slide(prs)
-    add_header(s, "04 · 例题 1 转化", "洛谷 P5788：【模板】单调栈（`n ≤ 3 × 10^{6}`）")
+    _hdr(s, "03 · 一通百通", "查左边 vs 查右边，以及 `<` 与 `<=` 怎么选？")
 
-    add_card(s, 64, 158, 620, 250, tone="white", radius=16, accent_left=T.PRIMARY)
-    add_text(s, 92, 182, 564, 30, "题目描述与数据范围", size=19.5, color=T.TEXT, bold=True)
-    add_bullets(s, 92, 226, 564, 166, [
-        "给出项数为 `n` 的整数数列 `a[1..n]`（`1 ≤ n ≤ 3 × 10^{6}`，`1 ≤ a[i] ≤ 10^{9}`）。",
-        "定义 `f(i)` 为第 `i` 个元素**之后第一个严格大于 `a[i]`** 的元素下标。",
-        "若右侧不存在这样的元素，则 `f(i) = 0`。",
-    ], size=16.5, space_after=12)
+    add_card(s, 64, 152, 560, 260, tone="sky", radius=16, accent_top=T.PRIMARY)
+    add_text(s, 92, 174, 504, 32, "正序 1 → n 找“左侧第一个更小”", size=23, color=T.PRIMARY_DARK, bold=True)
+    add_bullets(s, 92, 220, 504, 176, [
+        "弹栈：`while (top && a[st[top]] >= a[i]) top--;`",
+        "弹完后：栈非空则 **`L[i] = st[top]`**，否则 `0`。",
+        "为什么用 `>=`？相等元素不满足“严格更小”，必须一起弹走！",
+    ], size=19.5, bullet_color=T.PRIMARY, space_after=10)
 
-    add_card(s, 712, 158, 504, 250, tone="amber", radius=16, accent_top=T.TONES["amber"]["strong"])
-    add_text(s, 740, 182, 448, 30, "卡常提醒：`n = 3 × 10^{6}`！", size=19.5, color=T.TONES["amber"]["text"], bold=True)
-    add_bullets(s, 740, 226, 448, 166, [
-        "读入/输出各 300 万个整数！",
-        "强烈建议用 **`scanf / printf`**，速度稳过。",
-        "全局数组 `a, st, ans` 各约 12 MB，总计约 36 MB（开在全局区不爆栈）。",
-    ], size=16, bullet_color=T.TONES["amber"]["strong"], space_after=10)
-
-    add_card(s, 64, 434, 1152, 206, tone="sky", radius=16)
-    add_text(s, 94, 452, 1088, 28, "官方样例：`n = 5`  |  输入：`1 4 2 3 5`  →  预期输出：**`2 5 4 5 0`**", size=17.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER)
-    add_array_strip(
-        s, 0, 514, ["1", "4", "2", "3", "5"],
-        cell_w=108, cell_h=48, gap=24,
-        indices=["i=1 → ans=2", "i=2 → ans=5", "i=3 → ans=4", "i=4 → ans=5", "i=5 → ans=0"],
-        tones=["white", "sky", "mint", "amber", "pink"], size=21,
-        center_in=(64, 1152),
-    )
-    add_text(s, 94, 578, 1088, 32, "特别注意：**相同的值不算“大于”**！若 `a = [2, 2, 3]`，前两个 `2` 的答案都是 **`3`**！", size=15.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
-    add_footer(s, 7, TOTAL, LABEL)
-
-
-def slide_08_p5788_trace(prs):
-    s = add_blank_slide(prs)
-    add_header(s, "04 · 例题 1 手推", "单调栈逐步追踪：`a = [1, 4, 2, 3, 5]`")
+    add_card(s, 656, 152, 560, 260, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_text(s, 684, 174, 504, 32, "正序 1 → n 找“右侧第一个更大”", size=23, color=T.TONES["mint"]["text"], bold=True)
+    add_bullets(s, 684, 220, 504, 176, [
+        "弹栈：`while (top && a[st[top]] < a[i])`",
+        "被弹出者找到答案：**`ans[st[top]] = i`**。",
+        "为什么用 `<`？遇到相等的值不算严格更大，不能弹出！",
+    ], size=19.5, bullet_color=T.TONES["mint"]["strong"], space_after=10)
 
     add_table(
-        s, 64, 162, 1152, 360,
-        headers=["`i`", "`a[i]`", "与栈顶比较 & 弹栈动作", "记录的答案", "入栈后 `st`（下标）", "对应数值"],
+        s, 64, 438, 1152, 198,
+        headers=["常见写法", "遇到 `[2, 2]` 时怎么处理？", "适用场景"],
         rows=[
-            ["1", "`1`", "栈空，直接入栈", "—", "`[1]`", "`[1]`"],
-            ["2", "`4`", "`a[1]=1 < 4` → 弹出 `1`", "**`ans[1] = 2`**", "`[2]`", "`[4]`"],
-            ["3", "`2`", "`a[2]=4 < 2` 不成立，停止", "—", "`[2, 3]`", "`[4, 2]`"],
-            ["4", "`3`", "`a[3]=2 < 3` → 弹出 `3`；`4 < 3` 否", "**`ans[3] = 4`**", "`[2, 4]`", "`[4, 3]`"],
-            ["5", "`5`", "`a[4]=3 < 5` 弹 `4`；`a[2]=4 < 5` 弹 `2`", "**`ans[4]=5, ans[2]=5`**", "`[5]`", "`[5]`"],
-            ["结束", "—", "栈中剩余下标 `5`，右侧无更大值", "`ans[5] = 0`", "`[5]`", "`[5]`"],
+            ["**严格**（`<` / `>`）", "第二个 `2` **不弹**第一个 `2`", "右侧首个严格更大（P5788）"],
+            ["**非严格**（`<=` / `>=`）", "第二个 `2` **弹掉**第一个 `2`", "左侧首个严格更小（LC 84）"],
         ],
-        col_widths=[74, 80, 384, 232, 198, 184],
-        header_size=15.5, cell_size=15,
-        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.LEFT, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
-        row_tones=[None, "sky", None, "mint", "amber", "pink"],
+        col_widths=[280, 412, 460],
+        header_size=19.5, cell_size=19,
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.LEFT],
+        row_tones=["amber", "violet"],
+    )
+    _ftr(s, 7)
+
+
+# =====================================================================
+# Slide 08: 摊还 O(n) 严格证明-记账法
+# =====================================================================
+def slide_08_amortized_proof(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "04 · 复杂度证明", "摊还 O(n) 证明：for 套 while 为何是线性？")
+
+    add_arrow(s, 404, 268, 460, 268, color=T.PRIMARY, width_px=3.0)
+    add_arrow(s, 800, 268, 856, 268, color=T.TONES["mint"]["strong"], width_px=3.0)
+
+    steps = [
+        ("入栈总次数", "= n", "每个下标 `1..n` 只在循环末尾\n执行 1 次 **`st[++top] = i`**", "sky", 64),
+        ("出栈总次数", "≤ n", "只有已在栈内的下标能被弹；\n弹出后**永久离开**不回头", "mint", 460),
+        ("总操作次数", "≤ 2n", "内层 `while` 每转一圈就弹 1 个，\n均摊每个元素 **`O(1)`**", "violet", 856),
+    ]
+    for title, big, desc, tone, x in steps:
+        tn = T.TONES[tone]
+        add_card(s, x, 156, 340, 232, tone="white", radius=16, accent_top=tn["strong"])
+        add_text(s, x + 16, 178, 308, 30, title, size=21, color=T.TEXT_SUB, bold=True, align=PP_ALIGN.CENTER, line_spacing=1.0)
+        add_text(s, x + 16, 218, 308, 66, big, size=46, color=tn["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE, line_spacing=1.0)
+        add_text(s, x + 16, 294, 308, 76, desc, size=18.5, color=T.TEXT_SUB, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.32)
+
+    add_card(s, 64, 422, 1152, 218, tone="white", radius=16, accent_left=T.TONES["amber"]["strong"])
+    add_text(s, 94, 444, 1092, 34, "势能 / 存钱罐严格论证（Amortized Analysis）", size=23, color=T.TONES["amber"]["text"], bold=True)
+    add_bullets(s, 94, 490, 1092, 134, [
+        "定义势能 `P` = 当前栈中元素个数（初始 `P_{0} = 0`，始终 **`P_{i} ≥ 0`**）。",
+        "每步压入 1 个元素：存 1 枚金币（`+1`）；每弹出 1 个元素：花掉 1 枚金币（`-1`）。",
+        "总弹出次数 = `n - P_{n} ≤ n`，所以 **`Σ`（内层 `while` 执行次数）`≤ n`**，总时间严格 **`O(n)`**！",
+    ], size=20, bullet_color=T.TONES["amber"]["strong"], space_after=10)
+    _ftr(s, 8)
+
+
+# =====================================================================
+# Slide 09: 摊还 O(n) 最坏演示
+# =====================================================================
+def slide_09_amortized_demo(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "04 · 复杂度证明", "单步暴弹也怕不了：最坏样例 `[9, 8, 7, 6, 10]`")
+
+    add_card(s, 64, 152, 540, 354, tone="white", radius=16, accent_top=T.PRIMARY)
+    add_text(s, 92, 174, 484, 30, "单步弹出数：前面全攒着，最后一次花", size=21.5, color=T.PRIMARY_DARK, bold=True)
+    base_y = 412
+    add_line(s, 96, base_y, 568, base_y, color=T.TEXT_MUTED, width_px=1.8)
+    bars = [
+        ("i=1", 9, "弹0", 24, "sky"),
+        ("i=2", 8, "弹0", 24, "sky"),
+        ("i=3", 7, "弹0", 24, "sky"),
+        ("i=4", 6, "弹0", 24, "sky"),
+        ("i=5", 10, "弹4!", 136, "pink"),
+    ]
+    for idx, (ilbl, _, note, bh, tone) in enumerate(bars):
+        bx = 114 + idx * 88
+        tn = T.TONES[tone]
+        add_rect(s, bx, base_y - bh, 58, bh, fill=tn["fill"], border=tn["strong"], border_w=1.8, radius=6)
+        add_text(s, bx - 10, base_y - bh - 30, 78, 26, note, size=17, color=tn["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+        add_text(s, bx - 10, base_y + 8, 78, 26, ilbl, size=17, color=T.TEXT_SUB, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE, line_spacing=1.0)
+
+    add_text(s, 92, 462, 484, 30, "累计：入栈 5 次 + 出栈 4 次 = **`9 ≤ 2n`**", size=18.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+
+    add_table(
+        s, 632, 152, 584, 354,
+        headers=["`i`", "`a[i]`", "入栈", "本步弹栈", "栈长 `top`"],
+        rows=[
+            ["1", "9", "+1", "0", "1"],
+            ["2", "8", "+1", "0", "2"],
+            ["3", "7", "+1", "0", "3"],
+            ["4", "6", "+1", "0", "4"],
+            ["5", "10", "+1", "**4**", "1"],
+        ],
+        col_widths=[74, 96, 98, 156, 160],
+        header_size=19, cell_size=19,
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
+        row_tones=[None, None, None, None, "pink"],
     )
 
-    add_callout(s, 64, 554, 1152, 82, "最终汇总 `ans[1..5]` = **`2 5 4 5 0`**（与样例完全一致）！\n注意每行最后一列对应数值：`[1]`, `[4]`, `[4, 2]`, `[4, 3]`, `[5]` —— 时刻保持**非严格递减**！", tone="mint", size=17)
-    add_footer(s, 8, TOTAL, LABEL)
+    add_callout(s, 64, 538, 1152, 98, "千万别用“单步最多 `O(n)` × 共 `n` 步 = `O(n^{2})`”去吓唬自己！\n**单步高昂是因为前面全免费** —— 总操作数永远被 **`2n`** 死死封顶！", tone="mint", size=21)
+    _ftr(s, 9)
 
 
-def slide_09_p5788_code(prs):
+# =====================================================================
+# Slide 10: P5788 题目转化
+# =====================================================================
+def slide_10_p5788_intro(prs):
     s = add_blank_slide(prs)
-    add_header(s, "04 · 例题 1 代码", "洛谷 P5788：【模板】单调栈 完整 C++17 代码")
+    _hdr(s, "05 · 例题 1 P5788", "洛谷 P5788：【模板】单调栈")
+
+    add_card(s, 64, 154, 620, 240, tone="white", radius=16, accent_left=T.PRIMARY)
+    add_text(s, 94, 178, 560, 32, "题目要求与数据规模", size=23, color=T.TEXT, bold=True)
+    add_bullets(s, 94, 224, 560, 156, [
+        "给出 `n` 个正整数 `a[1..n]`（`1 ≤ n ≤ 3 × 10^{6}`）。",
+        "求每个 `i` **之后首个严格大于 `a[i]`** 的下标 `f(i)`。",
+        "右侧不存在更大元素时，规定 `f(i) = 0`。",
+    ], size=20, space_after=12)
+
+    add_card(s, 712, 154, 504, 240, tone="amber", radius=16, accent_top=T.TONES["amber"]["strong"])
+    add_text(s, 742, 178, 444, 32, "大规模卡常与内存估算", size=23, color=T.TONES["amber"]["text"], bold=True)
+    add_bullets(s, 742, 224, 444, 156, [
+        "读入和输出各 300 万个整数，必须用 `scanf/printf`。",
+        "`a, st, ans` 各约 12 MB，总计约 **36 MB**。",
+        "务必开在**全局区**，严禁开在 `main` 里爆栈！",
+    ], size=19.5, bullet_color=T.TONES["amber"]["strong"], space_after=10)
+
+    add_card(s, 64, 422, 1152, 218, tone="sky", radius=16)
+    add_text(s, 94, 442, 1092, 32, "官方样例：`n = 5`  |  输入 `1 4 2 3 5`  →  输出 **`2 5 4 5 0`**", size=21.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, line_spacing=1.0)
+    add_array_strip(
+        s, 0, 514, ["1", "4", "2", "3", "5"],
+        cell_w=120, cell_h=54, gap=28,
+        indices=["i=1 → 2", "i=2 → 5", "i=3 → 4", "i=4 → 5", "i=5 → 0"],
+        tones=["white", "sky", "mint", "amber", "pink"],
+        size=24, index_size=17, center_in=(64, 1152),
+    )
+    add_text(s, 94, 586, 1092, 32, "易错提醒：相同的值不算“大于”！`[2, 2, 3]` 的答案是 **`3 3 0`**", size=19.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+    _ftr(s, 10)
+
+
+# =====================================================================
+# Slide 11: P5788 完整手推 (1/2)
+# =====================================================================
+def slide_11_p5788_trace1(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "05 · 例题 1 手推", "P5788 手推 (1/2)：i = 1 到 3 追踪")
+
+    cards = [
+        ("1", "i = 1, a[1] = 1", "slate", [
+            "栈空，无元素可比",
+            "直接压入下标 **`1`**",
+            "栈 `st = [1]`",
+            "值 `[1]`",
+        ], 64),
+        ("2", "i = 2, a[2] = 4", "sky", [
+            "`a[1]=1 < 4` → 弹出 `1`",
+            "记账 **`ans[1] = 2`**",
+            "栈空停止，压入 `2`",
+            "栈 `st = [2]`（值 `[4]`）",
+        ], 460),
+        ("3", "i = 3, a[3] = 2", "mint", [
+            "`a[2]=4 < 2` 不成立",
+            "直接停止，不弹栈",
+            "压入下标 `3`",
+            "栈 `[2, 3]`（值 `[4, 2]`）",
+        ], 856),
+    ]
+    for num, title, tone, items, x in cards:
+        tn = T.TONES[tone]
+        add_card(s, x, 160, 360, 336, tone="white", radius=16, accent_top=tn["strong"])
+        add_badge_title_row(s, x + 22, 184, 316, num, title, tone=tone, r=18, num_size=16.5, title_size=22)
+        add_bullets(s, x + 24, 244, 312, 224, items, size=19.5, bullet_color=tn["strong"], space_after=14)
+
+    add_arrow(s, 424, 328, 460, 328, color=T.PRIMARY, width_px=2.8)
+    add_arrow(s, 820, 328, 856, 328, color=T.TONES["mint"]["strong"], width_px=2.8)
+
+    add_callout(s, 64, 530, 1152, 108, "到 `i = 3` 结束：栈里存着下标 `[2, 3]`，对应数值 **`[4, 2]`** 保持**非严格递减**！\n已锁定答案：`ans[1] = 2`；下标 `2` 和 `3` 还在等右侧更高的数。", tone="sky", size=20.5)
+    _ftr(s, 11)
+
+
+# =====================================================================
+# Slide 12: P5788 完整手推 (2/2)
+# =====================================================================
+def slide_12_p5788_trace2(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "05 · 例题 1 手推", "P5788 手推 (2/2)：i = 4 到 5 与汇总")
+
+    add_table(
+        s, 64, 158, 1152, 340,
+        headers=["`i`", "`a[i]`", "比较与弹栈过程", "记下答案", "操作后 `st`（值）"],
+        rows=[
+            ["1~3", "—", "（承接上页）", "`ans[1]=2`", "`[2, 3]` (`[4, 2]`)"],
+            ["4", "`3`", "`a[3]=2 < 3` 弹 `3`；`4 < 3` 停", "**`ans[3]=4`**", "`[2, 4]` (`[4, 3]`)"],
+            ["5", "`5`", "先弹 `4` (`3<5`)，再弹 `2` (`4<5`)", "**`ans[4]=5, ans[2]=5`**", "`[5]` (`[5]`)"],
+            ["结束", "—", "栈内仅剩下标 `5`", "`ans[5]=0`", "`[5]` (`[5]`)"],
+        ],
+        col_widths=[90, 96, 404, 282, 280],
+        header_size=19.5, cell_size=18.5,
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.LEFT, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
+        row_tones=[None, "mint", "amber", "pink"],
+    )
+
+    add_callout(s, 64, 530, 1152, 108, "最终答案汇总：`ans[1..5]` = **`2 5 4 5 0`**（与样例完全一致）！\n注意第 5 步连弹两次：因为栈内是递减的，新来的 `5` 把比它矮的全部清算！", tone="mint", size=20.5)
+    _ftr(s, 12)
+
+
+# =====================================================================
+# Slide 13: P5788 完整代码 (1/2)
+# =====================================================================
+def slide_13_p5788_code1(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "05 · 例题 1 代码", "P5788 完整代码 (1/2)：全局数组与单调栈")
 
     add_code_box(
-        s, 64, 148, 650, P5788_CODE,
-        title="p5788_monostack.cpp", hl_lines=[13, 15, 16, 18],
-        size_px=13.6, line_h_px=16.5, head_h=24, pad_y=6,
+        s, 64, 152, 720, P5788_CODE[:14],
+        title="p5788_part1.cpp (1/2)", hl_lines=[4, 10, 11, 12],
+        size_px=18.0, line_h_px=29.0, head_h=36, pad_y=14, title_size=15.5,
     )
 
-    add_card(s, 742, 148, 474, 166, tone="sky", radius=16)
-    add_text(s, 770, 170, 418, 28, "第 13 行为什么写 `<` 不写 `<=`？", size=18.5, color=T.PRIMARY_DARK, bold=True)
-    add_text(s, 770, 206, 418, 92, "题目要求“**严格大于** `a[i]`”。\n若写成 `<=`，遇到 `[2, 2]` 会误把第二个 `2` 当成第一个 `2` 的答案！", size=15.5, color=T.TEXT, line_spacing=1.5)
+    add_card(s, 812, 152, 404, 224, tone="sky", radius=16, accent_top=T.PRIMARY)
+    add_text(s, 838, 174, 352, 32, "为什么写 `<` 不写 `<=`？", size=22.5, color=T.PRIMARY_DARK, bold=True)
+    add_text(s, 838, 218, 352, 134, "题目要求“**严格大于** `a[i]`”。\n若错写成 `<=`，遇到 `[2, 2]`\n会误把第二个 `2` 当成答案！", size=19.5, color=T.TEXT, line_spacing=1.36)
 
-    add_card(s, 742, 334, 474, 144, tone="mint", radius=16)
-    add_text(s, 770, 356, 418, 28, "剩余元素不用手动清零！", size=18.5, color=T.TONES["mint"]["text"], bold=True)
-    add_text(s, 770, 392, 418, 70, "`ans[]` 开在**全局区**，默认全为 `0`；\n循环结束后仍留在栈里的下标自动输出 `0`！", size=15.5, color=T.TEXT, line_spacing=1.5)
-
-    add_card(s, 742, 498, 474, 144, tone="amber", radius=16)
-    add_text(s, 770, 520, 418, 28, "性能与复杂度", size=18.5, color=T.TONES["amber"]["text"], bold=True)
-    add_bullets(s, 770, 554, 418, 76, [
-        "时间：**`O(n)`** · 空间：**`O(n)`**（约 36 MB）",
-        "输出行末控制空格：`if (i > 1) printf(\" \");`",
-    ], size=15, bullet_color=T.TONES["amber"]["strong"], space_after=6)
-    add_footer(s, 9, TOTAL, LABEL)
+    add_card(s, 812, 396, 404, 226, tone="amber", radius=16, accent_top=T.TONES["amber"]["strong"])
+    add_text(s, 838, 418, 352, 32, "拆解 `ans[st[top--]] = i;`", size=22, color=T.TONES["amber"]["text"], bold=True)
+    add_text(s, 838, 462, 352, 136, "它等价于两句话：\n1. **`ans[st[top]] = i;`**\n2. **`top--;`**（后自减）", size=19.5, color=T.TEXT, line_spacing=1.38)
+    _ftr(s, 13)
 
 
-def slide_10_monoqueue_intuition(prs):
+# =====================================================================
+# Slide 14: P5788 完整代码 (2/2)
+# =====================================================================
+def slide_14_p5788_code2(prs):
     s = add_blank_slide(prs)
-    add_header(s, "05 · 单调队列直觉", "固定长度滑动窗口最值：淘汰“又老又弱”的人！")
+    _hdr(s, "05 · 例题 1 代码", "P5788 完整代码 (2/2)：读入与规范输出")
 
-    add_card(s, 64, 158, 560, 260, tone="pink", radius=16, accent_top=T.TONES["pink"]["strong"])
-    add_text(s, 94, 184, 500, 30, "为什么只用一个 `minVal` 变量不行？", size=19.5, color=T.TONES["pink"]["text"], bold=True)
-    add_bullets(s, 94, 232, 500, 166, [
-        "窗口 `[i - k + 1, i]` 向右滑动时，旧元素会从**左端掉出窗口**。",
-        "如果掉出去的恰巧是最小值 `minVal`，你完全不知道“**第二小的是谁**”！",
-        "暴力重新扫一遍窗口？每步 `O(k)`，总体 **`O(nk)`** 直接超时！",
-    ], size=16.5, bullet_color=T.TONES["pink"]["strong"], space_after=12)
+    add_code_box(
+        s, 64, 152, 720, P5788_CODE[14:],
+        title="p5788_part2.cpp (2/2)", hl_lines=[3, 6, 10, 11],
+        size_px=18.0, line_h_px=29.0, head_h=36, pad_y=14, title_size=15.5, start_ln=15,
+    )
 
-    add_card(s, 656, 158, 560, 260, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
-    add_text(s, 686, 184, 500, 30, "黄金法则：如果你比我老，还没我强，你永无出头之日！", size=18.2, color=T.TONES["mint"]["text"], bold=True)
-    add_bullets(s, 686, 232, 500, 166, [
-        "以求**窗口最小值**为例，新来一个更小的数 `a[i]`。",
-        "队列里排在前面、下标比 `i` 小（**更老，更早过期**）、值还 **`≥ a[i]`**（**更弱**）的元素……",
-        "**现在不是最小，以后也不会再是最小！** 直接从队尾永久踢出！",
-    ], size=16.2, bullet_color=T.TONES["mint"]["strong"], space_after=12)
+    add_card(s, 812, 152, 404, 236, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_text(s, 838, 174, 352, 32, "剩余元素无需手动赋 0", size=22.5, color=T.TONES["mint"]["text"], bold=True)
+    add_text(s, 838, 218, 352, 140, "`ans[]` 开在全局区，默认全 `0`。\n结束后仍在栈里的下标，\n天然保持为 **`0`**！", size=19.5, color=T.TEXT, line_spacing=1.38)
 
-    add_callout(s, 64, 456, 1152, 164, "单调队列（Monotonic Queue）= **两端都能出队的候选人名单**\n• **队头 `hh`（最老且最强）**：负责**过期淘汰** — 滑出窗口 `[i - k + 1, i]` 就踢走；查完最值它就是答案！\n• **队尾 `tt`（最新加入）**：负责**实力压制** — 被新来的 `a[i]` 比下去的弱者当场踢走！", tone="sky", size=17.2)
-    add_footer(s, 10, TOTAL, LABEL)
+    add_card(s, 812, 408, 404, 242, tone="violet", radius=16, accent_top=T.TONES["violet"]["strong"])
+    add_text(s, 838, 430, 352, 32, "格式控制与时空复杂度", size=22.5, color=T.TONES["violet"]["text"], bold=True)
+    add_bullets(s, 838, 474, 352, 146, [
+        "`if (i > 1)` 防行末多余空格。",
+        "时间：**`O(n)`**（最多 `2n` 次）。",
+        "空间：**`O(n)`**（约 36 MB）。",
+    ], size=19.5, bullet_color=T.TONES["violet"]["strong"], space_after=10)
+    _ftr(s, 14)
 
 
-def slide_11_monoqueue_template(prs):
+# =====================================================================
+# Slide 15: 拓展 1 直方图最大矩形直觉
+# =====================================================================
+def slide_15_hist_intuition(prs):
     s = add_blank_slide(prs)
-    add_header(s, "05 · 单调队列模板", "两大出队动作 + 双指针数组模拟骨架")
+    _hdr(s, "06 · 经典拓展", "直方图最大矩形（LC 84）：每根柱子能撑多宽？")
 
-    # 顶部可视化：双端队列示意图（先画箭头再画框）
-    add_card(s, 64, 152, 1152, 134, tone="white", radius=16, accent_top=T.PRIMARY)
-    add_arrow(s, 360, 222, 236, 222, color=T.TONES["pink"]["strong"], width_px=2.8)
-    add_arrow(s, 916, 222, 1044, 222, color=T.TONES["mint"]["strong"], width_px=2.8)
-    add_text(s, 92, 184, 146, 74, "**队头过期**\n`q[hh] <= i-k`\n`hh++`", size=14.2, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.35)
-    add_text(s, 1048, 184, 150, 74, "**队尾压制**\n`a[q[tt]] >= a[i]`\n`tt--`", size=14.2, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.35)
+    add_card(s, 64, 152, 668, 358, tone="white", radius=16, accent_top=T.PRIMARY)
+    add_text(s, 94, 174, 608, 30, "示例 `[2, 1, 5, 6, 2, 3]`：以 `h[3] = 5` 为高向右扩展", size=21, color=T.PRIMARY_DARK, bold=True)
+
+    # 先画基准线和矩形框背景，再画柱子
+    base_y = 450
+    add_line(s, 102, base_y, 690, base_y, color=T.TEXT_MUTED, width_px=1.8)
+    # 高亮 5x2 的最大矩形（柱子 3 和 4，左右对称留 4px）
+    add_rect(s, 302, base_y - 160, 164, 160, fill="#DBEAFE", border=T.PRIMARY_DARK, border_w=2.4, radius=4)
+
+    hs = [2, 1, 5, 6, 2, 3]
+    tones = ["slate", "pink", "sky", "sky", "pink", "slate"]
+    tags = ["", "L[3]=2", "i=3", "可并入", "R[3]=5", ""]
+    for idx, (hv, tn_k, tg) in enumerate(zip(hs, tones, tags)):
+        bx = 122 + idx * 92
+        bh = hv * 32
+        tn = T.TONES[tn_k]
+        add_rect(s, bx, base_y - bh, 64, bh, fill=tn["fill"], border=tn["strong"], border_w=1.8, radius=5)
+        add_text(s, bx, base_y - bh + 4, 64, min(bh, 28), str(hv), size=18.5, color=tn["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE, line_spacing=1.0)
+        if tg:
+            add_text(s, bx - 14, base_y + 10, 92, 26, tg, size=16.5, color=tn["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+
+    add_card(s, 760, 152, 456, 358, tone="violet", radius=16, accent_top=T.TONES["violet"]["strong"])
+    add_text(s, 788, 176, 400, 32, "转化为“两侧首个更矮柱子”", size=22.5, color=T.TONES["violet"]["text"], bold=True)
+    add_bullets(s, 788, 224, 400, 264, [
+        "枚举每根柱子 `i` 作为矩形的**最低高度**。",
+        "向左停在首个更矮 **`L[i]`**（无则 `0`）。",
+        "向右停在首个更矮 **`R[i]`**（无则 `n+1`）。",
+        "可撑开的宽度是 **`R[i] - L[i] - 1`**。",
+    ], size=19.5, bullet_color=T.TONES["violet"]["strong"], space_after=14)
+
+    add_callout(s, 64, 538, 1152, 98, "面积公式：**`area(i) = h[i] × (R[i] - L[i] - 1)`**！\n图例中 `i = 3`：`h = 5, L = 2, R = 5` → 宽 `5 - 2 - 1 = 2` → 面积 **`5 × 2 = 10`**（最优）！", tone="sky", size=20.5)
+    _ftr(s, 15)
+
+
+# =====================================================================
+# Slide 16: 直方图单遍哨兵法思路
+# =====================================================================
+def slide_16_hist_sentinel(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "06 · 经典拓展", "只扫一遍 + 哨兵 `h[n+1] = 0` 的妙招")
+
+    add_table(
+        s, 64, 156, 1152, 344,
+        headers=["`i`", "`h[i]`", "触发弹栈时结算的柱子", "新栈顶 `L`", "宽 `w` & 面积"],
+        rows=[
+            ["2", "1", "弹 `1` (`ht=2`)，栈变空", "`0`", "`w=2-1=1`, area=`2`"],
+            ["5", "2", "弹 `4` (`ht=6`)，新栈顶 `3`", "`3`", "`w=5-3-1=1`, area=`6`"],
+            ["5", "2", "弹 `3` (`ht=5`)，新栈顶 `2`", "`2`", "`w=5-2-1=2`, area=**`10`**"],
+            ["7 (哨兵)", "0", "依次弹 `6, 5, 2` 全部结清", "`5, 2, 0`", "面积 `3, 8, 6`"],
+        ],
+        col_widths=[126, 98, 376, 166, 386],
+        header_size=19.5, cell_size=18.5,
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.LEFT, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
+        row_tones=[None, "sky", "mint", "amber"],
+    )
+
+    add_callout(s, 64, 532, 1152, 106, "维护**严格递增栈**时，一旦 `h[st[top]] >= h[i]` 弹出某柱 `ht`：\n它的**右边界就是 `i`**，**左边界就是弹出后的新栈顶 `st[top]`**！加 `h[n+1] = 0` 确保全部弹完！", tone="violet", size=20)
+    _ftr(s, 16)
+
+
+# =====================================================================
+# Slide 17: 直方图最大矩形代码 (1/2)
+# =====================================================================
+def slide_17_hist_code1(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "06 · 拓展代码", "直方图最大矩形代码 (1/2)：读入与哨兵")
+
+    add_code_box(
+        s, 64, 152, 720, HIST_CODE[:13],
+        title="hist_part1.cpp (1/2)", hl_lines=[4, 11, 13],
+        size_px=18.2, line_h_px=29.5, head_h=36, pad_y=14, title_size=15.5,
+    )
+
+    add_card(s, 812, 152, 404, 218, tone="amber", radius=16, accent_top=T.TONES["amber"]["strong"])
+    add_text(s, 838, 174, 352, 32, "为什么 `ans` 开 `long long`？", size=22, color=T.TONES["amber"]["text"], bold=True)
+    add_text(s, 838, 218, 352, 130, "若 `n = 10^{5}`、`h[i] = 10^{9}`，\n最大面积可达 **`10^{14}`**，\n`int` 会直接溢出 WA！", size=19.5, color=T.TEXT, line_spacing=1.36)
+
+    add_card(s, 812, 382, 404, 218, tone="sky", radius=16, accent_top=T.PRIMARY)
+    add_text(s, 838, 404, 352, 32, "哨兵 `h[n + 1] = 0` 的作用", size=22, color=T.PRIMARY_DARK, bold=True)
+    add_text(s, 838, 448, 352, 134, "柱高均非负，末尾放 `0` 即可迫使\n**所有剩余柱子**全部弹栈结算，\n省掉循环后的补算代码！", size=19.2, color=T.TEXT, line_spacing=1.34)
+    _ftr(s, 17)
+
+
+# =====================================================================
+# Slide 18: 直方图最大矩形代码 (2/2)
+# =====================================================================
+def slide_18_hist_code2(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "06 · 拓展代码", "直方图最大矩形代码 (2/2)：弹栈算面积")
+
+    add_code_box(
+        s, 64, 152, 720, HIST_CODE[13:],
+        title="hist_part2.cpp (2/2)", hl_lines=[3, 7, 8, 10],
+        size_px=17.8, line_h_px=28.5, head_h=36, pad_y=12, title_size=15.5, start_ln=14,
+    )
+
+    add_card(s, 812, 152, 404, 222, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_text(s, 838, 174, 352, 32, "宽度公式的两种情况", size=22.5, color=T.TONES["mint"]["text"], bold=True)
+    add_bullets(s, 838, 218, 352, 140, [
+        "弹完栈非空：`i - st[top] - 1`。",
+        "弹完栈变空：左界为 `0`，宽 **`i - 1`**。",
+        "算面积务必写 `1LL * ht * w` 防溢出！",
+    ], size=19.2, bullet_color=T.TONES["mint"]["strong"], space_after=10)
+
+    add_card(s, 812, 394, 404, 222, tone="violet", radius=16, accent_top=T.TONES["violet"]["strong"])
+    add_text(s, 838, 416, 352, 32, "等高柱子会被算错吗？", size=22.5, color=T.TONES["violet"]["text"], bold=True)
+    add_text(s, 838, 460, 352, 134, "不会！虽然前一根等高柱会提前被弹，但**最右边那根等高柱**最后结算时，一定能撑到完整总宽度！", size=19.2, color=T.TEXT, line_spacing=1.34)
+    _ftr(s, 18)
+
+
+# =====================================================================
+# Slide 19: 拓展 2 贡献法直觉
+# =====================================================================
+def slide_19_contribution(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "06 · 进阶视野", "贡献法求和：每个元素能当几次最小值？")
+
+    add_card(s, 64, 154, 560, 272, tone="white", radius=16, accent_left=T.PRIMARY)
+    add_text(s, 94, 176, 500, 32, "从“枚举区间”反转成“算贡献”", size=23, color=T.PRIMARY_DARK, bold=True)
+    add_bullets(s, 94, 218, 500, 192, [
+        "问题：求所有子数组最小值之和。",
+        "求每个 `a[i]` 的左侧界 `L[i]`、右侧界 `R[i]`。",
+        "左选 `(i - L[i])` 种，右选 `(R[i] - i)` 种。",
+        "贡献：`a[i] × (i - L[i]) × (R[i] - i)`。",
+    ], size=19.5, bullet_color=T.PRIMARY, space_after=10)
+
+    add_card(s, 656, 154, 560, 272, tone="pink", radius=16, accent_top=T.TONES["pink"]["strong"])
+    add_text(s, 686, 176, 500, 32, "去重铁律：一侧严格，一侧非严格！", size=23, color=T.TONES["pink"]["text"], bold=True)
+    add_bullets(s, 686, 218, 500, 192, [
+        "若数组有重复值 `[2, 2]`，两侧都用 `<` 会**重复算两次** `[2, 2]`！",
+        "两侧都用 `<=` 又会**漏算** `[2, 2]`！",
+        "标准解法：左侧找 **`<`**（严格），右侧找 **`<=`**（非严格）。",
+    ], size=19.5, bullet_color=T.TONES["pink"]["strong"], space_after=10)
+
+    add_callout(s, 64, 456, 1152, 176, "看 `[2, 2]` 的归属（下标 1 和 2）：\n• `i = 1`（`L[1] = 0, R[1] = 2`）：只负责子数组 **`[2]`**（`[1..1]`）\n• `i = 2`（`L[2] = 0, R[2] = 3`）：负责 **`[2]`**（`[2..2]`）与 **`[2, 2]`**（`[1..2]`）→ 不重不漏！", tone="violet", size=19.8, align=PP_ALIGN.LEFT)
+    _ftr(s, 19)
+
+
+# =====================================================================
+# Slide 20: 单调队列直觉
+# =====================================================================
+def slide_20_mq_intuition(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "07 · 单调队列直觉", "滑动窗口最值：淘汰“又老又弱”的人")
+
+    add_card(s, 64, 154, 560, 260, tone="pink", radius=16, accent_top=T.TONES["pink"]["strong"])
+    add_text(s, 94, 178, 500, 32, "只用一个 `minVal` 变量为何不行？", size=23, color=T.TONES["pink"]["text"], bold=True)
+    add_bullets(s, 94, 224, 500, 166, [
+        "窗口 `[i - k + 1, i]` 滑动时，旧元素从左端掉出。",
+        "若掉出去的恰好是 `minVal`，你不知道**第二小是谁**！",
+        "重新扫窗口？每步 `O(k)`，总体 **`O(nk)`** 超时！",
+    ], size=20, bullet_color=T.TONES["pink"]["strong"], space_after=12)
+
+    add_card(s, 656, 154, 560, 260, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_text(s, 686, 178, 500, 32, "黄金法则：比我老还比我弱，直接出局", size=22.5, color=T.TONES["mint"]["text"], bold=True)
+    add_bullets(s, 686, 224, 500, 166, [
+        "求**窗口最小值**，新来一个更小的 `a[i]`。",
+        "队列里下标 `< i` 且值 **`≥ a[i]`** 的元素……",
+        "现在和未来都不再是最小！**从队尾永久踢出！**",
+    ], size=19.8, bullet_color=T.TONES["mint"]["strong"], space_after=12)
+
+    add_callout(s, 64, 452, 1152, 180, "单调队列 = **双端都能出队的候选人名单**（存下标！）\n• **队头 `hh`**：负责**过期淘汰** — 滑出窗口 `[i - k + 1, i]` 就踢走；查最值直接取 `a[q[hh]]`！\n• **队尾 `tt`**：负责**实力压制** — 被新来的 `a[i]` 比下去的弱者当场踢走！", tone="sky", size=20.2, align=PP_ALIGN.LEFT)
+    _ftr(s, 20)
+
+
+# =====================================================================
+# Slide 21: 双端队列两大动作可视化
+# =====================================================================
+def slide_21_mq_diagram(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "07 · 单调队列直觉", "两大核心动作：队头过期 vs 队尾压制")
+
+    add_card(s, 64, 154, 1152, 232, tone="white", radius=18, accent_top=T.PRIMARY)
+    # 先画左右箭头，再画数组strip与两侧标签
+    add_arrow(s, 392, 274, 272, 274, color=T.TONES["pink"]["strong"], width_px=3.2)
+    add_arrow(s, 888, 274, 1008, 274, color=T.TONES["mint"]["strong"], width_px=3.2)
+
+    add_rect(s, 84, 206, 184, 136, fill=T.TONES["pink"]["fill"], border=T.TONES["pink"]["strong"], border_w=1.8, radius=12)
+    add_text(s, 92, 218, 168, 112, "**队头过期**\n`q[hh]<=i-k`\n`hh++`", size=18.0, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.3)
+
+    add_rect(s, 1012, 206, 184, 136, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["strong"], border_w=1.8, radius=12)
+    add_text(s, 1020, 218, 168, 112, "**队尾压制**\n`a[q[tt]]>=a[i]`\n`tt--`", size=17.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.3)
 
     add_array_strip(
-        s, 0, 202, ["q[hh]", "…", "…", "q[tt]"],
-        cell_w=122, cell_h=46, gap=14,
+        s, 0, 248, ["q[hh]", "…", "…", "q[tt]"],
+        cell_w=108, cell_h=56, gap=12,
         indices=["最老·最小", "递增", "递增", "最新·最大"],
-        tones=["pink", "sky", "sky", "mint"], size=16,
-        center_in=(360, 556),
+        tones=["pink", "sky", "sky", "mint"],
+        size=18.5, index_size=16, center_in=(392, 496),
     )
 
-    # 左下：模板代码
+    add_card(s, 64, 418, 560, 216, tone="amber", radius=16, accent_left=T.TONES["amber"]["strong"])
+    add_text(s, 94, 440, 500, 32, "为什么过期条件是 `q[hh] <= i - k`？", size=22.5, color=T.TONES["amber"]["text"], bold=True)
+    add_bullets(s, 94, 486, 500, 132, [
+        "当前窗口覆盖 **`[i - k + 1, i]`** 共 `k` 个下标。",
+        "左边界是 `i - k + 1`，所以 `≤ i - k` 已经滑出！",
+        "如 `k = 3, i = 7`：窗口 `[5..7]`，下标 `4` 过期。",
+    ], size=19.5, bullet_color=T.TONES["amber"]["strong"], space_after=8)
+
+    add_card(s, 656, 418, 560, 216, tone="violet", radius=16, accent_left=T.TONES["violet"]["strong"])
+    add_text(s, 686, 440, 500, 32, "空队列初值：`hh = 1, tt = 0`", size=22.5, color=T.TONES["violet"]["text"], bold=True)
+    add_bullets(s, 686, 486, 500, 132, [
+        "队列有效区间是闭区间 **`[hh, tt]`**。",
+        "`hh > tt` 代表空队；非空条件永远写 **`hh <= tt`**。",
+        "首次入队 `q[++tt] = 1` 后变为 `[1, 1]`！",
+    ], size=19.5, bullet_color=T.TONES["violet"]["strong"], space_after=8)
+    _ftr(s, 21)
+
+
+# =====================================================================
+# Slide 22: 单调队列标准模板
+# =====================================================================
+def slide_22_mq_template(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "07 · 单调队列模板", "单调递增队列标准写法（求窗口最小值）")
+
     add_code_box(
-        s, 64, 312, 650,
+        s, 64, 152, 710,
         [
-            "int hh = 1, tt = 0; // 空队列：hh > tt",
+            "int hh = 1, tt = 0; // 空队列 hh > tt",
             "for (int i = 1; i <= n; i++)",
             "{",
-            "    // 1. 队头过期检查（用 if 或 while 均可）",
             "    while (hh <= tt && q[hh] <= i - k)",
-            "        hh++;",
-            "    // 2. 队尾压制淘汰（求最小用 >=，最大用 <=）",
+            "        hh++;              // 1. 队头过期",
             "    while (hh <= tt && a[q[tt]] >= a[i])",
-            "        tt--;",
-            "    q[++tt] = i; // 3. 当前下标入队",
-            "    if (i >= k)  // 4. 窗口满 k 个才输出",
+            "        tt--;              // 2. 队尾压制",
+            "    q[++tt] = i;           // 3. 下标入队",
+            "    if (i >= k)            // 4. 窗口已满",
             "        ans[i] = a[q[hh]];",
             "}",
         ],
-        title="mono_queue_min.cpp", hl_lines=[5, 8, 10, 12],
-        size_px=14.0, line_h_px=21.0, head_h=28, pad_y=8,
+        title="mono_queue_min.cpp", hl_lines=[4, 6, 8, 10],
+        size_px=18.0, line_h_px=29.5, head_h=36, pad_y=14, title_size=15.5,
     )
 
-    # 右下：细节提醒
-    add_card(s, 742, 312, 474, 330, tone="amber", radius=16)
-    add_text(s, 770, 336, 418, 28, "写错一处就全 WA 的 3 个细节", size=19, color=T.TONES["amber"]["text"], bold=True)
-    add_bullets(s, 770, 380, 418, 240, [
-        "**初始状态**：`hh = 1, tt = 0`（而非 `0, 0`）。判空永远是 **`hh <= tt`**！",
-        "**过期条件**：窗口 `[i - k + 1, i]` 左边界是 `i - k + 1`，所以 `q[hh] <= i - k` 即为滑出！",
-        "**顺序别反**：一定要先淘汰队尾、再把 `i` 入队，否则 `a[i]` 会把自己当弱者弹出！",
-        "**窗口未满**：`i < k` 时也要正常维护队列，只是**不输出答案**！",
-    ], size=15.4, bullet_color=T.TONES["amber"]["strong"], space_after=11)
-    add_footer(s, 11, TOTAL, LABEL)
+    add_card(s, 802, 152, 414, 232, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_text(s, 828, 174, 362, 32, "求最大值只需改一个符号！", size=22.5, color=T.TONES["mint"]["text"], bold=True)
+    add_bullets(s, 828, 214, 362, 158, [
+        "最小（递增）：`a[q[tt]] >= a[i]`",
+        "最大（递减）：`a[q[tt]] <= a[i]`",
+        "其余过期、入队、输出完全相同！",
+    ], size=18.8, bullet_color=T.TONES["mint"]["strong"], space_after=10)
+
+    add_card(s, 802, 402, 414, 224, tone="pink", radius=16, accent_top=T.TONES["pink"]["strong"])
+    add_text(s, 828, 422, 362, 32, "为什么 4 步顺序不能乱？", size=22.5, color=T.TONES["pink"]["text"], bold=True)
+    add_bullets(s, 828, 464, 362, 148, [
+        "先入队再弹尾，会把自己弹走！",
+        "未满 `k` 也要入队，只跳过输出。",
+        "每下标最多进出各 1 次 → `O(n)`。",
+    ], size=18.8, bullet_color=T.TONES["pink"]["strong"], space_after=10)
+
+    add_callout(s, 64, 558, 710, 68, "写代码前默念：**先过期 → 再压制 → 后入队 → 满 `k` 查头**！", tone="sky", size=19.2)
+    _ftr(s, 22)
 
 
-def slide_12_stack_vs_queue(prs):
+# =====================================================================
+# Slide 23: 单调栈 vs 单调队列对比
+# =====================================================================
+def slide_23_stack_vs_queue(prs):
     s = add_blank_slide(prs)
-    add_header(s, "05 · 本质对比", "单调栈 vs 单调队列：一表看清区别与共性")
+    _hdr(s, "07 · 本质对比", "单调栈 vs 单调队列：一表看清区别与共性")
 
     add_table(
-        s, 64, 166, 1152, 332,
-        headers=["对比维度", "单调栈（`st[1..top]`）", "单调队列（`q[hh..tt]`）"],
+        s, 64, 156, 1152, 344,
+        headers=["对比维度", "单调栈 `st[1..top]`", "单调队列 `q[hh..tt]`"],
         rows=[
-            ["操作端点", "仅**栈顶 `top`** 进出（LIFO）", "**队头 `hh`** 过期出队 + **队尾 `tt`** 进出（Deque）"],
-            ["窗口长度", "不固定，关心**最近**更大/更小的位置", "**固定长度 `k`**（或左边界单调递增区间）"],
+            ["操作端点", "仅**栈顶 `top`** 进出", "**队头 `hh`** 过期 + **队尾 `tt`** 压制"],
+            ["窗口形态", "不固定，关心**最近**更大/更小界", "**固定长度 `k`**（左界递增）"],
             ["存什么？", "一律存**下标 `i`**", "一律存**下标 `i`**"],
-            ["均摊复杂度", "每个元素最多进/出各 1 次 → **`O(n)`**", "每个元素最多进/出各 1 次 → **`O(n)`**"],
-            ["经典代表题", "洛谷 P5788、最大矩形、接雨水", "洛谷 P1886、滑动窗口 DP 优化"],
+            ["均摊时间", "最多进/出各 1 次 → **`O(n)`**", "最多进/出各 1 次 → **`O(n)`**"],
+            ["代表题目", "P5788、LC 84、贡献法", "P1886、单调队列优化 DP"],
         ],
-        col_widths=[196, 468, 488],
-        header_size=16, cell_size=15.5,
+        col_widths=[188, 470, 494],
+        header_size=19.5, cell_size=18.5,
         aligns=[PP_ALIGN.CENTER, PP_ALIGN.LEFT, PP_ALIGN.LEFT],
         row_tones=["sky", None, "mint", None, "violet"],
     )
 
-    add_callout(s, 64, 530, 1152, 102, "共同灵魂：它们都不是在“暴力存储全部历史”，而是在维护一份**精简的候选人集合**！\n只要满足“一旦某元素失去竞争资格，它就**永远不会再成为答案**”，就可以放心弹出做到 **`O(n)`**！", tone="sky", size=17.2)
-    add_footer(s, 12, TOTAL, LABEL)
+    add_callout(s, 64, 530, 1152, 108, "竞赛工程建议：**优先手写数组 `st[] / q[]` 而非 STL `deque`**！\n连续内存比 `deque` 快 2~5 倍，轻松通吃 `n ≤ 3 × 10^{6}`；记得数组开 **`Maxn + 5`** 且放全局区！", tone="amber", size=20)
+    _ftr(s, 23)
 
 
-def slide_13_p1886_intro(prs):
+# =====================================================================
+# Slide 24: P1886 题目转化
+# =====================================================================
+def slide_24_p1886_intro(prs):
     s = add_blank_slide(prs)
-    add_header(s, "06 · 例题 2 转化", "洛谷 P1886：滑动窗口 /【模板】单调队列")
+    _hdr(s, "08 · 例题 2 P1886", "洛谷 P1886：滑动窗口 /【模板】单调队列")
 
-    add_card(s, 64, 158, 620, 232, tone="white", radius=16, accent_left=T.TONES["mint"]["strong"])
-    add_text(s, 92, 182, 564, 30, "题目描述（`1 ≤ k ≤ n ≤ 10^{6}`）", size=19.5, color=T.TEXT, bold=True)
-    add_bullets(s, 92, 224, 564, 150, [
-        "给定长为 `n` 的序列 `a[1..n]` 和窗口宽度 `k`（元素可能为**负数**）。",
-        "窗口从左向右滑动共 `n - k + 1` 个位置。",
-        "第 1 行输出每个窗口的**最小值**；第 2 行输出每个窗口的**最大值**。",
-    ], size=16.5, bullet_color=T.TONES["mint"]["strong"], space_after=11)
+    add_card(s, 64, 154, 620, 232, tone="white", radius=16, accent_left=T.TONES["mint"]["strong"])
+    add_text(s, 94, 178, 560, 32, "题目要求（`1 ≤ k ≤ n ≤ 10^{6}`）", size=23, color=T.TEXT, bold=True)
+    add_bullets(s, 94, 222, 560, 152, [
+        "给出序列 `a[1..n]`（含**负数**）与窗口宽度 `k`。",
+        "窗口从左到右滑动，共 `n - k + 1` 个窗口。",
+        "第 1 行输出各窗口**最小值**，第 2 行输出**最大值**。",
+    ], size=20, bullet_color=T.TONES["mint"]["strong"], space_after=10)
 
-    add_card(s, 712, 158, 504, 232, tone="violet", radius=16, accent_top=T.TONES["violet"]["strong"])
-    add_text(s, 740, 182, 448, 30, "怎么同时求最小值和最大值？", size=19.5, color=T.TONES["violet"]["text"], bold=True)
-    add_bullets(s, 740, 224, 448, 150, [
-        "最清爽零出错写法：**跑两遍单调队列**！",
-        "第 1 遍用 `a[q[tt]] >= a[i]`（递增队列）直接输出最小值。",
-        "第 2 遍重置 `hh = 1, tt = 0`，改 `<=`（递减队列）输出最大值。",
-    ], size=15.8, bullet_color=T.TONES["violet"]["strong"], space_after=10)
+    add_card(s, 712, 154, 504, 232, tone="violet", radius=16, accent_top=T.TONES["violet"]["strong"])
+    add_text(s, 742, 178, 444, 32, "零出错写法：封装函数跑两遍", size=23, color=T.TONES["violet"]["text"], bold=True)
+    add_bullets(s, 742, 222, 444, 152, [
+        "第 1 遍 `solve(0)` 递增队列求最小值。",
+        "第 2 遍 `solve(1)` 递减队列求最大值。",
+        "每次进函数重置 **`hh = 1, tt = 0`**！",
+    ], size=19.8, bullet_color=T.TONES["violet"]["strong"], space_after=10)
 
-    add_card(s, 64, 418, 1152, 222, tone="sky", radius=16)
-    add_text(s, 94, 436, 1088, 28, "官方样例：`n = 8, k = 3`  |  序列：`1 3 -1 -3 5 3 6 7`", size=17.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER)
+    add_card(s, 64, 412, 1152, 230, tone="sky", radius=16)
+    add_text(s, 94, 430, 1092, 30, "官方样例：`n = 8, k = 3`  |  序列 `1 3 -1 -3 5 3 6 7`", size=21.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, line_spacing=1.0)
     add_array_strip(
         s, 0, 496, ["1", "3", "-1", "-3", "5", "3", "6", "7"],
-        cell_w=82, cell_h=46, gap=14,
+        cell_w=92, cell_h=50, gap=16,
         indices=["1", "2", "3", "4", "5", "6", "7", "8"],
-        tones=["sky", "sky", "sky", "white", "white", "white", "white", "white"], size=20,
-        center_in=(64, 1152),
+        tones=["sky", "sky", "sky", "white", "white", "white", "white", "white"],
+        size=22, index_size=16, center_in=(64, 1152),
     )
-    add_text(s, 94, 560, 1088, 60, "输出第 1 行（最小值）：**`-1 -3 -3 -3 3 3`**\n输出第 2 行（最大值）：**`3 3 5 5 6 7`**", size=16.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.5)
-    add_footer(s, 13, TOTAL, LABEL)
+    add_text(s, 94, 562, 1092, 66, "最小值输出：**`-1 -3 -3 -3 3 3`**\n最大值输出：**`3 3 5 5 6 7`**", size=20, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.34)
+    _ftr(s, 24)
 
 
-def slide_14_p1886_trace(prs):
+# =====================================================================
+# Slide 25: P1886 最小值追踪 (1/2)
+# =====================================================================
+def slide_25_p1886_trace1(prs):
     s = add_blank_slide(prs)
-    add_header(s, "06 · 例题 2 手推", "单调递增队列追踪（求窗口最小值，`k = 3`）")
+    _hdr(s, "08 · 例题 2 手推", "P1886 最小值追踪 (1/2)：i = 1 到 4")
 
     add_table(
-        s, 64, 152, 1152, 424,
-        headers=["`i`", "`a[i]`", "窗口范围", "队头过期？", "队尾压制动作", "操作后 `q`（下标:值）", "输出 min"],
+        s, 64, 158, 1152, 344,
+        headers=["`i`", "`a[i]`", "窗口", "队头过期？", "队尾压制", "队列 `q` (下标:值)", "输出 min"],
         rows=[
             ["1", "`1`", "未满", "否", "—", "`[1:1]`", "—"],
-            ["2", "`3`", "未满", "否", "`1 < 3` 停", "`[1:1, 2:3]`", "—"],
+            ["2", "`3`", "未满", "否", "`1<3` 停", "`[1:1, 2:3]`", "—"],
             ["3", "`-1`", "`[1..3]`", "否", "弹 `2, 1`", "`[3:-1]`", "**`-1`**"],
             ["4", "`-3`", "`[2..4]`", "否", "弹 `3`", "`[4:-3]`", "**`-3`**"],
-            ["5", "`5`", "`[3..5]`", "否 (`4>2`)", "`-3 < 5` 停", "`[4:-3, 5:5]`", "**`-3`**"],
-            ["6", "`3`", "`[4..6]`", "否 (`4>3`)", "弹 `5`", "`[4:-3, 6:3]`", "**`-3`**"],
-            ["7", "`6`", "`[5..7]`", "**踢 `4` (`4≤4`)**", "`3 < 6` 停", "`[6:3, 7:6]`", "**`3`**"],
-            ["8", "`7`", "`[6..8]`", "否 (`6>5`)", "`6 < 7` 停", "`[6:3, 7:6, 8:7]`", "**`3`**"],
         ],
-        col_widths=[56, 74, 128, 166, 178, 398, 152],
-        header_size=15, cell_size=14.4,
+        col_widths=[64, 86, 126, 146, 180, 386, 164],
+        header_size=19, cell_size=18.5,
         aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.LEFT, PP_ALIGN.CENTER],
-        row_tones=[None, None, "mint", "mint", "mint", "mint", "amber", "mint"],
+        row_tones=[None, None, "mint", "mint"],
     )
 
-    add_callout(s, 64, 594, 1152, 54, "看 **`i = 7`** 那一行：最小值 `-3`（下标 `4`）终于过期被踢走，**排第二的 `3`（下标 `6`）顺位接班成队头！**", tone="amber", size=16.2)
-    add_footer(s, 14, TOTAL, LABEL)
+    add_callout(s, 64, 534, 1152, 102, "看 **`i = 3`** 与 **`i = 4`**：`-1` 和 `-3` 依次到来，把前面又老又大的数**一扫而空**！\n队列里只留下当下最强的候选人。", tone="sky", size=20.5)
+    _ftr(s, 25)
 
 
-def slide_15_p1886_code(prs):
+# =====================================================================
+# Slide 26: P1886 最小值追踪 (2/2)
+# =====================================================================
+def slide_26_p1886_trace2(prs):
     s = add_blank_slide(prs)
-    add_header(s, "06 · 例题 2 代码", "洛谷 P1886：滑动窗口 /【模板】单调队列 完整 C++17 代码")
-
-    add_code_box(
-        s, 64, 146, 560, P1886_CODE[:28],
-        title="p1886_part1.cpp (1/2 · 最小值)", hl_lines=[13, 16, 18, 20],
-        size_px=13.6, line_h_px=14.6, head_h=24, pad_y=8,
-    )
-    add_code_box(
-        s, 648, 146, 568, P1886_CODE[28:],
-        title="p1886_part2.cpp (2/2 · 最大值)", hl_lines=[1, 4, 6, 8],
-        size_px=13.6, line_h_px=19.8, head_h=24, pad_y=10, start_ln=29,
-    )
-
-    add_callout(s, 64, 606, 1152, 50, "总时间 **`O(n)`**（两遍均摊线性） · 仅用 `ll a[]` + `int q[]`（约 12 MB） · 样例输出 **`-1 -3 -3 -3 3 3`** / **`3 3 5 5 6 7`**", tone="mint", size=15.8)
-    add_footer(s, 15, TOTAL, LABEL)
-
-
-def slide_16_array_vs_stl(prs):
-    s = add_blank_slide(prs)
-    add_header(s, "07 · 工程选型", "手写数组模拟 vs STL `stack` / `deque`：比赛里用哪个？")
+    _hdr(s, "08 · 例题 2 手推", "P1886 最小值追踪 (2/2)：i = 5 到 8")
 
     add_table(
-        s, 64, 166, 1152, 316,
-        headers=["维度", "手写数组 `st[]` / `q[]`（本讲推荐）", "STL `stack<int>` / `deque<int>`"],
+        s, 64, 158, 1152, 344,
+        headers=["`i`", "`a[i]`", "窗口", "队头过期？", "队尾压制", "队列 `q` (下标:值)", "输出 min"],
         rows=[
-            ["运行速度", "**极快！** 连续数组零动态内存分配", "`deque` 分段存储，常数略大 2~5 倍"],
-            ["适用规模", "通吃 `n ≤ 3 × 10^{6}`（如 P5788）", "`n ≤ 5 × 10^{5}` 稳过，极大范围可能卡常"],
-            ["调试便利度", "`st[1..top]` / `q[hh..tt]` 可直接循环打印", "无法用下标遍历 `stack`"],
-            ["代码长度", "约 6 行核心逻辑，极其简洁", "需调用 `push_back` / `pop_front` / `empty`"],
+            ["5", "`5`", "`[3..5]`", "否 (`4>2`)", "`-3<5` 停", "`[4:-3, 5:5]`", "**`-3`**"],
+            ["6", "`3`", "`[4..6]`", "否 (`4>3`)", "弹 `5`", "`[4:-3, 6:3]`", "**`-3`**"],
+            ["7", "`6`", "`[5..7]`", "**踢 `4` (`4≤4`)**", "`3<6` 停", "`[6:3, 7:6]`", "**`3`**"],
+            ["8", "`7`", "`[6..8]`", "否 (`6>5`)", "`6<7` 停", "`[6:3, 7:6, 8:7]`", "**`3`**"],
         ],
-        col_widths=[204, 480, 468],
-        header_size=16, cell_size=15.6,
-        aligns=[PP_ALIGN.CENTER, PP_ALIGN.LEFT, PP_ALIGN.LEFT],
-        row_tones=["mint", "sky", None, None],
+        col_widths=[64, 86, 126, 174, 170, 382, 150],
+        header_size=19, cell_size=18.2,
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.LEFT, PP_ALIGN.CENTER],
+        row_tones=["mint", "mint", "amber", "mint"],
     )
 
-    add_callout(s, 64, 518, 1152, 108, "实用建议：平时写单调栈/单调队列**优先背手写数组版**（模板短、常数极小、零边界惊喜）！\n注意数组大小一定要开到 **`Maxn + 5`**，并且把 `st[] / q[]` 放在全局区！", tone="sky", size=17)
-    add_footer(s, 16, TOTAL, LABEL)
+    add_callout(s, 64, 534, 1152, 102, "最精彩的一步在 **`i = 7`**：`-3`（下标 `4`）终于过期被踢走，**排第二的 `3`（下标 `6`）顺位接班成队头！**\n最小值序列汇总：**`-1 -3 -3 -3 3 3`**", tone="amber", size=20)
+    _ftr(s, 26)
 
 
-def slide_17_pitfalls(prs):
+# =====================================================================
+# Slide 27: P1886 最大值追踪
+# =====================================================================
+def slide_27_p1886_max_trace(prs):
     s = add_blank_slide(prs)
-    add_header(s, "07 · 避坑清单", "单调栈与单调队列最常见的 6 个低级 Bug")
+    _hdr(s, "08 · 例题 2 手推", "P1886 最大值追踪：改为递减队列求 max")
 
-    pitfalls = [
-        ("1", "栈/队列里存值不存下标", "存了 `a[i]` 就填不了 `ans[idx]`，\n也无法判 `q[hh] <= i - k` 是否过期！", "pink"),
-        ("2", "漏判栈空 / 队空", "每次访问 `st[top]` 或 `q[hh]/q[tt]` 前，必须先写 **`top > 0`** 或 **`hh <= tt`**。", "amber"),
-        ("3", "队列初值写错", "下标从 1 开始写 **`hh = 1, tt = 0`**；判空条件是 `hh > tt`，切勿写成 `hh == tt`！", "violet"),
-        ("4", "入队与弹尾顺序写反", "先 `while` 弹出劣于 `a[i]` 的队尾，**最后**再 `q[++tt] = i`。", "pink"),
-        ("5", "`<` 与 `<=` 混淆", "求**严格**更大用 `a[st[top]] < a[i]`；允许相等时才改成 `<=`！", "amber"),
-        ("6", "`i < k` 就急着输出", "前 `k - 1` 步窗口还没满，必须加 **`if (i >= k)`** 保护再输出 `a[q[hh]]`。", "sky"),
-    ]
-    for idx, (num, title, desc, tone) in enumerate(pitfalls):
-        col = idx % 2
-        row = idx // 2
-        x = 64 + col * 592
-        y = 158 + row * 158
-        add_card(s, x, y, 560, 136, tone="white", radius=14, accent_left=T.TONES[tone]["strong"])
-        add_badge_title_row(s, x + 22, y + 18, 514, num, title, tone=tone, r=16, num_size=14, title_size=19)
-        add_text(s, x + 68, y + 64, 466, 62, desc, size=15.5, color=T.TEXT_SUB, line_spacing=1.45)
-    add_footer(s, 17, TOTAL, LABEL)
-
-
-def slide_18_applications(prs):
-    s = add_blank_slide(prs)
-    add_header(s, "08 · 进阶视野", "学会这两个结构，还能打穿哪些经典题型？")
-
-    cards = [
-        ("直方图最大矩形", "LC 84 · 洛谷 P1950", "对每根柱子 `i`，用单调栈同时求出\n**左右第一个更矮柱子 `L[i], R[i]`**，\n最大面积：\n`h[i] × (R[i] - L[i] - 1)`", "sky"),
-        ("贡献法求和", "子数组最值之和", "算每个 `a[i]` 能作为多少个子数组的\n最小值，用单调栈定边界（注意一侧\n用 `<`、另一侧用 `<=` 防重复计数）。", "violet"),
-        ("单调队列优化 DP", "普及+/提高 常见", "当转移方程形如：\n`dp[i] = min(dp[j]) + w[i]`\n且 `j ∈ [i - k, i - 1]`，\n套单调队列从 `O(nk)` 降为 **`O(n)`**！", "mint"),
-    ]
-    for idx, (title, sub, desc, tone) in enumerate(cards):
-        x = 64 + idx * 396
-        add_card(s, x, 168, 360, 326, tone="white", radius=16, accent_top=T.TONES[tone]["strong"])
-        add_text(s, x + 24, 198, 312, 32, title, size=22, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER)
-        add_chip(s, x + 56, 246, 248, 34, sub, tone=tone, size=14)
-        add_text(s, x + 26, 304, 308, 160, desc, size=16, color=T.TEXT_SUB, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.55)
-
-    add_callout(s, 64, 532, 1152, 92, "现在记住核心口诀就好：**单调栈记账最近界，单调队列滑窗保最值；**\n**存下标、保单调、判空先，摊还线性 `O(n)` 稳拿满！**", tone="amber", size=17.5)
-    add_footer(s, 18, TOTAL, LABEL)
-
-
-def slide_19_summary(prs):
-    s = add_blank_slide(prs)
-    add_header(s, "09 · 总结与练习", "一页回顾第 13 讲核心要点 & 课后必刷题单")
-
-    add_card(s, 64, 158, 560, 412, tone="white", radius=16, accent_top=T.PRIMARY)
-    add_text(s, 92, 184, 504, 30, "本讲必须带走的 5 条铁律", size=20.5, color=T.PRIMARY_DARK, bold=True)
-    add_bullets(s, 92, 232, 504, 316, [
-        "**一律存下标**：既能取 `a[idx]`，又能算位置和过期。",
-        "**单调栈**：`top > 0 && a[st[top]] < a[i]` 弹栈记答案。",
-        "**单调队列**：先判队头过期 `q[hh] <= i - k`，再判队尾压制。",
-        "**摊还 `O(n)`**：每个元素最多进 1 次、出 1 次，总操作 `≤ 2n`。",
-        "**大范围 I/O**：`n ≥ 10^{6}` 果断用 `scanf / printf`。",
-    ], size=16.5, space_after=14)
-
-    add_card(s, 656, 158, 560, 412, tone="sky", radius=16, accent_top=T.TONES["mint"]["strong"])
-    add_text(s, 684, 184, 504, 30, "第 13 讲课后必刷题单", size=20.5, color=T.PRIMARY_DARK, bold=True)
     add_table(
-        s, 684, 232, 504, 250,
-        headers=["题号", "题目", "练习重点"],
+        s, 64, 158, 1152, 344,
+        headers=["关键步 `i`", "`a[i]`", "窗口", "队头/队尾动作", "操作后 `q` (下标:值)", "输出 max"],
         rows=[
-            ["P5788", "【模板】单调栈", "右侧首个更大下标"],
-            ["P1886", "滑动窗口", "队头过期 + 队尾压制"],
-            ["P1901", "发射站", "左右双向单调栈"],
-            ["P2866", "Bad Hair Day", "单调栈统计可见数量"],
-            ["P1440", "求 m 区间内最小值", "单调队列变体入门"],
+            ["3", "`-1`", "`[1..3]`", "`1` 已于 `i=2` 被 `3` 弹", "`[2:3, 3:-1]`", "**`3`**"],
+            ["4", "`-3`", "`[2..4]`", "队头 `2` 未过期", "`[2:3, 3:-1, 4:-3]`", "**`3`**"],
+            ["5", "`5`", "`[3..5]`", "踢 `2`，弹 `4, 3`", "`[5:5]`", "**`5`**"],
+            ["6~8", "`3,6,7`", "`[4..8]`", "`6` 弹 `3,5`；`7` 弹 `6`", "`[5:5,6:3]`→`[7:6]`→`[8:7]`", "**`5, 6, 7`**"],
         ],
-        col_widths=[96, 200, 208],
-        header_size=15.5, cell_size=14.8,
+        col_widths=[126, 98, 128, 286, 360, 154],
+        header_size=19, cell_size=18.2,
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.LEFT, PP_ALIGN.LEFT, PP_ALIGN.CENTER],
+        row_tones=[None, "sky", "violet", "mint"],
+    )
+
+    add_callout(s, 64, 534, 1152, 102, "只需把队尾条件改成 **`a[q[tt]] <= a[i]`**（维护单调递减队列），\n最大值输出：**`3 3 5 5 6 7`**（与官方样例完全一致）！", tone="violet", size=20.5)
+    _ftr(s, 27)
+
+
+# =====================================================================
+# Slide 28: P1886 完整代码 (1/3)
+# =====================================================================
+def slide_28_p1886_code1(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "08 · 例题 2 代码", "P1886 代码 (1/3)：全局定义与队头过期")
+
+    add_code_box(
+        s, 64, 152, 720, P1886_CODE[:13],
+        title="p1886_part1.cpp (1/3)", hl_lines=[5, 6, 9, 12],
+        size_px=18.0, line_h_px=29.5, head_h=36, pad_y=14, title_size=15.5,
+    )
+
+    add_card(s, 812, 152, 404, 218, tone="sky", radius=16, accent_top=T.PRIMARY)
+    add_text(s, 838, 174, 352, 32, "`ll a[]` 而 `int q[]`", size=22.5, color=T.PRIMARY_DARK, bold=True)
+    add_text(s, 838, 218, 352, 130, "数组值可能很大（甚至有负数），开 **`ll`** 防溢出；队列里只存**下标**（`≤ 10^{6}`），开 `int` 更省内存！", size=19.2, color=T.TEXT, line_spacing=1.34)
+
+    add_card(s, 812, 382, 404, 218, tone="pink", radius=16, accent_top=T.TONES["pink"]["strong"])
+    add_text(s, 838, 404, 352, 32, "过期判 `while` 还是 `if`？", size=22.5, color=T.TONES["pink"]["text"], bold=True)
+    add_text(s, 838, 448, 352, 134, "滑动步长为 1 时每次最多过期 1 个，用 `if` 也行；养成写 **`while`** 的习惯，变长左界题也能通吃！", size=19.2, color=T.TEXT, line_spacing=1.34)
+    _ftr(s, 28)
+
+
+# =====================================================================
+# Slide 29: P1886 完整代码 (2/3)
+# =====================================================================
+def slide_29_p1886_code2(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "08 · 例题 2 代码", "P1886 代码 (2/3)：队尾压制与窗口输出")
+
+    add_code_box(
+        s, 64, 152, 720, P1886_CODE[13:26],
+        title="p1886_part2.cpp (2/3)", hl_lines=[2, 5, 7, 8],
+        size_px=17.8, line_h_px=29.5, head_h=36, pad_y=14, title_size=15.5, start_ln=14,
+    )
+
+    add_card(s, 812, 152, 404, 218, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_text(s, 838, 174, 352, 32, "`flag` 控制最小 / 最大", size=22.5, color=T.TONES["mint"]["text"], bold=True)
+    add_bullets(s, 838, 218, 352, 134, [
+        "`flag == 0`：用 `>=` 求**最小值**。",
+        "`flag == 1`：用 `<=` 求**最大值**。",
+        "逻辑直白，零三目运算符负担。",
+    ], size=19.2, bullet_color=T.TONES["mint"]["strong"], space_after=8)
+
+    add_card(s, 812, 382, 404, 218, tone="amber", radius=16, accent_top=T.TONES["amber"]["strong"])
+    add_text(s, 838, 404, 352, 32, "为什么加 `if (i >= k)`？", size=22.5, color=T.TONES["amber"]["text"], bold=True)
+    add_text(s, 838, 448, 352, 134, "当 `i < k` 时窗口元素不足 `k` 个，必须继续维护队列，但**绝不能提前输出答案**！", size=19.2, color=T.TEXT, line_spacing=1.34)
+    _ftr(s, 29)
+
+
+# =====================================================================
+# Slide 30: P1886 完整代码 (3/3)
+# =====================================================================
+def slide_30_p1886_code3(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "08 · 例题 2 代码", "P1886 代码 (3/3)：main 两次调用 AC")
+
+    add_code_box(
+        s, 64, 152, 720, P1886_CODE[26:],
+        title="p1886_part3.cpp (3/3)", hl_lines=[6, 7, 9, 10],
+        size_px=18.2, line_h_px=32.5, head_h=36, pad_y=14, title_size=15.5, start_ln=27,
+    )
+
+    add_card(s, 812, 152, 404, 218, tone="violet", radius=16, accent_top=T.TONES["violet"]["strong"])
+    add_text(s, 838, 174, 352, 32, "重置 `hh, tt` 无需清空 `q[]`", size=22, color=T.TONES["violet"]["text"], bold=True)
+    add_text(s, 838, 218, 352, 136, "第 2 遍调用 `solve(1)` 时，局部变量 **`hh = 1, tt = 0`** 会自动重新定义有效区间，旧数据全被覆盖！", size=19.2, color=T.TEXT, line_spacing=1.34)
+
+    add_card(s, 812, 390, 404, 216, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_text(s, 838, 412, 352, 32, "复杂度与内存验收", size=22.5, color=T.TONES["mint"]["text"], bold=True)
+    add_bullets(s, 838, 456, 352, 134, [
+        "时间：**`O(n)`**（两遍均摊线性）。",
+        "空间：**`O(n)`**（仅约 12 MB）。",
+        "输出行末用 `if (i > k)` 控制空格。",
+    ], size=19.2, bullet_color=T.TONES["mint"]["strong"], space_after=8)
+    _ftr(s, 30)
+
+
+# =====================================================================
+# Slide 31: 单调队列优化 DP 视野
+# =====================================================================
+def slide_31_mq_dp(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "09 · 进阶视野", "单调队列优化 DP：从 O(nk) 压到 O(n)")
+
+    add_card(s, 64, 152, 1152, 156, tone="sky", radius=16, accent_left=T.PRIMARY)
+    add_text(s, 96, 172, 1088, 32, "典型转移方程（区间最值型 DP）", size=23, color=T.PRIMARY_DARK, bold=True)
+    add_text(s, 96, 214, 1088, 44, "**`dp[i] = min{ dp[j] } + w[i]`**    （其中 `j` 满足 `i - k ≤ j ≤ i - 1`）", size=24, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+    add_text(s, 96, 264, 1088, 28, "直接暴力枚举 `j` 是 `O(nk)`；注意到 `[i - k, i - 1]` 正好是一个向右滑动的固定窗口！", size=19, color=T.PRIMARY_DARK, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+
+    steps = [
+        ("1", "队头判过期", "移除 **`q[hh] < i - k`** 的\n旧状态，保证候选下标合法。", "pink", 64),
+        ("2", "队头直接转移", "最小 `dp[j]` 就是队头：\n**`dp[i] = dp[q[hh]] + w[i]`**", "mint", 460),
+        ("3", "队尾压制并入队", "弹掉 **`dp[q[tt]] >= dp[i]`**\n的劣状态，再把 `i` 入队。", "violet", 856),
+    ]
+    for num, title, desc, tone, x in steps:
+        tn = T.TONES[tone]
+        add_card(s, x, 338, 360, 186, tone="white", radius=16, accent_top=tn["strong"])
+        add_badge_title_row(s, x + 22, 362, 316, num, title, tone=tone, r=18, num_size=16.5, title_size=22)
+        add_text(s, x + 24, 418, 312, 88, desc, size=19, color=T.TEXT_SUB, line_spacing=1.36)
+
+    add_callout(s, 64, 552, 1152, 86, "只要看到转移窗口**左右边界都单调递增**、且只依赖窗口内的 `min / max`，\n立刻想到用单调队列把复杂度砍掉一个维度 `k`！（如烽火传递、最大子段和限制长度）", tone="amber", size=20)
+    _ftr(s, 31)
+
+
+# =====================================================================
+# Slide 32: 结构化避坑卡 (1/2)
+# =====================================================================
+def slide_32_pitfalls1(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "10 · 避坑指南", "结构化避坑卡 (1/2)：存值、判空与初值")
+
+    _add_pitfall_card(
+        s, 64, 152, 368, "1", "存值不存下标", "pink",
+        "只关注比较大小，\n忘了后面要位置或判过期。",
+        "`st[++top] = a[i];`\n无法填 `ans[idx]`",
+        "`st[++top] = i;`\n取值用 `a[st[top]]`",
+        "栈队存下标，查值加 `a[]`",
+    )
+    _add_pitfall_card(
+        s, 456, 152, 368, "2", "漏判栈空 / 队空", "amber",
+        "直接读 `st[top]` 或 `q[hh]`，\n空栈空队时越界 UB。",
+        "`a[st[top]] < a[i]`\n`q[hh] <= i - k`",
+        "`top > 0 && a[...]`\n`hh <= tt && q[...]`",
+        "访问头尾顶，先写判空前",
+    )
+    _add_pitfall_card(
+        s, 848, 152, 368, "3", "队列初值写错", "violet",
+        "把 1-based 闭区间队列\n误初始化为 `hh=0, tt=0`。",
+        "`hh = 0, tt = 0;`\n`while (hh != tt)`",
+        "`hh = 1, tt = 0;`\n`while (hh <= tt)`",
+        "头一尾零空，非空小于等",
+    )
+    _ftr(s, 32)
+
+
+# =====================================================================
+# Slide 33: 结构化避坑卡 (2/2)
+# =====================================================================
+def slide_33_pitfalls2(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "10 · 避坑指南", "结构化避坑卡 (2/2)：顺序、等号与未满")
+
+    _add_pitfall_card(
+        s, 64, 152, 368, "4", "入队与弹尾反序", "pink",
+        "先把 `i` 塞进队尾，再执行压制淘汰循环。",
+        "`q[++tt] = i;`\n`while (...>=a[i])`",
+        "先 `while` 弹尾\n最后 `q[++tt] = i;`",
+        "先清理弱者，最后请自己",
+    )
+    _add_pitfall_card(
+        s, 456, 152, 368, "5", "`<` 与 `<=` 混淆", "amber",
+        "没分清题目要“严格大于”\n还是“大于等于”。",
+        "P5788 错写成：\n`a[st[top]] <= a[i]`",
+        "严格更大用 **`<`**\n去重/求界用 **`>=`**",
+        "相等算不算？先看题意判",
+    )
+    _add_pitfall_card(
+        s, 848, 152, 368, "6", "窗口未满就输出", "sky",
+        "在 `i < k` 阶段就把队头\n当作窗口最值直接打印。",
+        "无判断直接输出\n`printf(a[q[hh]])`",
+        "`if (i >= k)`\n才输出 `a[q[hh]]`",
+        "前 k-1 维护，满 k 再输出",
+    )
+    _ftr(s, 33)
+
+
+# =====================================================================
+# Slide 34: 本讲总结与课后必刷题单
+# =====================================================================
+def slide_34_summary(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "11 · 总结与练习", "一页回顾第 13 讲要点 & 课后必刷题单")
+
+    add_card(s, 64, 154, 560, 412, tone="white", radius=16, accent_top=T.PRIMARY)
+    add_text(s, 94, 178, 500, 32, "本讲必须带走的 5 条铁律", size=23, color=T.PRIMARY_DARK, bold=True)
+    add_bullets(s, 94, 226, 500, 316, [
+        "**一律存下标**：既能查 `a[idx]`，又能算距离与过期。",
+        "**单调栈**：弹栈记账找右侧界，弹完看顶找左侧界。",
+        "**单调队列**：先判队头过期 `q[hh] <= i-k`，再判队尾。",
+        "**摊还 `O(n)`**：最多进 1 次出 1 次，总操作 `≤ 2n`。",
+        "**工程习惯**：手写全局数组，`n ≥ 10^{6}` 用 `scanf`。",
+    ], size=20, space_after=14)
+
+    add_card(s, 656, 154, 560, 412, tone="sky", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_text(s, 686, 178, 500, 32, "第 13 讲课后必刷题单", size=23, color=T.PRIMARY_DARK, bold=True)
+    add_table(
+        s, 682, 224, 508, 268,
+        headers=["题号", "题目", "重点"],
+        rows=[
+            ["P5788", "【模板】单调栈", "右侧首个更大"],
+            ["P1886", "滑动窗口", "过期 + 压制"],
+            ["P1901", "发射站", "双向单调栈"],
+            ["P2866", "Bad Hair Day", "可见数量统计"],
+            ["P1440", "m 区间最小值", "单调队列变体"],
+        ],
+        col_widths=[98, 206, 204],
+        header_size=19, cell_size=18.2,
         aligns=[PP_ALIGN.CENTER, PP_ALIGN.LEFT, PP_ALIGN.LEFT],
     )
-    add_text(s, 684, 506, 504, 42, "下一讲预告（第 14 讲）：**并查集（DSU）**", size=16.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+    add_text(s, 686, 508, 500, 36, "下讲预告（第 14 讲）：**并查集（DSU）**", size=20, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
 
-    add_callout(s, 64, 594, 1152, 56, "从普通栈/队列迈向单调结构，你已经掌握了竞赛中最锋利的线性优化武器之一！", tone="mint", size=17)
-    add_footer(s, 19, TOTAL, LABEL)
+    add_callout(s, 64, 588, 1152, 64, "主动淘汰不可能的候选人，就是单调结构能做到线性 `O(n)` 的全部秘密！", tone="mint", size=21)
+    _ftr(s, 34)
 
 
 def build():
@@ -687,23 +1282,38 @@ def build():
     for fn in [
         slide_01_cover,
         slide_02_roadmap,
-        slide_03_monostack_intuition,
-        slide_04_monostack_template,
-        slide_05_amortized_proof,
+        slide_03_ms_intro,
+        slide_04_ms_dominance,
+        slide_05_ms_template,
         slide_06_four_variants,
-        slide_07_p5788_intro,
-        slide_08_p5788_trace,
-        slide_09_p5788_code,
-        slide_10_monoqueue_intuition,
-        slide_11_monoqueue_template,
-        slide_12_stack_vs_queue,
-        slide_13_p1886_intro,
-        slide_14_p1886_trace,
-        slide_15_p1886_code,
-        slide_16_array_vs_stl,
-        slide_17_pitfalls,
-        slide_18_applications,
-        slide_19_summary,
+        slide_07_left_right_tips,
+        slide_08_amortized_proof,
+        slide_09_amortized_demo,
+        slide_10_p5788_intro,
+        slide_11_p5788_trace1,
+        slide_12_p5788_trace2,
+        slide_13_p5788_code1,
+        slide_14_p5788_code2,
+        slide_15_hist_intuition,
+        slide_16_hist_sentinel,
+        slide_17_hist_code1,
+        slide_18_hist_code2,
+        slide_19_contribution,
+        slide_20_mq_intuition,
+        slide_21_mq_diagram,
+        slide_22_mq_template,
+        slide_23_stack_vs_queue,
+        slide_24_p1886_intro,
+        slide_25_p1886_trace1,
+        slide_26_p1886_trace2,
+        slide_27_p1886_max_trace,
+        slide_28_p1886_code1,
+        slide_29_p1886_code2,
+        slide_30_p1886_code3,
+        slide_31_mq_dp,
+        slide_32_pitfalls1,
+        slide_33_pitfalls2,
+        slide_34_summary,
     ]:
         fn(prs)
     os.makedirs(os.path.dirname(OUT_PATH), exist_ok=True)

@@ -1,4 +1,4 @@
-"""生成第 25 讲 PPTX：背包 DP 全家桶（CinnamoFan 天空浅蓝白主题，20 页）."""
+"""生成第 25 讲 PPTX：背包 DP 全家桶（CinnamoFan 天空浅蓝白主题，52 页课堂投影大字版）."""
 
 import os
 import sys
@@ -19,6 +19,7 @@ from ppt_kit.components import (
     add_chip,
     add_circle,
     add_code_box,
+    add_flow_node,
     add_footer,
     add_grid,
     add_header,
@@ -29,7 +30,7 @@ from ppt_kit.components import (
     new_deck,
 )
 
-TOTAL = 20
+TOTAL = 52
 LABEL = "CinnamoFan · C++ 算法零基础课程 · 第 25 讲"
 OUT_PATH = os.path.join(ROOT, "docs", "teaching", "courseware", "25-背包DP全家桶.pptx")
 LOGO_PATH = os.path.join(ROOT, "scripts", "ppt_kit", "assets", "logo_circle.png")
@@ -123,7 +124,272 @@ P1776_CODE = [
     "}",
 ]
 
+MIXED_CODE = [
+    "#include <bits/stdc++.h>",
+    "#define Maxw 10000",
+    "using namespace std;",
+    "typedef long long ll;",
+    "ll dp[Maxw + 5];",
+    "void pack01(int w, ll v, int W)",
+    "{",
+    "    for (int j = W; j >= w; j--)",
+    "        dp[j] = max(dp[j], dp[j - w] + v);",
+    "}",
+    "void packInf(int w, ll v, int W)",
+    "{",
+    "    for (int j = w; j <= W; j++)",
+    "        dp[j] = max(dp[j], dp[j - w] + v);",
+    "}",
+    "int main()",
+    "{",
+    "    int n, W;",
+    "    cin >> n >> W;",
+    "    for (int i = 1; i <= n; i++)",
+    "    {",
+    "        int w, v, m;",
+    "        cin >> w >> v >> m;",
+    "        if (m == 0)",
+    "            packInf(w, v, W);",
+    "        else if (m == 1)",
+    "            pack01(w, v, W);",
+    "        else",
+    "        {",
+    "            for (int k = 1; k <= m; k *= 2)",
+    "            {",
+    "                if ((ll)k * w <= W)",
+    "                    pack01(k * w, (ll)k * v, W);",
+    "                m -= k;",
+    "            }",
+    "            if (m > 0 && (ll)m * w <= W)",
+    "                pack01(m * w, (ll)m * v, W);",
+    "        }",
+    "    }",
+    "    cout << dp[W] << '\\n';",
+    "    return 0;",
+    "}",
+]
 
+GROUPED_CODE = [
+    "#include <bits/stdc++.h>",
+    "#define Maxw 1000",
+    "#define Maxg 100",
+    "using namespace std;",
+    "vector<pair<int, int>> grp[Maxg + 5];",
+    "int dp[Maxw + 5];",
+    "int main()",
+    "{",
+    "    int W, n, maxG = 0;",
+    "    cin >> W >> n;",
+    "    for (int i = 1; i <= n; i++)",
+    "    {",
+    "        int w, v, c;",
+    "        cin >> w >> v >> c;",
+    "        grp[c].push_back({w, v});",
+    "        maxG = max(maxG, c);",
+    "    }",
+    "    for (int c = 1; c <= maxG; c++)",
+    "        for (int j = W; j >= 0; j--)",
+    "            for (auto p : grp[c])",
+    "                if (j >= p.first)",
+    "                    dp[j] = max(dp[j],",
+    "                        dp[j - p.first] + p.second);",
+    "    cout << dp[W] << '\\n';",
+    "    return 0;",
+    "}",
+]
+
+TWO_DIM_COST_CODE = [
+    "#include <bits/stdc++.h>",
+    "#define Maxw 400",
+    "#define Maxm 400",
+    "using namespace std;",
+    "int dp[Maxw + 5][Maxm + 5];",
+    "int main()",
+    "{",
+    "    int n, W, M;",
+    "    cin >> n >> W >> M;",
+    "    for (int i = 1; i <= n; i++)",
+    "    {",
+    "        int w, c, v;",
+    "        cin >> w >> c >> v;",
+    "        for (int j = W; j >= w; j--)",
+    "            for (int k = M; k >= c; k--)",
+    "                dp[j][k] = max(dp[j][k],",
+    "                    dp[j - w][k - c] + v);",
+    "    }",
+    "    cout << dp[W][M] << '\\n';",
+    "    return 0;",
+    "}",
+]
+
+EXACT_MAX_CODE = [
+    "#include <bits/stdc++.h>",
+    "#define Maxw 1000",
+    "using namespace std;",
+    "typedef long long ll;",
+    "const ll INF = 1e18;",
+    "ll dp[Maxw + 5];",
+    "int main()",
+    "{",
+    "    int n, W;",
+    "    cin >> n >> W;",
+    "    dp[0] = 0;",
+    "    for (int j = 1; j <= W; j++)",
+    "        dp[j] = -INF;",
+    "    for (int i = 1; i <= n; i++)",
+    "    {",
+    "        int w, v;",
+    "        cin >> w >> v;",
+    "        for (int j = W; j >= w; j--)",
+    "            if (dp[j - w] != -INF)",
+    "                dp[j] = max(dp[j], dp[j - w] + v);",
+    "    }",
+    "    cout << (dp[W] < 0 ? -1 : dp[W]) << '\\n';",
+    "    return 0;",
+    "}",
+]
+
+EXACT_MIN_CODE = [
+    "#include <bits/stdc++.h>",
+    "#define Maxw 10000",
+    "using namespace std;",
+    "const int INF = 1e9;",
+    "int dp[Maxw + 5];",
+    "int main()",
+    "{",
+    "    int n, W;",
+    "    cin >> n >> W;",
+    "    dp[0] = 0;",
+    "    for (int j = 1; j <= W; j++)",
+    "        dp[j] = INF;",
+    "    for (int i = 1; i <= n; i++)",
+    "    {",
+    "        int w;",
+    "        cin >> w;",
+    "        for (int j = w; j <= W; j++)",
+    "            if (dp[j - w] != INF)",
+    "                dp[j] = min(dp[j], dp[j - w] + 1);",
+    "    }",
+    "    cout << (dp[W] >= INF ? -1 : dp[W]) << '\\n';",
+    "    return 0;",
+    "}",
+]
+
+COUNT_UNBOUNDED_CODE = [
+    "#include <bits/stdc++.h>",
+    "#define Maxw 5000",
+    "using namespace std;",
+    "typedef long long ll;",
+    "int w[105];",
+    "ll comb[Maxw + 5], perm[Maxw + 5];",
+    "int main()",
+    "{",
+    "    int n, V;",
+    "    cin >> n >> V;",
+    "    for (int i = 1; i <= n; i++)",
+    "        cin >> w[i];",
+    "    comb[0] = perm[0] = 1;",
+    "    for (int i = 1; i <= n; i++)",
+    "        for (int j = w[i]; j <= V; j++)",
+    "            comb[j] += comb[j - w[i]];",
+    "    for (int j = 1; j <= V; j++)",
+    "        for (int i = 1; i <= n; i++)",
+    "            if (j >= w[i])",
+    "                perm[j] += perm[j - w[i]];",
+    "    cout << comb[V] << ' ' << perm[V] << '\\n';",
+    "    return 0;",
+    "}",
+]
+
+COUNT_01_CODE = [
+    "#include <bits/stdc++.h>",
+    "#define Maxm 10000",
+    "using namespace std;",
+    "int dp[Maxm + 5];",
+    "int main()",
+    "{",
+    "    int n, m;",
+    "    cin >> n >> m;",
+    "    dp[0] = 1;",
+    "    for (int i = 1; i <= n; i++)",
+    "    {",
+    "        int w;",
+    "        cin >> w;",
+    "        for (int j = m; j >= w; j--)",
+    "            dp[j] += dp[j - w];",
+    "    }",
+    "    cout << dp[m] << '\\n';",
+    "    return 0;",
+    "}",
+]
+
+
+# =====================================================================
+# 复用布局辅助函数
+# =====================================================================
+def _add_dual_cards(slide, x, y, w, h, gap, top_spec, bot_spec, bullet_size=19.0):
+    """代码页右侧上下堆叠双卡片：消除右下空白，每卡大标题 + 精炼要点."""
+    h1 = (h - gap) / 2.0
+    for idx, (num, title, items, tone) in enumerate([top_spec, bot_spec]):
+        cy = y + idx * (h1 + gap)
+        add_card(slide, x, cy, w, h1, tone="white", radius=16, accent_left=T.TONES[tone]["strong"])
+        add_badge_title_row(
+            slide, x + 20, cy + 14, w - 36, num, title,
+            tone=tone, r=19, num_size=17, title_size=22.0,
+        )
+        add_bullets(
+            slide, x + 24, cy + 62, w - 44, h1 - 74, items,
+            size=bullet_size, bullet_color=T.TONES[tone]["strong"],
+            space_after=8, line_spacing=1.28,
+        )
+
+
+def _add_pitfall_card(slide, x, y, w, h, num, title, cause, counter, right, motto, tone="pink"):
+    """结构化四栏避坑卡：错因 / 反例 / 正确写法 / 口诀."""
+    add_card(slide, x, y, w, h, tone="white", radius=14, accent_left=T.TONES[tone]["strong"])
+    add_badge_title_row(
+        slide, x + 22, y + 10, w - 44, num, title,
+        tone=tone, r=16, num_size=16, title_size=21.5,
+    )
+    band_y = y + 52
+    band_h = h - 64
+    specs = [
+        ("错因", cause, "slate", 252),
+        ("反例", counter, "pink", 268),
+        ("正确写法", right, "mint", 316),
+        ("口诀", motto, "amber", 232),
+    ]
+    cx = x + 22
+    gap = 12
+    for label, body, btone, bw in specs:
+        tn = T.TONES[btone]
+        add_rect(slide, cx, band_y, bw, band_h, fill=tn["fill"], border=tn["border"], border_w=1.2, radius=10)
+        add_rect(slide, cx, band_y, bw, 28, fill=tn["border"], border=None, radius=8)
+        add_rect(slide, cx, band_y + 16, bw, 12, fill=tn["border"], border=None)
+        add_text(
+            slide, cx + 10, band_y, bw - 20, 28, label,
+            size=16, color=tn["text"], bold=True,
+            valign=MSO_ANCHOR.MIDDLE, align=PP_ALIGN.CENTER, line_spacing=1.0,
+        )
+        add_text(
+            slide, cx + 10, band_y + 30, bw - 20, band_h - 34, body,
+            size=16.5, color=T.TEXT, valign=MSO_ANCHOR.MIDDLE, align=PP_ALIGN.CENTER,
+            line_spacing=1.24, code_color=tn["text"],
+        )
+        cx += bw + gap
+
+
+def _add_hdr(s, kicker, title):
+    add_header(s, kicker, title, kicker_size=18, title_size=38)
+
+
+def _add_ftr(s, pno):
+    add_footer(s, pno, TOTAL, LABEL, size=15)
+
+
+# =====================================================================
+# 01-04：封面、学习地图与背包家族全景总览
+# =====================================================================
 def slide_01_cover(prs):
     s = add_blank_slide(prs)
     add_circle(s, 1140, 110, 260, fill="#E8F2FF", border=None)
@@ -134,455 +400,846 @@ def slide_01_cover(prs):
 
     if os.path.exists(LOGO_PATH):
         s.shapes.add_picture(LOGO_PATH, T.px(68), T.px(88), width=T.px(92), height=T.px(92))
-    add_chip(s, 178, 118, 250, 34, "CinnamoFan · 第 25 讲", tone="sky", size=15)
+    add_chip(s, 178, 115, 272, 40, "CinnamoFan · 第 25 讲", tone="sky", size=17)
 
-    add_text(s, 72, 208, 660, 134, "背包 DP\n全家桶", size=52, color=T.TEXT, bold=True, line_spacing=1.22)
-    add_text(s, 72, 366, 620, 34, "Knapsack Dynamic Programming", size=20, color=T.PRIMARY, latin_family=T.F_CODE)
-    add_rect(s, 72, 418, 110, 6, fill=T.PRIMARY, border=None, radius=3)
-    add_text(s, 72, 444, 620, 64, "从 01 背包倒序、完全背包正序到二进制拆分，\n一次打通竞赛 DP 最经典的“容量决策”模型！", size=18.5, color=T.TEXT_SUB, line_spacing=1.55)
+    add_text(s, 72, 206, 630, 146, "背包 DP\n全家桶", size=56, color=T.TEXT, bold=True, line_spacing=1.18)
+    add_text(s, 72, 372, 620, 36, "Knapsack Dynamic Programming", size=21, color=T.PRIMARY, latin_family=T.F_CODE)
+    add_rect(s, 72, 424, 120, 6, fill=T.PRIMARY, border=None, radius=3)
+    add_text(
+        s, 72, 448, 620, 74,
+        "从 01 倒序、完全正序、二进制拆分到分组/二维费用，\n一次打通竞赛 DP 最经典的“容量决策”全家桶！",
+        size=20.5, color=T.TEXT_SUB, line_spacing=1.44,
+    )
 
-    add_chip(s, 72, 536, 152, 38, "01 背包倒序", tone="sky", size=15)
-    add_chip(s, 238, 536, 156, 38, "完全背包正序", tone="mint", size=15)
-    add_chip(s, 408, 536, 158, 38, "二进制拆分", tone="violet", size=15)
+    add_chip(s, 72, 540, 158, 42, "01 与完全", tone="sky", size=17)
+    add_chip(s, 244, 540, 164, 42, "多重二进制", tone="mint", size=17)
+    add_chip(s, 422, 540, 164, 42, "分组与计数", tone="violet", size=17)
 
-    add_text(s, 72, 642, 600, 30, "C++ 算法零基础课程  ·  作者：Wu Youfan (Ryan1702)", size=15, color=T.TEXT_MUTED)
+    add_text(s, 72, 640, 620, 32, "C++ 算法零基础课程  ·  作者：Wu Youfan (Ryan1702)", size=16.5, color=T.TEXT_MUTED)
 
-    # 右侧预览卡
-    add_card(s, 742, 138, 470, 446, tone="white", radius=22, accent_top=T.PRIMARY, border_w=1.6)
-    add_text(s, 774, 166, 406, 28, "本讲核心口诀预览", size=17, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER)
+    add_card(s, 736, 128, 480, 474, tone="white", radius=22, accent_top=T.PRIMARY, border_w=1.6)
+    add_text(s, 764, 156, 424, 32, "三大循环铁律预览", size=21, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER)
 
-    add_rect(s, 780, 214, 394, 72, fill=T.TONES["sky"]["fill"], border=T.TONES["sky"]["border"], border_w=1.3, radius=14)
-    add_text(s, 796, 224, 362, 52, "01 背包（每件最多选 1 次）\n一维容量 **倒序** 枚举：`j = V → w_{i}`", size=15.5, color=T.TONES["sky"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.42)
+    boxes = [
+        ("01 背包（每件最多 1 次）", "内层容量 **倒序**：`j = W → w[i]`", "sky", 206, 76),
+        ("完全背包（每件无限次）", "内层容量 **正序**：`j = w[i] → W`", "mint", 296, 76),
+        ("多重背包（每件最多 m_{i} 次）", "拆成 `1, 2, 4, ..., rem` 转 **01 背包**", "violet", 386, 76),
+        ("分组背包（每组最多 1 件）", "顺序：**组 → 容量倒序 → 组内物品**", "amber", 476, 72),
+    ]
+    for t1, t2, tone, by, bh in boxes:
+        tn = T.TONES[tone]
+        add_rect(s, 770, by, 412, bh, fill=tn["fill"], border=tn["border"], border_w=1.3, radius=13)
+        add_text(s, 784, by + 8, 384, 28, t1, size=17, color=tn["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+        add_text(s, 784, by + 38, 384, bh - 46, t2, size=16.5, color=T.TEXT, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, code_color=tn["text"])
 
-    add_rect(s, 780, 302, 394, 72, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["border"], border_w=1.3, radius=14)
-    add_text(s, 796, 312, 362, 52, "完全背包（每件可无限选）\n一维容量 **正序** 枚举：`j = w_{i} → V`", size=15.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.42)
-
-    add_rect(s, 780, 390, 394, 92, fill=T.TONES["violet"]["fill"], border=T.TONES["violet"]["border"], border_w=1.3, radius=14)
-    add_text(s, 796, 400, 362, 72, "多重背包（每件最多 `m_{i}` 次）\n按 `1, 2, 4, ..., rest` 拆成 `O(log m_{i})` 包\n全部丢进 **01 背包** 一起算！", size=15, color=T.TONES["violet"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.42)
-
-    add_chip(s, 786, 512, 382, 38, "配套：P1048 采药 · P1616 · P1776 宝物筛选", tone="amber", size=14)
+    add_text(s, 764, 558, 424, 30, "配套：P1048 · P1616 · P1776 · P1757", size=16.5, color=T.TEXT_SUB, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
 
 
 def slide_02_roadmap(prs):
     s = add_blank_slide(prs)
-    add_header(s, "01 · 学习地图", "这一讲学完，你能掌握哪四大背包技能？")
+    _add_hdr(s, "01 · 学习地图", "这一讲学完，彻底搞定六大背包模块")
 
     cards = [
-        ("01", "01 背包：二维 → 一维", "理解 `dp_{i,j}` 状态与选/不选决策，\n彻底弄懂为什么一维必须 **倒序枚举**。", "sky", 64, 158),
-        ("02", "完全背包：无限次拿取", "只需把内层循环改成 **正序**，\n搞定 P1616《疯狂的采药》与 `ll` 防爆。", "mint", 656, 158),
-        ("03", "多重背包：二进制拆分", "把数量 `m_{i}` 拆成 `1, 2, 4, ..., rest`，\n复杂度骤降至 `O(V log m_{i})`（P1776）。", "violet", 64, 348),
-        ("04", "恰好装满与方案数变形", "掌握 `dp` 初值技巧（`0` vs `-INF`）\n以及组合数 vs 排列数的循环顺序！", "amber", 656, 348),
+        ("1", "背包家族全景", "01/完全/多重/混合/分组/二维费用，\n一张全景对比表看懂全貌。", "sky", 64, 150),
+        ("2", "01 背包（倒序）", "二维填表手推 + 数值反例讲透\n为何一维必须倒序 `W → w[i]`。", "mint", 456, 150),
+        ("3", "完全背包（正序）", "代数化简枚举 `k` 得 `O(nW)`，\n配合 P1616 与 `long long` 防爆。", "violet", 848, 150),
+        ("4", "多重与混合背包", "手推 `m=13 → 1+2+4+6` 拆分，\n拿下 P1776《宝物筛选》。", "amber", 64, 368),
+        ("5", "分组与二维费用", "剖析三层循环唯一正确顺序，\n掌握双约束 `dp[j][k]` 倒序写法。", "pink", 456, 368),
+        ("6", "恰好装满与方案数", "`0` vs `-INF` 初值可达性手推，\n彻底分清组合数 vs 排列数。", "sky", 848, 368),
     ]
-    for num, title, desc, tone, x, y in cards:
-        add_card(s, x, y, 560, 162, tone="white", radius=16, accent_left=T.TONES[tone]["strong"])
-        add_badge_title_row(s, x + 26, y + 26, 506, num, title, tone=tone, r=18, num_size=15, title_size=21)
-        add_text(s, x + 76, y + 76, 456, 68, desc, size=17, color=T.TEXT_SUB, line_spacing=1.5)
+    for num, title, body, tone, x, y in cards:
+        add_card(s, x, y, 368, 194, tone="white", radius=16, accent_left=T.TONES[tone]["strong"])
+        add_badge_title_row(s, x + 20, y + 22, 328, num, title, tone=tone, r=19, num_size=17, title_size=22)
+        add_text(s, x + 24, y + 84, 320, 92, body, size=19, color=T.TEXT_SUB, line_spacing=1.45)
 
-    add_callout(s, 64, 550, 1152, 72, "背包是 **动态规划** 最高频的基础模型：学会“选或不选”与“枚举顺序”，后面做 DP 就如鱼得水！", tone="sky", size=18)
-    add_footer(s, 2, TOTAL, LABEL)
+    add_callout(s, 64, 588, 1152, 62, "核心学习目标：**每一类背包都能闭眼写出正确循环顺序，绝不靠死背赌运气！**", tone="sky", size=20.5)
+    _add_ftr(s, 2)
 
 
-def slide_03_01_intro(prs):
+def slide_03_overview_1(prs):
     s = add_blank_slide(prs)
-    add_header(s, "02 · 01 背包概念", "每件物品最多选 1 次：二维状态定义与转移方程")
+    _add_hdr(s, "02 · 全家桶总览 (1/2)", "四大基本背包模型全景对比")
 
-    add_card(s, 64, 156, 552, 260, tone="white", radius=16, accent_top=T.PRIMARY)
-    add_text(s, 92, 180, 496, 30, "状态定义（二维视角最直观）", size=20, color=T.PRIMARY_DARK, bold=True)
-    add_bullets(s, 92, 224, 496, 174, [
-        "`n` 件物品，背包总容量 `V`；第 `i` 件重量 `w_{i}`、价值 `v_{i}`。",
-        "**`dp_{i,j}`**：只考虑前 `i` 件物品、总重量 **不超过 `j`** 时的最大价值。",
-        "最终答案：**`dp_{n,V}`**。",
-    ], size=16.5, space_after=12)
-
-    add_card(s, 640, 156, 576, 260, tone="sky", radius=16, accent_top=T.TONES["sky"]["strong"])
-    add_text(s, 668, 180, 520, 30, "第 `i` 件物品只有两种选择：不选 / 选", size=20, color=T.PRIMARY_DARK, bold=True)
-    add_text(s, 668, 220, 520, 138, "情况 1：**不选** 第 `i` 件（容量不够时只能这样）\n`dp_{i,j} = dp_{i-1,j}`\n情况 2：**选** 第 `i` 件（前提 `j ≥ w_{i}`）\n`dp_{i,j} = dp[i-1][j-w[i]] + v_{i}`", size=16.5, color=T.TEXT, line_spacing=1.40)
-    add_chip(s, 668, 366, 520, 36, "两情况取 `max` → 每件物品只决策 0 或 1 次！", tone="mint", size=15)
-
-    add_code_box(
-        s, 64, 438, 1152,
-        [
-            "for (int i = 1; i <= n; i++)",
-            "    for (int j = 0; j <= V; j++)",
-            "    {",
-            "        dp[i][j] = dp[i - 1][j];                    // 不选第 i 件",
-            "        if (j >= w[i])",
-            "            dp[i][j] = max(dp[i][j], dp[i - 1][j - w[i]] + v[i]);  // 选第 i 件",
-            "    }",
+    add_table(
+        s, 64, 154, 1152, 386,
+        headers=["背包模型", "每件上限", "一维循环方向", "核心转化技巧", "时间复杂度"],
+        rows=[
+            ["**01 背包**", "最多 `1` 件", "外物品 + 内 **倒序**", "保护左侧上一行旧值", "`O(nW)`"],
+            ["**完全背包**", "无限件", "外物品 + 内 **正序**", "复用本行左侧新值", "`O(nW)`"],
+            ["**多重背包**", "最多 `m_{i}` 件", "拆包后内 **倒序**", "`1, 2, 4, ..., rem` 拆分", "`O(W ∑ log m_{i})`"],
+            ["**混合背包**", "因物而异", "按类型分流调用", "01 / 完全 / 多重三合一", "按最慢项累加"],
         ],
-        title="knapsack_01_2d.cpp", hl_lines=[4, 6],
-        size_px=14.4, line_h_px=21.5, head_h=28, pad_y=8,
+        col_widths=[190, 160, 268, 294, 240],
+        header_size=19.5, cell_size=19.0,
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
+        row_tones=["sky", "mint", "violet", "amber"],
     )
-    add_footer(s, 3, TOTAL, LABEL)
+
+    add_callout(s, 64, 568, 1152, 76, "先记住一条主线：**完全、多重、混合背包本质都在 01 背包上改“循环方向”或“拆物品”！**", tone="mint", size=20.5)
+    _add_ftr(s, 3)
 
 
-def slide_04_01_trace(prs):
+def slide_04_overview_2(prs):
     s = add_blank_slide(prs)
-    add_header(s, "02 · 01 背包手推", "极小例子填表：`V = 5`，3 件物品 `(w=2,v=3) (3,4) (4,5)`")
+    _add_hdr(s, "02 · 全家桶总览 (2/2)", "四大拓展与变形 + 考场选型路线")
 
-    add_card(s, 64, 154, 1152, 412, tone="white", radius=16, accent_top=T.PRIMARY)
-    add_text(s, 94, 174, 1092, 26, "每一行只依赖 **上一行** 左上方的值；下面高亮 `i=2, j=5` 的转移过程：", size=16.5, color=T.TEXT_SUB, align=PP_ALIGN.CENTER)
+    add_table(
+        s, 64, 150, 1152, 304,
+        headers=["拓展 / 变形", "题目特征", "关键改动", "易错警示"],
+        rows=[
+            ["**分组背包**", "每组最多选 `1` 件", "组 → 容量倒序 → 组内", "顺序放反变多选"],
+            ["**二维费用**", "重量 + 体积双上限", "加一维 `dp[j][k]`", "两维方向都要看清"],
+            ["**恰好装满**", "总和必须等于 `W`", "`dp[0]=0`, 其余 `±INF`", "漏判非法态溢出"],
+            ["**方案计数**", "问共有多少种凑法", "`dp[0]=1`, `max` 改 `+`", "组合 vs 排列颠倒"],
+        ],
+        col_widths=[200, 286, 336, 330],
+        header_size=19.5, cell_size=18.5,
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
+        row_tones=["pink", "sky", "amber", "violet"],
+    )
+
+    # 选型流程图
+    add_card(s, 64, 480, 1152, 166, tone="white", radius=16, accent_top=T.PRIMARY)
+    add_text(s, 92, 496, 1096, 30, "读题 3 秒定模型：按下面顺序发问", size=21, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER)
+
+    nodes = [
+        ("1. 问什么？", "最值 vs 方案数", "sky", 96),
+        ("2. 约束几维？", "1 维 vs 2 维费用", "mint", 386),
+        ("3. 组互斥吗？", "独立 vs 分组最多 1", "violet", 676),
+        ("4. 单品几件？", "1 / 无限 / m_{i} 件", "amber", 966),
+    ]
+    for i in range(3):
+        add_arrow(s, nodes[i][3] + 220, 578, nodes[i + 1][3] - 4, 578, color=T.PRIMARY, width_px=2.6)
+    for t1, t2, tone, nx in nodes:
+        add_flow_node(s, nx, 538, 220, 80, t1, t2, tone=tone, title_size=19, sub_size=16)
+
+    _add_ftr(s, 4)
+
+
+# =====================================================================
+# 05-14：01 背包深度讲解 + P1048《采药》
+# =====================================================================
+def slide_05_01_def(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "03 · 01 背包 (1/6)", "二维状态定义：每件物品只有“选 / 不选”")
+
+    add_card(s, 64, 152, 554, 290, tone="white", radius=16, accent_top=T.PRIMARY)
+    add_text(s, 92, 178, 498, 32, "问题建模与状态含义", size=23, color=T.PRIMARY_DARK, bold=True)
+    add_bullets(s, 92, 226, 498, 198, [
+        "`n` 件物品，背包容量 `W`；第 `i` 件重 `w[i]`、价 `v[i]`。",
+        "每件物品 **最多选 1 次**（选或不选，故名 01）。",
+        "**`dp_{i,j}`**：前 `i` 件物品、总重 **不超过 `j`** 的最大价值。",
+        "初值 `dp_{0, 0..W} = 0`，答案 **`dp_{n, W}`**。",
+    ], size=19.5, bullet_color=T.PRIMARY, space_after=10)
+
+    add_card(s, 646, 152, 570, 290, tone="sky", radius=16, accent_top=T.TONES["sky"]["strong"])
+    add_text(s, 674, 178, 514, 32, "状态转移方程（两分支取 max）", size=23, color=T.PRIMARY_DARK, bold=True)
+    add_bullets(s, 674, 226, 514, 148, [
+        "**不选** 第 `i` 件（总成立）：`dp_{i,j} = dp_{i-1,j}`。",
+        "**选** 第 `i` 件（仅当 `j ≥ w[i]`）：\n`dp_{i,j} = dp[i-1][j-w[i]] + v[i]`。",
+    ], size=19.5, bullet_color=T.TONES["sky"]["strong"], space_after=14)
+    add_chip(s, 674, 382, 514, 42, "核心：两个来源都只查上一行 i - 1 ！", tone="mint", size=17)
+
+    add_rect(s, 64, 468, 1152, 92, fill=T.TONES["amber"]["fill"], border=T.TONES["amber"]["border"], border_w=1.4, radius=14)
+    add_text(
+        s, 92, 478, 1096, 72,
+        "**`dp[i][j] = max(dp[i-1][j],  dp[i-1][j - w[i]] + v[i])`**  （条件：`j ≥ w[i]`）",
+        size=24, color=T.TONES["amber"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+    )
+
+    add_callout(s, 64, 586, 1152, 62, "思考：当 `j < w[i]` 时，这件物品装不下，必须直接继承正上方的 `dp[i - 1][j]`！", tone="sky", size=20)
+    _add_ftr(s, 5)
+
+
+def slide_06_01_trace_1(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "03 · 01 背包 (2/6)", "二维填表手推 (1/2)：`W=5`，物品 `(2,3) (3,4) (4,5)`")
+
+    add_card(s, 64, 152, 1152, 416, tone="white", radius=16, accent_top=T.PRIMARY)
+    add_text(s, 92, 174, 1096, 30, "先填 `i = 0, 1, 2` 三行，重点观察 **`dp_{2,5}`** 如何从上一行得到", size=20, color=T.TEXT_SUB, align=PP_ALIGN.CENTER)
+
+    # 先画精确依赖箭头（gap=14 留出水平通道 y=403）
+    add_line(s, 342, 396, 342, 403, color=T.TONES["amber"]["strong"], width_px=2.6)
+    add_line(s, 342, 403, 558, 403, color=T.TONES["amber"]["strong"], width_px=2.6)
+    add_arrow(s, 558, 403, 558, 412, color=T.TONES["amber"]["strong"], width_px=2.6)
+    add_arrow(s, 588, 394, 588, 412, color=T.PRIMARY, width_px=2.6)
 
     add_grid(
-        s, 134, 224,
+        s, 108, 224,
+        values=[
+            ["0", "0", "0", "0", "0", "0"],
+            ["0", "0", "3", "3", "3", "3"],
+            ["0", "0", "3", "4", "4", "7"],
+        ],
+        cell_size=66, gap=14,
+        row_labels=["i=0", "i=1", "i=2"],
+        col_labels=["j=0", "j=1", "j=2", "j=3", "j=4", "j=5"],
+        highlights={
+            (1, 2): "amber",
+            (1, 5): "sky",
+            (2, 5): "mint",
+        },
+        font_size=22, label_size=16,
+    )
+
+    add_card(s, 668, 226, 514, 310, tone="sky", radius=14)
+    add_text(s, 696, 248, 458, 32, "逐步拆解 `dp_{2,5}`（`w=3, v=4`）", size=21.5, color=T.PRIMARY_DARK, bold=True)
+    add_bullets(s, 696, 294, 458, 224, [
+        "`i = 1` `(w=2, v=3)`：`j ≥ 2` 全为 **`3`**。",
+        "算 `dp_{2,5}` 之 **不选**：正上方 `dp_{1,5} = 3`。",
+        "算 `dp_{2,5}` 之 **选**：左上方 `dp_{1, 5-3} = dp_{1,2} = 3`，加 `4` 得 **`7`**！",
+        "取 `max(3, 7) = 7`（黄 + 蓝 → 绿）。",
+    ], size=19.0, bullet_color=T.PRIMARY, space_after=10, line_spacing=1.30)
+
+    add_callout(s, 64, 588, 1152, 62, "注意第 2 行 `j = 3`：`dp_{2,3} = max(dp_{1,3}=3, dp_{1,0}+4=4) = 4`（放弃物品 1，改拿物品 2）。", tone="mint", size=19.5)
+    _add_ftr(s, 6)
+
+
+def slide_07_01_trace_2(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "03 · 01 背包 (3/6)", "二维填表手推 (2/2)：填入第 3 行与方案回溯")
+
+    add_card(s, 64, 152, 1152, 416, tone="white", radius=16, accent_top=T.TONES["violet"]["strong"])
+    add_text(s, 92, 172, 1096, 30, "加入第 3 件 `(w=4, v=5)`，检查 `dp_{3,4}` 与 **`dp_{3,5}`**", size=20, color=T.TEXT_SUB, align=PP_ALIGN.CENTER)
+
+    add_grid(
+        s, 116, 214,
         values=[
             ["0", "0", "0", "0", "0", "0"],
             ["0", "0", "3", "3", "3", "3"],
             ["0", "0", "3", "4", "4", "7"],
             ["0", "0", "3", "4", "5", "7"],
         ],
-        cell_size=62, gap=8,
+        cell_size=68, gap=8,
         row_labels=["i=0", "i=1", "i=2", "i=3"],
         col_labels=["j=0", "j=1", "j=2", "j=3", "j=4", "j=5"],
         highlights={
-            (1, 2): "amber",
-            (1, 5): "sky",
-            (2, 5): "mint",
+            (2, 0): "amber",
+            (2, 1): "amber",
+            (2, 5): "sky",
+            (3, 4): "mint",
             (3, 5): "violet",
         },
-        font_size=20, label_size=14,
+        font_size=22, label_size=16,
     )
 
-    add_card(s, 646, 236, 534, 286, tone="sky", radius=14)
-    add_text(s, 676, 258, 474, 28, "拆解 `dp_{2,5}`（`w_{2}=3, v_{2}=4`）", size=18.5, color=T.PRIMARY_DARK, bold=True)
-    add_bullets(s, 676, 300, 474, 200, [
-        "蓝色 **不选**：看正上方 `dp_{1,5} = 3`。",
-        "黄色 **选它**：看左上方 `dp_{1,5-3} = dp_{1,2} = 3`，加上 `v_{2}=4` 得 **`7`**！",
-        "绿色取 `max(3, 7) = 7`！",
-        "紫色最终答案 **`dp_{3,5} = 7`**（选第 1、2 件）。",
-    ], size=15.5, bullet_color=T.PRIMARY, space_after=10, line_spacing=1.36)
+    add_card(s, 668, 220, 514, 322, tone="violet", radius=14)
+    add_text(s, 696, 244, 458, 32, "第 3 行更新 + 怎么找选了哪几件？", size=21.5, color=T.TONES["violet"]["text"], bold=True)
+    add_bullets(s, 696, 290, 458, 238, [
+        "`dp_{3,4} = max(4, dp_{2,0}+5) = 5`（更优！）。",
+        "`dp_{3,5} = max(7, dp_{2,1}+5) = 7`（不选 3）。",
+        "**回溯**：`dp_{3,5} == dp_{2,5}` → 未选第 3 件。",
+        "`dp_{2,5} ≠ dp_{1,5}` → **选 2**（余 `2`）→ **选 1**（余 `0`）。",
+    ], size=19.0, bullet_color=T.TONES["violet"]["strong"], space_after=10, line_spacing=1.30)
 
-    add_callout(s, 64, 588, 1152, 62, "观察核心规律：**计算第 `i` 行时，永远只读取第 `i-1` 行下标 `≤ j` 的格子！** 这就是一维压缩的前提！", tone="mint", size=17)
-    add_footer(s, 4, TOTAL, LABEL)
+    add_callout(s, 64, 588, 1152, 62, "规律总结：**算第 `i` 行时，永远只读取第 `i-1` 行下标 `≤ j` 的格子！**（正是滚动降维的前提）", tone="sky", size=20)
+    _add_ftr(s, 7)
 
 
-def slide_05_01_1d_why(prs):
+def slide_08_01_2d_code(prs):
     s = add_blank_slide(prs)
-    add_header(s, "02 · 一维滚动优化", "灵魂拷问：一维 01 背包为什么 **必须倒序** 枚举容量？")
+    _add_hdr(s, "03 · 01 背包 (4/6)", "二维写法代码 & 压缩为一维的观察")
 
-    # 左卡：倒序（正确）
-    add_card(s, 64, 156, 560, 404, tone="white", radius=16, accent_top=T.TONES["mint"]["strong"])
-    add_text(s, 92, 180, 504, 30, "正确做法：倒序 `j = 5 → 2`（物品 `w=2, v=3`）", size=18.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER)
-    add_text(s, 92, 214, 504, 24, "先更新右边 `dp_{5}`，此时左边 `dp_{3}` 还是 **旧值**！", size=15, color=T.TEXT_SUB, align=PP_ALIGN.CENTER)
-
-    # 先画背景箭头（Z-order 在 array strip 之下/上方不穿字）
-    add_array_strip(
-        s, 0, 290, ["0", "0", "0", "0", "0", "0"],
-        cell_w=68, cell_h=48, gap=8,
-        indices=["j=0", "1", "2", "3", "4", "5"],
-        tones=["slate", "slate", "slate", "amber", "slate", "mint"], size=18,
-        center_in=(64, 560),
-    )
-    add_arrow(s, 384, 344, 536, 344, color=T.TONES["mint"]["strong"], width_px=2.6)
-    add_text(s, 92, 358, 504, 26, "更新 `dp_{5}` 读取 `dp_{3}`（上一行旧值 `0`）→ 仅选 **1 次**！", size=14.8, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER)
-
-    add_array_strip(
-        s, 0, 424, ["0", "0", "3", "3", "3", "3"],
-        cell_w=68, cell_h=48, gap=8,
-        indices=["j=0", "1", "2", "3", "4", "5"],
-        tones=["white", "white", "sky", "sky", "sky", "mint"], size=18,
-        center_in=(64, 560),
-    )
-    add_text(s, 92, 492, 504, 48, "最终结果全为 `3`（正确！）：\n`dp_{4} = dp_{2} + 3 = 0 + 3 = 3`", size=15.5, color=T.TEXT, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.42)
-
-    # 右卡：正序（错误）
-    add_card(s, 656, 156, 560, 404, tone="white", radius=16, accent_top=T.TONES["pink"]["strong"])
-    add_text(s, 684, 180, 504, 30, "错误做法：正序 `j = 2 → 5`（物品 `w=2, v=3`）", size=18.5, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER)
-    add_text(s, 684, 214, 504, 24, "先改写了 `dp_{2} = 3`，算 `dp_{4}` 时读到了 **本行新值**！", size=15, color=T.TEXT_SUB, align=PP_ALIGN.CENTER)
-
-    add_array_strip(
-        s, 0, 290, ["0", "0", "3", "3", "6", "6"],
-        cell_w=68, cell_h=48, gap=8,
-        indices=["j=0", "1", "2", "3", "4", "5"],
-        tones=["white", "white", "pink", "white", "pink", "pink"], size=18,
-        center_in=(656, 560),
-    )
-    add_arrow(s, 898, 344, 1050, 344, color=T.TONES["pink"]["strong"], width_px=2.6)
-    add_text(s, 684, 358, 504, 26, "`dp_{4} = dp_{2} + 3 = 3 + 3 = 6`（同一件被拿了 **2 次**！）", size=14.8, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER)
-
-    add_rect(s, 696, 412, 480, 114, fill=T.TONES["pink"]["fill"], border=T.TONES["pink"]["border"], border_w=1.3, radius=12)
-    add_text(s, 716, 424, 440, 90, "错因总结：覆盖太早！\n`j` 从小到大走时，左边的格子已经被第 `i` 件\n物品污染过了，再加一次就变成“拿两件”了！", size=15.5, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.45)
-
-    add_callout(s, 64, 588, 1152, 62, "一句话记牢：**01 背包倒序保护左侧旧状态**；等一会儿讲完全背包，你会发现正序刚好就是它想要的！", tone="sky", size=17.5)
-    add_footer(s, 5, TOTAL, LABEL)
-
-
-def slide_06_01_template(prs):
-    s = add_blank_slide(prs)
-    add_header(s, "02 · 二维 vs 一维对比", "去掉第一维 `i`，空间从 `O(nV)` 骤降至 `O(V)`")
-
-    add_card(s, 64, 156, 560, 380, tone="white", radius=16, accent_top=T.PRIMARY)
-    add_text(s, 92, 180, 504, 30, "二维写法（`O(nV)` 空间，便于调试输出方案）", size=18.5, color=T.PRIMARY_DARK, bold=True)
     add_code_box(
-        s, 92, 224, 504,
+        s, 64, 150, 680,
         [
+            "int dp[Maxn + 5][Maxw + 5];",
             "for (int i = 1; i <= n; i++)",
-            "    for (int j = 0; j <= V; j++)",
+            "{",
+            "    for (int j = 0; j <= W; j++)",
             "    {",
+            "        // 先继承不选第 i 件的旧值",
             "        dp[i][j] = dp[i - 1][j];",
+            "        // 装得下时再尝试选第 i 件",
             "        if (j >= w[i])",
-            "            dp[i][j] = max(dp[i][j],",
-            "                dp[i - 1][j - w[i]] + v[i]);",
+            "        {",
+            "            int take = dp[i - 1][j - w[i]] + v[i];",
+            "            dp[i][j] = max(dp[i][j], take);",
+            "        }",
             "    }",
+            "}",
         ],
-        title="01_2d.cpp", hl_lines=[2, 6, 7],
-        size_px=14.4, line_h_px=23.5, head_h=28, pad_y=10,
+        title="knapsack_01_2d.cpp", hl_lines=[7, 9, 11, 12],
+        size_px=17.5, line_h_px=26.5, head_h=36, pad_y=12, title_size=15.5,
     )
-    add_text(s, 92, 488, 504, 32, "空间较大，但回溯选择了哪些物品非常直观。", size=15.5, color=T.TEXT_SUB, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
 
-    add_card(s, 656, 156, 560, 380, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
-    add_text(s, 684, 180, 504, 30, "一维滚动写法（竞赛标配，`O(V)` 空间）", size=18.5, color=T.TONES["mint"]["text"], bold=True)
+    _add_dual_cards(
+        s, 770, 150, 446, 462, 20,
+        ("1", "为何二维数组能省掉 i ？", [
+            "算第 `i` 行后，`0..i-2` 行不再使用。",
+            "每个 `j` 只读 `j` 与 `j-w[i]`（在左侧）。",
+            "可覆写在同一条 `dp[0..W]` 上！",
+        ], "sky"),
+        ("2", "覆盖时的唯一危险", [
+            "若先改写左边 `dp[j - w[i]]`，",
+            "右边 `dp[j]` 就读不到旧值了！",
+            "下一页用具体数字亲眼看看。",
+        ], "pink"),
+        bullet_size=18.2,
+    )
+    _add_ftr(s, 8)
+
+
+def slide_09_01_reverse_ok(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "03 · 01 背包 (5/6)", "深度图解：为何一维 **必须倒序**（正确过程）")
+
+    add_card(s, 64, 150, 1152, 418, tone="white", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_text(s, 92, 170, 1096, 30, "实验：初始 `dp = {0,0,0,0,0,0}`，来一件 **`w = 2, v = 3`**，**倒序 `j = 5 → 2`**", size=20.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER)
+
+    rows = [
+        ("第 1 步 j=5", ["0", "0", "0", "0", "0", "3"], ["slate", "slate", "slate", "amber", "slate", "mint"], "读旧 dp[3]=0 → 0+3=3"),
+        ("第 2 步 j=4", ["0", "0", "0", "0", "3", "3"], ["slate", "slate", "amber", "slate", "mint", "sky"], "读旧 dp[2]=0 → 0+3=3"),
+        ("第 3 步 j=3", ["0", "0", "0", "3", "3", "3"], ["slate", "amber", "slate", "mint", "sky", "sky"], "读旧 dp[1]=0 → 0+3=3"),
+        ("第 4 步 j=2", ["0", "0", "3", "3", "3", "3"], ["amber", "slate", "mint", "sky", "sky", "sky"], "读旧 dp[0]=0 → 0+3=3"),
+    ]
+    for ridx, (lbl, vals, tones, note) in enumerate(rows):
+        ry = 236 + ridx * 78
+        add_text(s, 90, ry, 160, 44, lbl, size=18, color=T.TEXT, bold=True, valign=MSO_ANCHOR.MIDDLE)
+        add_array_strip(
+            s, 268, ry, vals, cell_w=76, cell_h=44, gap=10,
+            indices=["0", "1", "2", "3", "4", "5"] if ridx == 0 else None,
+            tones=tones, size=20, index_size=16,
+        )
+        add_text(s, 796, ry, 386, 44, note, size=18.5, color=T.TONES["mint"]["text"], bold=True, valign=MSO_ANCHOR.MIDDLE)
+
+    add_callout(s, 64, 588, 1152, 62, "√ 每一步读取的 **黄色格** 都在当前格左边、尚未被本轮改写 → 每件物品 **严格最多拿 1 次**！", tone="mint", size=20)
+    _add_ftr(s, 9)
+
+
+def slide_10_01_forward_bug(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "03 · 01 背包 (6/6)", "深度图解：正序为何出错（同一件被拿 2 次！）")
+
+    add_card(s, 64, 150, 1152, 418, tone="white", radius=16, accent_top=T.TONES["pink"]["strong"])
+    add_text(s, 92, 170, 1096, 30, "对照实验：同样初始全 0、同样物品 **`w = 2, v = 3`**，误写 **正序 `j = 2 → 5`**", size=20.5, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER)
+
+    rows = [
+        ("第 1 步 j=2", ["0", "0", "3", "0", "0", "0"], ["amber", "slate", "pink", "slate", "slate", "slate"], "dp[2] 改写成新值 3 !"),
+        ("第 2 步 j=3", ["0", "0", "3", "3", "0", "0"], ["slate", "amber", "pink", "sky", "slate", "slate"], "读 dp[1]=0 → 写 3"),
+        ("第 3 步 j=4", ["0", "0", "3", "3", "6", "0"], ["slate", "slate", "pink", "slate", "pink", "slate"], "误读新 dp[2]=3 → 3+3=6 !"),
+        ("第 4 步 j=5", ["0", "0", "3", "3", "6", "6"], ["slate", "slate", "slate", "pink", "pink", "pink"], "误读新 dp[3]=3 → 3+3=6 !"),
+    ]
+    for ridx, (lbl, vals, tones, note) in enumerate(rows):
+        ry = 236 + ridx * 78
+        add_text(s, 90, ry, 160, 44, lbl, size=18, color=T.TEXT, bold=True, valign=MSO_ANCHOR.MIDDLE)
+        add_array_strip(
+            s, 268, ry, vals, cell_w=76, cell_h=44, gap=10,
+            indices=["0", "1", "2", "3", "4", "5"] if ridx == 0 else None,
+            tones=tones, size=20, index_size=16,
+        )
+        col = T.TONES["pink"]["text"] if "!" in note else T.TEXT_SUB
+        add_text(s, 796, ry, 386, 44, note, size=18.5, color=col, bold=("!" in note), valign=MSO_ANCHOR.MIDDLE)
+
+    add_callout(s, 64, 588, 1152, 62, "错因：**左边被第 `i` 件污染成新值，右边又拿它再加 1 次！** 结果 `dp[4]=6` 竟然拿了 **2 件**！", tone="pink", size=20)
+    _add_ftr(s, 10)
+
+
+def slide_11_01_1d_template(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "03 · 一维模板", "01 背包一维压缩：空间从 `O(nW)` 降至 `O(W)`")
+
     add_code_box(
-        s, 684, 224, 504,
+        s, 64, 154, 1152,
         [
             "for (int i = 1; i <= n; i++)",
-            "    for (int j = V; j >= w[i]; j--)",
-            "        dp[j] = max(dp[j],",
-            "                    dp[j - w[i]] + v[i]);",
-            "// j < w[i] 时自动保留旧值 dp[j]!",
+            "    for (int j = W; j >= w[i]; j--)",
+            "        dp[j] = max(dp[j], dp[j - w[i]] + v[i]);",
+            "// j < w[i] 的格子压根不用碰，自动保留上一轮旧值！",
         ],
-        title="01_1d.cpp", hl_lines=[2, 3, 4],
-        size_px=14.4, line_h_px=26.5, head_h=28, pad_y=12,
+        title="knapsack_01_1d.cpp", hl_lines=[2, 3],
+        size_px=19.0, line_h_px=31.0, head_h=36, pad_y=16, show_ln=False, title_size=16,
     )
-    add_text(s, 684, 488, 504, 32, "下界直接写成 `j >= w[i]`，无需再写 `if` 判断！", size=15.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
-
-    add_callout(s, 64, 568, 1152, 72, "时间复杂度都是 **`O(nV)`**，但一维写法代码更短、缓存命中率更高、不会爆内存！", tone="amber", size=17.5)
-    add_footer(s, 6, TOTAL, LABEL)
-
-
-def slide_07_p1048_intro(prs):
-    s = add_blank_slide(prs)
-    add_header(s, "03 · 例题 1 转化", "洛谷 P1048：采药（01 背包教科书入门题）")
-
-    add_card(s, 64, 156, 560, 250, tone="white", radius=16, accent_left=T.PRIMARY)
-    add_text(s, 92, 180, 504, 30, "题目描述（`T ≤ 1000, M ≤ 100`）", size=19.5, color=T.TEXT, bold=True)
-    add_bullets(s, 92, 224, 504, 164, [
-        "总共有采药时间 **`T`**，山洞里有 **`M`** 株草药。",
-        "每株草药采摘耗时 `w_{i}`，价值 `v_{i}`；每株最多采 **1 次**。",
-        "求时间不超过 `T` 时能获得的 **最大总价值**。",
-    ], size=16.5, space_after=12)
 
     add_table(
-        s, 656, 156, 560, 250,
-        headers=["题目概念", "01 背包映射"],
+        s, 64, 376, 1152, 196,
+        headers=["维度对比", "二维写法 `dp[i][j]`", "一维滚动写法 `dp[j]`"],
         rows=[
-            ["总时间 `T`", "背包总容量 `V`"],
-            ["草药数量 `M`", "物品个数 `n`"],
-            ["每株耗时 `w_{i}`", "物品重量 `w_{i}`"],
-            ["每株价值 `v_{i}`", "物品价值 `v_{i}`"],
+            ["空间复杂度", "`O(nW)`（`n=1000, W=10000` 需 40 MB）", "`O(W)`（仅 40 KB，差 **1000 倍**！）"],
+            ["内层循环方向", "正序或倒序都可以", "**必须倒序** `W → w[i]`"],
+            ["适用场景", "需要回溯输出具体选了哪些物品", "竞赛 99% 只问最优值的题"],
+        ],
+        col_widths=[210, 471, 471],
+        header_size=19.5, cell_size=18.5,
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
+        row_tones=[None, "mint", "sky"],
+    )
+
+    add_callout(s, 64, 592, 1152, 58, "细节加分：内层下界直接写 **`j >= w[i]`**，既省去 `if` 判断，也杜绝数组负下标越界！", tone="amber", size=19.5)
+    _add_ftr(s, 11)
+
+
+def slide_12_p1048_intro(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "04 · 例题 1：P1048", "洛谷 P1048《采药》：题意转化与样例手推")
+
+    add_card(s, 64, 152, 560, 260, tone="white", radius=16, accent_left=T.PRIMARY)
+    add_text(s, 92, 178, 504, 32, "题目要点（`T ≤ 1000, M ≤ 100`）", size=22.5, color=T.PRIMARY_DARK, bold=True)
+    add_bullets(s, 92, 224, 504, 174, [
+        "总采药时间 **`T`**，共有 **`M`** 株不同草药。",
+        "第 `i` 株耗时 `w[i]`、价值 `v[i]`，最多采 **1 次**。",
+        "求时间不超过 `T` 时的 **最大总价值**。",
+    ], size=19.5, bullet_color=T.PRIMARY, space_after=12)
+
+    add_table(
+        s, 656, 152, 560, 260,
+        headers=["题目概念", "01 背包对应变量"],
+        rows=[
+            ["总时间 `T`", "背包容量 `W`"],
+            ["草药株数 `M`", "物品个数 `n`"],
+            ["采摘耗时 `w[i]`", "物品重量 `w[i]`"],
+            ["草药价值 `v[i]`", "物品价值 `v[i]`"],
         ],
         col_widths=[280, 280],
-        header_size=16, cell_size=16,
+        header_size=19.5, cell_size=19.0,
         aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER],
         row_tones=["sky", None, "mint", None],
     )
 
-    add_card(s, 64, 434, 1152, 194, tone="sky", radius=16, accent_top=T.PRIMARY)
-    add_text(s, 96, 456, 1088, 28, "官方样例手推：`T = 70, M = 3` → 三株草药 `(71, 100), (69, 1), (1, 2)`", size=18.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER)
-    add_bullets(s, 110, 498, 1060, 112, [
-        "第 1 株耗时 `71 > 70`，**根本装不下**（内层 `for (j = 70; j >= 71; j--)` 直接跳过）。",
-        "第 2、3 株总耗时 `69 + 1 = 70 ≤ 70`，全部采摘，价值 `1 + 2 = 3` → 输出 **`3`**！",
-    ], size=16.8, bullet_color=T.PRIMARY, space_after=10)
-    add_footer(s, 7, TOTAL, LABEL)
+    add_card(s, 64, 438, 1152, 206, tone="sky", radius=16, accent_top=T.PRIMARY)
+    add_text(s, 94, 460, 1092, 32, "官方样例手推：`T = 70, M = 3`  →  `(71, 100),  (69, 1),  (1, 2)`", size=21.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER)
+    add_bullets(s, 104, 508, 1072, 118, [
+        "第 1 株耗时 `71 > 70`：装不下，内层 `for (j = 70; j >= 71; j--)` **一次也不执行**。",
+        "第 2、3 株：`69 + 1 = 70 ≤ 70`，两株全采 → 总价值 `1 + 2 = 3`（输出 **`3`**）。",
+    ], size=19.5, bullet_color=T.PRIMARY, space_after=10)
+    _add_ftr(s, 12)
 
 
-def slide_08_p1048_code(prs):
+def slide_13_p1048_code_1(prs):
     s = add_blank_slide(prs)
-    add_header(s, "03 · 例题 1 代码", "洛谷 P1048：采药 完整 C++17 代码（AC 模板）")
+    _add_hdr(s, "04 · P1048 代码 (1/2)", "洛谷 P1048《采药》：数组声明与读入")
 
     add_code_box(
-        s, 64, 154, 650, P1048_CODE,
-        title="p1048_herbs.cpp", hl_lines=[6, 13, 14, 15],
-        size_px=14.6, line_h_px=22.4, head_h=30, pad_y=12,
+        s, 64, 152, 680, P1048_CODE[:12],
+        title="p1048_herbs (1/2).cpp", hl_lines=[2, 3, 6, 11, 12],
+        size_px=18.5, line_h_px=29.5, head_h=36, pad_y=14, start_ln=1, title_size=16,
     )
 
-    add_card(s, 744, 154, 472, 218, tone="mint", radius=16)
-    add_text(s, 774, 180, 412, 28, "复杂度 & 边界检查", size=19.5, color=T.TONES["mint"]["text"], bold=True)
-    add_bullets(s, 774, 224, 412, 128, [
-        "时间：**`O(MT)`**（`100 × 1000 = 10^{5}`，秒过！）。",
-        "空间：**`O(T)`**（全局 `dp` 默认全 0）。",
-        "若某株耗时 `w_{i} > T`，循环自动不执行，安全！",
-    ], size=16, bullet_color=T.TONES["mint"]["strong"], space_after=10)
+    _add_dual_cards(
+        s, 770, 152, 446, 418, 20,
+        ("1", "逐行要点解析", [
+            "`#define` 给上限多留 `+5` 防越界。",
+            "`dp` 开全局数组：C++ 自动清 **`0`**。",
+            "先读 `T`（容量）再读 `M`（个数），别写反！",
+        ], "sky"),
+        ("2", "答案范围检查", [
+            "`M ≤ 100`，单株价值 `≤ 100`。",
+            "最大总价值 `100 × 100 = 10^{4}`。",
+            "`int` 绰绰有余（`2.1 × 10^{9}`）。",
+        ], "mint"),
+        bullet_size=18.8,
+    )
 
-    add_card(s, 744, 396, 472, 224, tone="violet", radius=16)
-    add_text(s, 774, 422, 412, 28, "为什么全局数组省心？", size=19.5, color=T.TONES["violet"]["text"], bold=True)
-    add_text(s, 774, 464, 412, 134, "C++ 中定义在 `main()` 外面的全局数组\n自动初始化为 **`0`**，不会出现局部变量\n随机垃圾值导致 WA 的惨剧，且不怕爆栈！", size=16.5, color=T.TEXT, line_spacing=1.55)
-    add_footer(s, 8, TOTAL, LABEL)
+    add_callout(s, 64, 590, 1152, 60, "养成习惯：先算 **答案最大值** 再决定开 `int` 还是 `long long`！（下题 P1616 就会爆 `int`！）", tone="amber", size=19.5)
+    _add_ftr(s, 13)
 
 
-def slide_09_unbounded_why(prs):
+def slide_14_p1048_code_2(prs):
     s = add_blank_slide(prs)
-    add_header(s, "04 · 完全背包概念", "每件物品 **无限次拿取**：为什么一维要改成正序？")
+    _add_hdr(s, "04 · P1048 代码 (2/2)", "洛谷 P1048《采药》：倒序转移与核对")
 
-    add_card(s, 64, 156, 560, 224, tone="white", radius=16, accent_top=T.TONES["mint"]["strong"])
-    add_text(s, 92, 180, 504, 30, "从 01 到完全，方程只改了一个下标！", size=19.5, color=T.TONES["mint"]["text"], bold=True)
-    add_text(s, 92, 226, 504, 132, "01 背包（不能重复选第 `i` 件）：\n`dp[i][j] = max(dp[i-1][j], dp[i-1][j-w[i]] + v[i])`\n完全背包（选了第 `i` 件还能再选第 `i` 件！）：\n**`dp[i][j] = max(dp[i-1][j], dp[i][j-w[i]] + v[i])`**", size=14.6, color=T.TEXT, line_spacing=1.52)
+    add_code_box(
+        s, 64, 152, 680, P1048_CODE[12:],
+        title="p1048_herbs (2/2).cpp", hl_lines=[1, 2, 3, 4],
+        size_px=18.5, line_h_px=31.0, head_h=36, pad_y=16, start_ln=13, title_size=16,
+    )
 
-    add_card(s, 656, 156, 560, 224, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
-    add_text(s, 684, 180, 504, 30, "正序更新恰好对应 `dp[i][j - w[i]]`！", size=19.5, color=T.TONES["mint"]["text"], bold=True)
-    add_bullets(s, 684, 226, 504, 134, [
-        "因为 `j` 从小到大走，算 `dp_{j}` 时，左边的 **`dp[j - w[i]]`** 已经是 **本层更新过的新值**！",
-        "它代表“已经考虑过选 0、1、2... 次第 `i` 件”。",
-        "再 `+ v_{i}` 就是顺理成章地再拿 1 次！",
-    ], size=15.8, bullet_color=T.TONES["mint"]["strong"], space_after=8, line_spacing=1.36)
+    _add_dual_cards(
+        s, 770, 152, 446, 418, 20,
+        ("1", "样例快照核对", [
+            "`i=1 (71,100)`：全 `0`（跳过）。",
+            "`i=2 (69,1)`：`dp[69]=dp[70]=1`。",
+            "`i=3 (1,2)`：`dp[70]=dp[69]+2=3` √",
+        ], "mint"),
+        ("2", "复杂度与边界", [
+            "时间 **`O(MT)`** ≈ `10^{5}`，瞬间通过。",
+            "空间 **`O(T)`** ≈ `4 KB`。",
+            "输出用 `'\\n'` 替 `endl` 更快。",
+        ], "violet"),
+        bullet_size=18.8,
+    )
 
-    # 下半可视化条
-    add_card(s, 64, 408, 1152, 224, tone="white", radius=16, accent_top=T.PRIMARY)
-    add_text(s, 96, 428, 1088, 26, "示例：只有 1 种物品 `(w=2, v=3)`，容量 `V=6`，正序 `j = 2 → 6` 自动拿满 3 件！", size=16.5, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER)
+    add_callout(s, 64, 590, 1152, 60, "记忆口诀：**外物品、内倒序、下界 `w[i]`、输出 `dp[T]`** — 拿下竞赛第一道经典 DP！", tone="sky", size=20)
+    _add_ftr(s, 14)
+
+
+# =====================================================================
+# 15-21：完全背包深入推导 + P1616《疯狂的采药》
+# =====================================================================
+def slide_15_unb_naive(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "05 · 完全背包 (1/4)", "无限件物品：为什么朴素枚举 `k` 会超时？")
+
+    add_card(s, 64, 152, 560, 224, tone="white", radius=16, accent_top=T.TONES["amber"]["strong"])
+    add_text(s, 92, 176, 504, 32, "直觉做法：枚举第 `i` 件拿 `k` 个", size=22, color=T.TONES["amber"]["text"], bold=True)
+    add_bullets(s, 92, 220, 504, 150, [
+        "第 `i` 种数量 **无限**，最多拿 `W / w[i]` 个。",
+        "枚举 `k = 0, 1, 2, ...`（`k × w[i] ≤ j`）：",
+        "`dp[i][j] = max(dp[i-1][j-kw] + kv)`。",
+    ], size=18.5, bullet_color=T.TONES["amber"]["strong"], space_after=8, line_spacing=1.30)
+
+    add_code_box(
+        s, 656, 152, 560,
+        [
+            "for (int i = 1; i <= n; i++)",
+            "    for (int j = 0; j <= W; j++)",
+            "        for (int k = 0; k * w[i] <= j; k++)",
+            "            dp[i][j] = max(dp[i][j],",
+            "              dp[i-1][j-k*w[i]] + k*v[i]);",
+        ],
+        title="unbounded_naive.cpp", hl_lines=[3],
+        size_px=17.5, line_h_px=28.0, head_h=36, pad_y=14, show_ln=False, title_size=15.5,
+    )
+
+    add_card(s, 64, 404, 1152, 166, tone="pink", radius=16, accent_left=T.TONES["pink"]["strong"])
+    add_text(s, 96, 426, 1088, 32, "复杂度灾难：三重循环 `O(nW^{2})` !", size=22.5, color=T.TONES["pink"]["text"], bold=True)
+    add_bullets(s, 96, 470, 1088, 86, [
+        "当 `w[i] = 1` 时，最内层 `k` 要从 `0` 枚举到 `j`，总操作量 ≈ **`n × W × (W / 2)`**。",
+        "哪怕 `n = 1000, W = 10000`，运算量高达 **`5 × 10^{10}`** → 彻底 **TLE**！",
+    ], size=19.5, bullet_color=T.TONES["pink"]["strong"], space_after=8)
+
+    add_callout(s, 64, 592, 1152, 58, "下一页看神级代数化简：只需把方程写两行，就能把 **整层 `k` 循环瞬间蒸发！**", tone="sky", size=20)
+    _add_ftr(s, 15)
+
+
+def slide_16_unb_algebra(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "05 · 完全背包 (2/4)", "代数化简：两行式子消掉整个 `k` 循环")
+
+    add_card(s, 64, 152, 1152, 314, tone="white", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_text(s, 92, 174, 1096, 32, "把 **`dp_{i, j}`** 与 **`dp_{i, j-w}`** 展开对齐（简记 `w = w[i], v = v[i]`）：", size=20.5, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER)
+
+    add_rect(s, 92, 224, 1096, 68, fill=T.TONES["sky"]["fill"], border=T.TONES["sky"]["border"], border_w=1.3, radius=12)
+    add_text(
+        s, 110, 228, 1060, 60,
+        "`dp_{i,j}`    = max( `dp_{i-1,j}` ,  **`dp_{i-1,j-w} + v` ,  `dp_{i-1,j-2w} + 2v` ,  `...`** )",
+        size=19.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+    )
+
+    add_rect(s, 92, 306, 1096, 68, fill=T.TONES["amber"]["fill"], border=T.TONES["amber"]["border"], border_w=1.3, radius=12)
+    add_text(
+        s, 110, 310, 1060, 60,
+        "`dp_{i,j-w}`  = max( **`dp_{i-1,j-w}` ,  `dp_{i-1,j-2w} + v` ,  `dp_{i-1,j-3w} + 2v` ,  `...`** )",
+        size=19.5, color=T.TONES["amber"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+    )
+
+    add_rect(s, 92, 388, 1096, 62, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["strong"], border_w=1.8, radius=12)
+    add_text(
+        s, 110, 390, 1060, 58,
+        "发现尾巴刚好只差一个 **`+ v`** ！合并得：**`dp_{i,j} = max(dp_{i-1,j},  dp_{i,j-w} + v)`**",
+        size=21, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+    )
+
+    add_card(s, 64, 488, 560, 152, tone="sky", radius=14, accent_left=T.PRIMARY)
+    add_text(s, 90, 508, 508, 28, "对比 01 背包，只差一个下标！", size=20.5, color=T.PRIMARY_DARK, bold=True)
+    add_text(s, 90, 546, 508, 76, "01：`dp[i - 1][j - w] + v`（上一行）\n完全：**`dp[i][j - w] + v`**（**当前行**！）", size=19, color=T.TEXT, line_spacing=1.42)
+
+    add_card(s, 656, 488, 560, 152, tone="mint", radius=14, accent_left=T.TONES["mint"]["strong"])
+    add_text(s, 682, 508, 508, 28, "复杂度直接降维打击！", size=20.5, color=T.TONES["mint"]["text"], bold=True)
+    add_text(s, 682, 546, 508, 76, "枚举 `k` 的第三层循环彻底消失，\n时间复杂度骤降至 **`O(nW)`**！", size=19, color=T.TEXT, line_spacing=1.42)
+    _add_ftr(s, 16)
+
+
+def slide_17_unb_forward(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "05 · 完全背包 (3/4)", "一维正序图解：为何刚好对应 `dp[i][j - w]`？")
+
+    add_card(s, 64, 152, 1152, 156, tone="white", radius=16, accent_left=T.TONES["mint"]["strong"])
+    add_bullets(s, 96, 174, 1088, 116, [
+        "01 背包需要 **上一行旧值** `dp[i-1][j-w]` → 必须 **倒序** 保护左侧旧值。",
+        "完全背包恰好需要 **当前行新值** `dp[i][j-w]` → 必须 **正序 `w[i] → W`** 让左侧先更新！",
+    ], size=20.5, bullet_color=T.TONES["mint"]["strong"], space_after=14)
+
+    add_card(s, 64, 334, 1152, 238, tone="white", radius=16, accent_top=T.PRIMARY)
+    add_text(s, 92, 354, 1096, 28, "示例：只有 1 种物品 `(w=2, v=3)`，`W = 6`，正序 **`j = 2 → 6`** 自动连续叠加！", size=20, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER)
+
+    # 精确居中 U 型链式箭头：j=0(310) -> j=2(530) -> j=4(750) -> j=6(970)
+    for x1, x2, col in [
+        (310, 524, T.PRIMARY),
+        (536, 744, T.TONES["mint"]["strong"]),
+        (756, 970, T.TONES["violet"]["strong"]),
+    ]:
+        add_line(s, x1, 478, x1, 502, color=col, width_px=2.6)
+        add_line(s, x1, 502, x2, 502, color=col, width_px=2.6)
+        add_arrow(s, x2, 502, x2, 480, color=col, width_px=2.6)
 
     add_array_strip(
-        s, 0, 492, ["0", "0", "3", "3", "6", "6", "9"],
-        cell_w=92, cell_h=48, gap=14,
-        indices=["j=0", "j=1", "j=2 (1件)", "j=3", "j=4 (2件)", "j=5", "j=6 (3件)"],
-        tones=["slate", "white", "sky", "white", "mint", "white", "violet"], size=19,
-        center_in=(64, 1152),
+        s, 0, 424, ["0", "0", "3", "3", "6", "6", "9"],
+        cell_w=96, cell_h=54, gap=14,
+        indices=["j=0", "j=1", "j=2(1件)", "j=3", "j=4(2件)", "j=5", "j=6(3件)"],
+        tones=["slate", "white", "sky", "white", "mint", "white", "violet"],
+        size=22, index_size=16, center_in=(64, 1152),
     )
-    add_arrow(s, 540, 550, 680, 550, color=T.TONES["mint"]["strong"], width_px=2.6)
-    add_arrow(s, 750, 550, 892, 550, color=T.TONES["violet"]["strong"], width_px=2.6)
-    add_text(s, 96, 566, 1088, 34, "每往右走 `w=2` 格，就在上一格的新值上再 **`+3`**：`0 → 3 → 6 → 9`！", size=16.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
-    add_footer(s, 9, TOTAL, LABEL)
+
+    add_text(s, 372, 509, 96, 26, "+3", size=19, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER)
+    add_text(s, 592, 509, 96, 26, "+3", size=19, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER)
+    add_text(s, 812, 509, 96, 26, "+3", size=19, color=T.TONES["violet"]["text"], bold=True, align=PP_ALIGN.CENTER)
+
+    add_callout(s, 64, 590, 1152, 60, "链式叠加：`dp[0]=0 → dp[2]=3 → dp[4]=6 → dp[6]=9`，**同一件物品想拿几件就自动拿几件！**", tone="mint", size=20)
+    _add_ftr(s, 17)
 
 
-def slide_10_01_vs_unbounded(prs):
+def slide_18_01_vs_unb(prs):
     s = add_blank_slide(prs)
-    add_header(s, "04 · 终极对比", "01 背包 vs 完全背包：核心代码只差一行循环方向！")
+    _add_hdr(s, "05 · 完全背包 (4/4)", "01 背包 vs 完全背包：只差一个循环方向！")
 
-    add_card(s, 64, 156, 560, 210, tone="sky", radius=16, accent_top=T.PRIMARY)
-    add_text(s, 92, 178, 504, 28, "01 背包（倒序）", size=19, color=T.PRIMARY_DARK, bold=True)
+    add_card(s, 64, 152, 560, 232, tone="sky", radius=16, accent_top=T.PRIMARY)
+    add_text(s, 92, 172, 504, 28, "01 背包（倒序 `j--`）", size=21.5, color=T.PRIMARY_DARK, bold=True)
     add_code_box(
-        s, 92, 216, 504,
+        s, 92, 208, 504,
         [
             "for (int i = 1; i <= n; i++)",
-            "    for (int j = V; j >= w[i]; j--)  // 倒序!",
-            "        dp[j] = max(dp[j], dp[j - w[i]] + v[i]);",
+            "    for (int j = W; j >= w[i]; j--)",
+            "        dp[j] = max(dp[j],",
+            "            dp[j - w[i]] + v[i]);",
         ],
         title="01_knapsack.cpp", hl_lines=[2],
-        size_px=14.0, line_h_px=26.0, head_h=28, pad_y=12, show_ln=False,
+        size_px=17.5, line_h_px=27.0, head_h=34, pad_y=10, show_ln=False, title_size=15.5,
     )
 
-    add_card(s, 656, 156, 560, 210, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
-    add_text(s, 684, 178, 504, 28, "完全背包（正序）", size=19, color=T.TONES["mint"]["text"], bold=True)
+    add_card(s, 656, 152, 560, 232, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_text(s, 684, 172, 504, 28, "完全背包（正序 `j++`）", size=21.5, color=T.TONES["mint"]["text"], bold=True)
     add_code_box(
-        s, 684, 216, 504,
+        s, 684, 208, 504,
         [
             "for (int i = 1; i <= n; i++)",
-            "    for (int j = w[i]; j <= V; j++)  // 正序!",
-            "        dp[j] = max(dp[j], dp[j - w[i]] + v[i]);",
+            "    for (int j = w[i]; j <= W; j++)",
+            "        dp[j] = max(dp[j],",
+            "            dp[j - w[i]] + v[i]);",
         ],
-        title="unbounded_knapsack.cpp", hl_lines=[2],
-        size_px=14.0, line_h_px=26.0, head_h=28, pad_y=12, show_ln=False,
+        title="unbounded.cpp", hl_lines=[2],
+        size_px=17.5, line_h_px=27.0, head_h=34, pad_y=10, show_ln=False, title_size=15.5,
     )
 
     add_table(
-        s, 64, 396, 1152, 240,
+        s, 64, 404, 1152, 244,
         headers=["对比维度", "01 背包", "完全背包"],
         rows=[
-            ["物品数量", "每件 **最多 1 次**", "每件 **无限次**"],
-            ["内层循环顺序", "**倒序** `j = V → w_{i}`", "**正序** `j = w_{i} → V`"],
-            ["转移读取的状态", "上一层旧值 `dp[i-1][j - w[i]]`", "本层新值 `dp[i][j - w[i]]`"],
-            ["时间 / 空间复杂度", "`O(nV)` / `O(V)`", "`O(nV)` / `O(V)`"],
+            ["每件物品上限", "最多选 **1 件**", "可以选 **无限件**"],
+            ["内层循环方向", "**倒序** `j = W → w[i]`", "**正序** `j = w[i] → W`"],
+            ["读取的状态含义", "上一层旧值 `dp[i-1][j - w[i]]`", "本层新值 `dp[i][j - w[i]]`"],
+            ["时间 / 空间复杂度", "`O(nW)` / `O(W)`", "`O(nW)` / `O(W)`"],
         ],
         col_widths=[270, 441, 441],
-        header_size=16, cell_size=15.8,
+        header_size=19.5, cell_size=19.0,
         aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
         row_tones=[None, "amber", "sky", None],
     )
-    add_footer(s, 10, TOTAL, LABEL)
+    _add_ftr(s, 18)
 
 
-def slide_11_p1616_intro(prs):
+def slide_19_p1616_intro(prs):
     s = add_blank_slide(prs)
-    add_header(s, "05 · 例题 2 转化", "洛谷 P1616：疯狂的采药（完全背包 + 防爆 `int`）")
+    _add_hdr(s, "06 · 例题 2：P1616", "洛谷 P1616《疯狂的采药》：容量 `10^{7}` 与防爆 `int`")
 
-    add_card(s, 64, 158, 560, 260, tone="white", radius=16, accent_left=T.TONES["mint"]["strong"])
-    add_text(s, 92, 182, 504, 30, "与 P1048 的两处核心变化", size=19.5, color=T.TEXT, bold=True)
-    add_bullets(s, 92, 226, 504, 174, [
-        "每种草药可以 **无限制地疯狂采摘** → 完全背包！",
-        "数据范围暴增：`t ≤ 10^{7}`，`m ≤ 10^{4}`，`m × t ≤ 10^{7}`（题目保证乘积可控）。",
-        "总价值最高可达 **`10^{7} × 10^{4} = 10^{11}`**！",
-    ], size=16.5, bullet_color=T.TONES["mint"]["strong"], space_after=12)
+    add_card(s, 64, 152, 560, 274, tone="white", radius=16, accent_left=T.TONES["mint"]["strong"])
+    add_text(s, 92, 178, 504, 32, "对比 P1048 的两处变化", size=22.5, color=T.TONES["mint"]["text"], bold=True)
+    add_bullets(s, 92, 226, 504, 184, [
+        "每种草药可以 **无限次采摘** → 完全背包！",
+        "数据：`t≤10^{7}, m≤10^{4}`（题保 `m×t≤10^{7}`）。",
+        "最大答案可达 **`10^{7} × 10^{4} = 10^{11}`**！",
+    ], size=19.5, bullet_color=T.TONES["mint"]["strong"], space_after=12)
 
-    add_card(s, 656, 158, 560, 260, tone="pink", radius=16, accent_top=T.TONES["pink"]["strong"])
-    add_text(s, 684, 182, 504, 30, "必须开 `long long` + 估算内存！", size=19.5, color=T.TONES["pink"]["text"], bold=True)
-    add_bullets(s, 684, 226, 504, 174, [
-        "`int` 最大只有 `2.1 × 10^{9}`，**装不下 `10^{11}`！**",
-        "`ll dp[10^{7} + 5]` 占内存约 `10^{7} × 8 B ≈ 80 MB`（本题限制 128 MB，安全！）。",
-        "同样记得加上 `ios::sync_with_stdio(false); cin.tie(0);`。",
-    ], size=16, bullet_color=T.TONES["pink"]["strong"], space_after=10)
+    add_card(s, 656, 152, 560, 274, tone="pink", radius=16, accent_top=T.TONES["pink"]["strong"])
+    add_text(s, 684, 178, 504, 32, "两个必查工程细节", size=22.5, color=T.TONES["pink"]["text"], bold=True)
+    add_bullets(s, 684, 224, 504, 190, [
+        "**必须开 `ll`**：`int` 最大 `2.1×10^{9}`，存不下 `10^{11}`！",
+        "**算内存**：`ll dp[10^{7}+5]` ≈ `80 MB`（限 `128 MB`）。",
+        "关同步：`sync_with_stdio(false); cin.tie(0);`。",
+    ], size=18.5, bullet_color=T.TONES["pink"]["strong"], space_after=10, line_spacing=1.30)
 
-    add_callout(s, 64, 464, 1152, 148, "官方样例：`t = 70, m = 3`，三株草药 `(71, 100), (69, 1), (1, 2)`\n第 1 株耗时 `71 > 70` 无法采；第 3 株每秒赚 `2` 元最划算，疯狂采 **70 次** → `70 × 2 = 140`！", tone="mint", size=18)
-    add_footer(s, 11, TOTAL, LABEL)
+    add_callout(
+        s, 64, 464, 1152, 156,
+        "官方样例：`t = 70, m = 3`，三株草药 `(71, 100),  (69, 1),  (1, 2)`\n第 1 株耗时 `71 > 70` 无法采；第 3 株每秒赚 `2` 元最划算，疯狂采 **70 次** → 输出 **`140`**！",
+        tone="mint", size=20.5,
+    )
+    _add_ftr(s, 19)
 
 
-def slide_12_p1616_code(prs):
+def slide_20_p1616_code_1(prs):
     s = add_blank_slide(prs)
-    add_header(s, "05 · 例题 2 代码", "洛谷 P1616：疯狂的采药 完整 C++17 代码")
+    _add_hdr(s, "06 · P1616 代码 (1/2)", "洛谷 P1616《疯狂的采药》：`ll` 数组与快读")
 
     add_code_box(
-        s, 64, 150, 650, P1616_CODE,
-        title="p1616_crazy_herbs.cpp", hl_lines=[5, 7, 16, 17, 18],
-        size_px=14.2, line_h_px=20.0, head_h=28, pad_y=10,
+        s, 64, 152, 680, P1616_CODE[:11],
+        title="p1616_crazy (1/2).cpp", hl_lines=[2, 5, 7, 10, 11],
+        size_px=18.0, line_h_px=29.0, head_h=36, pad_y=14, start_ln=1, title_size=16,
     )
 
-    add_card(s, 744, 150, 472, 224, tone="sky", radius=16)
-    add_text(s, 774, 176, 412, 28, "第 17 行细节提醒", size=19.5, color=T.PRIMARY_DARK, bold=True)
-    add_text(s, 774, 218, 412, 134, "只改了 `for (int j = w[i]; j <= t; j++)`\n这一行和 **`ll dp[]`**，就拿到了满分！\n注意 `dp[j - w[i]] + v[i]` 因为左项是 `ll`，\n相加会自动提升为 `ll`，不会溢出。", size=16, color=T.TEXT, line_spacing=1.52)
+    _add_dual_cards(
+        s, 770, 152, 446, 418, 20,
+        ("1", "数组内存精算", [
+            "`dp[10^{7} + 5]` 用 `ll` 占 `8` 字节/格。",
+            "合计 ≈ **`80 MB`** < 题目 `128 MB`。",
+            "全局开数组，避免放在栈上直接 RE！",
+        ], "pink"),
+        ("2", "为什么 `w[], v[]` 可用 `int`", [
+            "`w[i], v[i] ≤ 10^{4}`，`int` 足够。",
+            "只有累计总价值的 `dp[]` 会超 `int`。",
+            "相加时 `ll + int` 会自动提升为 `ll`。",
+        ], "sky"),
+        bullet_size=18.5,
+    )
 
-    add_card(s, 744, 396, 472, 224, tone="amber", radius=16)
-    add_text(s, 774, 422, 412, 28, "小贴士：如果以后 `t` 更大？", size=19.5, color=T.TONES["amber"]["text"], bold=True)
-    add_bullets(s, 774, 464, 412, 134, [
-        "本题 `O(mt)` 能过是因为出题人保证了 `m × t` 规模。",
-        "若 `w_{i}` 与 `v_{i}` 满足倍数关系，甚至可按性价比去重剪枝。",
-    ], size=15.8, bullet_color=T.TONES["amber"]["strong"], space_after=10)
-    add_footer(s, 12, TOTAL, LABEL)
+    add_callout(s, 64, 590, 1152, 60, "提醒：开了 `ios::sync_with_stdio(false)` 后，不要再混用 `scanf / printf`！", tone="amber", size=19.5)
+    _add_ftr(s, 20)
 
 
-def slide_13_multiple_intro(prs):
+def slide_21_p1616_code_2(prs):
     s = add_blank_slide(prs)
-    add_header(s, "06 · 多重背包概念", "每件最多选 `m_{i}` 次：二进制拆分把 `O(m)` 压成 `O(log m)`！")
-
-    add_card(s, 64, 154, 1152, 124, tone="pink", radius=16, accent_left=T.TONES["pink"]["strong"])
-    add_text(s, 96, 174, 1088, 84, "朴素想法：把第 `i` 件物品“复制”成 `m_{i}` 个独立物品，直接做 01 背包。\n瓶颈：复杂度 **`O(V ∑ m_{i})`**！当 `∑ m_{i} = 10^{5}, V = 4 × 10^{4}` 时，运算量 `4 × 10^{9}` 直接 **TLE**！", size=17.5, color=T.TONES["pink"]["text"], bold=True, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.5)
-
-    add_card(s, 64, 304, 1152, 232, tone="white", radius=16, accent_top=T.TONES["violet"]["strong"])
-    add_text(s, 96, 324, 1088, 28, "二进制拆分核心思想：以 `m = 13` 为例，只需打包成 **4 个大包裹**！", size=19, color=T.TONES["violet"]["text"], bold=True, align=PP_ALIGN.CENTER)
-
-    # 比例条：1, 2, 4, 6
-    add_rect(s, 148, 376, 68, 60, fill=T.TONES["sky"]["fill"], border=T.TONES["sky"]["strong"], border_w=2.0, radius=10)
-    add_text(s, 148, 376, 68, 60, "1", size=22, color=T.TONES["sky"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
-
-    add_rect(s, 232, 376, 136, 60, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["strong"], border_w=2.0, radius=10)
-    add_text(s, 232, 376, 136, 60, "2", size=22, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
-
-    add_rect(s, 384, 376, 272, 60, fill=T.TONES["violet"]["fill"], border=T.TONES["violet"]["strong"], border_w=2.0, radius=10)
-    add_text(s, 384, 376, 272, 60, "4", size=22, color=T.TONES["violet"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
-
-    add_rect(s, 672, 376, 460, 60, fill=T.TONES["amber"]["fill"], border=T.TONES["amber"]["strong"], border_w=2.0, radius=10)
-    add_text(s, 672, 376, 460, 60, "rest = 6  (13 - 1 - 2 - 4)", size=20, color=T.TONES["amber"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
-
-    add_text(s, 96, 456, 1088, 62, "用 `{1, 2, 4}` 可以无重复凑出 **`0 ~ 7`** 任意件数；\n再加上剩下的 **`6`**，就能精确凑出 **`0 ~ 13`** 的任意一个整数（而且绝不会超过 13）！", size=16.5, color=T.TEXT, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.5)
-
-    add_callout(s, 64, 566, 1152, 74, "例：`11 = 1 + 2 + 4 + 4`（要选 10 件？选 `2 + 4 + 4`！） · `13 = 1 + 2 + 4 + 6`（要选 9 件？选 `1 + 2 + 6`！）", tone="sky", size=17)
-    add_footer(s, 13, TOTAL, LABEL)
-
-
-def slide_14_multiple_split(prs):
-    s = add_blank_slide(prs)
-    add_header(s, "06 · 二进制拆分模板", "一边拆包裹，一边直接做 01 背包（零额外数组）")
+    _add_hdr(s, "06 · P1616 代码 (2/2)", "洛谷 P1616《疯狂的采药》：正序转移与输出")
 
     add_code_box(
-        s, 64, 156, 650,
+        s, 64, 152, 680, P1616_CODE[11:],
+        title="p1616_crazy (2/2).cpp", hl_lines=[6, 7, 8],
+        size_px=18.0, line_h_px=29.5, head_h=36, pad_y=14, start_ln=12, title_size=16,
+    )
+
+    _add_dual_cards(
+        s, 770, 152, 446, 418, 20,
+        ("1", "与 P1048 的核心对比", [
+            "17 行：倒序改成 **`j = w[i] → t`**。",
+            "这一行改动，让草药从最多 1 次变无限次！",
+            "下界 `w[i]` 自动跳过耗时 `> t` 的草药。",
+        ], "mint"),
+        ("2", "样例状态核对", [
+            "`i=1 (71,100)`：跳过。",
+            "`i=2 (69,1)`：`dp[69..70] = 1`。",
+            "`i=3 (1,2)`：`dp[1]=2, dp[2]=4, ..., dp[70]=140` √",
+        ], "violet"),
+        bullet_size=18.5,
+    )
+
+    add_callout(s, 64, 590, 1152, 60, "避坑提醒：就算单品价值小，容量 `10^{7}` 时 `dp` 也必须开 **`long long`**，否则直接 WA！", tone="pink", size=19.5)
+    _add_ftr(s, 21)
+
+
+# =====================================================================
+# 22-29：多重背包二进制拆分 + P1776《宝物筛选》
+# =====================================================================
+def slide_22_mult_naive(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "07 · 多重背包 (1/4)", "每件最多 `m_{i}` 次：朴素拆包为何 TLE？")
+
+    add_card(s, 64, 152, 560, 268, tone="white", radius=16, accent_left=T.TONES["violet"]["strong"])
+    add_text(s, 92, 178, 504, 32, "问题定义", size=22.5, color=T.TONES["violet"]["text"], bold=True)
+    add_bullets(s, 92, 224, 504, 180, [
+        "`n` 种物品，背包总容量 `W`。",
+        "第 `i` 种物品重 `w[i]`、价 `v[i]`，**最多选 `m_{i}` 件**。",
+        "既不是只能 1 件，也不是无限件 — 夹在中间！",
+    ], size=19.5, bullet_color=T.TONES["violet"]["strong"], space_after=12)
+
+    add_card(s, 656, 152, 560, 268, tone="pink", radius=16, accent_top=T.TONES["pink"]["strong"])
+    add_text(s, 684, 178, 504, 32, "朴素想法：复制成 `m_{i}` 个物品", size=22.5, color=T.TONES["pink"]["text"], bold=True)
+    add_bullets(s, 684, 224, 504, 180, [
+        "把第 `i` 种直接拆成 **`m_{i}`** 个相同的 01 物品。",
+        "总复杂度变成 **`O(W ∑ m_{i})`**。",
+        "若 `∑m_{i}=10^{5}, W=4×10^{4}` → **`4×10^{9}`** TLE！",
+    ], size=19.5, bullet_color=T.TONES["pink"]["strong"], space_after=12)
+
+    add_card(s, 64, 448, 1152, 118, tone="sky", radius=16, accent_left=T.PRIMARY)
+    add_text(
+        s, 96, 466, 1088, 82,
+        "核心突破口：想拿 `13` 件物品，**一定要逐个打包成 13 个“1 件包”吗？**\n其实只要按 **`2` 的幂次** 捆成 4 个大包裹，就能自由拼出 **`0 ~ 13` 任意整数**！",
+        size=20.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.42,
+    )
+
+    add_callout(s, 64, 590, 1152, 60, "效果：`m_{i} = 10^{5}` 原本要拆 **`100000` 包**，二进制拆分后只要 **`17` 包**（提速 **5882 倍**！）", tone="mint", size=20)
+    _add_ftr(s, 22)
+
+
+def slide_23_mult_binary(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "07 · 多重背包 (2/4)", "二进制拆分原理：`1, 2, 4, ..., 2^{k}, rem`")
+
+    add_card(s, 64, 152, 1152, 232, tone="white", radius=16, accent_top=T.TONES["violet"]["strong"])
+    add_text(s, 92, 174, 1096, 30, "以 **`m = 13`** 为例：按 `1, 2, 4` 倍增扣除，最后剩下余数 **`rem = 6`**", size=21.5, color=T.TONES["violet"]["text"], bold=True, align=PP_ALIGN.CENTER)
+
+    bars = [
+        (197, 64, "1", "sky"),
+        (279, 128, "2", "mint"),
+        (425, 256, "4", "violet"),
+        (699, 384, "rem = 6  (13-1-2-4)", "amber"),
+    ]
+    for bx, bw, txt, tone in bars:
+        tn = T.TONES[tone]
+        add_rect(s, bx, 232, bw, 68, fill=tn["fill"], border=tn["strong"], border_w=2.0, radius=11)
+        add_text(s, bx, 232, bw, 68, txt, size=22 if bw < 400 else 20, color=tn["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
+
+    add_text(s, 92, 322, 1096, 40, "把每个大包裹当成一件独立的 01 物品（重量 `k × w`，价值 `k × v`），全部丢进 **01 背包**！", size=19.5, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER)
+
+    add_card(s, 64, 410, 560, 160, tone="sky", radius=14, accent_left=T.PRIMARY)
+    add_text(s, 90, 428, 508, 30, "为何一定不漏？", size=21, color=T.PRIMARY_DARK, bold=True)
+    add_text(s, 90, 466, 508, 86, "前 `k+1` 个幂次 `{1, 2, ..., 2^{k}}` 可凑出 **`[0, 2^{k+1}-1]`**。\n加上余数 `rem` 后，覆盖区间扩为 **`[0, m]`**！", size=18.5, color=T.TEXT, line_spacing=1.38)
+
+    add_card(s, 656, 410, 560, 160, tone="mint", radius=14, accent_left=T.TONES["mint"]["strong"])
+    add_text(s, 682, 428, 508, 30, "为何一定不超？", size=21, color=T.TONES["mint"]["text"], bold=True)
+    add_text(s, 682, 466, 508, 86, "全部包裹的总件数之和 **严格等于 `m`**！\n哪怕所有包裹全选，也绝不会超过上限 `m`。", size=18.5, color=T.TEXT, line_spacing=1.38)
+
+    add_callout(s, 64, 592, 1152, 58, "提醒：不是直接按二进制位拆！`m = 13 (1101)_{2}` 拆的是 `1, 2, 4, 6`，**不是 `1, 4, 8`**（后者凑不出 2）！", tone="pink", size=19.5)
+    _add_ftr(s, 23)
+
+
+def slide_24_mult_verify13(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "07 · 多重背包 (3/4)", "手推验证：`1, 2, 4, 6` 精确覆盖 `0 ~ 13`")
+
+    add_table(
+        s, 64, 150, 558, 326,
+        headers=["目标件数", "选取包裹组合", "覆盖范围"],
+        rows=[
+            ["`0 ~ 3`", "`∅, 1, 2, 1+2`", "只用 `{1, 2}`"],
+            ["`4 ~ 7`", "`4, 4+1, 4+2, 4+1+2`", "加 `4` 凑满 `0..7`"],
+            ["`8 ~ 10`", "`6+2, 6+1+2, 6+4`", "加 `rem=6`"],
+            ["`11 ~ 13`", "`6+4+1, 6+4+2, 全选`", "封顶恰好 `13`"],
+        ],
+        col_widths=[126, 250, 182],
+        header_size=18.5, cell_size=17.5,
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
+        row_tones=["sky", "mint", "violet", "amber"],
+    )
+
+    add_table(
+        s, 658, 150, 558, 326,
+        headers=["原数量 `m`", "拆出的包裹大小", "包数"],
+        rows=[
+            ["`10`", "`1, 2, 4, 3`", "**4 包**"],
+            ["`13`", "`1, 2, 4, 6`", "**4 包**"],
+            ["`100`", "`1, 2, 4, 8, 16, 32, 37`", "**7 包**"],
+            ["`10^{5}`", "`1, 2, ..., 32768, 34465`", "**17 包**"],
+        ],
+        col_widths=[120, 318, 120],
+        header_size=18.5, cell_size=17.5,
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
+        row_tones=[None, "sky", "mint", "violet"],
+    )
+
+    add_card(s, 64, 500, 1152, 148, tone="amber", radius=16, accent_left=T.TONES["amber"]["strong"])
+    add_text(s, 96, 520, 1088, 30, "小疑问：像 `6` 既可以选 `6`，也可以选 `2 + 4`，有影响吗？", size=21, color=T.TONES["amber"]["text"], bold=True)
+    add_text(
+        s, 96, 560, 1088, 66,
+        "**对求最值（`max / min`）完全没影响！** 同一种选法多算一次答案不变；\n但注意：**不能用二进制拆分求“方案数”**（会把 `6` 和 `2+4` 重复计成 2 种！）。",
+        size=19.0, color=T.TEXT, line_spacing=1.38,
+    )
+    _add_ftr(s, 24)
+
+
+def slide_25_mult_template(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "07 · 多重背包 (4/4)", "边拆边做模板：零额外数组 + 防溢出判断")
+
+    add_code_box(
+        s, 64, 152, 680,
         [
             "for (int k = 1; k <= m; k *= 2)",
             "{",
-            "    ll cw = (ll)k * w;   // 打包重量",
-            "    ll cv = (ll)k * v;   // 打包价值",
+            "    ll cw = (ll)k * w, cv = (ll)k * v;",
             "    if (cw <= W)",
             "        for (int j = W; j >= cw; j--)",
             "            dp[j] = max(dp[j], dp[j - cw] + cv);",
             "    m -= k;",
             "}",
-            "if (m > 0)               // 别忘处理余数 rest!",
+            "if (m > 0)",
             "{",
             "    ll cw = (ll)m * w, cv = (ll)m * v;",
             "    if (cw <= W)",
@@ -590,213 +1247,832 @@ def slide_14_multiple_split(prs):
             "            dp[j] = max(dp[j], dp[j - cw] + cv);",
             "}",
         ],
-        title="binary_split.cpp", hl_lines=[1, 8, 10],
-        size_px=14.0, line_h_px=22.0, head_h=28, pad_y=10,
+        title="binary_split_inplace.cpp", hl_lines=[1, 3, 4, 7, 9],
+        size_px=17.5, line_h_px=26.5, head_h=36, pad_y=12, title_size=15.5,
     )
 
-    add_table(
-        s, 744, 156, 472, 232,
-        headers=["原数量 `m`", "朴素拆包", "二进制拆包"],
-        rows=[
-            ["`m = 13`", "13 包", "**4 包** (`1,2,4,6`)"],
-            ["`m = 100`", "100 包", "**7 包** (`1..32,37`)"],
-            ["`m = 1000`", "1000 包", "**10 包** (`1..256,489`)"],
-            ["`m = 10^{5}`", "100000 包", "**17 包**！"],
-        ],
-        col_widths=[128, 134, 210],
-        header_size=15.5, cell_size=14.8,
-        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
-        row_tones=[None, None, "sky", "mint"],
+    _add_dual_cards(
+        s, 770, 152, 446, 460, 20,
+        ("1", "推荐“边拆边做”！", [
+            "相比先存进 `w2[], v2[]` 再 DP：",
+            "**无需开额外数组**，杜绝开小 RE！",
+            "若要先存数组，开足 **`n × 18`** 以上。",
+        ], "mint"),
+        ("2", "两个防爆关键点", [
+            "先写 `(ll)k * w` 防 `int` 乘爆！",
+            "先判 **`if (cw <= W)`**：超重包直接跳过，既安全又加速！",
+        ], "pink"),
+        bullet_size=18.5,
     )
-
-    add_card(s, 744, 412, 472, 198, tone="amber", radius=16)
-    add_text(s, 774, 438, 412, 28, "为什么 `cw` 要开 `ll` 并判 `<= W`？", size=18.5, color=T.TONES["amber"]["text"], bold=True)
-    add_text(s, 774, 478, 412, 114, "若 `m = 10^{5}, w = 4 × 10^{4}`，\n乘积 `k × w` 可能 **超过 `int` 上限**！\n先转 `(ll)k * w` 再判 `cw <= W`，\n既防溢出又省去无效循环！", size=15.5, color=T.TEXT, line_spacing=1.48)
-    add_footer(s, 14, TOTAL, LABEL)
+    _add_ftr(s, 25)
 
 
-def slide_15_p1776_intro(prs):
+def slide_26_p1776_intro(prs):
     s = add_blank_slide(prs)
-    add_header(s, "07 · 例题 3 转化", "洛谷 P1776：宝物筛选（多重背包经典模板题）")
+    _add_hdr(s, "08 · 例题 3：P1776", "洛谷 P1776《宝物筛选》：读入顺序陷阱与样例表")
 
-    add_card(s, 64, 156, 1152, 112, tone="white", radius=16, accent_left=T.TONES["violet"]["strong"])
-    add_text(s, 96, 174, 1088, 76, "题意：共有 `n` 种宝物（`n ≤ 100`），背包总承重 **`W ≤ 4 × 10^{4}`**。\n每种宝物给定 **价值 `v_{i}`、重量 `w_{i}`、数量 `m_{i}`**（注意：是 **`v w m`** 的顺序！），求最大总价值。", size=17.5, color=T.TEXT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.5)
+    add_card(s, 64, 150, 1152, 108, tone="white", radius=16, accent_left=T.TONES["pink"]["strong"])
+    add_text(
+        s, 94, 166, 1092, 76,
+        "题意：`n ≤ 100` 种宝物，总承重 **`W ≤ 4 × 10^{4}`**，求最大总价值。\n注意读入顺序是 **`v  w  m`（价值、重量、数量）** — 先 `v` 后 `w`，最容易看错！",
+        size=19.5, color=T.TEXT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.42,
+    )
 
     add_table(
-        s, 64, 294, 1152, 238,
-        headers=["宝物编号", "输入 `(v, w, m)`", "二进制拆出的 `(数量)`", "最优解中拿几件", "贡献重量 / 价值"],
+        s, 64, 282, 1152, 276,
+        headers=["宝物编号", "输入 `(v, w, m)`", "二进制拆包数量", "最优选择件数", "贡献 (重 / 价)"],
         rows=[
             ["1", "`v=3, w=9, m=3`", "`1, 2`", "0 件", "0 / 0"],
             ["2", "`v=5, w=9, m=1`", "`1`", "1 件", "9 / 5"],
             ["3", "`v=9, w=4, m=2`", "`1, 1`", "2 件", "8 / 18"],
             ["4", "`v=8, w=1, m=3`", "`1, 2`", "3 件", "3 / 24"],
         ],
-        col_widths=[120, 256, 266, 220, 290],
-        header_size=15.5, cell_size=15.5,
+        col_widths=[120, 276, 256, 210, 290],
+        header_size=19.5, cell_size=19.0,
         aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
         row_tones=[None, "sky", "mint", "violet"],
     )
 
-    add_callout(s, 64, 560, 1152, 74, "官方样例 `n = 4, W = 20`：总重量 `9 + 8 + 3 = 20`，总价值 `5 + 18 + 24 = 47` → 输出 **`47`**！", tone="mint", size=18)
-    add_footer(s, 15, TOTAL, LABEL)
+    add_callout(s, 64, 586, 1152, 64, "官方样例 `n = 4, W = 20`：总重量 `9 + 8 + 3 = 20`，总价值 `5 + 18 + 24 = 47` → 输出 **`47`**！", tone="mint", size=20.5)
+    _add_ftr(s, 26)
 
 
-def slide_16_p1776_code(prs):
+def slide_27_p1776_code_1(prs):
     s = add_blank_slide(prs)
-    add_header(s, "07 · 例题 3 代码", "洛谷 P1776：宝物筛选 完整 C++17 代码")
+    _add_hdr(s, "08 · P1776 代码 (1/3)", "洛谷 P1776：全局数组与 `pack()` 封装")
 
     add_code_box(
-        s, 64, 148, 560, P1776_CODE[:19],
-        title="p1776_treasure (1/2).cpp", hl_lines=[6, 8, 9, 13, 14],
-        size_px=14.0, line_h_px=19.8, head_h=28, pad_y=8,
-    )
-    add_code_box(
-        s, 648, 148, 568, P1776_CODE[19:],
-        title="p1776_treasure (2/2).cpp", hl_lines=[1, 2, 4, 6, 9, 12],
-        size_px=14.0, line_h_px=19.8, head_h=28, pad_y=8, start_ln=20,
+        s, 64, 152, 680, P1776_CODE[:12],
+        title="p1776_treasure (1/3).cpp", hl_lines=[2, 5, 6, 8, 9],
+        size_px=18.0, line_h_px=28.0, head_h=36, pad_y=12, start_ln=1, title_size=16,
     )
 
-    add_callout(s, 64, 588, 1152, 58, "把 01 背包内层抽成 `pack()` 函数更清晰！复杂度 **`O(W ∑ log m_{i})`** · 读入顺序别忘是 **`v w m`**！", tone="violet", size=16.8)
-    add_footer(s, 16, TOTAL, LABEL)
+    _add_dual_cards(
+        s, 770, 152, 446, 418, 20,
+        ("1", "封装 `pack()` 的好处", [
+            "主循环和余数 `rem` 都调用 01 背包。",
+            "只写一次，杜绝两处复制粘贴写反！",
+        ], "violet"),
+        ("2", "类型设计细节", [
+            "`cw` 为包裹重量，`≤ W`，可用 `int`。",
+            "`cv` 与 `dp[]` 用 **`ll`** 防总价值爆 `int`。",
+        ], "sky"),
+        bullet_size=19.0,
+    )
+
+    add_callout(s, 64, 590, 1152, 60, "工程习惯：一段逻辑出现 **2 次** 就抽成小函数，考场调试速度快一倍！", tone="sky", size=20)
+    _add_ftr(s, 27)
 
 
-def slide_17_exact_fill(prs):
+def slide_28_p1776_code_2(prs):
     s = add_blank_slide(prs)
-    add_header(s, "08 · 变形技巧一", "“不超过容量 `V`” vs “恰好装满容量 `V`”：差别全在 **初值**！")
+    _add_hdr(s, "08 · P1776 代码 (2/3)", "洛谷 P1776：读入顺序与倍增拆分")
+
+    add_code_box(
+        s, 64, 152, 680, P1776_CODE[12:27],
+        title="p1776_treasure (2/3).cpp", hl_lines=[8, 9, 11, 13, 14],
+        size_px=17.5, line_h_px=26.5, head_h=36, pad_y=12, start_ln=13, title_size=16,
+    )
+
+    _add_dual_cards(
+        s, 770, 152, 446, 456, 20,
+        ("1", "逐轮跟踪 `m = 13`", [
+            "`k = 1 ≤ 13` → 打包 `1`, `m = 12`。",
+            "`k = 2 ≤ 12` → 打包 `2`, `m = 10`。",
+            "`k = 4 ≤ 10` → 打包 `4`, `m = 6`。",
+            "`k = 8 > 6` → **退出循环**，剩 **`m = 6`**！",
+        ], "amber"),
+        ("2", "易错行高亮", [
+            "第 20 行：`cin >> v >> w >> m;`（**先 v 后 w**）。",
+            "第 23 行：先转 `(ll)k * w` 再判 `<= W`。",
+        ], "pink"),
+        bullet_size=18.2,
+    )
+    _add_ftr(s, 28)
+
+
+def slide_29_p1776_code_3(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "08 · P1776 代码 (3/3)", "洛谷 P1776：余数 `rem` 收尾与复杂度")
+
+    add_code_box(
+        s, 64, 152, 680, P1776_CODE[27:],
+        title="p1776_treasure (3/3).cpp", hl_lines=[1, 3, 5, 8],
+        size_px=18.5, line_h_px=30.0, head_h=36, pad_y=14, start_ln=28, title_size=16,
+    )
+
+    _add_dual_cards(
+        s, 770, 152, 446, 418, 20,
+        ("1", "为什么 `if (m > 0)` 不能删？", [
+            "`m = 13` 退出循环时还有 **`6` 件** 未处理。",
+            "漏写这段 → 最多只能选 `7` 件，直接 **WA**！",
+            "`m = 7` 时恰好扣光，`m == 0` 自动跳过。",
+        ], "pink"),
+        ("2", "复杂度总评", [
+            "时间：**`O(W ∑ log m_{i})`**。",
+            "`n=100, W=40000, m_{i}=10^{5}` 时：",
+            "包数 `1700`，运算 **`6.8×10^{7}`**（可过）。",
+        ], "mint"),
+        bullet_size=18.8,
+    )
+
+    add_callout(s, 64, 590, 1152, 60, "进阶预告：若 `W ∑ log m_{i}` 仍然卡常，可使用 **单调队列优化多重背包** 做到严格 `O(nW)`！", tone="violet", size=19.5)
+    _add_ftr(s, 29)
+
+
+# =====================================================================
+# 30-37：混合背包、分组背包、二维费用背包
+# =====================================================================
+def slide_30_mixed(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "09 · 混合背包", "三种物品混在一题：按 `m_{i}` 分流调用即可")
+
+    add_code_box(
+        s, 64, 150, 680,
+        [
+            "if (m == 0)                // 无限件 → 完全",
+            "    packInf(w, v, W);",
+            "else if (m == 1)           // 1 件 → 01",
+            "    pack01(w, v, W);",
+            "else                       // m 件 → 多重",
+            "{",
+            "    for (int k = 1; k <= m; k *= 2)",
+            "    {",
+            "        if ((ll)k * w <= W)",
+            "            pack01(k * w, (ll)k * v, W);",
+            "        m -= k;",
+            "    }",
+            "    if (m > 0 && (ll)m * w <= W)",
+            "        pack01(m * w, (ll)m * v, W);",
+            "}",
+        ],
+        title="mixed_knapsack_core.cpp", hl_lines=[1, 3, 5, 10, 14],
+        size_px=17.5, line_h_px=26.5, head_h=36, pad_y=12, title_size=15.5,
+    )
+
+    _add_dual_cards(
+        s, 770, 150, 446, 460, 20,
+        ("1", "三合一怎么配合？", [
+            "`pack01`：容量倒序 `W → w`。",
+            "`packInf`：容量正序 `w → W`。",
+            "外层按物品逐个处理，**互不干扰**！",
+        ], "sky"),
+        ("2", "审题注意约定符号", [
+            "有的题用 `m = 0` 表示无限件。",
+            "也有的题用 `m = -1` 表示无限件。",
+            "看清题意再写分支，别写死常数！",
+        ], "amber"),
+        bullet_size=18.8,
+    )
+    _add_ftr(s, 30)
+
+
+def slide_31_grouped_intro(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "10 · 分组背包 (1/4)", "每组最多选 1 件：三层循环顺序铁律")
+
+    add_card(s, 64, 152, 560, 250, tone="white", radius=16, accent_left=T.TONES["pink"]["strong"])
+    add_text(s, 92, 178, 504, 32, "问题模型（洛谷 P1757）", size=22.5, color=T.TONES["pink"]["text"], bold=True)
+    add_bullets(s, 92, 224, 504, 166, [
+        "物品分成若干组，组内物品 **互相冲突**。",
+        "每一组 **最多选 1 件**（也可以 1 件都不选）。",
+        "可以把“这一整组”看成 **一个超级决策**！",
+    ], size=19.5, bullet_color=T.TONES["pink"]["strong"], space_after=12)
+
+    add_card(s, 656, 152, 560, 250, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_text(s, 684, 178, 504, 32, "唯一正确的三层循环顺序", size=22.5, color=T.TONES["mint"]["text"], bold=True)
+    add_flow_node(s, 688, 232, 152, 74, "第 1 层", "枚举组 c", tone="sky", title_size=18, sub_size=16)
+    add_arrow(s, 844, 269, 864, 269, color=T.TONES["mint"]["strong"], width_px=2.4)
+    add_flow_node(s, 868, 232, 156, 74, "第 2 层", "容量倒序 j--", tone="mint", title_size=18, sub_size=15.5)
+    add_arrow(s, 1028, 269, 1048, 269, color=T.TONES["mint"]["strong"], width_px=2.4)
+    add_flow_node(s, 1052, 232, 144, 74, "第 3 层", "组内物品", tone="violet", title_size=18, sub_size=16)
+    add_text(s, 684, 326, 504, 58, "先定死容量 `j`，再从上一组的旧 `dp[j - w]` 中\n**挑一个最好的组内成员** 更新 `dp[j]`！", size=17.5, color=T.TEXT, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.32)
+
+    add_rect(s, 64, 434, 1152, 102, fill=T.TONES["sky"]["fill"], border=T.TONES["sky"]["border"], border_w=1.4, radius=14)
+    add_text(
+        s, 92, 446, 1096, 78,
+        "**`dp[c][j] = max(dp[c-1][j],  max{ dp[c-1][j - w[p]] + v[p] | p ∈ 组 c })`**",
+        size=22.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+    )
+
+    add_callout(s, 64, 568, 1152, 74, "为什么 `j` 必须放在组内循环的外面？**确保组内所有候选物品读取的都是“上一组”的旧值！**", tone="amber", size=20)
+    _add_ftr(s, 31)
+
+
+def slide_32_grouped_wrong(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "10 · 分组背包 (2/4)", "反例手推：放错循环顺序会把同组当多选！")
+
+    add_card(s, 64, 152, 1152, 92, tone="white", radius=14, accent_left=T.PRIMARY)
+    add_text(
+        s, 94, 162, 1092, 72,
+        "反例：容量 `W = 5`，**同一组** 内有两件物品：`A = (w=2, v=3)`，`B = (w=3, v=4)`。\n规定同组最多选 1 件，所以正确答案只能是 **`max(3, 4) = 4`**！",
+        size=19.5, color=T.TEXT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.38,
+    )
 
     add_table(
-        s, 64, 156, 1152, 212,
-        headers=["题目要求", "`dp_{0}` 初值", "`dp_{1..V}` 初值", "最终答案取法", "不可达判定"],
+        s, 64, 270, 1152, 276,
+        headers=["三层循环顺序", "算到 `dp[5]` 时发生的事", "结果 `dp[5]`", "结论"],
         rows=[
-            ["**不超过** `V` 的最大价值", "`0`", "`0`", "`dp_{V}`", "总有空背包，必可达"],
-            ["**恰好装满** `V` 的最大价值", "`0`", "**`-INF`**（如 `-10^{18}`）", "`dp_{V}`", "`dp_{V} < 0` → 无解"],
-            ["**恰好装满** `V` 的最小代价", "`0`", "**`+INF`**（如 `10^{18}`）", "`dp_{V}`", "`dp_{V} ≥ INF` → 无解"],
+            ["**组 → 容量倒序 → 组内**", "先算 `dp[5]`：比 `dp[3]+3=3` 和 `dp[2]+4=4`", "**`4`**", "√ 正确"],
+            ["组 → 组内 → 容量倒序", "先 `A` 改写 `dp[2]=3`，再 `B` 读 `dp[2]+4`", "`7`（错！）", "退化成 01"],
+            ["组 → 容量正序 → 组内", "`dp[2]=3` 先更新，算 `dp[5]` 时误读新 `dp[2]`", "`7`（错！）", "同组多选"],
         ],
-        col_widths=[300, 150, 260, 180, 262],
-        header_size=15.5, cell_size=15,
+        col_widths=[306, 496, 170, 180],
+        header_size=19.0, cell_size=18.5,
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.LEFT, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
+        row_tones=["mint", "pink", "amber"],
+    )
+
+    add_callout(s, 64, 574, 1152, 74, "记忆金句：**分组背包口诀 = “组 → 容倒 → 物品”**，倒数两层只要一换，立刻变 01 背包全 WA！", tone="pink", size=20)
+    _add_ftr(s, 32)
+
+
+def slide_33_grouped_code_1(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "10 · 分组背包 (3/4)", "P1757 模板代码 (1/2)：按组号打包存入")
+
+    add_code_box(
+        s, 64, 152, 680, GROUPED_CODE[:14],
+        title="p1757_grouped (1/2).cpp", hl_lines=[5, 6, 13, 14],
+        size_px=17.5, line_h_px=27.0, head_h=36, pad_y=12, start_ln=1, title_size=15.5,
+    )
+
+    _add_dual_cards(
+        s, 770, 152, 446, 456, 20,
+        ("1", "用 `vector` 按组分类", [
+            "`grp[c]` 存第 `c` 组所有 `{w, v}`。",
+            "边读边记录最大组号 `maxG`。",
+            "若某组编号为空，`grp[c]` 空着自动跳过！",
+        ], "sky"),
+        ("2", "洛谷 P1757 注意", [
+            "题目读入是 **`W n`**（先容量再物品数）。",
+            "组号范围 `≤ 100`，`Maxg` 开够并 `+5`。",
+            "别忘用 `maxG` 代替固定的组数。",
+        ], "amber"),
+        bullet_size=18.2,
+    )
+    _add_ftr(s, 33)
+
+
+def slide_34_grouped_code_2(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "10 · 分组背包 (4/4)", "P1757 模板代码 (2/2)：三层循环核心转移")
+
+    add_code_box(
+        s, 64, 152, 680, GROUPED_CODE[14:],
+        title="p1757_grouped (2/2).cpp", hl_lines=[4, 5, 6, 7, 8, 9],
+        size_px=18.0, line_h_px=28.0, head_h=36, pad_y=12, start_ln=15, title_size=15.5,
+    )
+
+    _add_dual_cards(
+        s, 770, 152, 446, 418, 20,
+        ("1", "逐行检查下界", [
+            "第 19 行到 **`j >= 0`**（同组 `w` 不同）。",
+            "第 21 行判 `j >= p.first` 防负下标。",
+            "复杂度 **`O(W × n)`**。",
+        ], "mint"),
+        ("2", "为什么不会超组？", [
+            "第 `c` 组内所有 `p` 都读 `dp[j-p.first]`。",
+            "因为 `j` 倒序，左侧全是 **`c-1` 组旧值**！",
+        ], "violet"),
+        bullet_size=18.5,
+    )
+
+    add_callout(s, 64, 590, 1152, 60, "拓展：**多重背包** 其实也可以看作分组背包的特例 — 第 `i` 组放“选 `1, 2, ..., m_{i}` 件”！", tone="sky", size=19.5)
+    _add_ftr(s, 34)
+
+
+def slide_35_2dcost_intro(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "11 · 二维费用 (1/3)", "重量 + 体积双限制：给 `dp` 多开一维")
+
+    add_card(s, 64, 152, 560, 270, tone="white", radius=16, accent_left=T.PRIMARY)
+    add_text(s, 92, 178, 504, 32, "经典场景（如洛谷 P1507）", size=22.5, color=T.PRIMARY_DARK, bold=True)
+    add_bullets(s, 92, 224, 504, 182, [
+        "每个物品有 **两种消耗**：重量 `w[i]` 和体积 `c[i]`。",
+        "背包同时受两个上限约束：重量 **`≤ W`** 且体积 **`≤ M`**。",
+        "状态定义：**`dp_{j,k}`** = 重 `≤ j`、体积 `≤ k` 时的最大价值。",
+    ], size=19.0, bullet_color=T.PRIMARY, space_after=10)
+
+    add_card(s, 656, 152, 560, 270, tone="sky", radius=16, accent_top=T.TONES["sky"]["strong"])
+    add_text(s, 684, 178, 504, 32, "两维循环方向怎么确定？", size=22.5, color=T.PRIMARY_DARK, bold=True)
+    add_bullets(s, 684, 224, 504, 182, [
+        "每件最多选 1 次（01 型）：**`j` 倒序，`k` 也倒序！**",
+        "每件无限选（完全型）：**`j` 正序，`k` 也正序！**",
+        "特例：第二维 `c[i] = 1` 就是“**最多选 `M` 件物品**”！",
+    ], size=19.0, bullet_color=T.TONES["sky"]["strong"], space_after=10)
+
+    add_rect(s, 64, 450, 1152, 108, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["strong"], border_w=1.5, radius=14)
+    add_text(
+        s, 92, 464, 1096, 80,
+        "**`dp[j][k] = max(dp[j][k],  dp[j - w[i]][k - c[i]] + v[i])`**\n（时间复杂度 **`O(n × W × M)`** · 空间复杂度 **`O(W × M)`**）",
+        size=21, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.35,
+    )
+
+    add_callout(s, 64, 586, 1152, 62, "提示：看到“最多装 `k` 件、总重量 `≤ W`”别慌 — 它只是把 **件数 `k`** 当成第二维费用！", tone="amber", size=20)
+    _add_ftr(s, 35)
+
+
+def slide_36_2dcost_code_1(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "11 · 二维费用 (2/3)", "二维费用完整代码 (1/2)：数组与输入")
+
+    add_code_box(
+        s, 64, 152, 680, TWO_DIM_COST_CODE[:12],
+        title="knapsack_2d_cost (1/2).cpp", hl_lines=[2, 3, 5, 8, 9],
+        size_px=18.5, line_h_px=29.5, head_h=36, pad_y=14, start_ln=1, title_size=15.5,
+    )
+
+    _add_dual_cards(
+        s, 770, 152, 446, 418, 20,
+        ("1", "空间提前估算", [
+            "`405×405` 的 `int` ≈ `0.65 MB`（安全）。",
+            "若 `W, M = 5000`，二维数组 `100 MB`！",
+            "做题先乘一乘 `W × M × sizeof`。",
+        ], "amber"),
+        ("2", "为什么不用存 `w[], c[]`", [
+            "因为采用 **边读边 DP** 的滚动写法。",
+            "每个物品读进来更新完就扔，极省内存。",
+        ], "mint"),
+        bullet_size=18.8,
+    )
+
+    add_callout(s, 64, 590, 1152, 60, "注意：**二维费用背包**（两个容量） ≠ **二维数组 01 背包**（`i` + 容量 `j`），千万别搞混！", tone="pink", size=19.5)
+    _add_ftr(s, 36)
+
+
+def slide_37_2dcost_code_2(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "11 · 二维费用 (3/3)", "二维费用完整代码 (2/2)：双倒序转移")
+
+    add_code_box(
+        s, 64, 152, 680, TWO_DIM_COST_CODE[12:],
+        title="knapsack_2d_cost (2/2).cpp", hl_lines=[2, 3, 4, 5, 7],
+        size_px=18.5, line_h_px=30.5, head_h=36, pad_y=14, start_ln=13, title_size=15.5,
+    )
+
+    _add_dual_cards(
+        s, 770, 152, 446, 418, 20,
+        ("1", "两层倒序先后无所谓", [
+            "`j` 在外或 `k` 在外完全等价。",
+            "唯一铁律：**两个维度都必须是倒序**！",
+            "两维同时满足 `j-w≤j, k-c≤k`。",
+        ], "sky"),
+        ("2", "样例自测核对", [
+            "限制 `W=5, M=4`，`(2,2,3), (3,2,4)`。",
+            "两件全拿：`w=5, c=4` → 价值 **`7`** √",
+        ], "mint"),
+        bullet_size=18.8,
+    )
+
+    add_callout(s, 64, 590, 1152, 60, "举一反三：如果有 **三维限制**（重量 + 体积 + 数量），照样加一维并三重倒序即可！", tone="violet", size=19.5)
+    _add_ftr(s, 37)
+
+
+# =====================================================================
+# 38-46：背包两大核心变形（恰好装满 + 方案数计数）
+# =====================================================================
+def slide_38_exact_table(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "12 · 变形一：恰好装满", "“不超过 `W`” vs “恰好装满 `W`”：全在初值！")
+
+    add_table(
+        s, 64, 152, 1152, 260,
+        headers=["题目要求", "`dp[0]`", "`dp[1..W]`", "答案位置", "无解判定"],
+        rows=[
+            ["**不超过 `W`** 的最大价值", "`0`", "`0`", "`dp[W]`", "空背包必合法"],
+            ["**恰好装满 `W`** 的最大价值", "`0`", "**`-INF`**（`-10^{18}`）", "`dp[W]`", "`dp[W] < 0`"],
+            ["**恰好装满 `W`** 的最小代价", "`0`", "**`+INF`**（`10^{9}`）", "`dp[W]`", "`dp[W] ≥ INF`"],
+        ],
+        col_widths=[310, 120, 290, 152, 280],
+        header_size=19.5, cell_size=18.5,
         aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
         row_tones=["sky", "pink", "amber"],
     )
 
-    add_code_box(
-        s, 64, 398, 616,
-        [
-            "const ll INF = 1e18;",
-            "dp[0] = 0;",
-            "for (int j = 1; j <= V; j++)",
-            "    dp[j] = -INF;          // 其余容量初始“非法”",
-            "for (int i = 1; i <= n; i++)",
-            "    for (int j = V; j >= w[i]; j--)",
-            "        if (dp[j - w[i]] != -INF)",
-            "            dp[j] = max(dp[j], dp[j - w[i]] + v[i]);",
-        ],
-        title="exact_fill_max.cpp", hl_lines=[2, 4, 7],
-        size_px=14.0, line_h_px=23.5, head_h=28, pad_y=10,
+    add_card(s, 64, 440, 1152, 126, tone="mint", radius=16, accent_left=T.TONES["mint"]["strong"])
+    add_text(s, 96, 460, 1088, 30, "本质原理：为什么设 `±INF` 就自动保证了“恰好”？", size=21.5, color=T.TONES["mint"]["text"], bold=True)
+    add_text(
+        s, 96, 498, 1088, 56,
+        "初始只有容量 **`0`** 合法（什么都不装，价值/代价为 0）。**其它容量必须从合法状态转移而来**，\n凑不到的容量永远保持 **`±INF`**，绝不会冒充合法解！",
+        size=19.0, color=T.TEXT, line_spacing=1.35,
     )
 
-    add_card(s, 708, 398, 508, 236, tone="mint", radius=16)
-    add_text(s, 738, 424, 448, 28, "为什么这样就能保证“恰好装满”？", size=19, color=T.TONES["mint"]["text"], bold=True)
-    add_bullets(s, 738, 466, 448, 150, [
-        "初始只有容量 **`0`** 是合法状态（啥也不装）。",
-        "加上 `if (dp[j - w[i]] != -INF)`，保证每个合法状态都一定是从 `0` 一步步凑出来的！",
-        "同时还能防止 `-INF + v`（或 `+INF - v`）造成误判或溢出。",
-    ], size=15.5, bullet_color=T.TONES["mint"]["strong"], space_after=10, line_spacing=1.36)
-    add_footer(s, 17, TOTAL, LABEL)
+    add_callout(s, 64, 588, 1152, 62, "硬性规则：转移前必须加 **`if (dp[j - w] != -INF)`**（或 `!= INF`），防非法态被加上 `v` 后误判合法！", tone="pink", size=19.5)
+    _add_ftr(s, 38)
 
 
-def slide_18_count_ways(prs):
+def slide_39_exact_trace(prs):
     s = add_blank_slide(prs)
-    add_header(s, "08 · 变形技巧二", "求凑出总和 `V` 的 **方案数**：把 `max` 换成 **`+`**！")
+    _add_hdr(s, "12 · 恰好装满手推", "可达性手推：`W = 5`，01 物品 `(w=2,v=3), (w=4,v=5)`")
 
-    add_card(s, 64, 156, 560, 260, tone="sky", radius=16, accent_top=T.PRIMARY)
-    add_text(s, 92, 178, 504, 28, "组合数（顺序无关：`1+2` 与 `2+1` 算 1 种）", size=18, color=T.PRIMARY_DARK, bold=True)
+    add_card(s, 64, 152, 1152, 416, tone="white", radius=16, accent_top=T.PRIMARY)
+    add_text(s, 92, 174, 1096, 28, "观察只有 **偶容量 `0, 2, 4`** 可达，奇容量 **`1, 3, 5`** 全程保持 `-∞`！", size=20, color=T.TEXT_SUB, align=PP_ALIGN.CENTER)
+
+    rows = [
+        ("初始状态", ["0", "-∞", "-∞", "-∞", "-∞", "-∞"], ["mint", "slate", "slate", "slate", "slate", "slate"], "仅 dp[0] 合法"),
+        ("放入 (2, 3)", ["0", "-∞", "3", "-∞", "-∞", "-∞"], ["mint", "slate", "sky", "slate", "slate", "slate"], "从 0→2 转移成功"),
+        ("放入 (4, 5)", ["0", "-∞", "3", "-∞", "5", "-∞"], ["mint", "slate", "sky", "slate", "violet", "slate"], "从 0→4 转移成功"),
+    ]
+    for ridx, (lbl, vals, tones, note) in enumerate(rows):
+        ry = 240 + ridx * 94
+        add_text(s, 92, ry, 160, 52, lbl, size=19, color=T.TEXT, bold=True, valign=MSO_ANCHOR.MIDDLE)
+        add_array_strip(
+            s, 266, ry, vals, cell_w=82, cell_h=52, gap=10,
+            indices=["j=0", "j=1", "j=2", "j=3", "j=4", "j=5"] if ridx == 0 else None,
+            tones=tones, size=20, index_size=16,
+        )
+        add_text(s, 830, ry, 356, 52, note, size=19, color=T.PRIMARY_DARK, bold=True, valign=MSO_ANCHOR.MIDDLE)
+
+    add_text(s, 92, 520, 1096, 30, "最终 `dp[5] = -∞` → 输出 **无解 (`-1`)**！ 若问“恰好装满 `4`”，答案是 **`dp[4] = 5`**！", size=19.5, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER)
+
+    add_callout(s, 64, 590, 1152, 60, "如果是 **不超过 `5`** 的问题：`dp[0..5]` 全 `0`，则 `dp[5] = 5`（装 4 剩 1 也算合法）！", tone="amber", size=19.5)
+    _add_ftr(s, 39)
+
+
+def slide_40_exact_code_max(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "12 · 恰好装满代码 (1/2)", "恰好装满最大价值（01 背包 + `-INF`）")
+
     add_code_box(
-        s, 92, 218, 504,
-        [
-            "dp[0] = 1;                 // 什么都不选算 1 种",
-            "for (int i = 1; i <= n; i++)        // 外层物品",
-            "    for (int j = w[i]; j <= V; j++) // 内层容量",
-            "        dp[j] += dp[j - w[i]];",
-        ],
-        title="count_combinations.cpp", hl_lines=[1, 2, 3],
-        size_px=14.0, line_h_px=26.5, head_h=28, pad_y=12, show_ln=False,
+        s, 64, 150, 680, EXACT_MAX_CODE[10:],
+        title="exact_fill_max.cpp", hl_lines=[1, 3, 9, 10, 12],
+        size_px=17.5, line_h_px=27.0, head_h=36, pad_y=12, start_ln=11, title_size=15.5,
     )
-    add_text(s, 92, 376, 504, 28, "例：物品 `{1, 2}` 凑 `3` → `1+1+1`, `1+2`（共 **2** 种）", size=14.8, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
 
-    add_card(s, 656, 156, 560, 260, tone="violet", radius=16, accent_top=T.TONES["violet"]["strong"])
-    add_text(s, 684, 178, 504, 28, "排列数（顺序有关：`1+2` 与 `2+1` 算 2 种）", size=18, color=T.TONES["violet"]["text"], bold=True)
+    _add_dual_cards(
+        s, 770, 150, 446, 456, 20,
+        ("1", "关键三件套", [
+            "`dp[0] = 0`，`dp[1..W] = -INF`。",
+            "转移前判 **`dp[j - w] != -INF`**。",
+            "输出前判 **`dp[W] < 0`** → 无解输出 `-1`。",
+        ], "pink"),
+        ("2", "防坑提示", [
+            "若物品价值可能为负：无解判断要写 **`dp[W] == -INF`**（或 `<= -INF/2`）！",
+            "前 10 行：`const ll INF = 1e18; ll dp[Maxw+5];`",
+        ], "amber"),
+        bullet_size=18.5,
+    )
+    _add_ftr(s, 40)
+
+
+def slide_41_exact_code_min(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "12 · 恰好装满代码 (2/2)", "恰好装满最少物品数（完全背包 + `+INF`）")
+
     add_code_box(
-        s, 684, 218, 504,
+        s, 64, 150, 680, EXACT_MIN_CODE[9:],
+        title="exact_fill_min.cpp", hl_lines=[1, 3, 8, 9, 10, 12],
+        size_px=17.5, line_h_px=27.0, head_h=36, pad_y=12, start_ln=10, title_size=15.5,
+    )
+
+    _add_dual_cards(
+        s, 770, 150, 446, 456, 20,
+        ("1", "这就是 LC 322《零钱兑换》！", [
+            "每种硬币无限枚 → **正序 `w → W`**。",
+            "转移：`min(dp[j], dp[j-w] + 1)`。",
+            "前 9 行：`const int INF=1e9; int dp[..];`",
+        ], "mint"),
+        ("2", "为何用 `1e9` 不用 `INT_MAX`？", [
+            "`INT_MAX + 1` 会 **整数溢出变负数**！",
+            "`1e9 + 1` 仍在 `int` 范围内，安全！",
+            "如果代价太大，统一用 `ll INF = 1e18`。",
+        ], "sky"),
+        bullet_size=18.5,
+    )
+    _add_ftr(s, 41)
+
+
+def slide_42_count_intro(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "13 · 变形二：方案数", "求凑出总和 `V` 的方案数：**组合 vs 排列**")
+
+    add_card(s, 64, 152, 560, 286, tone="sky", radius=16, accent_top=T.PRIMARY)
+    add_text(s, 92, 174, 504, 30, "组合数（不计顺序：`1+2` 与 `2+1` 算 1 种）", size=20, color=T.PRIMARY_DARK, bold=True)
+    add_code_box(
+        s, 92, 214, 504,
         [
             "dp[0] = 1;",
-            "for (int j = 1; j <= V; j++)        // 外层容量",
-            "    for (int i = 1; i <= n; i++)    // 内层物品",
-            "        if (j >= w[i]) dp[j] += dp[j - w[i]];",
+            "for (int i = 1; i <= n; i++)      // 外物品",
+            "    for (int j = w[i]; j <= V; j++) // 内容量",
+            "        dp[j] += dp[j - w[i]];",
+        ],
+        title="count_combinations.cpp", hl_lines=[2, 3],
+        size_px=17.5, line_h_px=27.0, head_h=34, pad_y=12, show_ln=False, title_size=15,
+    )
+    add_text(s, 92, 392, 504, 34, "硬币 `{1, 2}` 凑 `3` → `1+1+1,  1+2`（**2 种**）", size=18, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+
+    add_card(s, 656, 152, 560, 286, tone="violet", radius=16, accent_top=T.TONES["violet"]["strong"])
+    add_text(s, 684, 174, 504, 30, "排列数（计顺序：`1+2` 与 `2+1` 算 2 种）", size=20, color=T.TONES["violet"]["text"], bold=True)
+    add_code_box(
+        s, 684, 214, 504,
+        [
+            "dp[0] = 1;",
+            "for (int j = 1; j <= V; j++)      // 外容量",
+            "    for (int i = 1; i <= n; i++)  // 内物品",
+            "        if (j >= w[i])",
+            "            dp[j] += dp[j - w[i]];",
         ],
         title="count_permutations.cpp", hl_lines=[2, 3],
-        size_px=14.0, line_h_px=26.5, head_h=28, pad_y=12, show_ln=False,
+        size_px=17.5, line_h_px=24.0, head_h=34, pad_y=10, show_ln=False, title_size=15,
     )
-    add_text(s, 684, 376, 504, 28, "例：`{1, 2}` 凑 `3` → `1+1+1, 1+2, 2+1`（共 **3** 种）", size=14.8, color=T.TONES["violet"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+    add_text(s, 684, 396, 504, 32, "`{1, 2}` 凑 `3` → `1+1+1, 1+2, 2+1`（**3 种**）", size=18, color=T.TONES["violet"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
 
-    add_callout(s, 64, 456, 1152, 160, "超级好记的区分法（LC 518 零钱兑换 II vs LC 377 组合总和 IV）：\n• **外层物品、内层容量** → 按物品编号顺序依次放入，强制去重 → 求的是 **组合数**！\n• **外层容量、内层物品** → 每个容量都能把所有物品再接在末尾 → 求的是 **排列数**！\n（若是 01 背包方案数，同样外层物品、内层 **倒序** 容量，初值 `dp_{0} = 1`！）", tone="amber", size=16.8)
-    add_footer(s, 18, TOTAL, LABEL)
+    add_callout(
+        s, 64, 468, 1152, 156,
+        "为什么只换两层 `for` 顺序，答案就从 **2** 变成 **3**？\n• **外物品、内容量**：先放完所有 `1` 再放 `2`，硬性按编号排好序 → **不会出现 `2 + 1`** → 组合数！\n• **外容量、内物品**：每个容量末尾都能接 `1` 或 `2` → **`1+2` 和 `2+1` 都会生成** → 排列数！",
+        tone="amber", size=19.5,
+    )
+    _add_ftr(s, 42)
 
 
-def slide_19_pitfalls(prs):
+def slide_43_count_comb_trace(prs):
     s = add_blank_slide(prs)
-    add_header(s, "09 · 避坑清单", "背包 DP 最容易犯的 6 个致命 Bug")
+    _add_hdr(s, "13 · 计数手推 (1/2)", "组合数：`{1, 2}` 凑 `3`（外物品、内容量）")
 
-    pitfalls = [
-        ("1", "01 与完全循环写反", "01 背包必须 **倒序** `V → w_{i}`；完全背包必须 **正序** `w_{i} → V`！", "pink"),
-        ("2", "P1616 忘开 `long long`", "总价值可达 `10^{11}`，`int` 直接溢出成负数 WA。", "amber"),
-        ("3", "二进制拆分漏余数 `rest`", "拆完 `1, 2, 4, ...` 后必须补 **`if (m > 0)`**，否则漏选物品！", "pink"),
-        ("4", "P1776 读入顺序写反", "本题输入是 **`v w m`**（价值、重量、数量），不是 `w v m`！", "violet"),
-        ("5", "恰好装满漏判非法态", "不写 `if (dp[j - w_{i}] != -INF)`，可能导致 `-INF` 加减溢出。", "amber"),
-        ("6", "组合/排列内外循环颠倒", "求组合数必须 **外物品内容量**；求排列数才是 **外容量内物品**。", "sky"),
-    ]
-    for idx, (num, title, desc, tone) in enumerate(pitfalls):
-        col = idx % 2
-        row = idx // 2
-        x = 64 + col * 592
-        y = 158 + row * 158
-        add_card(s, x, y, 560, 136, tone="white", radius=14, accent_left=T.TONES[tone]["strong"])
-        add_badge_title_row(s, x + 22, y + 18, 514, num, title, tone=tone, r=16, num_size=14, title_size=19)
-        add_text(s, x + 68, y + 64, 466, 62, desc, size=15.5, color=T.TEXT_SUB, line_spacing=1.45)
-    add_footer(s, 19, TOTAL, LABEL)
-
-
-def slide_20_summary(prs):
-    s = add_blank_slide(prs)
-    add_header(s, "10 · 本讲总结与题单", "一张表带走背包 DP 全家桶！")
+    add_card(s, 64, 152, 1152, 314, tone="white", radius=16, accent_top=T.PRIMARY)
+    add_text(s, 92, 174, 1096, 28, "初值 `dp = {1, 0, 0, 0}`；按硬币顺序依次解锁：", size=20, color=T.TEXT_SUB, align=PP_ALIGN.CENTER)
 
     add_table(
-        s, 64, 156, 1152, 266,
-        headers=["背包类型", "每件上限", "核心写法", "复杂度", "代表题"],
+        s, 92, 218, 1096, 224,
+        headers=["外层阶段", "`dp[0]`", "`dp[1]`", "`dp[2]`", "`dp[3]`", "凑出的实际方案（`dp[3]`）"],
         rows=[
-            ["01 背包", "最多 1 件", "外物品 + 内 **倒序**", "`O(nV)`", "P1048 采药"],
-            ["完全背包", "无限件", "外物品 + 内 **正序**", "`O(nV)`", "P1616 疯狂的采药"],
-            ["多重背包", "最多 `m_{i}` 件", "二进制拆分 → 01 背包", "`O(V ∑ log m_{i})`", "P1776 宝物筛选"],
-            ["恰好装满", "任意", "`dp_{0}=0`, 其余 `±INF`", "同上", "P2918 / LC 322"],
-            ["方案数", "任意", "`dp_{0}=1`, `max` 改 `+`", "同上", "P1164 / LC 518"],
+            ["初始", "`1`", "`0`", "`0`", "`0`", "仅空集 `{}` 算 `1` 种"],
+            ["处理硬币 `1`", "`1`", "`1`", "`1`", "`1`", "`(1+1+1)`"],
+            ["处理硬币 `2`", "`1`", "`1`", "`2`", "**`2`**", "`(1+1+1),  (1+2)`"],
         ],
-        col_widths=[180, 160, 320, 222, 270],
-        header_size=16, cell_size=15.5,
-        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
-        row_tones=["sky", "mint", "violet", "amber", None],
+        col_widths=[180, 108, 108, 108, 108, 484],
+        header_size=19.0, cell_size=18.5,
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
+        row_tones=[None, "sky", "mint"],
     )
 
-    add_card(s, 64, 448, 680, 180, tone="white", radius=16, accent_left=T.PRIMARY)
-    add_text(s, 94, 470, 620, 28, "课后分层必刷题单", size=19.5, color=T.PRIMARY_DARK, bold=True)
-    add_bullets(s, 94, 508, 620, 108, [
-        "入门：P1048 采药、P1049 装箱问题、P1164 小 A 点菜（01 方案数）。",
-        "进阶：P1616 疯狂的采药、P1776 宝物筛选、LC 518 零钱兑换 II。",
-        "挑战：P1757 通天之分组背包、LC 377 组合总和 IV。",
-    ], size=15.5, space_after=8, line_spacing=1.32)
+    add_callout(
+        s, 64, 496, 1152, 134,
+        "看清 `dp[3]` 的变化：`dp[3] = 1（原有，不含 2） + dp[3-2]（= dp[1] = 1，只在 1 后面接一个 2） = 2`！\n因为 `2` 是在 **`1` 彻底处理完之后** 才加入的，所以永远不可能在 `2` 后面再接 `1` → **LC 518 零钱兑换 II**！",
+        tone="sky", size=19.5,
+    )
+    _add_ftr(s, 43)
 
-    add_card(s, 768, 448, 448, 180, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
-    add_text(s, 796, 478, 392, 30, "下一讲预告 · 第 26 讲", size=18.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER)
-    add_text(s, 796, 518, 392, 82, "**区间 DP 与树形 DP**\n按区间长度枚举 & 断环成链\n后序 DFS 树上选或不选！", size=16, color=T.TEXT, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.48)
-    add_footer(s, 20, TOTAL, LABEL)
+
+def slide_44_count_perm_trace(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "13 · 计数手推 (2/2)", "排列数：`{1, 2}` 凑 `3`（外容量、内物品）")
+
+    add_card(s, 64, 152, 1152, 344, tone="white", radius=16, accent_top=T.TONES["violet"]["strong"])
+    add_text(s, 92, 174, 1096, 28, "初值 `dp = {1, 0, 0, 0}`；按容量 `j = 1 → 3` 逐个计算：", size=20, color=T.TEXT_SUB, align=PP_ALIGN.CENTER)
+
+    add_table(
+        s, 92, 218, 1096, 254,
+        headers=["容量 `j`", "尝试末尾接 `1`", "尝试末尾接 `2`", "`dp[j]`", "凑出的全部有序方案"],
+        rows=[
+            ["`j = 1`", "`+ dp[0] = 1`", "不够", "**`1`**", "`1`"],
+            ["`j = 2`", "`+ dp[1] = 1`", "`+ dp[0] = 1`", "**`2`**", "`1+1,  2`"],
+            ["`j = 3`", "`+ dp[2] = 2`", "`+ dp[1] = 1`", "**`3`**", "`1+1+1,  2+1,  1+2`"],
+        ],
+        col_widths=[120, 210, 210, 110, 446],
+        header_size=19.0, cell_size=18.5,
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
+        row_tones=["sky", "mint", "violet"],
+    )
+
+    add_callout(
+        s, 64, 524, 1152, 112,
+        "关键看 `j = 3`：接 `1` 把 **`2` 变成 `2+1`**，接 `2` 把 **`1` 变成 `1+2`** → 两种顺序全算进去了！\n这就是 **LC 377《组合总和 IV》**（虽然题目名字叫“组合”，实际考的是 **排列数**！）。",
+        tone="violet", size=19.5,
+    )
+    _add_ftr(s, 44)
+
+
+def slide_45_count_code_both(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "13 · 计数代码 (1/2)", "同一组硬币：同时输出组合数与排列数")
+
+    add_code_box(
+        s, 64, 150, 680, COUNT_UNBOUNDED_CODE[8:],
+        title="count_ways_demo.cpp", hl_lines=[5, 6, 7, 8, 9, 10, 11, 12],
+        size_px=17.5, line_h_px=25.0, head_h=36, pad_y=12, start_ln=9, title_size=15.5,
+    )
+
+    _add_dual_cards(
+        s, 770, 150, 446, 456, 20,
+        ("1", "样例输入 / 输出", [
+            "输入：`n = 2, V = 3`，硬币 `1 2`。",
+            "输出：**`2 3`**（组合 `2`，排列 `3`）。",
+            "输入：`n = 3, V = 5`，硬币 `1 2 5`。",
+            "输出：**`4 9`**！",
+        ], "mint"),
+        ("2", "防爆与取模提醒", [
+            "方案数增长是指数级的（非常快！）。",
+            "题目通常要求 `% 10^{9} + 7` 或开 `ll` / `ull`。",
+            "别忘了 `comb[0] = perm[0] = 1`！",
+        ], "pink"),
+        bullet_size=18.5,
+    )
+    _add_ftr(s, 45)
+
+
+def slide_46_count_code_01(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "13 · 计数代码 (2/2)", "01 背包方案数模板（洛谷 P1164《小A点菜》）")
+
+    add_code_box(
+        s, 64, 150, 680, COUNT_01_CODE[4:],
+        title="p1164_order_dishes.cpp", hl_lines=[5, 10, 11],
+        size_px=17.5, line_h_px=25.0, head_h=36, pad_y=12, start_ln=5, title_size=15.5,
+    )
+
+    _add_dual_cards(
+        s, 770, 150, 446, 456, 20,
+        ("1", "每道菜只能点 1 次", [
+            "外层枚举菜，内层容量 **倒序 `m → w`**。",
+            "初值 **`dp[0] = 1`**（0 元恰好 1 种不点菜）。",
+            "转移把 `max` 换成 **`+=`** 即可。",
+        ], "sky"),
+        ("2", "样例自检", [
+            "预算 `m = 4`，`4` 道菜价格 `1 1 2 2`。",
+            "凑 4 元：`1+1+2(第3)`, `1+1+2(第4)`, `2+2`。",
+            "输出 **`3`** 种方案 √",
+        ], "mint"),
+        bullet_size=18.5,
+    )
+    _add_ftr(s, 46)
+
+
+# =====================================================================
+# 47-52：三页 4 段式避坑卡 + 选型速查 + 总结与题单
+# =====================================================================
+def slide_47_pitfalls_1(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "14 · 避坑卡 (1/3)", "常见避坑卡：循环方向、余数与数组大小")
+
+    _add_pitfall_card(
+        s, 64, 150, 1152, 154, "1", "01 背包与完全背包循环方向写反",
+        "一维滚动时没想清\n要读旧值还是新值",
+        "01 写成 `j = w → W`\n完全写成 `j = W → w`",
+        "01 倒序 `j = W → w`\n完全正序 `j = w → W`",
+        "01 倒保旧\n完全正复用",
+        tone="pink",
+    )
+    _add_pitfall_card(
+        s, 64, 322, 1152, 154, "2", "多重背包二进制拆分漏放余数 `rem`",
+        "`k *= 2` 退出循环后\n直接忽略剩余 `m`",
+        "`m = 13` 只拆 `1,2,4`\n漏掉了最后 `6` 件",
+        "`if (m > 0)` 补一次\n`pack(m * w, m * v)`",
+        "倍增扣完后\n必查 m > 0",
+        tone="amber",
+    )
+    _add_pitfall_card(
+        s, 64, 494, 1152, 154, "3", "先存拆包数组时总物品数开小 RE",
+        "把拆分后数组大小\n按原 `n` 去开",
+        "`n=100, m=10^{5}`\n数组仅开 `105` 越界",
+        "边拆边做零额外数组\n或开足 `n × 18` 以上",
+        "边拆边做稳\n开数组乘 18",
+        tone="violet",
+    )
+    _add_ftr(s, 47)
+
+
+def slide_48_pitfalls_2(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "14 · 避坑卡 (2/3)", "常见避坑卡：溢出、`-INF` 与读入顺序")
+
+    _add_pitfall_card(
+        s, 64, 150, 1152, 154, "4", "答案或拆包乘积忘开 `long long`",
+        "以为单项 `≤ 10^{4}`\n累加就不会爆 `int`",
+        "P1616 答案达 `10^{11}`\n溢出成负数 WA",
+        "`ll dp[]` 与 `(ll)k * w`\n先转 `ll` 再判 `<= W`",
+        "先估最大值\n乘前强转 ll",
+        tone="pink",
+    )
+    _add_pitfall_card(
+        s, 64, 322, 1152, 154, "5", "恰好装满没设 `-INF` 或漏判非法态",
+        "直接用全局全 `0`\n或不判 `!= -INF`",
+        "`-INF + v` 仍被更新\n或把未满当恰好满",
+        "`dp[0]=0`, 其余 `±INF`\n先判 `!= ±INF` 再转",
+        "恰好设无穷\n转移先判活",
+        tone="amber",
+    )
+    _add_pitfall_card(
+        s, 64, 494, 1152, 154, "6", "P1776 等题的读入顺序惯性写反",
+        "默认所有题都是\n先重量后价值 `w v`",
+        "P1776 写 `cin>>w>>v>>m`\n实为 `v w m` 全读错",
+        "逐字核对输入格式\n必要时写注释标注",
+        "别信肌肉记\n逐字看输入",
+        tone="sky",
+    )
+    _add_ftr(s, 48)
+
+
+def slide_49_pitfalls_3(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "14 · 避坑卡 (3/3)", "常见避坑卡：分组循环与方案数计数")
+
+    _add_pitfall_card(
+        s, 64, 150, 1152, 154, "7", "分组背包把“容量”和“组内”放反",
+        "套用 01 背包习惯\n把物品放在容量外",
+        "`组 → 物品 → 容量倒`\n同组被选了好多件",
+        "`组 → 容量倒 → 组内`\n`j` 必须枚举到 `0`",
+        "组容倒组内\n三层别乱动",
+        tone="pink",
+    )
+    _add_pitfall_card(
+        s, 64, 322, 1152, 154, "8", "组合数与排列数内外循环颠倒",
+        "没区分题目到底\n算不算顺序不同",
+        "LC 518 写外容量\nLC 377 写外物品",
+        "组合：外物品内容量\n排列：外容量内物品",
+        "组合外物品\n排列外容量",
+        tone="violet",
+    )
+    _add_pitfall_card(
+        s, 64, 494, 1152, 154, "9", "方案数题忘设 `dp[0] = 1`",
+        "全局默认全 `0`\n直接开始 `+=` 累加",
+        "`0 + 0 + ... = 0`\n整张表永远全是 0",
+        "显式写 **`dp[0] = 1;`**\n(空方案算 1 种)",
+        "计数零赋一\n最值零赋零",
+        tone="amber",
+    )
+    _add_ftr(s, 49)
+
+
+def slide_50_cheatsheet(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "15 · 考场速查卡", "做背包题 10 秒自检四步口诀")
+
+    steps = [
+        ("1", "定状态与答案类型", "问最值还是方案数？最值用 `max / min`；方案数用 `+=` 且 `dp[0] = 1`！\n马上估一遍上限：超 `2 × 10^{9}` 立刻全改 **`long long`**。", "sky"),
+        ("2", "定初值（是否恰好）", "允许不超过 `W` → 最值题 `dp[0..W] = 0`。\n必须恰好等于 `W` → `dp[0] = 0`，其余 **`-INF` / `+INF`** 且转移前判活！", "amber"),
+        ("3", "定物品模型与拆法", "最多 `1` 件 → 01；无限件 → 完全；最多 `m_{i}` 件 → 二进制拆分 `1,2,4,...,rem`。\n每组最多 `1` 件 → 分组背包；双限制 → 加一维 `dp[j][k]`。", "mint"),
+        ("4", "定循环顺序（闭眼检查）", "01 倒序 `W → w`；完全正序 `w → W`；分组 **组 → 容倒 → 组内**。\n计数完全：**外物品** = 组合数，**外容量** = 排列数！", "violet"),
+    ]
+    for i, (num, title, desc, tone) in enumerate(steps):
+        y = 152 + i * 124
+        add_card(s, 64, y, 1152, 108, tone="white", radius=14, accent_left=T.TONES[tone]["strong"])
+        add_badge_title_row(s, 90, y + 14, 340, num, title, tone=tone, r=19, num_size=17, title_size=22)
+        add_text(s, 438, y + 14, 750, 80, desc, size=18.5, color=T.TEXT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.38)
+
+    _add_ftr(s, 50)
+
+
+def slide_51_summary_table(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "16 · 全家桶总表", "一张总表带走背包 DP 所有模型")
+
+    add_table(
+        s, 64, 152, 1152, 412,
+        headers=["背包模型", "每件上限", "循环顺序核心", "初值要点", "时间复杂度"],
+        rows=[
+            ["**01 背包**", "最多 1 件", "外物品 + 内倒序", "全 `0`（恰好设 `-INF`）", "`O(nW)`"],
+            ["**完全背包**", "无限件", "外物品 + 内正序", "全 `0`（最少设 `+INF`）", "`O(nW)`"],
+            ["**多重背包**", "最多 `m_{i}` 件", "二进制拆包 → 倒序", "注意余数 `rem > 0`", "`O(W ∑ log m_{i})`"],
+            ["**分组背包**", "每组最多 1", "组 → 容倒 → 组内", "`j` 必须枚举到 `0`", "`O(nW)`"],
+            ["**二维费用**", "双维度限制", "两维同时倒/正序", "注意 `W × M` 内存", "`O(nWM)`"],
+            ["**方案计数**", "任意", "组合外物 / 排列外容", "`dp[0] = 1` 其余 `0`", "同上"],
+        ],
+        col_widths=[190, 160, 290, 282, 230],
+        header_size=19.0, cell_size=18.0,
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
+        row_tones=["sky", "mint", "violet", "pink", "amber", None],
+    )
+
+    add_callout(s, 64, 588, 1152, 62, "把这张表打印/收藏在手边，写题前对 3 秒，**背包 DP 从此零失误！**", tone="mint", size=20.5)
+    _add_ftr(s, 51)
+
+
+def slide_52_homework(prs):
+    s = add_blank_slide(prs)
+    _add_hdr(s, "16 · 题单与预告", "课后分层必刷题单 & 下一讲预告")
+
+    add_table(
+        s, 64, 154, 700, 396,
+        headers=["梯度", "题号与名称", "核心练习点"],
+        rows=[
+            ["入门", "洛谷 P1048 采药", "01 背包一维倒序模板"],
+            ["入门", "洛谷 P1164 小A点菜", "01 背包方案数 `dp[0]=1`"],
+            ["进阶", "洛谷 P1616 疯狂的采药", "完全背包正序 + `ll` 防爆"],
+            ["进阶", "洛谷 P1776 宝物筛选", "多重背包二进制拆分"],
+            ["挑战", "洛谷 P1757 通天之分组背包", "分组背包三层循环铁律"],
+            ["挑战", "LC 518 / LC 377", "组合数 vs 排列数对照"],
+        ],
+        col_widths=[110, 296, 294],
+        header_size=19.0, cell_size=18.0,
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.LEFT, PP_ALIGN.LEFT],
+        row_tones=["sky", "sky", "mint", "mint", "violet", "violet"],
+    )
+
+    add_card(s, 794, 154, 422, 396, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_text(s, 822, 184, 366, 32, "下一讲预告 · 第 26 讲", size=21.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER)
+    add_rect(s, 892, 232, 226, 4, fill=T.TONES["mint"]["strong"], border=None, radius=2)
+    add_text(s, 822, 258, 366, 74, "**区间 DP 与**\n**树形 DP**", size=30, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.22)
+    add_bullets(s, 834, 358, 342, 160, [
+        "按区间长度枚举 & 断环成链。",
+        "石子合并经典模型。",
+        "后序 DFS 树上选或不选！",
+    ], size=18.5, bullet_color=T.TONES["mint"]["strong"], space_after=12)
+
+    add_callout(s, 64, 580, 1152, 68, "通关建议：把 P1048、P1616、P1776、P1757 亲手敲一遍 **1A 通过**，背包全家桶就算真正毕业！", tone="sky", size=20)
+    _add_ftr(s, 52)
 
 
 def build():
@@ -804,24 +2080,56 @@ def build():
     for fn in [
         slide_01_cover,
         slide_02_roadmap,
-        slide_03_01_intro,
-        slide_04_01_trace,
-        slide_05_01_1d_why,
-        slide_06_01_template,
-        slide_07_p1048_intro,
-        slide_08_p1048_code,
-        slide_09_unbounded_why,
-        slide_10_01_vs_unbounded,
-        slide_11_p1616_intro,
-        slide_12_p1616_code,
-        slide_13_multiple_intro,
-        slide_14_multiple_split,
-        slide_15_p1776_intro,
-        slide_16_p1776_code,
-        slide_17_exact_fill,
-        slide_18_count_ways,
-        slide_19_pitfalls,
-        slide_20_summary,
+        slide_03_overview_1,
+        slide_04_overview_2,
+        slide_05_01_def,
+        slide_06_01_trace_1,
+        slide_07_01_trace_2,
+        slide_08_01_2d_code,
+        slide_09_01_reverse_ok,
+        slide_10_01_forward_bug,
+        slide_11_01_1d_template,
+        slide_12_p1048_intro,
+        slide_13_p1048_code_1,
+        slide_14_p1048_code_2,
+        slide_15_unb_naive,
+        slide_16_unb_algebra,
+        slide_17_unb_forward,
+        slide_18_01_vs_unb,
+        slide_19_p1616_intro,
+        slide_20_p1616_code_1,
+        slide_21_p1616_code_2,
+        slide_22_mult_naive,
+        slide_23_mult_binary,
+        slide_24_mult_verify13,
+        slide_25_mult_template,
+        slide_26_p1776_intro,
+        slide_27_p1776_code_1,
+        slide_28_p1776_code_2,
+        slide_29_p1776_code_3,
+        slide_30_mixed,
+        slide_31_grouped_intro,
+        slide_32_grouped_wrong,
+        slide_33_grouped_code_1,
+        slide_34_grouped_code_2,
+        slide_35_2dcost_intro,
+        slide_36_2dcost_code_1,
+        slide_37_2dcost_code_2,
+        slide_38_exact_table,
+        slide_39_exact_trace,
+        slide_40_exact_code_max,
+        slide_41_exact_code_min,
+        slide_42_count_intro,
+        slide_43_count_comb_trace,
+        slide_44_count_perm_trace,
+        slide_45_count_code_both,
+        slide_46_count_code_01,
+        slide_47_pitfalls_1,
+        slide_48_pitfalls_2,
+        slide_49_pitfalls_3,
+        slide_50_cheatsheet,
+        slide_51_summary_table,
+        slide_52_homework,
     ]:
         fn(prs)
     os.makedirs(os.path.dirname(OUT_PATH), exist_ok=True)

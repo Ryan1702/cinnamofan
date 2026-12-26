@@ -12,7 +12,7 @@ from pptx.oxml.ns import nsdecls, qn
 from . import theme as T
 
 # CJK 与全角字符检测（绝不能放进 Menlo run）
-_CJK_RE = re.compile(r"([\u3000-\u303f\u3400-\u9fff\uff00-\uffef\u2014\u2018-\u201d\u2026\u00b7\u2190-\u2193\u2260-\u2265\u00d7\u00f7\u221a\u2264\u2265]+)")
+_CJK_RE = re.compile(r"([\u3000-\u303f\u3400-\u9fff\uff00-\uffef\u2014\u2018-\u201d\u2026\u00b7\u2190-\u2193\u2196-\u2199\u2260-\u2265\u00d7\u00f7\u221a\u2264\u2265]+)")
 # 简单 C++ 词法高亮
 _CPP_KW = {
     "if", "else", "for", "while", "do", "switch", "case", "break", "continue",
@@ -383,7 +383,7 @@ def add_bullets(
     bullet_color: str = T.PRIMARY,
     space_after: float = 10,
     line_spacing: float = 1.42,
-    bullet_char: str = "▸ ",
+    bullet_char: str = "• ",
 ):
     tb = slide.shapes.add_textbox(T.px(x), T.px(y), T.px(w), T.px(h))
     tf = tb.text_frame
@@ -393,7 +393,10 @@ def add_bullets(
     tf.margin_right = T.px(0)
     tf.margin_top = T.px(0)
     tf.margin_bottom = T.px(0)
-    mar_l_px = size * 1.15
+    b_txt = bullet_char.strip()
+    if b_txt == "▸":
+        b_txt = "•"
+    mar_l_px = size * 0.95
     first_para = True
     for item in items:
         sublines = item.split("\n")
@@ -406,59 +409,49 @@ def add_bullets(
             _set_space_after(p, space_after if is_last_sub else max(2.0, space_after * 0.25))
             if s_idx == 0:
                 _set_para_indent(p, mar_l_px, -mar_l_px)
-                pPr = p._p.get_or_add_pPr()
-                for old_tl in pPr.findall(qn("a:tabLst")):
-                    pPr.remove(old_tl)
-                pPr.append(
-                    parse_xml(
-                        f'<a:tabLst {nsdecls("a")}><a:tab pos="{int(round(mar_l_px * T.EMU_PER_PX))}" algn="l"/></a:tabLst>'
-                    )
-                )
                 rb = p.add_run()
-                rb.text = bullet_char.strip()
-                # U+25B8 ▸ 仅在 Menlo 中有原生字形，切到 Menlo 避免 macOS 字体回落/emoji 替代
-                b_fam = T.F_CODE if bullet_char.strip() == "▸" else T.F_CN
-                _set_run_font(rb, b_fam, max(14.5, size - 1.0), bullet_color, bold=True)
-                rb._r.get_or_add_rPr().set("baseline", "4000")
-                rb_tab = p.add_run()
-                rb_tab.text = "\t"
-                _set_run_font(rb_tab, T.F_CN, size, bullet_color, bold=False)
+                rb.text = b_txt + " "
+                _set_run_font(rb, T.F_CODE if b_txt == "•" else T.F_CN, size, bullet_color, bold=True)
             else:
                 _set_para_indent(p, mar_l_px, 0)
             add_mixed_runs(p, sub, size_px=size, color=color, bold=False)
     return tb
 
 
-def add_header(slide, kicker: str, title: str):
+def add_header(slide, kicker: str, title: str, kicker_size: float = 16, title_size: float = 34):
     """标准内容页页眉：左侧天蓝竖条 + 章节小标 + 大标题 + 细分隔线."""
     # 顶部细装饰条（天空蓝渐变替代：双段拼色简洁干净）
     add_rect(slide, 0, 0, CANVAS_W_VAL := 960, 5, fill=T.PRIMARY, border=None)
     add_rect(slide, CANVAS_W_VAL, 0, 320, 5, fill="#F497BE", border=None)
     # Kicker 竖条 + 文案（中心严格对齐 y=43）
-    add_rect(slide, T.MARGIN_X, 33, 5, 20, fill=T.PRIMARY, border=None, radius=2.5)
+    ky = 29 if kicker_size >= 17 else 31
+    kh = 26 if kicker_size >= 17 else 24
+    add_rect(slide, T.MARGIN_X, ky + (kh - 20) / 2, 5, 20, fill=T.PRIMARY, border=None, radius=2.5)
     add_text(
-        slide, T.MARGIN_X + 14, 31, 600, 24, kicker,
-        size=16, color=T.PRIMARY_DARK, bold=True, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+        slide, T.MARGIN_X + 14, ky, 680, kh, kicker,
+        size=kicker_size, color=T.PRIMARY_DARK, bold=True, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
     )
     # 主标题（单行 lnSpc=1.0 真正垂直居中）
+    ty = 59 if title_size >= 36 else 62
+    th = 54 if title_size >= 36 else 52
     add_text(
-        slide, T.MARGIN_X, 62, T.CONTENT_W, 52, title,
-        size=34, color=T.TEXT, bold=True, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+        slide, T.MARGIN_X, ty, T.CONTENT_W, th, title,
+        size=title_size, color=T.TEXT, bold=True, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
     )
     # 分隔线
     add_rect(slide, T.MARGIN_X, 124, T.CONTENT_W, 1.8, fill=T.LINE, border=None)
 
 
-def add_footer(slide, page_no: int, total: int, label: str = "CinnamoFan · C++ 算法零基础课程 · 第 1 讲"):
+def add_footer(slide, page_no: int, total: int, label: str = "CinnamoFan · C++ 算法零基础课程 · 第 1 讲", size: float = 14):
     add_rect(slide, T.MARGIN_X, 672, T.CONTENT_W, 1.0, fill=T.LINE, border=None)
     add_text(
         slide, T.MARGIN_X, 680, 760, 26, label,
-        size=14, color=T.TEXT_MUTED, valign=MSO_ANCHOR.MIDDLE,
+        size=size, color=T.TEXT_MUTED, valign=MSO_ANCHOR.MIDDLE,
     )
     add_text(
-        slide, T.CANVAS_W - T.MARGIN_X - 120, 680, 120, 26,
+        slide, T.CANVAS_W - T.MARGIN_X - 140, 680, 140, 26,
         f"{page_no:02d} / {total:02d}",
-        size=14, color=T.TEXT_MUTED, align=PP_ALIGN.RIGHT,
+        size=size, color=T.TEXT_MUTED, align=PP_ALIGN.RIGHT,
         valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE,
     )
 
@@ -794,6 +787,7 @@ def add_code_box(
     show_ln: bool = True,
     start_ln: int = 1,
     h: Optional[float] = None,
+    title_size: float = 14.0,
 ):
     """浅色 macOS 风格代码块（行号 + 关键行高亮 + 零 CJK-in-Menlo）."""
     hl_set = set(hl_lines or [])
@@ -813,7 +807,7 @@ def add_code_box(
     # 文件名标签
     add_text(
         slide, x + 84, y + 4, w - 104, head_h - 6, title,
-        size=14, color=T.TEXT_SUB, align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE,
+        size=title_size, color=T.TEXT_SUB, align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE,
         latin_family=T.F_CODE,
     )
 
@@ -1002,6 +996,7 @@ def add_array_strip(
     tones: Optional[Sequence[str]] = None,
     size: float = 18,
     center_in: Optional[Tuple[float, float]] = None,
+    index_size: float = 14,
 ):
     if center_in is not None and items:
         total_w = len(items) * cell_w + (len(items) - 1) * gap
@@ -1011,9 +1006,11 @@ def add_array_strip(
         tkey = tones[i] if tones else "white"
         tn = T.TONES[tkey]
         if indices:
+            idx_off = 26 if index_size >= 15 else 24
+            idx_h = 22 if index_size >= 15 else 20
             add_text(
-                slide, cx, y - 24, cell_w, 20, str(indices[i]),
-                size=14, color=T.TEXT_MUTED, align=PP_ALIGN.CENTER,
+                slide, cx, y - idx_off, cell_w, idx_h, str(indices[i]),
+                size=index_size, color=T.TEXT_MUTED, align=PP_ALIGN.CENTER,
                 valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE,
             )
         shp = add_rect(
