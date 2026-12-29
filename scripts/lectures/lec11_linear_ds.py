@@ -854,14 +854,14 @@ def slide_15_p1160_code_3(prs, page_no):
     _hdr(s, "03 · P1160 代码 (3/4)", "哨兵初始化与 `2 ~ n` 插入循环（行 28–38）")
 
     add_code_box(
-        s, 64, 150, 704, P1160_CODE[27:38],
+        s, 64, 146, 704, P1160_CODE[27:38],
         title="p1160_queue.cpp (3/4)", hl_lines=[1, 2, 7, 8, 9, 10],
-        size_px=18.2, line_h_px=28.5, head_h=36, pad_y=12, start_ln=28, title_size=CODE_TITLE_SZ,
+        size_px=18.2, line_h_px=27.0, head_h=36, pad_y=12, start_ln=28, title_size=CODE_TITLE_SZ,
     )
 
     # 下方小型状态图示（补满左侧视觉平衡）
-    add_card(s, 64, 526, 704, 124, tone="mint", radius=14, accent_left=T.TONES["mint"]["strong"])
-    add_text(s, 92, 536, 648, 24, "初始闭环状态（执行完第 28–29 行）：", size=17, color=T.TONES["mint"]["text"], bold=True, valign=MSO_ANCHOR.MIDDLE)
+    add_card(s, 64, 524, 704, 126, tone="mint", radius=14, accent_left=T.TONES["mint"]["strong"])
+    add_text(s, 92, 535, 648, 24, "初始闭环状态（执行完第 28–29 行）：", size=17, color=T.TONES["mint"]["text"], bold=True, valign=MSO_ANCHOR.MIDDLE)
     add_arrow(s, 300, 594, 480, 594, color=T.PRIMARY, width_px=2.2)
     add_arrow(s, 480, 610, 300, 610, color=T.TONES["mint"]["strong"], width_px=2.2)
     _draw_node_box(s, 236, 602, 128, 44, "哨兵 0", None, tone="slate", top_size=17)

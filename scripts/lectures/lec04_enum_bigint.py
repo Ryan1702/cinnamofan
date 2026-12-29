@@ -553,7 +553,7 @@ def slide_07_opt_bound_bucket(prs):
             "    }",
         ],
         title="bound_prune.cpp", hl_lines=[2, 3, 5],
-        size_px=17.5, line_h_px=27.5, head_h=36, pad_y=12, title_size=16,
+        size_px=17.5, line_h_px=26.5, head_h=36, pad_y=12, title_size=16,
     )
     add_code_box(
         s, 656, 152, 560,
@@ -570,11 +570,11 @@ def slide_07_opt_bound_bucket(prs):
             "    if (cnt[d] != 1) ok = false;",
         ],
         title="bucket_dedup.cpp", hl_lines=[2, 5, 8],
-        size_px=17.5, line_h_px=27.5, head_h=36, pad_y=12, title_size=16,
+        size_px=17.5, line_h_px=26.5, head_h=36, pad_y=12, title_size=16,
     )
 
     add_callout(
-        s, 64, 496, 1152, 136,
+        s, 64, 500, 1152, 136,
         "实战小贴士：桶数组 `cnt[10] = {0}` 务必写在**函数或循环内部**，保证每次都清零！\n"
         "判断整数 `z / 3` 之前，先写 `z % 3 == 0`，防止 C++ 整除向下取整造成误判。",
         tone="violet", size=20.5,

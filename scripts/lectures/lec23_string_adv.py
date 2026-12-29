@@ -1,4 +1,4 @@
-"""生成第 23 讲 PPTX：字符串哈希、KMP 与 Trie（CinnamoFan 天空浅蓝白主题，51 页课堂投影大字版）."""
+"""生成第 23 讲 PPTX：字符串哈希、KMP 与 Trie（CinnamoFan 天空浅蓝白主题，53 页课堂投影大字版）."""
 
 import os
 import sys
@@ -29,7 +29,7 @@ from ppt_kit.components import (
     new_deck,
 )
 
-TOTAL = 51
+TOTAL = 53
 LABEL = "CinnamoFan · C++ 算法竞赛课程 · 第 23 讲"
 OUT_PATH = os.path.join(ROOT, "docs", "teaching", "courseware", "23-字符串哈希、KMP与Trie.pptx")
 LOGO_PATH = os.path.join(ROOT, "scripts", "ppt_kit", "assets", "logo_circle.png")
@@ -876,7 +876,7 @@ def slide_17_hash_extensions(prs, pno):
 
 
 # =====================================================================
-# Slide 18–31：KMP 算法
+# Slide 18–33：KMP 算法
 # =====================================================================
 def slide_18_kmp_brute(prs, pno):
     s = add_blank_slide(prs)
@@ -1088,7 +1088,7 @@ def slide_23_why_jump_nx(prs, pno):
 
 def slide_24_amortized_proof(prs, pno):
     s = add_blank_slide(prs)
-    add_header(s, "05 · 复杂度证明", "for 套 while 为什么仍是严格 O(n + m)？", kicker_size=18, title_size=38)
+    add_header(s, "05 · 复杂度证明 (1/2)", "for 套 while 为什么仍是严格 O(n + m)？", kicker_size=18, title_size=38)
 
     add_card(s, 64, 152, 560, 326, tone="white", radius=16, accent_top=T.PRIMARY)
     add_text(s, 94, 178, 500, 32, "势能 / 存折法：盯住变量 **`j`**！", size=22.5, color=T.PRIMARY_DARK, bold=True)
@@ -1120,6 +1120,160 @@ def slide_24_amortized_proof(prs, pno):
         s, 64, 510, 1152, 126,
         "总账结算：建 `nx[]` 阶段最多 **`2m`** 步 = `O(m)`；匹配阶段 `i` 走 `n` 步、`j` 最多减 `n` 次 = `O(n)`！\n**合起来严格 `O(n + m)`，绝不会退化成 `O(n × m)`！**",
         tone="amber", size=20.5,
+    )
+    add_footer(s, pno, TOTAL, LABEL, size=15)
+
+
+def slide_25_amortized_chart(prs, pno):
+    """KMP 势能摊还阶梯折线图：基于真实模式串 s = "ABABAC" 精确绘制."""
+    s = add_blank_slide(prs)
+    add_header(s, "05 · 复杂度证明 (2/2)", "以 \"ABABAC\" 为例：势能 j 的阶梯折线图", kicker_size=18, title_size=38)
+
+    # 左侧主图卡片（64..880, 148..554）
+    add_card(s, 64, 148, 816, 406, tone="white", radius=16, accent_top=T.PRIMARY)
+    add_text(
+        s, 86, 158, 772, 28,
+        "模式串 **`s = \"ABABAC\"`**（`m = 6`，`nx = [0, 0, 1, 2, 3, 0]`）的 `j` 势能轨迹",
+        size=18.5, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+        line_spacing=1.0,
+    )
+
+    # 坐标系参数（留出上方标题与 chip 充裕净空）
+    ox, y_base = 142, 438
+    dy = 58  # 每 1 单位 j 对应 58 px -> j=0:438, j=1:380, j=2:322, j=3:264
+    x_end = 846
+
+    # 第 1 层（背景）：i = 6 连续回跳高亮区域 + 水平网格虚线
+    add_rect(s, 574, 218, 250, 220, fill=T.TONES["pink"]["fill"], border=T.TONES["pink"]["border"], border_w=1.0, radius=10)
+    add_chip(s, 586, 203, 226, 28, "i = 6：while 连续回跳", tone="pink", size=16)
+
+    for jv in (1, 2, 3):
+        gy = y_base - jv * dy
+        add_line(s, ox, gy, x_end - 16, gy, color=T.LINE, width_px=1.3, dash=True)
+        add_text(
+            s, ox - 42, gy - 14, 32, 28, str(jv),
+            size=16, color=T.TEXT_MUTED, bold=True, align=PP_ALIGN.RIGHT,
+            valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE, line_spacing=1.0,
+        )
+    add_text(
+        s, ox - 42, y_base - 14, 32, 28, "0",
+        size=16, color=T.TEXT_MUTED, bold=True, align=PP_ALIGN.RIGHT,
+        valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE, line_spacing=1.0,
+    )
+
+    # 坐标轴与轴标签
+    add_arrow(s, ox, y_base, ox, 212, color=T.TEXT_SUB, width_px=2.2)
+    add_arrow(s, ox, y_base, x_end, y_base, color=T.TEXT_SUB, width_px=2.2)
+    add_text(s, ox - 20, 188, 42, 22, "`j`", size=16.5, color=T.TEXT_SUB, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+    add_text(s, x_end - 18, y_base + 12, 36, 24, "`t`", size=16, color=T.TEXT_MUTED, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+
+    # 精确关键点：i=1..5 -> x = 176, 266, 356, 446, 536；i=6 回跳阶梯 -> 596, 686, 776
+    pts = [
+        (176, y_base),           # 0: 初始 i=1, j=0
+        (266, y_base),           # 1: i=2 ('B'), j=0
+        (356, y_base - 1 * dy),  # 2: i=3 ('A'), j=1
+        (446, y_base - 2 * dy),  # 3: i=4 ('B'), j=2
+        (536, y_base - 3 * dy),  # 4: i=5 ('A'), j=3
+        (596, y_base - 3 * dy),  # 5: 进入 i=6 ('C'), j=3 失配
+        (596, y_base - 1 * dy),  # 6: while #1: j = nx[3] = 1 (-2)
+        (686, y_base - 1 * dy),  # 7: j=1 仍失配 ('C' != 'B')
+        (686, y_base),           # 8: while #2: j = nx[1] = 0 (-1)
+        (776, y_base),           # 9: i=6 结束 ('C' != 'A'), nx[6]=0
+    ]
+
+    # X 轴刻度竖短线
+    for tx in (176, 266, 356, 446, 536, 596, 686, 776):
+        add_line(s, tx, y_base, tx, y_base + 6, color=T.TEXT_SUB, width_px=1.4)
+
+    # 第 2 层（折线与阶梯段）
+    c_mint = T.TONES["mint"]["strong"]
+    c_pink = T.TONES["pink"]["strong"]
+    c_slate = T.TONES["slate"]["strong"]
+
+    add_line(s, *pts[0], *pts[1], color=c_slate, width_px=3.0)       # i=2: +0
+    add_line(s, *pts[1], *pts[2], color=c_mint, width_px=3.4)        # i=3: +1 斜段
+    add_line(s, *pts[2], *pts[3], color=c_mint, width_px=3.4)        # i=4: +1 斜段
+    add_line(s, *pts[3], *pts[4], color=c_mint, width_px=3.4)        # i=5: +1 斜段
+    add_line(s, *pts[4], *pts[5], color=c_slate, width_px=2.2, dash=True)  # 进入 i=6
+    add_line(s, *pts[5], *pts[6], color=c_pink, width_px=3.6)        # while #1: -2 竖降
+    add_line(s, *pts[6], *pts[7], color=c_pink, width_px=3.0)        # j=1 平台
+    add_line(s, *pts[7], *pts[8], color=c_pink, width_px=3.6)        # while #2: -1 竖降
+    add_line(s, *pts[8], *pts[9], color=c_slate, width_px=3.0)       # i=6 结束: +0
+
+    # 第 3 层（顶点圆点）
+    add_circle(s, *pts[0], 6.5, fill=T.WHITE, border=c_slate, border_w=2.4)
+    add_circle(s, *pts[1], 6.5, fill=T.WHITE, border=c_slate, border_w=2.4)
+    add_circle(s, *pts[2], 7.0, fill=T.TONES["mint"]["fill"], border=c_mint, border_w=2.6)
+    add_circle(s, *pts[3], 7.0, fill=T.TONES["mint"]["fill"], border=c_mint, border_w=2.6)
+    add_circle(s, *pts[4], 7.5, fill=T.TONES["mint"]["fill"], border=c_mint, border_w=2.8)
+    add_circle(s, *pts[6], 7.0, fill=T.TONES["pink"]["fill"], border=c_pink, border_w=2.6)
+    add_circle(s, *pts[8], 7.0, fill=T.TONES["pink"]["fill"], border=c_pink, border_w=2.6)
+    add_circle(s, *pts[9], 6.5, fill=T.WHITE, border=c_slate, border_w=2.4)
+
+    # 精确数值标注与语义胶囊（零压线、宽敞留白）
+    add_text(s, 152, 410, 48, 22, "j=0", size=16, color=T.TEXT_MUTED, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE, line_spacing=1.0)
+    add_text(s, 204, 410, 42, 22, "+0", size=16, color=T.TEXT_MUTED, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE, line_spacing=1.0)
+    _draw_edge_pill(s, 290, 388, "+1", tone="mint", w=42, h=24, size=16)
+    _draw_edge_pill(s, 380, 330, "+1", tone="mint", w=42, h=24, size=16)
+    _draw_edge_pill(s, 470, 272, "+1", tone="mint", w=42, h=24, size=16)
+    _draw_edge_pill(s, 536, 232, "j=3", tone="mint", w=54, h=24, size=16)
+
+    # 粉色下降阶梯精确标签（单行紧凑胶囊，绝不贴轴）
+    _draw_edge_pill(s, 676, 322, "-2 (nx[3]=1)", tone="pink", w=140, h=28, size=16)
+    _draw_edge_pill(s, 756, 408, "-1 (nx[1]=0)", tone="pink", w=132, h=26, size=16)
+
+    # 底部 X 轴下标、字符与 nx[i] 对齐行
+    add_text(s, 76, 448, 58, 24, "`i`", size=16, color=T.TEXT_MUTED, bold=True, align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+    add_text(s, 76, 480, 58, 28, "`s[i]`", size=16, color=T.TEXT_SUB, bold=True, align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+    add_text(s, 76, 514, 58, 26, "`nx[i]`", size=16, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+
+    cols = [
+        (176, "1", "A", "0", "slate"),
+        (266, "2", "B", "0", "slate"),
+        (356, "3", "A", "1", "mint"),
+        (446, "4", "B", "2", "mint"),
+        (536, "5", "A", "3", "mint"),
+        (686, "6", "C", "0", "pink"),
+    ]
+    for cx, idx_s, ch_s, nx_s, tn_key in cols:
+        add_text(s, cx - 26, 448, 52, 24, idx_s, size=16, color=T.TEXT_MUTED, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE, line_spacing=1.0)
+        tn = T.TONES[tn_key]
+        add_rect(s, cx - 20, 478, 40, 32, fill=tn["fill"], border=tn["strong"], border_w=1.5, radius=7)
+        add_text(s, cx - 20, 478, 40, 32, ch_s, size=17, color=tn["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE, line_spacing=1.0)
+        add_text(s, cx - 26, 514, 52, 26, nx_s, size=16.5, color=T.PRIMARY_DARK if tn_key == "mint" else tn["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE, line_spacing=1.0)
+
+    # 右侧图例与总账核验卡（898..1216, 148..554）
+    add_card(s, 898, 148, 318, 406, tone="white", radius=16, accent_left=T.PRIMARY)
+    add_badge_title_row(s, 922, 168, 276, "√", "图例与势能总账", tone="sky", r=17, num_size=16, title_size=21)
+
+    # 图例色条
+    legend_rows = [
+        (228, c_mint, False, "`j++` 至多 `+1`（存款）"),
+        (264, c_pink, False, "`j = nx[j]` 至少 `-1`"),
+        (300, c_slate, False, "失配保持 `j = 0`（`+0`）"),
+    ]
+    for ly, lcol, is_d, ltxt in legend_rows:
+        add_line(s, 924, ly + 12, 958, ly + 12, color=lcol, width_px=3.6, dash=is_d)
+        add_text(s, 968, ly, 232, 24, ltxt, size=16.5, color=T.TEXT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+
+    # 总账子卡
+    add_rect(s, 920, 344, 274, 134, fill=T.BG, border=T.CARD_BORDER, border_w=1.3, radius=12)
+    add_text(s, 936, 356, 242, 26, "ABABAC 本例结算", size=17, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+    add_text(
+        s, 936, 386, 242, 82,
+        "上升斜段：3 次（存 **`+3`**）\n"
+        "下降阶梯：2 次（花 **`3`**）\n"
+        "终点余额：**`j = 0 >= 0`**",
+        size=16.5, color=T.TEXT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.38,
+    )
+    add_chip(s, 920, 494, 274, 40, "花销 ≤ 存款 ≤ m", tone="mint", size=17)
+
+    # 底部严谨结论 Callout
+    add_callout(
+        s, 64, 572, 1152, 76,
+        "势能证明：**`∑ while 次数 ≤ ∑ j 下降量 ≤ ∑ j 上升量 ≤ m`**（建表），匹配阶段同理 **`≤ n`**！\n"
+        "整个 KMP 双阶段总操作严格 **`O(n + m)`**，绝无可能退化成 `O(n × m)`！",
+        tone="amber", size=19.5,
     )
     add_footer(s, pno, TOTAL, LABEL, size=15)
 
@@ -1178,33 +1332,202 @@ def slide_25_build_vs_match(prs, pno):
     add_footer(s, pno, TOTAL, LABEL, size=15)
 
 
+def _draw_char_cell(slide, x, y, w, h, ch, tone="sky", size=20):
+    tn = T.TONES[tone]
+    add_rect(slide, x, y, w, h, fill=tn["fill"], border=tn["strong"], border_w=1.8, radius=9)
+    add_text(
+        slide, x, y, w, h, ch,
+        size=size, color=tn["text"], bold=True,
+        align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+        latin_family=T.F_CODE, line_spacing=1.0,
+    )
+
+
 def slide_26_period(prs, pno):
+    """最小循环节定理 T = n - nx[n]：前后缀错位平移重合双例证明矢量图."""
     s = add_blank_slide(prs)
-    add_header(s, "05 · 经典性质拓展", "最小循环节定理：周期 = `n - nx_{n}`", kicker_size=18, title_size=38)
+    add_header(s, "05 · 循环节证明 (1/2)", "最小循环节 `T = n - nx_{n}`：错位平移重合证明", kicker_size=18, title_size=36)
 
-    add_card(s, 64, 152, 1152, 266, tone="white", radius=16, accent_top=T.TONES["violet"]["strong"])
-    add_text(s, 96, 174, 1088, 30, "示例：`s = \"ABABAB\"`（`n = 6`，`nx_{6} = 4` → 错位距离 **`T = 6 - 4 = 2`**！）", size=21, color=T.TONES["violet"]["text"], bold=True, align=PP_ALIGN.CENTER)
+    cell_w, cell_h, gap = 52, 40, 12
+    pitch = cell_w + gap  # 64
+    x0 = 216  # 8 列范围：216..716
 
-    add_line(s, 350, 224, 350, 342, color=T.TONES["violet"]["strong"], width_px=2.0, dash=True)
-    add_line(s, 514, 224, 514, 342, color=T.TONES["violet"]["strong"], width_px=2.0, dash=True)
-    add_text(s, 200, 228, 130, 46, "前缀 `1..4`:", size=18.5, color=T.TEXT_SUB, bold=True, align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE)
-    add_array_strip(s, 350, 228, ["A", "B", "A", "B"], cell_w=72, cell_h=46, gap=10, tones=["sky", "sky", "mint", "mint"], size=22)
+    # ================= 上半卡："ababab" (n=6, nx[6]=4, T=2, 整除) =================
+    add_card(s, 64, 146, 1152, 244, tone="white", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_chip(s, 86, 158, 198, 30, "整除：n % T == 0", tone="mint", size=16)
+    add_text(
+        s, 298, 158, 896, 30,
+        "`\"ababab\"`（`n = 6, nx_{6} = 4, T = 6 - 4 = 2`）：错位 2 格，重叠 4 格逐位相等！",
+        size=18.5, color=T.TEXT, bold=True, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
 
-    add_text(s, 200, 286, 130, 46, "后缀 `3..6`:", size=18.5, color=T.TEXT_SUB, bold=True, align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE)
-    add_array_strip(s, 514, 286, ["A", "B", "A", "B"], cell_w=72, cell_h=46, gap=10, tones=["sky", "sky", "mint", "mint"], size=22)
+    # 重叠背景底板（列 2..5，Z 序底层）
+    ov_x = x0 + 2 * pitch - 6
+    ov_w = 4 * pitch - gap + 12
+    add_rect(s, ov_x, 220, ov_w, 130, fill=T.SKY_TINT, border=T.TONES["sky"]["border"], border_w=1.2, radius=10)
 
-    add_arrow(s, 352, 342, 512, 342, color=T.TONES["violet"]["strong"], width_px=2.4)
-    add_text(s, 350, 348, 164, 28, "错位 **`T = 2`**", size=18, color=T.TONES["violet"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
-    add_text(s, 540, 344, 480, 32, "每向右挪 `2` 格字符全相同 → `s[i] == s[i - 2]`！", size=18.5, color=T.TEXT, bold=True, valign=MSO_ANCHOR.MIDDLE)
-    add_text(s, 96, 382, 1088, 28, "因此 `\"AB\"` 恰好重复 `3` 次构成整个 `\"ABABAB\"`！", size=18.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER)
+    # 4 条彩色竖线连接重叠 4 格逐位相等（Z 序位于方格下方）
+    chars_1 = ["a", "b", "a", "b", "a", "b"]
+    tones_1 = ["sky", "mint", "sky", "mint", "sky", "mint"]
+    colors_1 = [T.TONES[t]["strong"] for t in tones_1]
+    for k in range(2, 6):
+        cx = x0 + k * pitch + cell_w / 2
+        add_line(s, cx, 264, cx, 306, color=colors_1[k], width_px=3.0)
+        _draw_edge_pill(s, cx, 285, "=", tone=tones_1[k], w=24, h=20, size=16)
 
-    add_card(s, 64, 444, 560, 192, tone="mint", radius=16, accent_left=T.TONES["mint"]["strong"])
-    add_text(s, 94, 468, 500, 30, "整周期（恰好拼成 `s`）", size=21.5, color=T.TONES["mint"]["text"], bold=True)
-    add_text(s, 94, 510, 500, 106, "令 `T = n - nx_{n}`。\n当 **`n % T == 0`** 时，\n`s` 由 `s[1..T]` 完整重复 `n / T` 次组成！", size=19.5, color=T.TEXT, line_spacing=1.36)
+    # 左侧行标签
+    add_text(s, 84, 224, 118, cell_h, "原串 `s`:", size=17, color=T.TEXT_SUB, bold=True, align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+    add_text(s, 84, 306, 118, cell_h, "右移 2 格:", size=17, color=T.TONES["violet"]["text"], bold=True, align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
 
-    add_card(s, 656, 444, 560, 192, tone="amber", radius=16, accent_left=T.TONES["amber"]["strong"])
-    add_text(s, 686, 468, 500, 30, "非整周期（洛谷 P4391）", size=21.5, color=T.TONES["amber"]["text"], bold=True)
-    add_text(s, 686, 510, 500, 106, "如 `s = \"ABABA\"`（`n = 5, nx_{5} = 3`），\n`T = 2` 且 `5 % 2 != 0`：最短循环节仍是 **`2`**，\n只是最后一个 `\"AB\"` 截断成了 `\"A\"`！", size=19, color=T.TEXT, line_spacing=1.36)
+    # 上行 s[1..6]（col 0..5）+ 上方下标
+    for idx, ch in enumerate(chars_1):
+        cx = x0 + idx * pitch
+        add_text(s, cx, 198, cell_w, 20, str(idx + 1), size=16, color=T.TEXT_MUTED, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE, line_spacing=1.0)
+        _draw_char_cell(s, cx, 224, cell_w, cell_h, ch, tone=tones_1[idx], size=20)
+
+    # 下行 s[1..6] 错位 T=2（col 2..7）+ 下方下标
+    for idx, ch in enumerate(chars_1):
+        cx = x0 + (idx + 2) * pitch
+        _draw_char_cell(s, cx, 306, cell_w, cell_h, ch, tone=tones_1[idx], size=20)
+        add_text(s, cx, 352, cell_w, 22, str(idx + 1), size=16, color=T.TEXT_MUTED, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE, line_spacing=1.0)
+
+    # 平移箭头 T=2
+    add_text(s, x0, 294, 120, 24, "平移 `T = 2`", size=16, color=T.TONES["violet"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+    add_arrow(s, x0 + 2, 326, x0 + 2 * pitch - 10, 326, color=T.TONES["violet"]["strong"], width_px=2.4)
+
+    # 右侧结论子卡
+    add_rect(s, 756, 202, 438, 170, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["border"], border_w=1.3, radius=12)
+    add_bullets(
+        s, 774, 216, 404, 146,
+        [
+            "4 格重合一眼推出：**`s[i] = s[i - 2]`**",
+            "蓝组：`s[1] = s[3] = s[5] = 'a'`",
+            "绿组：`s[2] = s[4] = s[6] = 'b'`",
+            "`6 % 2 == 0` → `\"ab\"` **完整重复 3 次**！",
+        ],
+        size=17.5, bullet_color=T.TONES["mint"]["strong"], space_after=8, line_spacing=1.22,
+    )
+
+    # ================= 下半卡："abcab" (n=5, nx[5]=2, T=3, 不整除) =================
+    add_card(s, 64, 406, 1152, 244, tone="white", radius=16, accent_top=T.TONES["amber"]["strong"])
+    add_chip(s, 86, 418, 198, 30, "不整除：n % T ≠ 0", tone="amber", size=16)
+    add_text(
+        s, 298, 418, 896, 30,
+        "`\"abcab\"`（`n = 5, nx_{5} = 2, T = 5 - 2 = 3`）：不能整除，仍为循环前缀 **`abc | ab`**！",
+        size=18.5, color=T.TEXT, bold=True, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+
+    # 重叠背景底板（列 3..4，Z 序底层）
+    ov_x2 = x0 + 3 * pitch - 6
+    ov_w2 = 2 * pitch - gap + 12
+    add_rect(s, ov_x2, 480, ov_w2, 130, fill=T.TONES["amber"]["fill"], border=T.TONES["amber"]["border"], border_w=1.2, radius=10)
+
+    # 2 条彩色竖线连接重叠 2 格逐位相等
+    chars_2 = ["a", "b", "c", "a", "b"]
+    tones_2 = ["sky", "mint", "amber", "sky", "mint"]
+    colors_2 = [T.TONES[t]["strong"] for t in tones_2]
+    for k in range(3, 5):
+        cx = x0 + k * pitch + cell_w / 2
+        add_line(s, cx, 524, cx, 566, color=colors_2[k], width_px=3.0)
+        _draw_edge_pill(s, cx, 545, "=", tone=tones_2[k], w=24, h=20, size=16)
+
+    # 周期切分虚线（abc | ab 在上行 col 2 和 col 3 之间）
+    div_x = x0 + 3 * pitch - gap / 2
+    add_line(s, div_x, 458, div_x, 522, color=T.TONES["amber"]["strong"], width_px=1.8, dash=True)
+
+    # 左侧行标签
+    add_text(s, 84, 484, 118, cell_h, "原串 `s`:", size=17, color=T.TEXT_SUB, bold=True, align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+    add_text(s, 84, 566, 118, cell_h, "右移 3 格:", size=17, color=T.TONES["amber"]["text"], bold=True, align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+
+    # 上行 s[1..5]（col 0..4）+ 上方下标
+    for idx, ch in enumerate(chars_2):
+        cx = x0 + idx * pitch
+        add_text(s, cx, 458, cell_w, 20, str(idx + 1), size=16, color=T.TEXT_MUTED, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE, line_spacing=1.0)
+        _draw_char_cell(s, cx, 484, cell_w, cell_h, ch, tone=tones_2[idx], size=20)
+
+    # 下行 s[1..5] 错位 T=3（col 3..7）+ 下方下标
+    for idx, ch in enumerate(chars_2):
+        cx = x0 + (idx + 3) * pitch
+        _draw_char_cell(s, cx, 566, cell_w, cell_h, ch, tone=tones_2[idx], size=20)
+        add_text(s, cx, 612, cell_w, 22, str(idx + 1), size=16, color=T.TEXT_MUTED, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE, line_spacing=1.0)
+
+    # 平移箭头 T=3
+    add_text(s, x0, 554, 180, 24, "平移 `T = 3`", size=16, color=T.TONES["amber"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+    add_arrow(s, x0 + 2, 586, x0 + 3 * pitch - 10, 586, color=T.TONES["amber"]["strong"], width_px=2.4)
+
+    # 右侧结论子卡
+    add_rect(s, 756, 462, 438, 170, fill=T.TONES["amber"]["fill"], border=T.TONES["amber"]["border"], border_w=1.3, radius=12)
+    add_bullets(
+        s, 774, 476, 404, 146,
+        [
+            "2 格重合推出：**`s[i] = s[i - 3]`**",
+            "`s[1] = s[4] = 'a'`，`s[2] = s[5] = 'b'`",
+            "虽 `5 % 3 = 2 ≠ 0`，末尾未满一轮，",
+            "仍为周期 3 前缀 **`abc | ab`**（补 `c` 即整周期）",
+        ],
+        size=17.5, bullet_color=T.TONES["amber"]["strong"], space_after=8, line_spacing=1.22,
+    )
+    add_footer(s, pno, TOTAL, LABEL, size=15)
+
+
+def slide_27_period_summary(prs, pno):
+    """最小循环节定理归纳：一般推导链与三类高频考法."""
+    s = add_blank_slide(prs)
+    add_header(s, "05 · 循环节证明 (2/2)", "掌握 `T = n - nx_{n}`：三类周期问题一网打尽", kicker_size=18, title_size=38)
+
+    # 顶部定理与一般性示意图
+    add_card(s, 64, 150, 1152, 138, tone="violet", radius=16, accent_left=T.TONES["violet"]["strong"])
+    add_text(
+        s, 96, 172, 606, 94,
+        "**通用定理**：对任意非空串 `s`，令 **`T = n - nx_{n}`**。\n"
+        "错位重合确保 **`s[i] = s[i - T]`**（`i = T + 1..n`）恒成立！\n"
+        "`s[1..T]` 像印章一样不断往后复制，直到填满长度 `n`。",
+        size=18.5, color=T.TEXT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.35,
+    )
+
+    # 右侧“印章复制”三块流程图
+    add_arrow(s, 846, 219, 874, 219, color=T.TONES["violet"]["strong"], width_px=2.4)
+    add_arrow(s, 1018, 219, 1046, 219, color=T.TONES["amber"]["strong"], width_px=2.4)
+    add_flow_node(s, 718, 184, 126, 70, "`s[1..T]`", "基准周期块", tone="sky", title_size=18, sub_size=16)
+    add_flow_node(s, 878, 184, 138, 70, "`s[1..T]`", "完整复制", tone="mint", title_size=18, sub_size=16)
+    add_flow_node(s, 1050, 184, 138, 70, "`s[1..r]`", "尾前缀 r=n%T", tone="amber", title_size=18, sub_size=16)
+
+    # 中部三张考法卡片
+    cards = [
+        ("1", "整周期判定", "mint", [
+            "满足 **`n % T == 0`**。",
+            "若要求**至少重复 2 次**，",
+            "务必再加 **`nx_{n} > 0`**。",
+            "重复次数：`n / T`。",
+        ]),
+        ("2", "最短循环前缀", "sky", [
+            "代表：**洛谷 P4391**。",
+            "无论能否整除，",
+            "直接输出 **`T = n - nx_{n}`**！",
+            "尾段只是 `s[1..T]` 截断。",
+        ]),
+        ("3", "最少补全成整周期", "amber", [
+            "要求补字符后重复 ≥ 2 次。",
+            "若 `nx_{n} == 0`：补 **`n`** 个。",
+            "否则若 `n % T == 0`：补 **`0`**。",
+            "否则补 **`T - n % T`** 个。",
+        ]),
+    ]
+    for i, (num, title, tone, items) in enumerate(cards):
+        cx = 64 + i * 392
+        add_card(s, cx, 312, 368, 240, tone="white", radius=16, accent_top=T.TONES[tone]["strong"])
+        add_badge_title_row(s, cx + 22, 332, 324, num, title, tone=tone, r=18, num_size=16.5, title_size=21.5)
+        add_bullets(
+            s, cx + 24, 386, 320, 154, items,
+            size=18.5, bullet_color=T.TONES[tone]["strong"], space_after=10, line_spacing=1.28,
+        )
+
+    add_callout(
+        s, 64, 574, 1152, 72,
+        "易错核验：`\"abcd\"` 有 `nx_{4} = 0` → `T = 4` 且 `4 % 4 == 0`（只有 1 份，**不算**重复 ≥ 2 次的周期串）！\n"
+        "`\"abcab\"` 有 `nx_{5} = 2, T = 3, 5 % 3 = 2` → 补 `3 - 2 = 1` 个 `'c'` 即变整周期 `\"abcabc\"`！",
+        tone="pink", size=18.5,
+    )
     add_footer(s, pno, TOTAL, LABEL, size=15)
 
 
@@ -1364,7 +1687,7 @@ def slide_31_p3375_code_3(prs, pno):
 
 
 # =====================================================================
-# Slide 32–45：Trie 字典树
+# Slide 34–47：Trie 字典树
 # =====================================================================
 def slide_32_trie_intro(prs, pno):
     s = add_blank_slide(prs)
@@ -1849,7 +2172,7 @@ def slide_45_p8306_code_5(prs, pno):
 
 
 # =====================================================================
-# Slide 46–51：横向对比、选型决策、避坑卡、总结与题单
+# Slide 48–53：横向对比、选型决策、避坑卡、总结与题单
 # =====================================================================
 def slide_46_compare(prs, pno):
     s = add_blank_slide(prs)
@@ -2065,8 +2388,10 @@ SLIDES = [
     slide_22_trace_ababac_2,
     slide_23_why_jump_nx,
     slide_24_amortized_proof,
+    slide_25_amortized_chart,
     slide_25_build_vs_match,
     slide_26_period,
+    slide_27_period_summary,
     slide_27_p3375_intro,
     slide_28_p3375_trace,
     slide_29_p3375_code_1,

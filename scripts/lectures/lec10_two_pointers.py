@@ -1,4 +1,4 @@
-"""生成第 10 讲 PPTX：双指针与滑动窗口（CinnamoFan 天空浅蓝白主题，36 页大字投影版）."""
+"""生成第 10 讲 PPTX：双指针与滑动窗口（CinnamoFan 天空浅蓝白主题，40 页大字投影版）."""
 
 import os
 import sys
@@ -28,7 +28,7 @@ from ppt_kit.components import (
     new_deck,
 )
 
-TOTAL = 36
+TOTAL = 40
 LABEL = "CinnamoFan · C++ 算法竞赛课程 · 第 10 讲"
 OUT_PATH = os.path.join(ROOT, "docs", "teaching", "courseware", "10-双指针与滑动窗口.pptx")
 LOGO_PATH = os.path.join(ROOT, "scripts", "ppt_kit", "assets", "logo_circle.png")
@@ -439,7 +439,234 @@ def slide_03_why_on(prs):
 
 
 # =====================================================================
-# 第 4 页：势能分析严格证明
+# 第 4 页（新增）：双指针 L / R 只增不减步数进度条势能图
+# =====================================================================
+def slide_04_pointer_tracks(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "02 · 步数轨道图", "只增不减进度条：`R` 与 `L` 各最多走 `n` 步")
+
+    n = 8
+    track_x = 186
+    track_w = 800
+    step_px = track_w / n  # 100 px per step
+
+    # ---------- 上轨道：右指针 R 从 0 单向推进到 8 ----------
+    add_card(s, 64, 148, 1152, 152, tone="white", radius=16, accent_left=T.PRIMARY)
+    add_text(s, 92, 162, 360, 30, "右指针 `R` 进度条（`for` 每轮 +1）", size=20.5, color=T.PRIMARY_DARK, bold=True)
+    add_chip(s, 1008, 160, 184, 34, "共走 8 步 = n", tone="sky", size=16)
+
+    # 轨道底槽
+    r_bar_y = 222
+    bar_h = 34
+    add_rect(s, track_x, r_bar_y, track_w, bar_h, fill="#F1F5F9", border=T.CARD_BORDER, border_w=1.2, radius=9)
+    # 实心进度条（0 -> 8）
+    add_rect(s, track_x, r_bar_y, track_w, bar_h, fill=T.TONES["sky"]["fill"], border=T.PRIMARY, border_w=1.8, radius=9)
+    for k in range(1, n):
+        lx = track_x + k * step_px
+        add_line(s, lx, r_bar_y + 2, lx, r_bar_y + bar_h - 2, color=T.PRIMARY_LIGHT, width_px=1.2, dash=True)
+    for k in range(n):
+        cx = track_x + k * step_px
+        add_text(
+            s, cx, r_bar_y + 1, step_px, bar_h - 2, "+1",
+            size=16, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE,
+        )
+    # 刻度数字 0..8
+    for k in range(n + 1):
+        lx = track_x + k * step_px
+        add_text(
+            s, lx - 16, r_bar_y + bar_h + 6, 32, 22, str(k),
+            size=16, color=T.TEXT_MUTED, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE,
+        )
+    # 方向箭头与起终点标注
+    add_text(s, 92, r_bar_y + 3, 82, 28, "起点 0", size=16, color=T.TEXT_SUB, align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE)
+    add_text(s, track_x + track_w + 14, r_bar_y + 3, 196, 28, "终点 n = 8 (停)", size=16, color=T.PRIMARY_DARK, bold=True, valign=MSO_ANCHOR.MIDDLE)
+    add_arrow(s, track_x + 2, r_bar_y - 12, track_x + track_w - 2, r_bar_y - 12, color=T.PRIMARY, width_px=2.4)
+
+    # ---------- 下轨道：左指针 L 分段单向推进（示例序列 [0,0,0,0,4,1,0,2]）----------
+    add_card(s, 64, 314, 1152, 228, tone="white", radius=16, accent_left=T.TONES["mint"]["strong"])
+    add_text(s, 92, 328, 520, 30, "左指针 `L` 进度条（`while` 按需向右连弹）", size=20.5, color=T.TONES["mint"]["text"], bold=True)
+    add_chip(s, 1008, 326, 184, 34, "共走 7 步 ≤ n", tone="mint", size=16)
+
+    # 上方单向说明胶囊（与标题留足 10 px 净空）
+    add_chip(s, track_x + 16, 368, 368, 28, "前 4 轮（R=1~4）L 弹 0 次，攒下空间", tone="slate", size=16)
+
+    l_bar_y = 420
+    # 轨道底槽（总长 8）
+    add_rect(s, track_x, l_bar_y, track_w, bar_h, fill="#F1F5F9", border=T.CARD_BORDER, border_w=1.2, radius=9)
+    # 三段真实推进块：R=5 连弹 4 格(0->4)、R=6 弹 1 格(4->5)、R=8 弹 2 格(5->7)
+    segs = [
+        (0, 4, "pink", "R=5 连弹 4 格"),
+        (4, 5, "mint", "R=6: 1"),
+        (5, 7, "amber", "R=8 弹 2 格"),
+    ]
+    for s0, s1, st, slabel in segs:
+        tn = T.TONES[st]
+        sx = track_x + s0 * step_px
+        sw = (s1 - s0) * step_px
+        add_rect(s, sx, l_bar_y, sw, bar_h, fill=tn["fill"], border=tn["strong"], border_w=1.8, radius=8)
+        add_text(
+            s, sx + 2, l_bar_y + 1, sw - 4, bar_h - 2, slabel,
+            size=16, color=tn["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+        )
+    # 未用完的剩余预算 [7, 8]
+    rem_x = track_x + 7 * step_px
+    add_text(
+        s, rem_x, l_bar_y + 1, step_px, bar_h - 2, "剩 1",
+        size=16, color=T.TEXT_MUTED, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+    )
+    # 刻度线与数字 0..8
+    for k in range(n + 1):
+        lx = track_x + k * step_px
+        add_text(
+            s, lx - 16, l_bar_y + bar_h + 5, 32, 22, str(k),
+            size=16, color=T.TEXT_MUTED, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE,
+        )
+    add_text(s, 92, l_bar_y + 3, 82, 28, "起点 0", size=16, color=T.TEXT_SUB, align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE)
+    add_text(s, track_x + track_w + 14, l_bar_y + 3, 196, 28, "绝不越过 R 与 n", size=16, color=T.TONES["mint"]["text"], bold=True, valign=MSO_ANCHOR.MIDDLE)
+    # 上方单向箭头（位于说明胶囊下方 12 px）
+    add_arrow(s, track_x + 2, l_bar_y - 12, track_x + 7 * step_px, l_bar_y - 12, color=T.TONES["mint"]["strong"], width_px=2.4)
+
+    # 下方总账说明条
+    add_rect(s, 92, 490, 1096, 38, fill=T.SKY_TINT, border=T.TONES["sky"]["border"], border_w=1.2, radius=10)
+    add_text(
+        s, 110, 493, 1060, 32,
+        "合算总移动步数：`R` 走 **8** 步 + `L` 走 **7** 步 = **15 步** ≤ `2n = 16`  →  每步 `O(1)` 时，总时间铁定 **`O(n)`**！",
+        size=18.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+    )
+
+    add_callout(
+        s, 64, 558, 1152, 78,
+        "两根轨道都**只允许从 `0` 向 `n` 单向推进**，绝不掉头！\n哪怕 `R=5` 那一轮 `while` 一口气连弹 4 次，也只是花掉轨道上的有限刻度。",
+        tone="sky", size=20,
+    )
+    _ftr(s, 4)
+
+
+# =====================================================================
+# 第 5 页（新增）：条形预算图（某轮连弹 4 次，前几轮弹 0 次）
+# =====================================================================
+def slide_05_amortized_budget(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "02 · 摊还预算图", "某轮 `while` 连弹 4 次，为什么依然不超时？")
+
+    # 左侧原生矢量柱状图卡片
+    add_card(s, 64, 150, 692, 396, tone="white", radius=16, accent_top=T.PRIMARY)
+    add_text(s, 90, 166, 440, 30, "每轮 `R` 触发的 `while` 弹出次数（`n = 8`）", size=20, color=T.TEXT, bold=True)
+    add_chip(s, 540, 164, 196, 32, "总面积 = 7 ≤ 8", tone="mint", size=16)
+
+    # 精确坐标系
+    ax_x = 122
+    ax_w = 594
+    ax_top = 244
+    ax_bot = 460
+    y_max = 4
+    y_unit = (ax_bot - ax_top) / y_max  # 54 px per unit
+
+    # 水平网格线 + Y 轴刻度（先画底层）
+    for v in range(y_max + 1):
+        gy = ax_bot - v * y_unit
+        is_base = (v == 0)
+        add_line(
+            s, ax_x, gy, ax_x + ax_w, gy,
+            color=T.TEXT_SUB if is_base else T.LINE,
+            width_px=2.0 if is_base else 1.2,
+            dash=(not is_base and v != 1),
+        )
+        add_text(
+            s, ax_x - 36, gy - 12, 28, 24, str(v),
+            size=16, color=T.TEXT_MUTED, align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE,
+        )
+    # 均摊上限虚线 y = 1（胶囊放在左侧 R=1..4 空白带，绝不压柱与数字）
+    avg_y = ax_bot - 1 * y_unit
+    add_line(s, ax_x, avg_y, ax_x + ax_w, avg_y, color=T.TONES["mint"]["strong"], width_px=2.0, dash=True)
+    add_chip(s, ax_x + 20, avg_y - 36, 194, 28, "均摊上限 1 次/轮", tone="mint", size=16)
+
+    # Y 轴竖线
+    add_line(s, ax_x, ax_top - 10, ax_x, ax_bot, color=T.TEXT_SUB, width_px=2.0)
+
+    pops = [0, 0, 0, 0, 4, 1, 0, 2]
+    bar_colors = ["slate", "slate", "slate", "slate", "pink", "mint", "slate", "amber"]
+    slot_w = ax_w / 8.0  # 74.25 px
+    bar_w = 46
+
+    for idx, val in enumerate(pops):
+        cx = ax_x + (idx + 0.5) * slot_w
+        bx = cx - bar_w / 2.0
+        tn = T.TONES[bar_colors[idx]]
+        if val > 0:
+            bh = val * y_unit
+            by = ax_bot - bh
+            add_rect(s, bx, by, bar_w, bh, fill=tn["fill"], border=tn["strong"], border_w=2.0, radius=7)
+            add_text(
+                s, bx - 6, by - 28, bar_w + 12, 24, str(val),
+                size=17.5, color=tn["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE,
+            )
+        else:
+            # 零弹出用底线小胶囊标示，直观对比“攒预算”
+            add_rect(s, bx, ax_bot - 8, bar_w, 8, fill=T.TONES["slate"]["border"], border=None, radius=4)
+            add_text(
+                s, bx - 6, ax_bot - 34, bar_w + 12, 24, "0",
+                size=16, color=T.TEXT_MUTED, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE,
+            )
+        add_text(
+            s, cx - 28, ax_bot + 10, 56, 24, f"R={idx + 1}",
+            size=16, color=T.TEXT_SUB, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE,
+        )
+
+    # 标注“前 4 轮攒下预算 → 第 5 轮一次花光”
+    add_rect(s, ax_x + 12, 268, 272, 62, fill=T.TONES["slate"]["fill"], border=T.TONES["slate"]["border"], border_w=1.2, radius=10)
+    add_text(
+        s, ax_x + 22, 274, 252, 50,
+        "前 4 轮共弹 0 次\n攒下 **4 份可弹预算**",
+        size=16.5, color=T.TEXT_SUB, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.24,
+    )
+    add_arrow(s, ax_x + 286, 299, ax_x + 4 * slot_w + 12, 299, color=T.TONES["pink"]["strong"], width_px=2.2)
+
+    # 图例底部小说明（严格单行无孤字）
+    add_text(
+        s, ax_x - 24, ax_bot + 44, ax_w + 48, 28,
+        "虚线 `y = 1` 下方共 `8` 格预算，全部柱高总和 = `4 + 1 + 2 = 7` 格",
+        size=16.5, color=T.TEXT_SUB, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+    )
+
+    # 右侧双堆叠卡片
+    add_card(s, 780, 150, 436, 190, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_text(s, 806, 170, 384, 32, "为什么不会每轮都弹 4 次？", size=21.5, color=T.TONES["mint"]["text"], bold=True)
+    add_bullets(
+        s, 806, 212, 384, 118,
+        [
+            "能被弹出的，必须是已进窗的元素。",
+            "每个元素**进窗 1 次、出窗最多 1 次**。",
+            "弹完 4 个后窗空了，下轮无货可弹！",
+        ],
+        size=18.5, bullet_color=T.TONES["mint"]["strong"], space_after=8, line_spacing=1.28,
+    )
+
+    add_card(s, 780, 356, 436, 190, tone="sky", radius=16, accent_top=T.PRIMARY)
+    add_text(s, 806, 376, 384, 32, "整趟流程步数账本（`n = 8`）", size=21.5, color=T.PRIMARY_DARK, bold=True)
+    add_table(
+        s, 806, 416, 384, 114,
+        headers=["指针", "累计步数", "上界"],
+        rows=[
+            ["右 `R`", "`8` 次", "`≤ n`"],
+            ["左 `L`", "`4+1+2 = 7` 次", "`≤ n`"],
+        ],
+        col_widths=[100, 172, 112],
+        header_size=16.5, cell_size=16.5,
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
+        row_tones=["sky", "mint"],
+    )
+
+    add_callout(
+        s, 64, 566, 1152, 72,
+        "核心结论：单轮最坏可以是 `O(n)`，但把全部 `n` 轮打包相加，**总操作 `≤ 2n` = 均摊 `O(n)`！**",
+        tone="amber", size=20.5,
+    )
+    _ftr(s, 5)
+
+
+# =====================================================================
+# 第 6 页：势能分析严格证明
 # =====================================================================
 def slide_04_potential(prs):
     s = add_blank_slide(prs)
@@ -493,7 +720,7 @@ def slide_04_potential(prs):
         ],
         size=20, bullet_color=T.TONES["amber"]["strong"], space_after=14, line_spacing=1.35,
     )
-    _ftr(s, 4)
+    _ftr(s, 6)
 
 
 # =====================================================================
@@ -521,7 +748,7 @@ def slide_05_four_forms(prs):
         "下面按 **建模 → 手推 → 大字分栏代码** 逐一吃透全部四种形态！",
         tone="sky", size=20.5,
     )
-    _ftr(s, 5)
+    _ftr(s, 7)
 
 
 # =====================================================================
@@ -568,7 +795,7 @@ def slide_06_two_sum_idea(prs):
         "核心不变量：所有还没被排除的合法解，**永远都落在 `[l, r]` 内部！**",
         tone="mint", size=20.5,
     )
-    _ftr(s, 6)
+    _ftr(s, 8)
 
 
 # =====================================================================
@@ -607,7 +834,7 @@ def slide_07_two_sum_trace(prs):
         "每步至少排除 1 个下标；若一直走到 `l == r` 还没命中，就说明无解，输出 **`-1`**！",
         tone="sky", size=20,
     )
-    _ftr(s, 7)
+    _ftr(s, 9)
 
 
 # =====================================================================
@@ -639,7 +866,7 @@ def slide_08_two_sum_code1(prs):
             "每轮检查至少剩余 2 个不同元素。",
         ],
     )
-    _ftr(s, 8)
+    _ftr(s, 10)
 
 
 # =====================================================================
@@ -671,7 +898,7 @@ def slide_09_two_sum_code2(prs):
             "时间从 `O(n^3)` 骤降至 **`O(n^2)`**！",
         ],
     )
-    _ftr(s, 9)
+    _ftr(s, 11)
 
 
 # =====================================================================
@@ -720,7 +947,7 @@ def slide_10_p1094_intro(prs):
         "`else`\n→ **`r--; ans++;`**（最重独自占 1 组，消耗 1 件）",
         size=19.5, color=T.TEXT, line_spacing=1.45,
     )
-    _ftr(s, 10)
+    _ftr(s, 12)
 
 
 # =====================================================================
@@ -759,7 +986,7 @@ def slide_11_p1094_trace(prs):
         "第 6 组：只剩 **`l == r == 4`**（价格 `50`）单独成组 → `r = 3` 退出循环，总计 **`ans = 6`**！",
         tone="amber", size=20.5,
     )
-    _ftr(s, 11)
+    _ftr(s, 13)
 
 
 # =====================================================================
@@ -791,7 +1018,7 @@ def slide_12_p1094_code1(prs):
             "漏写 `=` 会少算最后落单的纪念品。",
         ],
     )
-    _ftr(s, 12)
+    _ftr(s, 14)
 
 
 # =====================================================================
@@ -823,7 +1050,7 @@ def slide_13_p1094_code2(prs):
             "边界 2：每件都 `> w/2` → 输出 `n`。",
         ],
     )
-    _ftr(s, 13)
+    _ftr(s, 15)
 
 
 # =====================================================================
@@ -874,7 +1101,7 @@ def slide_14_window_framework(prs):
         "模板口诀：**先扩右端，再缩左端，长度闭区间必 `+ 1`！**",
         tone="sky", size=19,
     )
-    _ftr(s, 14)
+    _ftr(s, 16)
 
 
 # =====================================================================
@@ -932,7 +1159,7 @@ def slide_15_longest_vs_shortest(prs):
         "万能口诀：**最长在“外”修合法，最短在“内”榨极致！** 写代码前先问自己求最长还是最短。",
         tone="amber", size=20.5,
     )
-    _ftr(s, 15)
+    _ftr(s, 17)
 
 
 # =====================================================================
@@ -971,7 +1198,7 @@ def slide_16_lc3_trace(prs):
         "看 `r = 6`：遇新 `'b'` 需用 **`while`** 连删 `'a'` 和旧 `'b'`！继续 `r = 7` 剩 `\"b\"`，最终 **`ans = 3`**。",
         tone="sky", size=20,
     )
-    _ftr(s, 16)
+    _ftr(s, 18)
 
 
 # =====================================================================
@@ -1008,7 +1235,7 @@ def slide_17_lc3_code1(prs):
         "提示：全局数组 `cnt[128]` 在 `main()` 外定义，启动时自动全为 **`0`**。",
         tone="violet", size=19,
     )
-    _ftr(s, 17)
+    _ftr(s, 19)
 
 
 # =====================================================================
@@ -1045,7 +1272,7 @@ def slide_18_lc3_code2(prs):
         "本题是**【最长合法窗口】**模板：\n出 `while` 时窗口刚恢复无重复，立刻更新 **`max(ans, r - l + 1)`**！",
         tone="mint", size=19.5,
     )
-    _ftr(s, 18)
+    _ftr(s, 20)
 
 
 # =====================================================================
@@ -1085,7 +1312,7 @@ def slide_19_p1638_intro(prs):
         "建模完成：等价于求**最短**连续子区间，使 **`have == m`**！\n一样短时要求选左端点最小，只需把更新条件写成**严格 `<`**（`r - l + 1 < bestLen`）！",
         tone="sky", size=21,
     )
-    _ftr(s, 19)
+    _ftr(s, 21)
 
 
 # =====================================================================
@@ -1124,7 +1351,7 @@ def slide_20_p1638_trace1(prs):
         "看第 5 步：画 `3` 第 2 次出现，`cnt[3]` 从 `1` 变 `2`，**`have` 保持 4 不增加**！",
         tone="sky", size=20,
     )
-    _ftr(s, 20)
+    _ftr(s, 22)
 
 
 # =====================================================================
@@ -1163,7 +1390,7 @@ def slide_21_p1638_trace2(prs):
         "第 10 步缩出等长 `[5, 10]`（长 6），因严格 **`<`** 稳保 **`[2, 7]`**！第 11-12 步仍无法更短。",
         tone="mint", size=20,
     )
-    _ftr(s, 21)
+    _ftr(s, 23)
 
 
 # =====================================================================
@@ -1195,7 +1422,7 @@ def slide_22_p1638_code1(prs):
             "全部放全局，自动清零为 `0`。",
         ],
     )
-    _ftr(s, 22)
+    _ftr(s, 24)
 
 
 # =====================================================================
@@ -1232,7 +1459,7 @@ def slide_23_p1638_code2(prs):
         "入窗口诀：**先判零加 `have`，再让桶频次 `cnt++`！**",
         tone="mint", size=19,
     )
-    _ftr(s, 23)
+    _ftr(s, 25)
 
 
 # =====================================================================
@@ -1269,7 +1496,7 @@ def slide_24_p1638_code3(prs):
         "出窗口诀：**先让桶频次 `cnt--`，再判归零减 `have`！**",
         tone="amber", size=19,
     )
-    _ftr(s, 24)
+    _ftr(s, 26)
 
 
 # =====================================================================
@@ -1310,7 +1537,7 @@ def slide_25_equal_seg_idea(prs):
         "因 `a[i]` 单调不减，`target = a[i] + C` 也单调不减 → **`L`、`R` 都不重置，滑窗仅 `O(n)`！**",
         tone="sky", size=20,
     )
-    _ftr(s, 25)
+    _ftr(s, 27)
 
 
 # =====================================================================
@@ -1347,7 +1574,7 @@ def slide_26_p1102_trace(prs):
         "**双防溢出警告**：`n = 2 × 10^5` 时，答案 `ans` 最多可达 `n^2 / 4 = 10^{10}`；\n且 `a[i] + c` 也可能超 `2.1 × 10^9` → **`a[]`、`c`、`target`、`ans` 全部开 `long long` (`ll`)！**",
         tone="pink", size=20,
     )
-    _ftr(s, 26)
+    _ftr(s, 28)
 
 
 # =====================================================================
@@ -1379,7 +1606,7 @@ def slide_27_p1102_code1(prs):
             "写 `1` 起点同时兼容 `C = 0` 或 `C < 0`！",
         ],
     )
-    _ftr(s, 27)
+    _ftr(s, 29)
 
 
 # =====================================================================
@@ -1411,7 +1638,7 @@ def slide_28_p1102_code2(prs):
             "样例 `4 1` / `1 1 2 3` → **`3`**。",
         ],
     )
-    _ftr(s, 28)
+    _ftr(s, 30)
 
 
 # =====================================================================
@@ -1460,7 +1687,7 @@ def slide_29_fast_slow_idea(prs):
         "核心优势：不用新开第二个数组，**时间 `O(n)`、额外空间 `O(1)`** 原地完成！",
         tone="mint", size=20.5,
     )
-    _ftr(s, 29)
+    _ftr(s, 31)
 
 
 # =====================================================================
@@ -1492,7 +1719,7 @@ def slide_30_dedup_code(prs):
             "打印：`for i = 1..slow` 输出 `a[i]`。",
         ],
     )
-    _ftr(s, 30)
+    _ftr(s, 32)
 
 
 # =====================================================================
@@ -1524,7 +1751,7 @@ def slide_31_remove_val_code(prs):
             "全为 `val` 时 `slow` 保持 `0`，安全！",
         ],
     )
-    _ftr(s, 31)
+    _ftr(s, 33)
 
 
 # =====================================================================
@@ -1565,11 +1792,239 @@ def slide_32_when_fails(prs):
         "铁律：滑动窗口成立的前提是**“右扩必不减，左缩必不增”**，遇负数立刻切换前缀和！",
         tone="sky", size=20.5,
     )
-    _ftr(s, 32)
+    _ftr(s, 34)
 
 
 # =====================================================================
-# 第 33 页：四种形态速查 & 二分 vs 双指针
+# 第 35 页（新增）：全正数 vs 含负数 前缀和折线精确对比图
+# =====================================================================
+def slide_35_prefix_line_compare(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "08 · 前缀和折线对比", "全正数 vs 含负数：折线一眼看穿单调性")
+
+    def _draw_prefix_chart(card_x: float, tone: str, title: str, subtitle: str, vals: list, seg_styles: list, dot_tones: list, note: str):
+        # seg_styles: list of (color, label_or_None, label_pos) for i=0..4
+        # dot_tones: list of tone keys for i=0..5
+        add_card(s, card_x, 148, 560, 408, tone="white", radius=16, accent_top=T.TONES[tone]["strong"])
+        add_text(s, card_x + 24, 162, 512, 30, title, size=21.5, color=T.TONES[tone]["text"], bold=True, align=PP_ALIGN.CENTER)
+        add_text(s, card_x + 24, 194, 512, 24, subtitle, size=16.5, color=T.TEXT_SUB, align=PP_ALIGN.CENTER)
+
+        plot_x = card_x + 62
+        plot_w = 430
+        step_x = plot_w / 5.0  # 86 px
+        y_top = 248  # val = 10
+        unit_px = 17.0  # val=-3 -> 469
+        y_bot = y_top + 13 * unit_px  # 469
+
+        def _px_pt(i: int, v: int):
+            return plot_x + i * step_x, y_top + (10 - v) * unit_px
+
+        # 第 1 层：网格线与 Y 刻度（共同坐标系：ticks -2..10 步长 2）
+        for tv in [-2, 0, 2, 4, 6, 8, 10]:
+            gy = y_top + (10 - tv) * unit_px
+            is_zero = (tv == 0)
+            add_line(
+                s, plot_x, gy, plot_x + plot_w + 10, gy,
+                color=T.TEXT_SUB if is_zero else T.LINE,
+                width_px=1.9 if is_zero else 1.1,
+                dash=(not is_zero),
+            )
+            add_text(
+                s, card_x + 12, gy - 11, 36, 22, str(tv),
+                size=16, color=T.TEXT_SUB if is_zero else T.TEXT_MUTED,
+                bold=is_zero, align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE,
+            )
+        add_line(s, plot_x, y_top - 8, plot_x, y_bot, color=T.TEXT_SUB, width_px=1.8)
+        add_line(s, plot_x, y_bot, plot_x + plot_w + 10, y_bot, color=T.CARD_BORDER, width_px=1.2)
+
+        # 第 2 层：折线与负下降胶囊标注
+        pts = [_px_pt(i, vals[i]) for i in range(6)]
+        for i in range(5):
+            x1, y1 = pts[i]
+            x2, y2 = pts[i + 1]
+            col, lbl, pos = seg_styles[i]
+            add_line(s, x1, y1, x2, y2, color=col, width_px=3.0)
+            if lbl:
+                mx = (x1 + x2) / 2.0
+                my = (y1 + y2) / 2.0
+                if pos == "mid":
+                    cap_y = my - 12
+                elif pos == "below":
+                    cap_y = my + 12
+                else:
+                    cap_y = my - 32
+                add_rect(s, mx - 23, cap_y, 46, 24, fill=T.WHITE, border=col, border_w=1.5, radius=12)
+                add_text(
+                    s, mx - 23, cap_y, 46, 24, lbl,
+                    size=16, color=col, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE,
+                )
+
+        # 第 3 层：前景圆点与数值标签（避免压线）
+        for i in range(6):
+            cx, cy = pts[i]
+            dt = dot_tones[i]
+            dtn = T.TONES[dt]
+            add_circle(s, cx, cy, 7.5, fill=T.WHITE, border=dtn["strong"], border_w=2.8)
+            add_circle(s, cx, cy, 3.0, fill=dtn["strong"], border=None)
+            # 数值标签位置按上下走势避让
+            if vals[i] == -1:
+                lx, ly, lw = cx - 24, cy + 10, 48
+            elif i == 0:
+                lx, ly, lw = cx + 6, cy + 8, 30
+            elif tone == "mint" and i == 2:
+                lx, ly, lw = cx - 20, cy + 11, 40
+            elif tone == "mint" and i == 3:
+                lx, ly, lw = cx - 32, cy - 31, 40
+            else:
+                lx, ly, lw = cx - 22, cy - 31, 44
+            add_text(
+                s, lx, ly, lw, 22, str(vals[i]),
+                size=16, color=dtn["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE,
+            )
+            # X 轴下标
+            add_text(
+                s, cx - 18, y_bot + 6, 36, 22, f"i={i}",
+                size=16, color=T.TEXT_MUTED, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE,
+            )
+
+        # 底部结论胶囊
+        add_chip(s, card_x + 36, 506, 488, 36, note, tone=tone, size=16.5)
+
+    # 左图：全正数 [2, 1, 3, 2, 1] -> 前缀和 [0, 2, 3, 6, 8, 9]
+    mint_c = T.TONES["mint"]["strong"]
+    _draw_prefix_chart(
+        64, "mint",
+        "全正数 `[2, 1, 3, 2, 1]`",
+        "前缀和 `s = [0, 2, 3, 6, 8, 9]`（严格上升）",
+        [0, 2, 3, 6, 8, 9],
+        [(mint_c, None, "")] * 5,
+        ["mint"] * 6,
+        "每步 Δ > 0：左缩必减，右扩必增 √",
+    )
+
+    # 右图：含负数 [2, -3, 5, -1, 4] -> 前缀和 [0, 2, -1, 4, 3, 7]
+    pink_c = T.TONES["pink"]["strong"]
+    sky_c = T.PRIMARY
+    _draw_prefix_chart(
+        656, "pink",
+        "含负数 `[2, -3, 5, -1, 4]`",
+        "前缀和 `s = [0, 2, -1, 4, 3, 7]`（锯齿起伏）",
+        [0, 2, -1, 4, 3, 7],
+        [
+            (sky_c, None, ""),
+            (pink_c, "-3", "mid"),
+            (sky_c, None, ""),
+            (pink_c, "-1", "below"),
+            (sky_c, None, ""),
+        ],
+        ["amber", "sky", "pink", "sky", "pink", "mint"],
+        "粉段下降：扩右反而变小，单调崩塌！",
+    )
+
+    add_callout(
+        s, 64, 572, 1152, 66,
+        "同用纵轴 `-2..10` 对比：正数折线**只上不下**可预测；含负数出现**谷底 `s[2] = -1`**，滑窗立刻失效！",
+        tone="sky", size=20,
+    )
+    _ftr(s, 35)
+
+
+# =====================================================================
+# 第 36 页（新增）：删左反而变大 & 后续解法预告
+# =====================================================================
+def slide_36_negative_breakdown(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "08 · 反直觉现象拆解", "为什么“删左变大 / 扩右变小”？该换什么？")
+
+    # 左侧大图解卡：拆解 [1, 5] 总和 7 与子段 [3, 5] 总和 8
+    add_card(s, 64, 150, 684, 404, tone="white", radius=16, accent_left=T.TONES["pink"]["strong"])
+    add_text(s, 92, 168, 628, 32, "盯住同一数组：`[2, -3, 5, -1, 4]`", size=22.5, color=T.TEXT, bold=True)
+
+    add_array_strip(
+        s, 0, 238, ["2", "-3", "5", "-1", "4"],
+        cell_w=104, cell_h=50, gap=14,
+        indices=["a[1]", "a[2]", "a[3]", "a[4]", "a[5]"],
+        tones=["pink", "pink", "mint", "mint", "mint"],
+        size=22, index_size=16, center_in=(64, 684),
+    )
+
+    # 区间横条精确对齐：数组总宽 = 5*104 + 4*14 = 576, 起点 = 64 + (684-576)/2 = 118
+    ax0 = 118
+    cw, cg = 104, 14
+
+    # 条 1：全区间 [1, 5] 总和 = 7
+    w_all = 5 * cw + 4 * cg  # 576
+    add_rect(s, ax0, 314, w_all, 44, fill=T.TONES["sky"]["fill"], border=T.PRIMARY, border_w=1.8, radius=10)
+    add_text(
+        s, ax0 + 12, 316, w_all - 24, 40,
+        "完整区间 [1, 5]：`s[5] - s[0] = 7 - 0 = 7`",
+        size=18.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+    )
+
+    # 箭头提示：删掉左端 [1, 2]
+    w_left = 2 * cw + cg  # 222
+    x_right = ax0 + 2 * (cw + cg)  # 354
+    w_right = 3 * cw + 2 * cg  # 340
+    add_arrow(s, ax0 + w_left / 2, 362, ax0 + w_left / 2, 396, color=T.TONES["pink"]["strong"], width_px=2.4)
+    add_arrow(s, x_right + w_right / 2, 362, x_right + w_right / 2, 396, color=T.TONES["mint"]["strong"], width_px=2.4)
+
+    # 条 2a：删掉的左前缀 [1, 2] = -1
+    add_rect(s, ax0, 400, w_left, 56, fill=T.TONES["pink"]["fill"], border=T.TONES["pink"]["strong"], border_w=1.8, radius=10)
+    add_text(
+        s, ax0 + 6, 404, w_left - 12, 48,
+        "删左 [1, 2] = **-1**\n（负累赘！）",
+        size=16, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.18,
+    )
+
+    # 条 2b：剩下的子段 [3, 5] = 8
+    add_rect(s, x_right, 400, w_right, 56, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["strong"], border_w=2.0, radius=10)
+    add_text(
+        s, x_right + 8, 404, w_right - 16, 48,
+        "子段 [3, 5]：`7 - (-1) =` **8**\n（删左反而更大：`8 > 7`！）",
+        size=16, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.18,
+    )
+
+    # 底部扩右变小摘要条
+    add_rect(s, 92, 474, 628, 62, fill=T.TONES["amber"]["fill"], border=T.TONES["amber"]["border"], border_w=1.3, radius=10)
+    add_text(
+        s, 108, 480, 596, 50,
+        "**扩右变小**也同时出现：`[1, 1] = 2` → 扩右到 `[1, 2] = -1`（骤降 `-3`）\n`[1, 3] = 4` → 扩右到 `[1, 4] = 3`（又降 `-1`），毫无规律可言！",
+        size=17, color=T.TONES["amber"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.28,
+    )
+
+    # 右侧双堆叠卡：错乱原因 + 后续解法预告
+    add_card(s, 772, 150, 444, 194, tone="pink", radius=16, accent_top=T.TONES["pink"]["strong"])
+    add_text(s, 798, 170, 392, 32, "双指针判断为何直接失灵？", size=21.5, color=T.TONES["pink"]["text"], bold=True)
+    add_bullets(
+        s, 798, 212, 392, 122,
+        [
+            "求**和 ≥ 8**：看到 `[1, 5] = 7 < 8`，错以为没救，**漏掉 `[3, 5] = 8`**！",
+            "求**和 ≤ 3**：`[1, 3] = 4 > 3`，缩左变 `2`，扩右到 `[1, 4]` 却又掉回 `3`。",
+        ],
+        size=18, bullet_color=T.TONES["pink"]["strong"], space_after=10, line_spacing=1.28,
+    )
+
+    add_card(s, 772, 360, 444, 194, tone="violet", radius=16, accent_top=T.TONES["violet"]["strong"])
+    add_text(s, 798, 380, 392, 32, "后续解法预告（告别硬套）", size=21.5, color=T.TONES["violet"]["text"], bold=True)
+    add_bullets(
+        s, 798, 422, 392, 122,
+        [
+            "**前缀和 + 哈希表**：求子段和等于 `K`，查 `s[j] == s[r] - K`（第 12 讲）。",
+            "**前缀和 + 单调队列**：求限长最大子段和，维护历史最小 `s[j]`（`O(n)`）。",
+        ],
+        size=18, bullet_color=T.TONES["violet"]["strong"], space_after=10, line_spacing=1.28,
+    )
+
+    add_callout(
+        s, 64, 572, 1152, 66,
+        "做题先做“负数体检”：**含负数立刻停手别套滑窗** —— 等和用哈希，最值用单调队列！",
+        tone="mint", size=20.5,
+    )
+    _ftr(s, 36)
+
+
+# =====================================================================
+# 第 37 页：四种形态速查 & 二分 vs 双指针
 # =====================================================================
 def slide_33_quick_ref(prs):
     s = add_blank_slide(prs)
@@ -1605,7 +2060,7 @@ def slide_33_quick_ref(prs):
         "题目出现“**最大化最小值 / 最小化最大值**”，或单点 `check(mid)` 明显更容易写。",
         size=19.5, color=T.TEXT, line_spacing=1.38,
     )
-    _ftr(s, 33)
+    _ftr(s, 37)
 
 
 # =====================================================================
@@ -1629,7 +2084,7 @@ def slide_34_pitfalls1(prs):
         "while (have == m)\n{ ans = min(...); l++; }",
         "最长在“外”修合法，最短在“内”榨极致！",
     )
-    _ftr(s, 34)
+    _ftr(s, 38)
 
 
 # =====================================================================
@@ -1653,7 +2108,7 @@ def slide_35_pitfalls2(prs):
         "// 改用前缀和 + map 统计\nans += mp[s[r] - k];",
         "负数破单调，立刻换前缀和加哈希！",
     )
-    _ftr(s, 35)
+    _ftr(s, 39)
 
 
 # =====================================================================
@@ -1699,7 +2154,7 @@ def slide_36_summary(prs):
         "恭喜收官模块二！下一讲开启**模块三（第 11 讲）：链表、栈与队列**！",
         tone="mint", size=21,
     )
-    _ftr(s, 36)
+    _ftr(s, 40)
 
 
 def build():
@@ -1708,6 +2163,8 @@ def build():
         slide_01_cover,
         slide_02_roadmap,
         slide_03_why_on,
+        slide_04_pointer_tracks,
+        slide_05_amortized_budget,
         slide_04_potential,
         slide_05_four_forms,
         slide_06_two_sum_idea,
@@ -1737,6 +2194,8 @@ def build():
         slide_30_dedup_code,
         slide_31_remove_val_code,
         slide_32_when_fails,
+        slide_35_prefix_line_compare,
+        slide_36_negative_breakdown,
         slide_33_quick_ref,
         slide_34_pitfalls1,
         slide_35_pitfalls2,

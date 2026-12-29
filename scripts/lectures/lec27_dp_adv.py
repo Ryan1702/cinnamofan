@@ -1,4 +1,4 @@
-"""生成第 27 讲 PPTX：动态规划综合与优化（CinnamoFan 天空浅蓝白主题，43 页课堂投影大字版）."""
+"""生成第 27 讲 PPTX：动态规划综合与优化（CinnamoFan 天空浅蓝白主题，47 页课堂投影大字版）."""
 
 import os
 import sys
@@ -30,7 +30,7 @@ from ppt_kit.components import (
     new_deck,
 )
 
-TOTAL = 43
+TOTAL = 47
 LABEL = "CinnamoFan · C++ 算法竞赛课程 · 第 27 讲"
 OUT_PATH = os.path.join(ROOT, "docs", "teaching", "courseware", "27-动态规划综合与优化.pptx")
 LOGO_PATH = os.path.join(ROOT, "scripts", "ppt_kit", "assets", "logo_circle.png")
@@ -542,7 +542,168 @@ def slide_05_subsets_and_scale(prs):
 
 
 # =====================================================================
-# Slide 06: 课堂快问快答
+# Slide 06 (新增): 状压 DP 枚举非空子集跳步过程图
+# =====================================================================
+def slide_06_subset_enum_diagram(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "02 · 枚举子集跳步图", "`mask = 1011_{2}` 如何跳出全部 7 个子集？")
+
+    # 顶部递减链总览卡
+    add_card(s, 64, 144, 1152, 130, tone="white", radius=15, accent_top=T.PRIMARY)
+    add_text(
+        s, 88, 150, 1104, 24,
+        "递减枚举链（`mask = 1011_{2}`，共 `2^{3} - 1 = 7` 个非空子集）：粉红箭头标记 `& mask` **抹除多余位**的跳步",
+        size=17.2, color=T.TEXT_SUB, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+
+    chain = [
+        ("1011", "(11)", "sky"),
+        ("1010", "(10)", "sky"),
+        ("1001", "(9)", "sky"),
+        ("1000", "(8)", "amber"),
+        ("0011", "(3)", "mint"),
+        ("0010", "(2)", "mint"),
+        ("0001", "(1)", "mint"),
+        ("0000", "终止", "slate"),
+    ]
+    bw, bh, bgap = 108, 44, 35
+    x0 = 64 + (1152 - (8 * bw + 7 * bgap)) / 2.0  # 84.5
+    by = 202
+    # 先画连接箭头（底层 Z 序）
+    for i in range(7):
+        ax1 = x0 + i * (bw + bgap) + bw + 2
+        ax2 = x0 + (i + 1) * (bw + bgap) - 2
+        is_jump = (i == 3)
+        add_arrow(
+            s, ax1, by + bh / 2, ax2, by + bh / 2,
+            color=T.TONES["pink"]["strong"] if is_jump else T.PRIMARY,
+            width_px=3.2 if is_jump else 2.2,
+        )
+    # 跳步胶囊标签
+    jcx = x0 + 3 * (bw + bgap) + bw + bgap / 2.0
+    add_chip(s, jcx - 48, 177, 96, 22, "`& mask`", tone="pink", size=16.0)
+    # 再画节点框与十进制标注
+    for i, (bits, dec, tone) in enumerate(chain):
+        bx = x0 + i * (bw + bgap)
+        tn = T.TONES[tone]
+        add_rect(s, bx, by, bw, bh, fill=tn["fill"], border=tn["strong"], border_w=2.0, radius=10)
+        add_text(
+            s, bx, by, bw, bh, bits,
+            size=19.5, color=tn["text"], bold=True,
+            align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+            latin_family=T.F_CODE, line_spacing=1.0,
+        )
+        add_text(
+            s, bx, by + bh + 3, bw, 22, dec,
+            size=16.0, color=T.TONES["pink"]["text"] if i == 3 else T.TEXT_MUTED,
+            bold=(i == 3 or i == 7), align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+            line_spacing=1.0,
+        )
+
+    # 左下卡：关键跳步逐位拆解 1000 -> 0011
+    add_card(s, 64, 286, 688, 366, tone="white", radius=16, accent_top=T.TONES["pink"]["strong"])
+    add_badge_title_row(
+        s, 86, 300, 644, "!", "关键跳步拆解：`1000_{2} -> 0011_{2}`",
+        tone="pink", r=17, num_size=16.5, title_size=21.5,
+    )
+
+    col_x = 226
+    cw, ch, cgap = 76, 39, 12
+    # 位列标题
+    bit_labels = [("位3", "sky"), ("位2 (0!)", "pink"), ("位1", "sky"), ("位0", "sky")]
+    for c, (bl, btone) in enumerate(bit_labels):
+        add_text(
+            s, col_x + c * (cw + cgap), 344, cw, 22, bl,
+            size=16.0, color=T.TONES[btone]["text"], bold=True,
+            align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+        )
+
+    rows_spec = [
+        ("`sub`", ["1", "0", "0", "0"], ["sky", "slate", "slate", "slate"], "= 8", 369),
+        ("`sub - 1`", ["0", "1", "1", "1"], ["slate", "pink", "sky", "sky"], "借位减 1 (= 7)", 416),
+        ("`mask`", ["1", "0", "1", "1"], ["amber", "pink", "amber", "amber"], "原掩码 (= 11)", 469),
+        ("`& mask`", ["0", "0", "1", "1"], ["slate", "pink", "mint", "mint"], "= 3 (抹掉位2!)", 522),
+    ]
+    # 分隔线（mask 下方作按位与横线）
+    add_line(s, col_x - 8, 515, col_x + 4 * cw + 3 * cgap + 8, 515, color=T.TEXT_SUB, width_px=2.0)
+    add_text(s, 192, 471, 26, 35, "&", size=21, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE, line_spacing=1.0)
+
+    for rlabel, vals, rtones, rnote, ry in rows_spec:
+        add_text(
+            s, 82, ry, 102, ch, rlabel,
+            size=17.5, color=T.TEXT, bold=True,
+            align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+        )
+        for c, (v, rt) in enumerate(zip(vals, rtones)):
+            tn = T.TONES[rt]
+            cx = col_x + c * (cw + cgap)
+            add_rect(s, cx, ry, cw, ch, fill=tn["fill"], border=tn["strong"] if rt != "slate" else tn["border"], border_w=2.0 if rt == "pink" else 1.4, radius=8)
+            add_text(
+                s, cx, ry, cw, ch, v,
+                size=19.5, color=tn["text"], bold=True,
+                align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+                latin_family=T.F_CODE, line_spacing=1.0,
+            )
+        add_text(
+            s, col_x + 4 * cw + 3 * cgap + 16, ry, 152, ch, rnote,
+            size=16.5, color=T.TONES["pink"]["text"] if "抹掉" in rnote else T.TEXT_SUB,
+            bold=("抹掉" in rnote), align=PP_ALIGN.LEFT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+        )
+
+    add_callout(
+        s, 86, 574, 644, 62,
+        "其余 6 步未在位 2 产生 `1`，`& mask` 原样保留；\n只有 `1000 - 1 = 0111` 借位波及位 2，被 `& mask` **瞬间清零跳至 `0011`**！",
+        tone="mint", size=16.8,
+    )
+
+    # 右下卡：O(3^n) 复杂度直觉
+    add_card(s, 772, 286, 444, 366, tone="white", radius=16, accent_top=T.TONES["violet"]["strong"])
+    add_badge_title_row(
+        s, 794, 300, 400, "∑", "为何总枚举量是 **`O(3^{n})`**？",
+        tone="violet", r=17, num_size=17, title_size=21.5,
+    )
+    add_text(
+        s, 794, 344, 400, 26,
+        "考察任意一个二进制位 `k` 的 `(mask_{k}, sub_{k})`：",
+        size=16.8, color=T.TEXT_SUB, bold=True, valign=MSO_ANCHOR.MIDDLE,
+    )
+
+    combos = [
+        ("`(0, 0)`", "不在 `mask`，也不在 `sub`", "slate", "√"),
+        ("`(1, 0)`", "在 `mask`，未选入 `sub`", "sky", "√"),
+        ("`(1, 1)`", "在 `mask`，选入 `sub`", "mint", "√"),
+        ("`(0, 1)`", "不在 `mask` 却在 `sub`（不可能）", "pink", "×"),
+    ]
+    for idx, (pair, desc, tone, mk) in enumerate(combos):
+        ry = 378 + idx * 45
+        tn = T.TONES[tone]
+        add_rect(s, 794, ry, 400, 38, fill=tn["fill"], border=tn["border"], border_w=1.3, radius=9)
+        add_text(
+            s, 806, ry, 86, 38, pair,
+            size=17.0, color=tn["text"], bold=True, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+        )
+        add_text(
+            s, 892, ry, 264, 38, desc,
+            size=16.2, color=tn["text"] if tone == "pink" else T.TEXT,
+            bold=(tone == "pink"), valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+        )
+        add_text(
+            s, 1156, ry, 28, 38, mk,
+            size=18.0, color=tn["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+        )
+
+    add_rect(s, 794, 566, 400, 70, fill=T.TONES["violet"]["fill"], border=T.TONES["violet"]["border"], border_w=1.4, radius=12)
+    add_text(
+        s, 806, 572, 376, 58,
+        "每位仅 **3** 种合法态 -> 枚举对总数 **`3^{n}`**\n（非空子集和：`3^{n} - 2^{n}`；`n=4` 时 `81-16=65`）",
+        size=16.6, color=T.TONES["violet"]["text"], bold=True,
+        align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.30,
+    )
+    _ftr(s, 6)
+
+
+# =====================================================================
+# Slide 07: 课堂快问快答
 # =====================================================================
 def slide_06_bit_quiz(prs):
     s = add_blank_slide(prs)
@@ -572,7 +733,7 @@ def slide_06_bit_quiz(prs):
         add_chip(s, cx + 72, cy + 78, 250, 44, expr, tone="slate", size=18)
         add_arrow(s, cx + 332, cy + 100, cx + 364, cy + 100, color=T.PRIMARY, width_px=2.4)
         add_chip(s, cx + 374, cy + 78, 166, 44, ans, tone=tone, size=17.5)
-    _ftr(s, 6)
+    _ftr(s, 7)
 
 
 # =====================================================================
@@ -605,7 +766,7 @@ def slide_07_hamilton_intro(prs):
         "**核心洞察（无后效性）**\n只要两条路径**访问过的集合 `mask` 完全相同，且当前都停在点 `u`**，\n剩下的路程最优解就完全一样！因此只需保留其中**更短的那一条**。",
         tone="mint", size=21,
     )
-    _ftr(s, 7)
+    _ftr(s, 8)
 
 
 # =====================================================================
@@ -631,7 +792,7 @@ def slide_08_hamilton_eq(prs):
         "小剪枝：所有合法路径必须从 `0` 出发，所以 **`if (!(mask & 1)) continue;`**\n跳过不包含起点 `0` 的集合，直接砍掉一半无效状态！",
         tone="sky", size=20.5,
     )
-    _ftr(s, 8)
+    _ftr(s, 9)
 
 
 # =====================================================================
@@ -697,7 +858,7 @@ def slide_09_graph_4node(prs):
         "核心不变量：按 **`mask` 递增**\n天然构成无环 DAG 的拓扑序！",
         tone="violet", size=19.5,
     )
-    _ftr(s, 9)
+    _ftr(s, 10)
 
 
 # =====================================================================
@@ -727,7 +888,7 @@ def slide_10_trace_part1(prs):
         "观察：当 `mask` 只有 1 个或 2 个点时，**起点 `0` 只能作为出发点**（`u = 0` 的 `prev = 0` 直接跳过）。\n这些值正好对应从 `0` 直接连出的三条边：`w[0][1]=2`、`w[0][2]=5`、`w[0][3]=9`！",
         tone="sky", size=20.5,
     )
-    _ftr(s, 10)
+    _ftr(s, 11)
 
 
 # =====================================================================
@@ -757,7 +918,7 @@ def slide_11_trace_part2(prs):
         "终局时刻：`mask = 1111_{2} = 15` 且 `u = 3`，前驱集合 `prev = 0111_{2} = 7`。\n对比 `v=1`（`8+6=14`）与 `v=2`（`5+1=6`），答案 **`dp[15][3] = 6`**（路线 `0 -> 1 -> 2 -> 3`）！",
         tone="mint", size=20.5,
     )
-    _ftr(s, 11)
+    _ftr(s, 12)
 
 
 # =====================================================================
@@ -796,7 +957,7 @@ def slide_12_hamilton_cost(prs):
         "**`INF` 安全检查**：`0x3f3f3f3f ≈ 1.06 × 10^{9}`，单条边权 `<= 10^{7}`，`n = 20` 路径总长 `<= 2 × 10^{8}`。\n所以 **`int` 不溢出**，`dp[prev][v] + w[v][u]` 绝不会爆 `INT_MAX`（`2.14 × 10^{9}`）！",
         tone="amber", size=20.0,
     )
-    _ftr(s, 12)
+    _ftr(s, 13)
 
 
 # =====================================================================
@@ -824,7 +985,7 @@ def slide_13_hamilton_code1(prs):
             "4 点图时 `w[0][1]=2, w[2][3]=1`",
         ], "mint"),
     )
-    _ftr(s, 13)
+    _ftr(s, 14)
 
 
 def slide_14_hamilton_code2(prs):
@@ -849,7 +1010,7 @@ def slide_14_hamilton_code2(prs):
             "直接 `continue`，保留 **`dp[1][0] = 0`**",
         ], "amber"),
     )
-    _ftr(s, 14)
+    _ftr(s, 15)
 
 
 def slide_15_hamilton_code3(prs):
@@ -879,7 +1040,7 @@ def slide_15_hamilton_code3(prs):
         "编译验证：`g++-15 -std=c++17 -O2 -Wall -Wextra -Werror` 零警告通过！",
         tone="mint", size=19.5,
     )
-    _ftr(s, 15)
+    _ftr(s, 16)
 
 
 # =====================================================================
@@ -914,7 +1075,7 @@ def slide_16_path_overview(prs):
         "**共同铁律**：顺着转移往回走还原出的答案一定是 **倒序的（终点 -> 起点）**！\n输出前别忘 **`reverse(ans.begin(), ans.end())`**！",
         tone="amber", size=20.5,
     )
-    _ftr(s, 16)
+    _ftr(s, 17)
 
 
 # =====================================================================
@@ -960,7 +1121,7 @@ def slide_17_lis_pre_visual(prs):
         "回溯收进 `seq` 得到 **`[18, 7, 3, 2]`**，执行 **`reverse`** 后输出 **`2 3 7 18`**（最长长度 **`4`**）！\n注：`dp[7] = dp[8] = 4`，若用严格 `>` 更新 `best`，选到首个最大值 `7 (101)` 或改成 `>=` 选 `8 (18)` 均合法。",
         tone="mint", size=19.5,
     )
-    _ftr(s, 17)
+    _ftr(s, 18)
 
 
 # =====================================================================
@@ -988,7 +1149,7 @@ def slide_18_lis_code1(prs):
             "`a[j] < a[i]` 表示严格上升子序列",
         ], "mint"),
     )
-    _ftr(s, 18)
+    _ftr(s, 19)
 
 
 def slide_19_lis_code2(prs):
@@ -1013,7 +1174,7 @@ def slide_19_lis_code2(prs):
             "`[5,4,3,2,1]` -> `1 / 5`（全通过）",
         ], "mint"),
     )
-    _ftr(s, 19)
+    _ftr(s, 20)
 
 
 # =====================================================================
@@ -1066,7 +1227,7 @@ def slide_20_knap_grid(prs):
         "倒推起点是右下角 **`(i = 3, cur = 5)`**，值为 `7`。\n每一步只看 **`dp[i][cur]` 是否等于 `dp[i-1][cur-w[i]] + v[i]`**，命中就说明**选了第 `i` 件**！",
         tone="mint", size=20.5,
     )
-    _ftr(s, 20)
+    _ftr(s, 21)
 
 
 # =====================================================================
@@ -1096,7 +1257,7 @@ def slide_21_knap_steps(prs):
         "**边界提醒**：若某件物品**价值为 `0` 且发生平局**，仅靠 `dp` 数值相等可能会误选它；\n如果需要严格忠实于转移过程，可多开 **`bool take[Maxn][Maxm]`** 记录每格决策（仅 1 字节/格）！",
         tone="sky", size=20.0,
     )
-    _ftr(s, 21)
+    _ftr(s, 22)
 
 
 # =====================================================================
@@ -1124,7 +1285,7 @@ def slide_22_knap_code1(prs):
             "赛场 `128 MB` 内存绰绰有余！",
         ], "mint"),
     )
-    _ftr(s, 22)
+    _ftr(s, 23)
 
 
 def slide_23_knap_code2(prs):
@@ -1149,7 +1310,7 @@ def slide_23_knap_code2(prs):
             "容量 `m = 0` 时直接输出 `0` 与空行",
         ], "violet"),
     )
-    _ftr(s, 23)
+    _ftr(s, 24)
 
 
 # =====================================================================
@@ -1190,11 +1351,140 @@ def slide_24_lex_idea(prs):
         "**核心直觉**：字典序最小就是**尽量让小编号出现得越早越好**！\n倒序填表让 `dp[i+1][...]` 提前存好了“**后面那堆物品**的最优潜力”，\n所以从 `i = 1` 正序扫描时，我们能瞬间判断“**选下 `i` 会不会耽误最优总价值**”！",
         tone="violet", size=20.0,
     )
-    _ftr(s, 24)
+    _ftr(s, 25)
 
 
 # =====================================================================
-# Slide 25-26: 字典序最小完整代码 (2 段)
+# Slide 26 (新增): 字典序最小方案还原对比图
+# =====================================================================
+def slide_26_lex_trace_compare(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "04 · 字典序对比图", "同一样例对比：正序倒推 vs 倒序 DP 正序选")
+
+    # 顶部样例条
+    add_rect(s, 64, 142, 1152, 48, fill=T.TONES["amber"]["fill"], border=T.TONES["amber"]["border"], border_w=1.3, radius=11)
+    add_text(
+        s, 84, 142, 1112, 48,
+        "样例：容量 `W = 4`  ·  物品 `1:(2, 3)`、`2:(4, 6)`、`3:(2, 3)`  ·  同获最大价值 **`6`**：`{1, 3}` 与 `{2}`，要求字典序最小 **`1 3`**",
+        size=18.2, color=T.TONES["amber"]["text"], bold=True,
+        align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+
+    def _draw_side(x, tone, badge, title, row_labels, mat, highlights, steps, res_text, res_tone, foot_note, step_arrows):
+        add_card(s, x, 204, 564, 378, tone="white", radius=16, accent_top=T.TONES[tone]["strong"])
+        add_badge_title_row(
+            s, x + 20, 218, 524, badge, title,
+            tone=tone, r=17, num_size=17, title_size=21.0,
+        )
+        # 左侧二维 dp 网格（add_grid 自动加 off_x=46, off_y=26 给行列标！）
+        gx = x + 16
+        gy = 264
+        cs, gp = 42, 7
+        cells_x = gx + 46
+        cells_y = gy + 26
+        add_grid(
+            s, gx, gy, mat,
+            cell_size=cs, gap=gp,
+            row_labels=row_labels,
+            col_labels=["j=0", "j=1", "j=2", "j=3", "j=4"],
+            highlights=highlights,
+            font_size=18.5, label_size=16.0,
+        )
+        # 在 7px 列间隙内画短垂直箭头提示（绝不压数字）
+        for (r1, c1, r2, c2, acol) in step_arrows:
+            if c1 == c2:
+                cx = cells_x + c1 * (cs + gp) + cs / 2.0
+                if r2 > r1:
+                    y1 = cells_y + r1 * (cs + gp) + cs
+                    y2 = cells_y + r2 * (cs + gp)
+                else:
+                    y1 = cells_y + r1 * (cs + gp)
+                    y2 = cells_y + r2 * (cs + gp) + cs
+                add_arrow(s, cx, y1, cx, y2, color=acol, width_px=2.6)
+
+        # 右侧决策轨迹框（grid 右边界 = x + 62 + 5*42 + 4*7 = x + 300）
+        dx = x + 314
+        dw = (x + 564 - 16) - dx  # 234
+        add_rect(s, dx, 268, dw, 212, fill=T.BG, border=T.CARD_BORDER, border_w=1.2, radius=12)
+        for i, (stitle, sdesc, stone) in enumerate(steps):
+            sy = 278 + i * 68
+            stn = T.TONES[stone]
+            if i < 2:
+                add_arrow(s, dx + dw / 2.0, sy + 50, dx + dw / 2.0, sy + 67, color=stn["strong"], width_px=2.2)
+            add_rect(s, dx + 10, sy, dw - 20, 50, fill=stn["fill"], border=stn["strong"], border_w=1.4, radius=9)
+            add_text(
+                s, dx + 14, sy + 3, dw - 28, 22, stitle,
+                size=16.0, color=stn["text"], bold=True,
+                align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+            )
+            add_text(
+                s, dx + 14, sy + 24, dw - 28, 22, sdesc,
+                size=16.0, color=T.TEXT, bold=False,
+                align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+            )
+
+        # 结果胶囊 + 严谨说明
+        add_chip(s, x + 16, 494, 532, 38, res_text, tone=res_tone, size=17.5)
+        add_text(
+            s, x + 18, 538, 528, 34, foot_note,
+            size=16.0, color=T.TEXT_SUB, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.15,
+        )
+
+    # 左卡：正序 DP + 倒推（按“不选优先”规则）
+    _draw_side(
+        64, "pink", "×", "正序 DP (`1..3`) + 倒推（易错）",
+        ["i=0", "i=1", "i=2", "i=3"],
+        [
+            ["0", "0", "0", "0", "0"],
+            ["0", "0", "3", "3", "3"],
+            ["0", "0", "3", "3", "6"],
+            ["0", "0", "3", "3", "6"],
+        ],
+        {(3, 4): "amber", (2, 4): "pink", (1, 0): "pink", (0, 0): "slate"},
+        [
+            ("`(3,4) -> (2,4)`", "`dp[2][4]=6` 跳过 3", "amber"),
+            ("`(2,4) -> (1,0)`", "`0+6=6` **锁死 2!**", "pink"),
+            ("`(1,0) -> (0,0)`", "余量 `0` 结束", "slate"),
+        ],
+        "输出：`2`（丢失更优字典序 `1 3`!）", "pink",
+        "若改“选优先”，遇 `(2,3),(2,3),(4,6)` 仍会先锁 `3`！",
+        [
+            (3, 4, 2, 4, T.TONES["pink"]["strong"]),
+            (1, 0, 0, 0, T.TEXT_MUTED),
+        ],
+    )
+
+    # 右卡：倒序 DP (i=3..1) + 正序贪心
+    _draw_side(
+        652, "mint", "√", "倒序 DP (`3..1`) + 正序贪心",
+        ["i=1", "i=2", "i=3", "i=4"],
+        [
+            ["0", "0", "3", "3", "6"],
+            ["0", "0", "3", "3", "6"],
+            ["0", "0", "3", "3", "3"],
+            ["0", "0", "0", "0", "0"],
+        ],
+        {(0, 4): "mint", (1, 2): "sky", (2, 2): "mint", (3, 0): "amber"},
+        [
+            ("`(1,4) -> (2,2)`", "`6==3+3` **选 1!**", "mint"),
+            ("`(2,2) -> (3,2)`", "`2 < 4` 跳过 2", "sky"),
+            ("`(3,2) -> (4,0)`", "`3==0+3` **选 3!**", "mint"),
+        ],
+        "输出：`1 3`（价值 `6`，最小字典序 √）", "mint",
+        "`i=4` 为空集哨兵全 `0`；`dp[i][j]` 存后缀 `i..3` 最优值！",
+        [(1, 2, 2, 2, T.PRIMARY)],
+    )
+
+    add_callout(
+        s, 64, 594, 1152, 60,
+        "核心洞察：正序倒推**先决策大号 `n`**，无法全局兼顾小编号；倒序填表让 `dp[i+1][...]` 备妥**后缀最优值**，从 `i = 1` 起**能选必选**！",
+        tone="violet", size=19.0,
+    )
+    _ftr(s, 26)
+
+
+# =====================================================================
+# Slide 27-28: 字典序最小完整代码 (2 段)
 # =====================================================================
 def slide_25_lex_code1(prs):
     s = add_blank_slide(prs)
@@ -1218,7 +1508,7 @@ def slide_25_lex_code1(prs):
             "不再是原来的 `dp[n][m]`",
         ], "amber"),
     )
-    _ftr(s, 25)
+    _ftr(s, 27)
 
 
 def slide_26_lex_code2(prs):
@@ -1243,7 +1533,7 @@ def slide_26_lex_code2(prs):
             "倒序 DP 贪心输出：`10` / **`1 2`** √",
         ], "sky"),
     )
-    _ftr(s, 26)
+    _ftr(s, 28)
 
 
 # =====================================================================
@@ -1289,7 +1579,7 @@ def slide_27_hamilton_pre_tip(prs):
             "4 点图实测输出：`6` / **`0 1 2 3`** √",
         ], "sky"),
     )
-    _ftr(s, 27)
+    _ftr(s, 29)
 
 
 # =====================================================================
@@ -1316,11 +1606,161 @@ def slide_28_rolling_intuition(prs):
         "**何时能滚动？** 当且仅当第 `i` 层状态 **只依赖第 `i - 1` 层**，且再也用不到第 `i - 2` 层！\n若依赖 `i - 2` 层，把第一维改成 **`dp[3][M]`** 并用 **`i % 3`** 滚动即可！",
         tone="amber", size=20.5,
     )
-    _ftr(s, 28)
+    _ftr(s, 30)
 
 
 # =====================================================================
-# Slide 29: 两行滚动 vs 一维原地覆盖
+# Slide 31 (新增): dp[2][M] 奇偶滚动数组乒乓交替读写图
+# =====================================================================
+def slide_31_rolling_pingpong_diagram(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "05 · 乒乓滚动过程图", "`dp[2][M]` 奇偶滚动：`cur ^= 1` 交替读写 3 轮")
+
+    rounds = [
+        {
+            "title": "第 `i = 1` 轮  `(w=2, v=3)`",
+            "role": "`prev = r0` (读)  ->  `cur = r1` (写)",
+            "prev_row": 0,
+            "r0": ["0", "0", "0", "0", "0"],
+            "r1": ["0", "0", "3", "3", "3"],
+            "r0_tone": ["sky"] * 5,
+            "r1_tone": ["mint", "mint", "mint", "mint", "mint"],
+            "hl_prev": 2,
+            "hl_prev_same": 4,
+            "hl_cur": 4,
+            "arrow_dir": "down",
+            "formula": "`j=4: max(0, 0+3)=3`",
+            "warn": "初值全 `0`，先清 `r1`",
+            "warn_tone": "sky",
+            "note": "`cur = 0 ^ 1 = 1`，写完 **`r1`**\n`r1 = [0, 0, 3, 3, 3]`",
+            "card_tone": "sky",
+        },
+        {
+            "title": "第 `i = 2` 轮  `(w=3, v=4)`",
+            "role": "`prev = r1` (读)  ->  `cur = r0` (写)",
+            "prev_row": 1,
+            "r0": ["0", "0", "3", "4", "4"],
+            "r1": ["0", "0", "3", "3", "3"],
+            "r0_tone": ["mint"] * 5,
+            "r1_tone": ["sky"] * 5,
+            "hl_prev": 1,
+            "hl_prev_same": 4,
+            "hl_cur": 4,
+            "arrow_dir": "up",
+            "formula": "`j=4: max(3, 0+4)=4`",
+            "warn": "翻行！先清 `r0` 再写",
+            "warn_tone": "amber",
+            "note": "`cur = 1 ^ 1 = 0`，覆写 **`r0`**\n`r0 = [0, 0, 3, 4, 4]`",
+            "card_tone": "violet",
+        },
+        {
+            "title": "第 `i = 3` 轮  `(w=2, v=5)`",
+            "role": "`prev = r0` (读)  ->  `cur = r1` (写)",
+            "prev_row": 0,
+            "r0": ["0", "0", "3", "4", "4"],
+            "r1": ["0", "0", "5", "5", "8"],
+            "r0_tone": ["sky"] * 5,
+            "r1_tone": ["mint", "mint", "mint", "mint", "amber"],
+            "hl_prev": 2,
+            "hl_prev_same": 4,
+            "hl_cur": 4,
+            "arrow_dir": "down",
+            "formula": "`j=4: max(4, 3+5)=8`",
+            "warn": "必清 `r1`！抹 `i=1` 旧值",
+            "warn_tone": "pink",
+            "note": "`cur = 0 ^ 1 = 1`，写完 **`r1`**\n答案 **`dp[1][4] = 8`**",
+            "card_tone": "mint",
+        },
+    ]
+
+    cw, ch, cgap = 368, 430, 24
+    cell_w, cell_h, cell_gap = 52, 46, 6
+
+    for idx, rd in enumerate(rounds):
+        cx = 64 + idx * (cw + cgap)
+        cy = 144
+        add_card(s, cx, cy, cw, ch, tone="white", radius=16, accent_top=T.TONES[rd["card_tone"]]["strong"])
+        add_chip(s, cx + 18, cy + 16, cw - 36, 36, rd["title"], tone=rd["card_tone"], size=17.5)
+        add_text(
+            s, cx + 16, cy + 59, cw - 32, 24, rd["role"],
+            size=16.0, color=T.TEXT_SUB, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+        )
+
+        ax0 = cx + 58
+        y_r0 = cy + 110
+        y_r1 = cy + 256
+        # 列标 j=0..4
+        for j in range(5):
+            add_text(
+                s, ax0 + j * (cell_w + cell_gap), y_r0 - 24, cell_w, 20, f"j={j}",
+                size=16.0, color=T.TEXT_MUTED, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+                latin_family=T.F_CODE, line_spacing=1.0,
+            )
+
+        # 行标签
+        r0_lbl_col = T.TONES["mint"]["text"] if rd["prev_row"] == 1 else T.PRIMARY_DARK
+        r1_lbl_col = T.TONES["mint"]["text"] if rd["prev_row"] == 0 else T.PRIMARY_DARK
+        add_text(s, cx + 10, y_r0, 42, cell_h, "`r0`", size=17.5, color=r0_lbl_col, bold=True, align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+        add_text(s, cx + 10, y_r1, 42, cell_h, "`r1`", size=17.5, color=r1_lbl_col, bold=True, align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+
+        # 先画中间绿色跨行转移箭头（Z 序底层）
+        x_same = ax0 + rd["hl_prev_same"] * (cell_w + cell_gap) + cell_w / 2.0
+        x_from = ax0 + rd["hl_prev"] * (cell_w + cell_gap) + cell_w / 2.0
+        x_to = ax0 + rd["hl_cur"] * (cell_w + cell_gap) + cell_w / 2.0
+        g_col = T.TONES["mint"]["strong"]
+        if rd["arrow_dir"] == "down":
+            y_src, y_dst = y_r0 + cell_h + 2, y_r1 - 2
+        else:
+            y_src, y_dst = y_r1 - 2, y_r0 + cell_h + 2
+        add_arrow(s, x_same, y_src, x_same, y_dst, color=g_col, width_px=2.6)
+        add_arrow(s, x_from, y_src, x_to - 6, y_dst, color=g_col, width_px=2.6)
+
+        # 中央转移公式与清零警告胶囊（净空充足，Z 序在箭头之上）
+        add_chip(s, cx + 16, cy + 174, 212, 26, rd["formula"], tone="mint", size=16.0)
+        add_chip(s, cx + 16, cy + 208, 212, 26, rd["warn"], tone=rd["warn_tone"], size=16.0)
+
+        # 画两行格子（Z 序前景）
+        for rname, ry, vals, tones in [("r0", y_r0, rd["r0"], rd["r0_tone"]), ("r1", y_r1, rd["r1"], rd["r1_tone"])]:
+            for j, (v, tn_name) in enumerate(zip(vals, tones)):
+                tn = T.TONES[tn_name]
+                bx = ax0 + j * (cell_w + cell_gap)
+                is_hl = (rname == ("r0" if rd["prev_row"] == 0 else "r1") and j in (rd["hl_prev"], rd["hl_prev_same"])) or (
+                    rname == ("r1" if rd["prev_row"] == 0 else "r0") and j == rd["hl_cur"]
+                )
+                add_rect(
+                    s, bx, ry, cell_w, cell_h,
+                    fill=tn["fill"], border=tn["strong"],
+                    border_w=2.4 if is_hl else 1.4, radius=8,
+                )
+                add_text(
+                    s, bx, ry, cell_w, cell_h, v,
+                    size=19.5, color=tn["text"], bold=True,
+                    align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+                    latin_family=T.F_CODE, line_spacing=1.0,
+                )
+
+        # 底部状态小结
+        add_rect(s, cx + 18, cy + 318, cw - 36, 92, fill=T.BG, border=T.CARD_BORDER, border_w=1.2, radius=12)
+        add_text(
+            s, cx + 26, cy + 324, cw - 52, 80, rd["note"],
+            size=17.5, color=T.TEXT, bold=False,
+            align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.35,
+        )
+
+        # 轮次间翻行箭头
+        if idx < 2:
+            add_arrow(s, cx + cw + 2, cy + 206, cx + cw + cgap - 2, cy + 206, color=T.PRIMARY, width_px=2.8)
+
+    add_callout(
+        s, 64, 590, 1152, 64,
+        "**为何必须先清零 `dp[cur]`？** 如第 `i = 3` 轮所示，`r1` 残留的是 **两轮前（`i = 1`）的旧值 `[0, 0, 3, 3, 3]`**；\n遇到累加计数、`min` 或带条件跳过转移时，不清空新层就会把旧层脏数据直接混进答案！",
+        tone="pink", size=18.2,
+    )
+    _ftr(s, 31)
+
+
+# =====================================================================
+# Slide 32: 两行滚动 vs 一维原地覆盖
 # =====================================================================
 def slide_29_rolling_compare(prs):
     s = add_blank_slide(prs)
@@ -1351,7 +1791,7 @@ def slide_29_rolling_compare(prs):
         "口诀：**能两行稳过就不冒险压一维**；背包类想省到极限时，牢记 **01 倒序、完全正序**！",
         tone="violet", size=20.5,
     )
-    _ftr(s, 29)
+    _ftr(s, 32)
 
 
 # =====================================================================
@@ -1379,7 +1819,7 @@ def slide_30_roll2_code1(prs):
             "不清空就会被旧状态污染 WA",
         ], "pink"),
     )
-    _ftr(s, 30)
+    _ftr(s, 33)
 
 
 def slide_31_roll2_code2(prs):
@@ -1409,7 +1849,7 @@ def slide_31_roll2_code2(prs):
         "思考：如果 `m = 10^{5}` 而 `n` 只有 `500`，`memset(dp[cur], 0, (m+1)*sizeof(int))` 只清到 `m` 更快！",
         tone="amber", size=19.5,
     )
-    _ftr(s, 31)
+    _ftr(s, 34)
 
 
 # =====================================================================
@@ -1437,7 +1877,7 @@ def slide_32_roll1d_code(prs):
             "那就是第 25 讲的**完全背包**！",
         ], "violet"),
     )
-    _ftr(s, 32)
+    _ftr(s, 35)
 
 
 # =====================================================================
@@ -1467,7 +1907,7 @@ def slide_33_memory_calc(prs):
         "**赛前心算公式**：`总元素数 × 单元素字节 ÷ 10^{6} ≈ MB 数`！\n常见比赛内存限制多为 **`128 MB` 或 `256 MB`**（部分题 `512 MB`），提交前 3 秒算完告别 MLE！",
         tone="mint", size=20.5,
     )
-    _ftr(s, 33)
+    _ftr(s, 36)
 
 
 # =====================================================================
@@ -1500,7 +1940,7 @@ def slide_34_rolling_caveats(prs):
         "**黄金折中**：`ll dp[2][5005]` 仅 `80 KB` + `bool take[5000][5000]` 仅 `25 MB`，\n既避免 `200 MB` MLE，又能完美还原具体选择！",
         tone="sky", size=20.5,
     )
-    _ftr(s, 34)
+    _ftr(s, 37)
 
 
 # =====================================================================
@@ -1525,11 +1965,92 @@ def slide_35_opt_panorama(prs):
         add_chip(s, 916, ry + 19, 276, 44, gain, tone=tone, size=17.5)
 
     add_text(s, 64, 634, 1152, 28, "零基础阶段只需记住“看到什么信号 -> 往哪个方向优化”，无需死背高阶证明！", size=18.5, color=T.TEXT_MUTED, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
-    _ftr(s, 35)
+    _ftr(s, 38)
 
 
 # =====================================================================
-# Slide 36: 五大 DP 题型总复盘表
+# Slide 39 (新增): DP 进阶优化全景路线图 (Stage 4-6)
+# =====================================================================
+def slide_39_dp_adv_roadmap(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "06 · 进阶优化路线图", "DP 进阶优化全景：衔接 Stage 4–6 讲次")
+
+    # 3 列阶段标题带 + 阶梯连接箭头（从左向右递进）
+    col_specs = [
+        (64, "Stage 4 · 提高破壁（31–50 讲）", "sky"),
+        (462, "Stage 5 · 省选金奖（51–71 讲）", "violet"),
+        (860, "Stage 6 · NOI/WF（72–92 讲）", "pink"),
+    ]
+    cw = 356
+    for cx, title, tone in col_specs:
+        tn = T.TONES[tone]
+        add_rect(s, cx, 144, cw, 44, fill=tn["fill"], border=tn["strong"], border_w=1.8, radius=12)
+        add_text(
+            s, cx + 10, 144, cw - 20, 44, title,
+            size=17.5, color=tn["text"], bold=True,
+            align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+        )
+    # 阶段间大箭头
+    add_arrow(s, 424, 166, 458, 166, color=T.PRIMARY, width_px=3.0)
+    add_arrow(s, 822, 166, 856, 166, color=T.TONES["violet"]["strong"], width_px=3.0)
+
+    # 先画 Col 2 -> Col 3 同家族直接优化箭头（Z 序底层）
+    add_arrow(s, 820, 245, 858, 245, color=T.TONES["sky"]["strong"], width_px=2.8)
+    add_arrow(s, 820, 341, 858, 341, color=T.TONES["pink"]["strong"], width_px=2.8)
+
+    def _draw_node_card(x, y, w, h, lec, title, desc, tone):
+        tn = T.TONES[tone]
+        add_card(s, x, y, w, h, tone="white", radius=13, accent_left=tn["strong"], border_w=1.4)
+        add_chip(s, x + 16, y + 10, 88, 26, lec, tone=tone, size=16.0)
+        add_text(
+            s, x + 112, y + 9, w - 126, 28, title,
+            size=18.2, color=T.TEXT, bold=True, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+        )
+        add_text(
+            s, x + 16, y + 43, w - 30, h - 50, desc,
+            size=16.0, color=T.TEXT_SUB, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.22,
+        )
+
+    # Col 1: Stage 4（状态建模进阶）
+    c1_nodes = [
+        ("第 43 讲", "轮廓线 & 状压进阶", "子集枚举 `3^{n}` 证明 · 逐行压成逐格\n插头直觉（衔接第 `82` 讲 SOS）", "sky", 206, 108),
+        ("第 48 讲", "数位 DP 记忆化模板", "按位 DFS + `limit` 上界与前导零\n统计 `[L, R]` 区间数字性质", "amber", 330, 108),
+        ("第 46 讲", "概率论与期望 DP", "期望线性性拆贡献（无需独立）\n概率多正推 · 期望多倒推", "slate", 454, 108),
+    ]
+    for lec, title, desc, tone, ny, nh in c1_nodes:
+        _draw_node_card(64, ny, cw, nh, lec, title, desc, tone)
+
+    # Col 2: Stage 5（决策与数据结构优化）
+    c2_nodes = [
+        ("第 64 讲", "BIT / 线段树 / 李超树", "承接第 `16` 讲 · 维护非单调斜率", "sky", 204, 82),
+        ("第 62 讲", "斜率优化 (CHT)", "移项成 `y = kx + b` 维护凸壳", "violet", 300, 82),
+        ("第 62 讲", "单调队列优化 DP", "承接第 `13` 讲 · 多重背包 `O(nW)`", "mint", 396, 82),
+        ("第 62 讲", "决策单调性 / 四边形", "满足不等式 · 分治消去枚举", "amber", 492, 82),
+    ]
+    for lec, title, desc, tone, ny, nh in c2_nodes:
+        _draw_node_card(462, ny, cw, nh, lec, title, desc, tone)
+
+    # Col 3: Stage 6（高阶综合压轴武器）
+    c3_nodes = [
+        ("74–75 讲", "线段树合并优化", "动态开点合并加速树形 DP", "sky", 204, 82),
+        ("79–80 讲", "WQS 二分 / Slope", "凸函数惩罚斜率 · 拐点可并堆", "pink", 300, 82),
+        ("第 81 讲", "动态 DP (DDP)", "重链剖分 + 广义矩阵乘法", "violet", 396, 82),
+        ("82–83 讲", "SOS & DP 套 DP", "高维前缀和 · 自动机压缩内层", "mint", 492, 82),
+    ]
+    for lec, title, desc, tone, ny, nh in c3_nodes:
+        _draw_node_card(860, ny, cw, nh, lec, title, desc, tone)
+
+    # 底部学习路径提示
+    add_callout(
+        s, 64, 594, 1152, 60,
+        "前置锚点：先打牢 **第 `13` 讲单调队列**、**第 `16` 讲 BIT / 线段树** 与 **第 `27` 讲状压滚动**；后续 Stage 4 -> 5 -> 6 **按需解锁、绝不跳步**！",
+        tone="sky", size=18.2,
+    )
+    _ftr(s, 39)
+
+
+# =====================================================================
+# Slide 40: 五大 DP 题型总复盘表
 # =====================================================================
 def slide_36_five_types_table(prs):
     s = add_blank_slide(prs)
@@ -1556,7 +2077,7 @@ def slide_36_five_types_table(prs):
         "读题第一反应：**看规模 -> 定类型 -> 写状态**，绝不瞎猜公式！",
         tone="sky", size=21,
     )
-    _ftr(s, 36)
+    _ftr(s, 40)
 
 
 # =====================================================================
@@ -1579,7 +2100,7 @@ def slide_37_dp_signals(prs):
         add_badge_title_row(s, 86, ry + 20, 210, num, name, tone=tone, r=19, num_size=17, title_size=23)
         add_text(s, 316, ry + 20, 700, 42, kw, size=20.0, color=T.TEXT, valign=MSO_ANCHOR.MIDDLE)
         add_chip(s, 1028, ry + 19, 162, 44, lec, tone=tone, size=17.5)
-    _ftr(s, 37)
+    _ftr(s, 41)
 
 
 # =====================================================================
@@ -1606,7 +2127,7 @@ def slide_38_checklist(prs):
         "**时间空间报警？** 先估算 `元素数 × 字节`，再看能否滚动或剪枝",
         "**交题前最后一步**：拿 **`n = 1, 2`** 与小样例在草稿纸完整手推一遍！",
     ], size=20.5, bullet_color=T.TONES["mint"]["strong"], space_after=12, line_spacing=1.30)
-    _ftr(s, 38)
+    _ftr(s, 42)
 
 
 # =====================================================================
@@ -1634,7 +2155,7 @@ def slide_39_pitfalls1(prs):
         "超 30 用 `1LL`\n开数组算 `2^{n}`",
         tone="amber",
     )
-    _ftr(s, 39)
+    _ftr(s, 43)
 
 
 def slide_40_pitfalls2(prs):
@@ -1659,7 +2180,7 @@ def slide_40_pitfalls2(prs):
         "最小字典序\n倒填正着选",
         tone="violet",
     )
-    _ftr(s, 40)
+    _ftr(s, 44)
 
 
 def slide_41_pitfalls3(prs):
@@ -1684,7 +2205,7 @@ def slide_41_pitfalls3(prs):
         "回溯必反转\n小值省字节",
         tone="sky",
     )
-    _ftr(s, 41)
+    _ftr(s, 45)
 
 
 # =====================================================================
@@ -1710,7 +2231,7 @@ def slide_42_summary(prs):
         "恭喜 **模块六（动态规划专题）** 圆满收官！下一讲（第 28 讲）：**基础数论（素数筛 / GCD / 同余）**",
         tone="mint", size=20.5,
     )
-    _ftr(s, 42)
+    _ftr(s, 46)
 
 
 # =====================================================================
@@ -1741,7 +2262,7 @@ def slide_43_practice(prs):
         "刷题建议：先把 **AcWing 91** 与 **背包输出最小字典序** 独立盲敲 AC，\n再挑战 **P1433** 与 **P1896**，感受状态压缩从图论到棋盘的迁移！",
         tone="sky", size=20.0,
     )
-    _ftr(s, 43)
+    _ftr(s, 47)
 
 
 def build():
@@ -1752,6 +2273,7 @@ def build():
         slide_03_bitmask_intro,
         slide_04_bit_ops,
         slide_05_subsets_and_scale,
+        slide_06_subset_enum_diagram,
         slide_06_bit_quiz,
         slide_07_hamilton_intro,
         slide_08_hamilton_eq,
@@ -1771,10 +2293,12 @@ def build():
         slide_22_knap_code1,
         slide_23_knap_code2,
         slide_24_lex_idea,
+        slide_26_lex_trace_compare,
         slide_25_lex_code1,
         slide_26_lex_code2,
         slide_27_hamilton_pre_tip,
         slide_28_rolling_intuition,
+        slide_31_rolling_pingpong_diagram,
         slide_29_rolling_compare,
         slide_30_roll2_code1,
         slide_31_roll2_code2,
@@ -1782,6 +2306,7 @@ def build():
         slide_33_memory_calc,
         slide_34_rolling_caveats,
         slide_35_opt_panorama,
+        slide_39_dp_adv_roadmap,
         slide_36_five_types_table,
         slide_37_dp_signals,
         slide_38_checklist,

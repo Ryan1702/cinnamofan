@@ -937,22 +937,22 @@ def slide_17_p2004_code2(prs):
     hdr(s, "04 · 例题 2 代码 2/3", "P2004 完整代码：二维容斥构造与负权初值")
 
     add_code_box(
-        s, 64, 152, 684, P2004_CODE[9:19],
+        s, 64, 148, 684, P2004_CODE[9:19],
         title="p2004_territory.cpp (2/3)", hl_lines=[6, 7, 9],
-        size_px=18.0, line_h_px=29.0, head_h=36, pad_y=12, start_ln=10, title_size=CODE_TITLE_SZ,
+        size_px=18.0, line_h_px=27.0, head_h=36, pad_y=12, start_ln=10, title_size=CODE_TITLE_SZ,
     )
 
-    add_card(s, 64, 504, 684, 128, tone="pink", radius=16, accent_left=T.TONES["pink"]["strong"])
-    add_text(s, 94, 520, 624, 28, "全负数地图反例检验", size=21, color=T.TONES["pink"]["text"], bold=True, valign=MSO_ANCHOR.MIDDLE)
+    add_card(s, 64, 502, 684, 130, tone="pink", radius=16, accent_left=T.TONES["pink"]["strong"])
+    add_text(s, 94, 518, 624, 28, "全负数地图反例检验", size=21, color=T.TONES["pink"]["text"], bold=True, valign=MSO_ANCHOR.MIDDLE)
     add_text(
-        s, 94, 554, 624, 64,
+        s, 94, 552, 624, 64,
         "若所有格都是 `-5`、`c = 2`，最大正方形和是 **`-20`**；\n若误设 `best = 0`，将完全错过更新！",
         size=18.5, color=T.TEXT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.35,
     )
 
-    add_card(s, 774, 152, 442, 250, tone="white", radius=16, accent_left=T.PRIMARY)
-    add_text(s, 802, 174, 386, 32, "逐行要点解析", size=23, color=T.PRIMARY_DARK, bold=True, valign=MSO_ANCHOR.MIDDLE)
-    add_bullets(s, 802, 214, 386, 174, [
+    add_card(s, 774, 148, 442, 250, tone="white", radius=16, accent_left=T.PRIMARY)
+    add_text(s, 802, 170, 386, 32, "逐行要点解析", size=23, color=T.PRIMARY_DARK, bold=True, valign=MSO_ANCHOR.MIDDLE)
+    add_bullets(s, 802, 210, 386, 174, [
         "第 10–11 行：遍历 `1..n` 与 `1..m`。",
         "第 15–16 行：左上加、减角、加 `x`。",
         "第 18 行：`best` 设极小 `ll` 初值。",

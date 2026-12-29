@@ -1,5 +1,6 @@
-"""生成第 3 讲 PPTX：位运算与二进制思维（CinnamoFan 天空浅蓝白主题，29 页精讲版）."""
+"""生成第 3 讲 PPTX：位运算与二进制思维（CinnamoFan 天空浅蓝白主题，36 页精讲版）."""
 
+import math
 import os
 import sys
 
@@ -73,7 +74,7 @@ def add_bullets(
             add_mixed_runs(p, sub, size_px=size, color=color, bold=False)
     return tb
 
-TOTAL = 29
+TOTAL = 36
 LABEL = "CinnamoFan · C++ 算法竞赛课程 · 第 03 讲"
 OUT_PATH = os.path.join(ROOT, "docs", "teaching", "courseware", "03-位运算与二进制思维.pptx")
 LOGO_PATH = os.path.join(ROOT, "scripts", "ppt_kit", "assets", "logo_circle.png")
@@ -197,6 +198,50 @@ SUBSET_CODE = [
     "}",
 ]
 
+XOR_PREFIX_CORE = [
+    "// 1-indexed 预处理，全局 pre[0] 默认 0",
+    "for (int i = 1; i <= n; i++)",
+    "{",
+    "    cin >> a[i];",
+    "    pre[i] = pre[i - 1] ^ a[i];",
+    "}",
+    "// 每次 O(1) 查询区间 [l, r] 异或和",
+    "while (q--)",
+    "{",
+    "    int l, r;",
+    "    cin >> l >> r;",
+    "    cout << (pre[r] ^ pre[l - 1]) << '\\n';",
+    "}",
+]
+
+XOR_CONTRIB_CODE = [
+    "#include <bits/stdc++.h>",
+    "#define Maxn 100000",
+    "using namespace std;",
+    "typedef long long ll;",
+    "int a[Maxn + 5];",
+    "int main()",
+    "{",
+    "    ios::sync_with_stdio(false);",
+    "    cin.tie(0);",
+    "    int n;",
+    "    cin >> n;",
+    "    for (int i = 1; i <= n; i++)",
+    "        cin >> a[i];",
+    "    ll ans = 0;",
+    "    for (int k = 0; k < 30; k++)",
+    "    {",
+    "        int cnt1 = 0;",
+    "        for (int i = 1; i <= n; i++)",
+    "            cnt1 += (a[i] >> k) & 1;",
+    "        int cnt0 = n - cnt1;",
+    "        ans += 1LL * cnt0 * cnt1 * (1LL << k);",
+    "    }",
+    "    cout << ans << '\\n';",
+    "    return 0;",
+    "}",
+]
+
 
 def _hdr(s, kicker, title):
     add_header(s, kicker, title, kicker_size=HDR_KICKER, title_size=HDR_TITLE)
@@ -282,7 +327,7 @@ def slide_02_roadmap(prs):
     cards = [
         ("01", "补码与六大位运算符", "彻底理解负数补码表示，\n熟练掌握 `& | ^ ~ << >>`。", "sky", 64, 158),
         ("02", "位操作四件套基本功", "用一行位运算完成判奇偶、\n查位、置 1、清 0 与翻转。", "violet", 656, 158),
-        ("03", "`lowbit` 与异或性质", "推导 `x & (-x)` 与异或四定律，\n用 `O(1)` 空间解决找落单题。", "mint", 64, 352),
+        ("03", "`lowbit` 与异或进阶", "推导 `x & (-x)`、异或前缀和与按位拆贡献，\n用 `O(1)` 空间解决找落单题。", "mint", 64, 352),
         ("04", "二进制表示与子集枚举", "用一个整数 `mask` 记录选或不选，\n优雅衔接第 27 讲状压 DP。", "amber", 656, 352),
     ]
     for num, title, desc, tone, x, y in cards:
@@ -392,6 +437,137 @@ def slide_04_twos_complement(prs):
     _ftr(s, 4)
 
 
+def slide_05_twos_ring(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "02 · 补码圆环图", "4 位补码圆环：顺时针 +1、溢出回绕与对称")
+
+    # 左侧主卡：16 个等角节点圆环
+    add_card(
+        s, 64, 148, 688, 504,
+        title="16 个等角节点（蓝：非负 0..+7  ·  粉：负数 -8..-1）",
+        tone="white", accent_top=T.PRIMARY, title_size=21.0,
+    )
+    cx, cy, R, nr = 408, 418, 174, 29
+
+    # 第 1 层：背景导轨圆 + 垂直对称虚轴
+    add_circle(s, cx, cy, R, fill=None, border=T.LINE, border_w=2.0)
+    add_line(s, cx, cy - R + nr + 6, cx, cy + R - nr - 6, color="#CBD5E1", width_px=1.4, dash=True)
+
+    # 计算 16 个节点坐标（0000 在 12 点钟方向，顺时针递增）
+    nodes = []
+    for k in range(16):
+        ang = math.radians(-90.0 + k * 22.5)
+        nx = cx + R * math.cos(ang)
+        ny = cy + R * math.sin(ang)
+        dec = k if k <= 7 else k - 16
+        dec_str = f"+{dec}" if dec > 0 else str(dec)
+        nodes.append((k, f"{k:04b}", dec_str, nx, ny, ang))
+
+    # 第 2 层：-5 ↔ +5 水平虚线对称弦 + 外侧顺时针溢出回绕箭头 (0111 -> 1000)
+    p_pos5 = nodes[5]
+    p_neg5 = nodes[11]
+    sym_y = p_pos5[4]
+    add_line(s, p_neg5[3] + nr + 2, sym_y, p_pos5[3] - nr - 2, sym_y, color=T.TONES["pink"]["strong"], width_px=2.2, dash=True)
+
+    # 外侧溢出回绕箭头：沿着 R_out = 212 从 0111(+7, 67.5°) 指向 1000(-8, 90°)
+    r_out = 212
+    a1 = math.radians(67.5)
+    a2 = math.radians(88.5)
+    add_arrow(
+        s,
+        cx + r_out * math.cos(a1), cy + r_out * math.sin(a1),
+        cx + r_out * math.cos(a2), cy + r_out * math.sin(a2),
+        color=T.TONES["amber"]["strong"], width_px=2.8,
+    )
+    add_chip(s, 514, 598, 126, 32, "溢出 +1 回绕", tone="amber", size=16.0)
+
+    # 圆环内侧语义标签 + 顺时针提示
+    add_chip(s, cx - 72, cy - 118, 144, 30, "顺时针 → +1", tone="sky", size=16.0)
+    add_text(
+        s, cx - 134, cy - 56, 118, 52,
+        "负数区\n-8 .. -1", size=17.5, color=T.TONES["pink"]["text"],
+        bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.22,
+    )
+    add_text(
+        s, cx + 16, cy - 56, 118, 52,
+        "非负区\n0 .. +7", size=17.5, color=T.TONES["sky"]["text"],
+        bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.22,
+    )
+    # 对称关系白底胶囊
+    add_rect(s, cx - 88, sym_y - 17, 176, 34, fill=T.WHITE, border=T.TONES["pink"]["strong"], border_w=1.6, radius=17)
+    add_text(
+        s, cx - 84, sym_y - 17, 168, 34,
+        "-5 = ~5 + 1", size=16.0, color=T.TONES["pink"]["text"],
+        bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+        latin_family=T.F_CODE, line_spacing=1.0,
+    )
+
+    # 第 3 层：16 个等角圆节点（前景）
+    for k, bstr, dstr, nx, ny, _ in nodes:
+        is_neg = (k >= 8)
+        tn = T.TONES["pink"] if is_neg else T.TONES["sky"]
+        if k in (7, 8):
+            bdr_col, bdr_w = T.TONES["amber"]["strong"], 3.0
+        elif k in (5, 11):
+            bdr_col, bdr_w = T.TONES["pink"]["strong"] if is_neg else T.PRIMARY_DARK, 3.0
+        else:
+            bdr_col, bdr_w = tn["strong"], 1.5
+        add_circle(s, nx, ny, nr, fill=tn["fill"], border=bdr_col, border_w=bdr_w)
+        add_text(
+            s, nx - nr, ny - nr, 2 * nr, 2 * nr,
+            f"{bstr}\n{dstr}",
+            size=16.0, color=tn["text"], bold=(k in (5, 7, 8, 11)),
+            align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+            latin_family=T.F_CODE, line_spacing=1.0,
+        )
+
+    # 右侧双卡片解释
+    add_card(
+        s, 772, 148, 444, 232,
+        title="溢出回绕：`0111 + 1 = 1000`",
+        tone="amber", radius=16, accent_left=T.TONES["amber"]["strong"], title_size=21.5,
+    )
+    add_bullets(
+        s, 796, 204, 396, 130,
+        [
+            "最大正数 **`+7 (0111)`** 加 1 变 **`1000`**。",
+            "符号位翻成 1，瞬间回绕成 **`-8`**！",
+            "32 位 `int` 同理：加过 `INT_MAX` 属 UB。",
+        ],
+        size=18.5, space_after=9, line_spacing=1.34, bullet_color=T.TONES["amber"]["strong"],
+    )
+    add_rect(s, 796, 326, 396, 38, fill=T.WHITE, border=T.TONES["amber"]["border"], border_w=1.3, radius=9)
+    add_text(
+        s, 804, 326, 380, 38,
+        "`0111 (+7)` + 1 → `1000 (-8)`",
+        size=17.0, color=T.TONES["amber"]["text"], bold=True,
+        align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, code_color=T.TONES["amber"]["text"],
+    )
+
+    add_card(
+        s, 772, 396, 444, 256,
+        title="对称关系：`-x = ~x + 1`",
+        tone="white", radius=16, accent_left=T.TONES["pink"]["strong"], title_size=21.5,
+    )
+    add_bullets(
+        s, 796, 452, 396, 142,
+        [
+            "圆环左右镜像：`+v` 与 `-v` 模 `16` 同归 0。",
+            "**`+5(0101)`** 取反再 `+1` 得 **`1011(-5)`**。",
+            "唯一落单：**`1000 (-8)`** 无正数对称项！",
+        ],
+        size=18.5, space_after=9, line_spacing=1.34, bullet_color=T.TONES["pink"]["strong"],
+    )
+    add_rect(s, 796, 594, 396, 40, fill=T.SKY_TINT, border=T.CARD_BORDER, border_w=1.3, radius=9)
+    add_text(
+        s, 804, 594, 380, 40,
+        "w 位有符号范围：`[-2^{w-1}, 2^{w-1} - 1]`",
+        size=17.0, color=T.PRIMARY_DARK, bold=True,
+        align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+    )
+    _ftr(s, 5)
+
+
 def slide_05_ops_part1(prs):
     s = add_blank_slide(prs)
     _hdr(s, "02 · 六大位运算符 (1/2)", "按位与 `&`、按位或 `|`、按位异或 `^`")
@@ -423,7 +599,7 @@ def slide_05_ops_part1(prs):
         add_card(s, x, 514, 364, 132, tone=tone, radius=14, accent_left=T.TONES[tone]["strong"])
         add_text(s, x + 24, 530, 320, 34, f"**{tit}**  →  {rule}", size=21.5, color=T.TONES[tone]["text"], bold=True, valign=MSO_ANCHOR.MIDDLE)
         add_text(s, x + 24, 578, 320, 42, use, size=19.5, color=T.TEXT, valign=MSO_ANCHOR.MIDDLE)
-    _ftr(s, 5)
+    _ftr(s, 6)
 
 
 def slide_06_ops_part2(prs):
@@ -459,7 +635,7 @@ def slide_06_ops_part2(prs):
         "**`unsigned int`**（逻辑右移）：左侧严格**补 `0`**。\n**`int` 负数**（算术右移）：通常左侧**补符号位 `1`**！\n做位拼接、高低位交换时务必开 **`unsigned int`**。",
         size=19.5, color=T.TEXT, line_spacing=1.48,
     )
-    _ftr(s, 6)
+    _ftr(s, 7)
 
 
 def slide_07_bitwise_trace(prs):
@@ -490,7 +666,7 @@ def slide_07_bitwise_trace(prs):
         "小彩蛋：任何非负整数恒有 **`(a & b) + (a | b) == a + b`**（验证：`8 + 14 = 22 = 12 + 10`）",
         tone="sky", size=18.5,
     )
-    _ftr(s, 7)
+    _ftr(s, 8)
 
 
 def slide_08_shift_visual(prs):
@@ -547,7 +723,7 @@ def slide_08_shift_visual(prs):
         "（提示：若 `l + r` 可能爆 `int`，改写 `l + ((r - l) >> 1)` 更安全！）",
         tone="violet", size=19.5,
     )
-    _ftr(s, 8)
+    _ftr(s, 9)
 
 
 def slide_09_shift_pitfalls(prs):
@@ -607,7 +783,7 @@ def slide_09_shift_pitfalls(prs):
         "终生受益的习惯：**只要写了位运算，不管记没记住优先级，统统加括号！**",
         tone="sky", size=20.5,
     )
-    _ftr(s, 9)
+    _ftr(s, 10)
 
 
 def slide_10_four_tricks_1(prs):
@@ -633,7 +809,7 @@ def slide_10_four_tricks_1(prs):
             s, 734, y + 26, 456, 90, desc,
             size=19.5, color=T.TEXT_SUB, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.46,
         )
-    _ftr(s, 10)
+    _ftr(s, 11)
 
 
 def slide_11_four_tricks_2(prs):
@@ -679,7 +855,7 @@ def slide_11_four_tricks_2(prs):
         tones=["white", "mint", "white", "white"], size=23, index_size=16,
     )
     add_text(s, 1098, 548, 86, 52, "= 14", size=22, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
-    _ftr(s, 11)
+    _ftr(s, 12)
 
 
 def slide_12_lowbit_proof(prs):
@@ -719,7 +895,7 @@ def slide_12_lowbit_proof(prs):
 
     add_line(s, 594, 456, 1180, 456, color=T.LINE, width_px=2.0)
     add_chip(s, 616, 560, 540, 48, "结果：`(00000100)_{2} = 4`（精确锁定第 2 位！）", tone="mint", size=18.5)
-    _ftr(s, 12)
+    _ftr(s, 13)
 
 
 def slide_13_lowbit_apps(prs):
@@ -774,7 +950,7 @@ def slide_13_lowbit_apps(prs):
         "别漏写 **`x > 0`**！否则 `x = 0` 时 `0 & (-1) == 0`\n会误判 `0` 是 2 的幂！",
         tone="pink", size=19.0,
     )
-    _ftr(s, 13)
+    _ftr(s, 14)
 
 
 def slide_14_lowbit_code_1(prs):
@@ -814,7 +990,7 @@ def slide_14_lowbit_code_1(prs):
         header_size=18.5,
         cell_size=18.5,
     )
-    _ftr(s, 14)
+    _ftr(s, 15)
 
 
 def slide_15_lowbit_code_2(prs):
@@ -854,7 +1030,7 @@ def slide_15_lowbit_code_2(prs):
         "编译选项建议：\n`g++ -std=c++17 -O2`（零警告）",
         tone="sky", size=19.0,
     )
-    _ftr(s, 15)
+    _ftr(s, 16)
 
 
 def slide_16_xor_props(prs):
@@ -883,7 +1059,7 @@ def slide_16_xor_props(prs):
         "消消乐总演示：哪怕相同数字不挨着，也会自动消掉！\n**`3 ^ 5 ^ 7 ^ 3 ^ 5  =  (3 ^ 3) ^ (5 ^ 5) ^ 7  =  0 ^ 0 ^ 7  =  7`**",
         tone="violet", size=21.0,
     )
-    _ftr(s, 16)
+    _ftr(s, 17)
 
 
 def slide_17_xor_missing(prs):
@@ -927,7 +1103,523 @@ def slide_17_xor_missing(prs):
         "比赛直接用 **`swap(a, b)`**，绝不写异或交换！",
         size=19.0, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
     )
-    _ftr(s, 17)
+    _ftr(s, 18)
+
+
+def slide_19_xor_prefix_diagram(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "03 · 异或前缀和 (1/2)", "区间异或：`pre[r] ^ pre[l - 1]` 抵消公共前缀")
+
+    add_card(
+        s, 64, 148, 1152, 412,
+        title="实例：`a = [3, 5, 2, 7, 4, 1]`，查询区间 `[l, r] = [3, 5]`（1-indexed）",
+        tone="white", accent_top=T.PRIMARY, title_size=21.5,
+    )
+
+    # 第 1 层：底层分组框（公共前缀粉色虚线框 + 目标区间薄荷绿框）
+    # 列几何：i = 1..5，sx=294, cw=120, gap=18
+    sx, cw, gap = 294, 120, 18
+    # 公共前缀框 (cols 1..2)
+    pref_x = sx - 10
+    pref_w = 2 * cw + gap + 14
+    add_rect(s, pref_x, 208, pref_w, 218, fill=T.TONES["pink"]["fill"], border=None, radius=14)
+    # 虚线边框（四条原生 dash 线）
+    px1, py1, px2, py2 = pref_x, 208, pref_x + pref_w, 426
+    add_line(s, px1, py1, px2, py1, color=T.TONES["pink"]["strong"], width_px=2.0, dash=True)
+    add_line(s, px1, py2, px2, py2, color=T.TONES["pink"]["strong"], width_px=2.0, dash=True)
+    add_line(s, px1, py1, px1, py2, color=T.TONES["pink"]["strong"], width_px=2.0, dash=True)
+    add_line(s, px2, py1, px2, py2, color=T.TONES["pink"]["strong"], width_px=2.0, dash=True)
+    add_text(
+        s, pref_x, 214, pref_w, 26,
+        "共同前缀 1..l-1（抵消）",
+        size=16.5, color=T.TONES["pink"]["text"], bold=True,
+        align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+
+    # 目标区间框 (cols 3..5)
+    tgt_x = sx + 2 * (cw + gap) - 6
+    tgt_w = 3 * cw + 2 * gap + 16
+    add_rect(s, tgt_x, 208, tgt_w, 122, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["strong"], border_w=1.8, radius=14)
+    add_text(
+        s, tgt_x, 214, tgt_w, 26,
+        "目标区间 l..r（保留下来）",
+        size=16.5, color=T.TONES["mint"]["text"], bold=True,
+        align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+
+    # 第 2 层：公共前缀垂直抵消虚线 + 向下结果箭头
+    vals_r = [("a[1]=3", "pink"), ("a[2]=5", "pink"), ("a[3]=2", "mint"), ("a[4]=7", "mint"), ("a[5]=4", "mint")]
+    vals_l = [("a[1]=3", "pink"), ("a[2]=5", "pink"), ("0", "slate"), ("0", "slate"), ("0", "slate")]
+    y1, y2, ch = 252, 354, 56
+    for idx in range(2):
+        col_cx = sx + idx * (cw + gap) + cw / 2
+        add_line(s, col_cx, y1 + ch, col_cx, y2, color=T.TONES["pink"]["strong"], width_px=2.2, dash=True)
+        add_line(s, col_cx, y2 + ch, col_cx, 466, color=T.TONES["pink"]["strong"], width_px=1.8, dash=True)
+
+    # 目标区间向下箭头
+    tgt_cx = tgt_x + tgt_w / 2
+    add_arrow(s, tgt_cx, y2 + ch + 4, tgt_cx, 466, color=T.TONES["mint"]["strong"], width_px=2.6)
+
+    # 第 3 层：行标签与两行对齐方格
+    add_text(
+        s, 86, y1, 186, ch, "`pre[5] =`",
+        size=20.0, color=T.TEXT, bold=True,
+        align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE, code_color=T.TEXT,
+    )
+    add_text(
+        s, 114, y1 + ch, 158, y2 - (y1 + ch), "`^`（异或）",
+        size=18.5, color=T.PRIMARY_DARK, bold=True,
+        align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE, code_color=T.PRIMARY_DARK,
+    )
+    add_text(
+        s, 86, y2, 186, ch, "`pre[2] =`",
+        size=20.0, color=T.TEXT, bold=True,
+        align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE, code_color=T.TEXT,
+    )
+
+    for idx, (txt, tone) in enumerate(vals_r):
+        cx0 = sx + idx * (cw + gap)
+        tn = T.TONES[tone]
+        add_rect(s, cx0, y1, cw, ch, fill=T.WHITE, border=tn["strong"], border_w=2.0, radius=10)
+        add_text(
+            s, cx0, y1, cw, ch, txt,
+            size=19.5, color=tn["text"], bold=True,
+            align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE,
+        )
+
+    for idx, (txt, tone) in enumerate(vals_l):
+        cx0 = sx + idx * (cw + gap)
+        tn = T.TONES[tone]
+        if tone == "slate":
+            add_rect(s, cx0, y2, cw, ch, fill=tn["fill"], border=tn["border"], border_w=1.4, radius=10)
+            add_text(
+                s, cx0, y2, cw, ch, txt,
+                size=19.0, color=T.TEXT_MUTED, bold=False,
+                align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE,
+            )
+        else:
+            add_rect(s, cx0, y2, cw, ch, fill=T.WHITE, border=tn["strong"], border_w=2.0, radius=10)
+            add_text(
+                s, cx0, y2, cw, ch, txt,
+                size=19.5, color=tn["text"], bold=True,
+                align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE,
+            )
+
+    # 粉色叉号圆徽标（直观划掉每一对相同前缀）
+    for idx in range(2):
+        col_cx = sx + idx * (cw + gap) + cw / 2
+        mid_y = (y1 + ch + y2) / 2
+        add_circle(s, col_cx, mid_y, 15, fill=T.TONES["pink"]["strong"], border=T.WHITE, border_w=1.6)
+        add_text(
+            s, col_cx - 15, mid_y - 15, 30, 30, "×",
+            size=18.0, color=T.WHITE, bold=True,
+            align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+        )
+
+    # 右侧数值结果列
+    add_rect(s, 996, y1, 192, ch, fill=T.SKY_TINT, border=T.PRIMARY, border_w=1.6, radius=10)
+    add_text(s, 1002, y1, 180, ch, "= 7 (111)", size=19.0, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
+    add_rect(s, 996, y2, 192, ch, fill=T.TONES["pink"]["fill"], border=T.TONES["pink"]["strong"], border_w=1.6, radius=10)
+    add_text(s, 1002, y2, 180, ch, "= 6 (110)", size=19.0, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
+
+    # 水平分隔线与底部抵消结果行
+    add_line(s, 88, 444, 1188, 444, color=T.LINE, width_px=2.0)
+    add_text(
+        s, 86, 470, 186, 62, "结果 =",
+        size=20.0, color=T.TEXT, bold=True,
+        align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE,
+    )
+    add_chip(s, sx, 476, cw, 50, "3 ^ 3 = 0", tone="pink", size=17.5)
+    add_chip(s, sx + cw + gap, 476, cw, 50, "5 ^ 5 = 0", tone="pink", size=17.5)
+    add_rect(s, tgt_x + 10, 470, tgt_w - 20, 62, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["strong"], border_w=2.0, radius=12)
+    add_text(
+        s, tgt_x + 14, 470, tgt_w - 28, 62,
+        "`a[3] ^ a[4] ^ a[5] = 2 ^ 7 ^ 4`",
+        size=19.5, color=T.TONES["mint"]["text"], bold=True,
+        align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, code_color=T.TONES["mint"]["text"],
+    )
+    add_rect(s, 996, 470, 192, 62, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["strong"], border_w=2.0, radius=12)
+    add_text(s, 1002, 470, 180, 62, "= 1 (001)", size=20.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
+
+    add_callout(
+        s, 64, 576, T.CONTENT_W, 74,
+        "核心恒等式：**`pre[r] ^ pre[l - 1] = a[l] ^ ... ^ a[r]`**（`x ^ x = 0`，`x ^ 0 = x`）\n"
+        "核对：`pre[5] ^ pre[2] = 7 ^ 6 = 1`，直接异或 `2 ^ 7 ^ 4 = 1` √",
+        tone="sky", size=19.5,
+    )
+    _ftr(s, 19)
+
+
+def slide_20_xor_prefix_code(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "03 · 异或前缀和 (2/2)", "速查卡片与 `O(1)` 区间异或查询代码")
+
+    add_code_box(
+        s, 64, 148, 610, XOR_PREFIX_CORE,
+        title="xor_prefix.cpp", hl_lines=[5, 12],
+        size_px=18.0, line_h_px=26.5, head_h=36, pad_y=12, h=412, title_size=CODE_TITLE_SZ,
+    )
+    add_callout(
+        s, 64, 576, 610, 74,
+        "括号红线：`<<` 优先级**高于** `^`！\n不加括号 `cout << pre[r] ^ pre[l - 1]` 会直接编译报错！",
+        tone="pink", size=18.0,
+    )
+
+    # 右侧上下双卡
+    add_card(
+        s, 696, 148, 520, 224,
+        title="异或前缀和速查卡",
+        tone="sky", radius=16, accent_left=T.PRIMARY, title_size=22.0,
+    )
+    add_bullets(
+        s, 720, 200, 472, 160,
+        [
+            "预处理：`pre[0]=0`，`pre[i]=pre[i-1] ^ a[i]`。",
+            "查询：`xor(l, r) =` **`pre[r] ^ pre[l - 1]`**。",
+            "用 **1-indexed**：`l = 1` 读 `pre[0]` 不越界！",
+        ],
+        size=17.5, space_after=12, line_spacing=1.34,
+    )
+
+    add_card(
+        s, 696, 388, 520, 262,
+        title="对比：哪些运算能用前缀法？",
+        tone="white", radius=16, accent_left=T.TONES["mint"]["strong"], title_size=21.5,
+    )
+    add_table(
+        s, 718, 442, 476, 142,
+        ["区间问题", "查询式", "能否前缀"],
+        [
+            ["区间和", "pre[r] - pre[l-1]", "√ 有逆运算"],
+            ["区间异或", "pre[r] ^ pre[l-1]", "√ 自反抵消"],
+            ["区间 max", "无法直接相减", "× 换 ST 表"],
+        ],
+        col_widths=[122, 202, 152],
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
+        row_tones=["mint", "sky", "pink"],
+        col_code=[False, True, False],
+        header_size=18.0,
+        cell_size=17.5,
+    )
+    add_rect(s, 718, 594, 476, 40, fill=T.SKY_TINT, border=T.CARD_BORDER, border_w=1.3, radius=9)
+    add_text(
+        s, 726, 594, 460, 40,
+        "`pre = [0, 3, 6, 4, 3, 7, 6]` → `[3,5]`: `7 ^ 6 = 1`",
+        size=16.5, color=T.PRIMARY_DARK, bold=True,
+        align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+    )
+    _ftr(s, 20)
+
+
+def slide_21_xor_contrib_matrix(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "03 · 按位独立拆贡献 (1/4)", "求所有数对异或之和：按位拆开互不干扰")
+
+    add_callout(
+        s, 64, 144, T.CONTENT_W, 66,
+        "经典题：给 `n` 个非负整数 `a[1..n]`（`n ≤ 10^{5}`，`0 ≤ a[i] < 2^{30}`），求无序数对异或之和：**`∑ (a[i] ^ a[j])`（`i < j`）**",
+        tone="sky", size=19.0,
+    )
+
+    add_card(
+        s, 64, 226, 1152, 336,
+        title="开关矩阵图解：以 `[3, 5, 6]` 为例，拆成 3 列独立二进制位（`1` 开 / `0` 关）",
+        tone="white", accent_top=T.PRIMARY, title_size=21.5,
+    )
+
+    # 3 列二进制位拆分矩阵（位 2 / 位 1 / 位 0）
+    sx, cw, gap = 278, 204, 22
+    col_meta = [
+        ("第 2 位（权 2^{2} = 4）", "cnt0 = 1, cnt1 = 2", "(1 × 2) × 4 = 8"),
+        ("第 1 位（权 2^{1} = 2）", "cnt0 = 1, cnt1 = 2", "(2 × 1) × 2 = 4"),
+        ("第 0 位（权 2^{0} = 1）", "cnt0 = 1, cnt1 = 2", "(2 × 1) × 1 = 2"),
+    ]
+    mat = [
+        ("a[1] = 3 (011)", ["0", "1", "1"]),
+        ("a[2] = 5 (101)", ["1", "0", "1"]),
+        ("a[3] = 6 (110)", ["1", "1", "0"]),
+    ]
+
+    for c, (hdr_txt, cnt_txt, val_txt) in enumerate(col_meta):
+        cx0 = sx + c * (cw + gap)
+        add_chip(s, cx0, 280, cw, 34, hdr_txt, tone="sky", size=16.5)
+        add_arrow(s, cx0 + cw / 2, 476, cx0 + cw / 2, 492, color=T.PRIMARY, width_px=2.2)
+        add_rect(s, cx0, 494, cw, 54, fill=T.SKY_TINT, border=T.PRIMARY, border_w=1.5, radius=10)
+        add_text(
+            s, cx0 + 6, 496, cw - 12, 24, cnt_txt,
+            size=16.0, color=T.TEXT_SUB, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+            latin_family=T.F_CODE, line_spacing=1.0,
+        )
+        add_text(
+            s, cx0 + 6, 520, cw - 12, 24, val_txt,
+            size=16.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+            latin_family=T.F_CODE, line_spacing=1.0,
+        )
+
+    for r_idx, (rlbl, bits) in enumerate(mat):
+        ry = 324 + r_idx * 50
+        add_text(
+            s, 84, ry, 178, 44, f"`{rlbl}`",
+            size=18.0, color=T.TEXT, bold=True,
+            align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE, code_color=T.TEXT,
+        )
+        for c_idx, b in enumerate(bits):
+            cx0 = sx + c_idx * (cw + gap)
+            is_one = (b == "1")
+            tn = T.TONES["mint"] if is_one else T.TONES["slate"]
+            add_rect(
+                s, cx0, ry, cw, 44,
+                fill=tn["fill"], border=tn["strong"] if is_one else tn["border"],
+                border_w=1.8 if is_one else 1.3, radius=9,
+            )
+            add_text(
+                s, cx0, ry, cw, 44,
+                f"{b}（开）" if is_one else f"{b}（关）",
+                size=18.5, color=tn["text"], bold=is_one,
+                align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+            )
+
+    # 右侧暴力两两异或核对卡
+    add_rect(s, 956, 280, 238, 268, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["strong"], border_w=1.6, radius=14)
+    add_text(
+        s, 968, 294, 214, 30, "暴力两两异或核对",
+        size=18.5, color=T.TONES["mint"]["text"], bold=True,
+        align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+    )
+    add_line(s, 976, 332, 1174, 332, color=T.TONES["mint"]["border"], width_px=1.4)
+    pairs = [
+        "3 ^ 5 = 6  (110)",
+        "3 ^ 6 = 5  (101)",
+        "5 ^ 6 = 3  (011)",
+    ]
+    for i, pt in enumerate(pairs):
+        add_text(
+            s, 972, 348 + i * 38, 206, 32, pt,
+            size=17.5, color=T.TEXT, bold=False,
+            align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+            latin_family=T.F_CODE, line_spacing=1.0,
+        )
+    add_line(s, 976, 470, 1174, 470, color=T.TONES["mint"]["border"], width_px=1.4)
+    add_text(
+        s, 968, 484, 214, 48,
+        "6 + 5 + 3 = 14 √",
+        size=21.0, color=T.TONES["mint"]["text"], bold=True,
+        align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+
+    add_callout(
+        s, 64, 578, T.CONTENT_W, 70,
+        "拆位求和：**`(2×1)×1 + (2×1)×2 + (1×2)×4 = 2 + 4 + 8 = 14`**  （暴力：`6 + 5 + 3 = 14` √）",
+        tone="mint", size=18.5,
+    )
+    _ftr(s, 21)
+
+
+def slide_22_xor_contrib_pair(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "03 · 按位独立拆贡献 (2/4)", "为什么只算 `cnt0 × cnt1`？复杂度与防爆")
+
+    # 左侧：双色开关二分连线图
+    add_card(
+        s, 64, 148, 556, 420,
+        title="第 `k` 位开关配对图（只有「0 配 1」得 1）",
+        tone="white", accent_top=T.PRIMARY, title_size=21.5,
+    )
+    lx, rx, nr = 196, 486, 26
+    left_ys = [302, 408]
+    right_ys = [268, 355, 442]
+
+    add_chip(s, lx - 108, 212, 216, 32, "位 k = 0（共 cnt0 个）", tone="slate", size=16.0)
+    add_chip(s, rx - 108, 212, 216, 32, "位 k = 1（共 cnt1 个）", tone="mint", size=16.0)
+
+    # 第 2 层：全部 2 × 3 = 6 条配对连线（置于圆节点底层）
+    for ly in left_ys:
+        for ry in right_ys:
+            add_line(s, lx + nr - 2, ly, rx - nr + 2, ry, color=T.PRIMARY_LIGHT, width_px=2.0)
+
+    # 中间标签白底胶囊
+    add_rect(s, 274, 336, 134, 36, fill=T.WHITE, border=T.PRIMARY, border_w=1.5, radius=18)
+    add_text(
+        s, 278, 336, 126, 36,
+        "2 × 3 = 6 对", size=16.5, color=T.PRIMARY_DARK, bold=True,
+        align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+
+    # 第 3 层：前景圆节点
+    for ly in left_ys:
+        add_circle(s, lx, ly, nr, fill=T.TONES["slate"]["fill"], border=T.TONES["slate"]["strong"], border_w=2.2)
+        add_text(
+            s, lx - nr, ly - nr, 2 * nr, 2 * nr, "0",
+            size=22.0, color=T.TONES["slate"]["text"], bold=True,
+            align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+            latin_family=T.F_CODE, line_spacing=1.0,
+        )
+    for ry in right_ys:
+        add_circle(s, rx, ry, nr, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["strong"], border_w=2.2)
+        add_text(
+            s, rx - nr, ry - nr, 2 * nr, 2 * nr, "1",
+            size=22.0, color=T.TONES["mint"]["text"], bold=True,
+            align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+            latin_family=T.F_CODE, line_spacing=1.0,
+        )
+
+    add_rect(s, 90, 494, 504, 54, fill=T.SKY_TINT, border=T.CARD_BORDER, border_w=1.4, radius=10)
+    add_text(
+        s, 98, 494, 488, 54,
+        "`0 ^ 0 = 0`  ·  `1 ^ 1 = 0`  ·  **`0 ^ 1 = 1`**（贡献 `2^{k}`）",
+        size=17.0, color=T.PRIMARY_DARK, bold=True,
+        align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+    )
+
+    # 右侧上下双卡
+    add_card(
+        s, 644, 148, 572, 198,
+        title="复杂度飞跃：`O(n^{2})` → `O(30n)`",
+        tone="white", radius=16, accent_left=T.TONES["mint"]["strong"], title_size=21.5,
+    )
+    add_table(
+        s, 668, 206, 524, 118,
+        ["解法", "时间复杂度", "n = 10^{5} 估算"],
+        [
+            ["暴力双循环 (i < j)", "O(n^{2})", "≈ 5×10^{9} (TLE)"],
+            ["按位独立拆贡献", "O(30n)", "≈ 3×10^{6} (AC)"],
+        ],
+        col_widths=[184, 128, 212],
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
+        row_tones=["pink", "mint"],
+        col_code=[False, True, False],
+        header_size=18.0,
+        cell_size=17.5,
+    )
+
+    add_card(
+        s, 644, 366, 572, 202,
+        title="防爆红线：必须写 `1LL` 防 32 位溢出！",
+        tone="pink", radius=16, accent_left=T.TONES["pink"]["strong"], title_size=21.5,
+    )
+    add_bullets(
+        s, 668, 420, 524, 136,
+        [
+            "`n = 10^{5}` 时 `cnt0 × cnt1 ≤ 2.5×10^{9}`（**爆 int**）。",
+            "总和 `≤ 2.68×10^{18} < LLONG_MAX`（开 `ll` 稳装）。",
+            "写法：`ans += 1LL * cnt0 * cnt1 * (1LL << k);`",
+        ],
+        size=17.5, space_after=10, line_spacing=1.34, bullet_color=T.TONES["pink"]["strong"],
+    )
+
+    add_callout(
+        s, 64, 584, T.CONTENT_W, 66,
+        "举一反三：按位拆贡献同样秒杀**所有数对按位与之和**（`C(cnt1, 2) × 2^{k}`）与**按位或之和**（补集法）！",
+        tone="amber", size=19.0,
+    )
+    _ftr(s, 22)
+
+
+def slide_23_xor_contrib_code_1(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "03 · 按位独立拆贡献 (3/4)", "完整代码 (1/2)：快读与读入数组（行 1–13）")
+
+    add_code_box(
+        s, 64, 148, 688, XOR_CONTRIB_CODE[:13],
+        title="xor_pair_sum.cpp (1/2)", hl_lines=[2, 4, 12],
+        size_px=18.5, line_h_px=27.5, head_h=36, pad_y=12, start_ln=1, h=420, title_size=CODE_TITLE_SZ,
+    )
+    add_callout(
+        s, 64, 584, 688, 64,
+        "数组按 **1-indexed** 存 `a[1..n]`（`Maxn = 100000`，预留 `+5` 缓冲）。",
+        tone="sky", size=18.5,
+    )
+
+    add_card(
+        s, 776, 148, 440, 236,
+        title="逐段解读（行 1–13）",
+        tone="white", radius=16, accent_left=T.PRIMARY, title_size=22.0,
+    )
+    add_bullets(
+        s, 800, 206, 392, 162,
+        [
+            "**第 4 行**：`typedef long long ll;`。",
+            "**第 8–9 行**：解绑流同步，轻松读入 `10^{5}` 项。",
+            "**第 12–13 行**：单层循环读入 `a[1..n]`。",
+        ],
+        size=18.5, space_after=12, line_spacing=1.36,
+    )
+
+    add_card(
+        s, 776, 402, 440, 246,
+        title="为什么枚举 `k = 0..29`？",
+        tone="amber", radius=16, accent_left=T.TONES["amber"]["strong"], title_size=21.5,
+    )
+    add_bullets(
+        s, 800, 458, 392, 122,
+        [
+            "题面：`0 ≤ a[i] < 2^{30}`（约 `10^{9}`）。",
+            "若值域达 `10^{18}`，改 `k < 60` 并按题意取模！",
+        ],
+        size=18.5, space_after=12, line_spacing=1.36, bullet_color=T.TONES["amber"]["strong"],
+    )
+    add_chip(s, 800, 588, 392, 40, "30 个二进制位 → 全程无遗漏", tone="amber", size=17.0)
+    _ftr(s, 23)
+
+
+def slide_24_xor_contrib_code_2(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "03 · 按位独立拆贡献 (4/4)", "完整代码 (2/2)：逐位统计与防爆累加（行 14–25）")
+
+    add_code_box(
+        s, 64, 148, 688, XOR_CONTRIB_CODE[13:],
+        title="xor_pair_sum.cpp (2/2)", hl_lines=[2, 6, 8],
+        size_px=18.5, line_h_px=28.5, head_h=36, pad_y=12, start_ln=14, h=420, title_size=CODE_TITLE_SZ,
+    )
+    add_callout(
+        s, 64, 584, 688, 64,
+        "核心句：`ans += 1LL * cnt0 * cnt1 * (1LL << k);`（防爆 `ll`）",
+        tone="mint", size=17.5,
+    )
+
+    add_card(
+        s, 776, 148, 440, 266,
+        title="样例核对：`[3, 5, 6]`",
+        tone="mint", radius=16, accent_left=T.TONES["mint"]["strong"], title_size=22.0,
+    )
+    add_table(
+        s, 798, 204, 396, 144,
+        ["位 k", "cnt0", "cnt1", "本位贡献"],
+        [
+            ["0", "1", "2", "2 × 1 = 2"],
+            ["1", "1", "2", "2 × 2 = 4"],
+            ["2", "1", "2", "2 × 4 = 8"],
+        ],
+        col_widths=[74, 84, 84, 154],
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
+        row_tones=["white", "sky", "mint"],
+        col_code=[True, True, True, True],
+        header_size=18.0,
+        cell_size=17.5,
+    )
+    add_rect(s, 798, 360, 396, 38, fill=T.WHITE, border=T.TONES["mint"]["border"], border_w=1.3, radius=9)
+    add_text(
+        s, 806, 360, 380, 38,
+        "输出：**`14`**（与 `6 + 5 + 3 = 14` 一致 √）",
+        size=17.5, color=T.TONES["mint"]["text"], bold=True,
+        align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+    )
+
+    add_card(
+        s, 776, 432, 440, 216,
+        title="代码细节与防爆自查",
+        tone="white", radius=16, accent_left=T.PRIMARY, title_size=21.5,
+    )
+    add_bullets(
+        s, 800, 488, 392, 144,
+        [
+            "**第 19 行**：`(a[i] >> k) & 1` 取第 `k` 位。",
+            "**第 20 行**：`cnt0 = n - cnt1` 省分支。",
+            "**第 21 行**：前置 `1LL` 强制转 64 位！",
+        ],
+        size=18.5, space_after=10, line_spacing=1.32,
+    )
+    _ftr(s, 24)
 
 
 def slide_18_p1100_idea(prs):
@@ -996,7 +1688,7 @@ def slide_18_p1100_idea(prs):
         "按位或 `|`：**`ans = (n >> 16) | (n << 16);`**（`O(1)` 时空）",
         tone="mint", size=18.5,
     )
-    _ftr(s, 18)
+    _ftr(s, 25)
 
 
 def slide_19_p1100_code(prs):
@@ -1036,7 +1728,7 @@ def slide_19_p1100_code(prs):
         "验算：`3800 × 2^{16} + 20`\n`= 3800 × 65536 + 20 = 249036820`（AC）",
         tone="sky", size=18.5,
     )
-    _ftr(s, 19)
+    _ftr(s, 26)
 
 
 def slide_20_p1469_idea(prs):
@@ -1103,7 +1795,7 @@ def slide_20_p1469_idea(prs):
     add_chip(s, 588, 564, 192, 48, "空间 `O(1)`", tone="mint", size=18.0)
     add_chip(s, 792, 564, 192, 48, "时间 `O(n)`", tone="sky", size=18.0)
     add_chip(s, 996, 564, 192, 48, "乱序照样消！", tone="violet", size=18.0)
-    _ftr(s, 20)
+    _ftr(s, 27)
 
 
 def slide_21_p1469_code(prs):
@@ -1144,7 +1836,7 @@ def slide_21_p1469_code(prs):
         "最终输出 **`3`**！\n内存占用不到 1 KB，轻松通过 `4 MB` 限制！",
         tone="mint", size=19.0,
     )
-    _ftr(s, 21)
+    _ftr(s, 28)
 
 
 def slide_22_subset_concept(prs):
@@ -1206,7 +1898,7 @@ def slide_22_subset_concept(prs):
         "高位到低位对应 `C B A` → `mask = 5 (101)` 就是 **`{A, C}`**！",
         tone="sky", size=19.0,
     )
-    _ftr(s, 22)
+    _ftr(s, 29)
 
 
 def slide_23_subset_trace(prs):
@@ -1242,7 +1934,7 @@ def slide_23_subset_trace(prs):
         "比起递归 DFS，二进制枚举**无需回溯、代码短、极不容易写错**。",
         tone="sky", size=20.0,
     )
-    _ftr(s, 23)
+    _ftr(s, 30)
 
 
 def slide_24_subset_code_1(prs):
@@ -1294,7 +1986,7 @@ def slide_24_subset_code_1(prs):
         "经验线：**`n ≤ 20`** 稳过；更大换 DP / 折半",
         size=17.5, color=T.TONES["amber"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
     )
-    _ftr(s, 24)
+    _ftr(s, 31)
 
 
 def slide_25_subset_code_2(prs):
@@ -1350,7 +2042,7 @@ def slide_25_subset_code_2(prs):
         "输出：**`1`**（仅 `mask = 5` 满足）",
         size=18.0, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
     )
-    _ftr(s, 25)
+    _ftr(s, 32)
 
 
 def slide_26_submask_template(prs):
@@ -1402,7 +2094,7 @@ def slide_26_submask_template(prs):
         "严格递减：`101 → 100 → 001`（不重不漏）\n不浪费时间检查不属于 `mask` 的无关位！",
         tone="violet", size=18.5,
     )
-    _ftr(s, 26)
+    _ftr(s, 33)
 
 
 def _draw_pitfall_card(s, x, y, w, h, num, tit, reason, bad, good, rule, tone):
@@ -1451,7 +2143,7 @@ def slide_27_pitfalls_1(prs):
         "检查口诀：**括号加满  ·  超 30 位用 `1LL`  ·  拼接用 `unsigned`！**",
         tone="sky", size=20.5,
     )
-    _ftr(s, 27)
+    _ftr(s, 34)
 
 
 def slide_28_pitfalls_2(prs):
@@ -1472,7 +2164,7 @@ def slide_28_pitfalls_2(prs):
         "提交前 10 秒自检：数据范围多大？有没有负数？有没有少打括号？",
         tone="amber", size=20.5,
     )
-    _ftr(s, 28)
+    _ftr(s, 35)
 
 
 def slide_29_summary(prs):
@@ -1482,7 +2174,7 @@ def slide_29_summary(prs):
     add_card(s, 64, 152, 560, 404, title="一定要带走的 3 个核心", tone="white", accent_left=T.PRIMARY, title_size=23)
     takeaways = [
         ("01", "补码与四件套", "理解 `-x = ~x + 1`，位运算**一律加括号**。", "sky"),
-        ("02", "`lowbit` 与异或", "`x & (-x)` 取最低位 1；异或找落单。", "mint"),
+        ("02", "`lowbit` 与异或", "`x & (-x)` 取最低位 1；前缀异或与按位拆贡献。", "mint"),
         ("03", "二进制枚举子集", "`mask ∈ [0, 2^{n}-1]`，衔接状压 DP。", "violet"),
     ]
     for idx, (num, tit, desc, tone) in enumerate(takeaways):
@@ -1515,7 +2207,7 @@ def slide_29_summary(prs):
         "下一讲 · 第 4 讲《枚举优化与高精度运算》：减少枚举维度 · 高精度加减乘除",
         tone="sky", size=20.5,
     )
-    _ftr(s, 29)
+    _ftr(s, 36)
 
 
 def main():
@@ -1525,6 +2217,7 @@ def main():
     slide_02_roadmap(prs)
     slide_03_binary_switches(prs)
     slide_04_twos_complement(prs)
+    slide_05_twos_ring(prs)
     slide_05_ops_part1(prs)
     slide_06_ops_part2(prs)
     slide_07_bitwise_trace(prs)
@@ -1538,6 +2231,12 @@ def main():
     slide_15_lowbit_code_2(prs)
     slide_16_xor_props(prs)
     slide_17_xor_missing(prs)
+    slide_19_xor_prefix_diagram(prs)
+    slide_20_xor_prefix_code(prs)
+    slide_21_xor_contrib_matrix(prs)
+    slide_22_xor_contrib_pair(prs)
+    slide_23_xor_contrib_code_1(prs)
+    slide_24_xor_contrib_code_2(prs)
     slide_18_p1100_idea(prs)
     slide_19_p1100_code(prs)
     slide_20_p1469_idea(prs)

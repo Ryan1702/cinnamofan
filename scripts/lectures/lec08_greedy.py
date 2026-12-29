@@ -1,5 +1,6 @@
-"""生成第 8 讲 PPTX：贪心算法与区间模型（CinnamoFan 天空浅蓝白主题，36 页课堂投影大字精讲版）."""
+"""生成第 8 讲 PPTX：贪心算法与区间模型（CinnamoFan 天空浅蓝白主题，47 页课堂投影大字精讲版）."""
 
+import math
 import os
 import sys
 
@@ -9,6 +10,7 @@ sys.path.insert(0, os.path.join(ROOT, "scripts"))
 from pptx.enum.text import MSO_ANCHOR, PP_ALIGN
 from ppt_kit import theme as T
 from ppt_kit.components import (
+    add_array_strip,
     add_arrow,
     add_badge_title_row,
     add_blank_slide,
@@ -27,7 +29,7 @@ from ppt_kit.components import (
     new_deck,
 )
 
-TOTAL = 36
+TOTAL = 47
 LABEL = "CinnamoFan · C++ 算法竞赛课程 · 第 08 讲"
 OUT_PATH = os.path.join(ROOT, "docs", "teaching", "courseware", "08-贪心算法.pptx")
 LOGO_PATH = os.path.join(ROOT, "scripts", "ppt_kit", "assets", "logo_circle.png")
@@ -76,6 +78,76 @@ P1223_CODE = [
     "    }",
     "    cout << fixed << setprecision(2);",
     "    cout << (double)tot / n << '\\n';",
+    "    return 0;",
+    "}",
+]
+
+P3817_CODE = [
+    "#include <bits/stdc++.h>",
+    "#define Maxn 100000",
+    "using namespace std;",
+    "typedef long long ll;",
+    "ll a[Maxn + 5];",
+    "int main()",
+    "{",
+    "    int n;",
+    "    ll x, ans = 0;",
+    "    cin >> n >> x;",
+    "    for (int i = 1; i <= n; i++)",
+    "        cin >> a[i];",
+    "    if (a[1] > x)",
+    "    {",
+    "        ans += a[1] - x;",
+    "        a[1] = x;",
+    "    }",
+    "    for (int i = 2; i <= n; i++)",
+    "    {",
+    "        if (a[i - 1] + a[i] > x)",
+    "        {",
+    "            ll d = a[i - 1] + a[i] - x;",
+    "            ans += d;",
+    "            a[i] -= d;",
+    "        }",
+    "    }",
+    "    cout << ans << '\\n';",
+    "    return 0;",
+    "}",
+]
+
+P2240_CODE = [
+    "#include <bits/stdc++.h>",
+    "#define Maxn 100",
+    "using namespace std;",
+    "struct Coin",
+    "{",
+    "    int w, v;",
+    "} a[Maxn + 5];",
+    "bool cmp(const Coin &x, const Coin &y)",
+    "{",
+    "    return 1LL * x.v * y.w > 1LL * y.v * x.w;",
+    "}",
+    "int main()",
+    "{",
+    "    int n, T;",
+    "    cin >> n >> T;",
+    "    for (int i = 1; i <= n; i++)",
+    "        cin >> a[i].w >> a[i].v;",
+    "    sort(a + 1, a + n + 1, cmp);",
+    "    double ans = 0;",
+    "    for (int i = 1; i <= n && T > 0; i++)",
+    "    {",
+    "        if (a[i].w <= T)",
+    "        {",
+    "            ans += a[i].v;",
+    "            T -= a[i].w;",
+    "        }",
+    "        else",
+    "        {",
+    "            ans += 1.0 * a[i].v * T / a[i].w;",
+    "            T = 0;",
+    "        }",
+    "    }",
+    "    cout << fixed << setprecision(2) << ans << '\\n';",
     "    return 0;",
     "}",
 ]
@@ -207,6 +279,26 @@ def _bar(slide, x, y, w, h, text, tone="sky", size=16.5):
     return shp
 
 
+def _draw_node(slide, cx, cy, r, label, tone="sky", size=20, border_w=2.2):
+    tn = T.TONES[tone]
+    add_circle(slide, cx, cy, r, fill=tn["fill"], border=tn["strong"], border_w=border_w)
+    add_text(
+        slide, cx - r, cy - r, 2 * r, 2 * r, label,
+        size=size, color=tn["text"], bold=True,
+        align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+        line_spacing=1.0, latin_family=T.F_CODE,
+    )
+
+
+def _rim_edge(x1, y1, x2, y2, r1, r2):
+    dx, dy = x2 - x1, y2 - y1
+    dist = math.hypot(dx, dy)
+    if dist < 1e-6:
+        return x1, y1, x2, y2
+    ux, uy = dx / dist, dy / dist
+    return x1 + ux * r1, y1 + uy * r1, x2 - ux * r2, y2 - uy * r2
+
+
 def _draw_pitfall_card(s, x, y, w, h, num, tit, reason, bad, good, rule, tone):
     """结构化避坑卡片：触发原因 / 错误写法 / 正确写法 / 自检口诀."""
     add_card(s, x, y, w, h, tone="white", radius=16, accent_top=T.TONES[tone]["strong"])
@@ -236,7 +328,7 @@ def _draw_pitfall_card(s, x, y, w, h, num, tit, reason, bad, good, rule, tone):
 
 
 # =====================================================================
-# 封面 + 学习地图
+# 01 · 封面 + 学习地图
 # =====================================================================
 def slide_01_cover(prs):
     s = add_blank_slide(prs)
@@ -251,19 +343,19 @@ def slide_01_cover(prs):
     add_chip(s, 178, 111, 276, 38, "CinnamoFan · 第 08 讲", tone="sky", size=17)
 
     add_text(s, 72, 200, 640, 144, "贪心算法\n与区间模型", size=54, color=T.TEXT, bold=True, line_spacing=1.22)
-    add_text(s, 72, 366, 620, 36, "Greedy Algorithms & Interval Scheduling", size=20.5, color=T.PRIMARY, latin_family=T.F_CODE)
+    add_text(s, 72, 366, 620, 36, "Greedy Algorithms & Interval Models", size=20.5, color=T.PRIMARY, latin_family=T.F_CODE)
     add_rect(s, 72, 418, 116, 6, fill=T.PRIMARY, border=None, radius=3)
     add_text(
         s, 72, 444, 620, 74,
-        "只看眼前最好的一步，如何保证最后就是全局最优？\n掌握邻项交换证明、反例排查与区间贪心三大模型。",
+        "只看眼前最好的一步，如何保证最后就是全局最优？\n吃透邻项交换、线性/性价比贪心与区间四大模型。",
         size=20, color=T.TEXT_SUB, line_spacing=1.52,
     )
 
     add_chip(s, 72, 544, 168, 42, "邻项交换证明", tone="sky", size=17)
-    add_chip(s, 254, 544, 168, 42, "排序贪心模型", tone="mint", size=17)
-    add_chip(s, 436, 544, 168, 42, "区间三大模型", tone="violet", size=17)
+    add_chip(s, 254, 544, 178, 42, "线性与性价比", tone="mint", size=17)
+    add_chip(s, 446, 544, 168, 42, "区间四大模型", tone="violet", size=17)
 
-    add_text(s, 72, 642, 620, 30, "C++ 算法竞赛课程  ·  作者：Wu Youfan (Ryan1702)", size=16.5, color=T.TEXT_MUTED)
+    add_text(s, 72, 640, 640, 30, "C++ 算法竞赛课程  ·  作者：Wu Youfan (Ryan1702)", size=16.5, color=T.TEXT_MUTED)
 
     # 右侧预览卡：区间调度甘特图（按右端点排序选出最多 3 个）
     add_card(s, 726, 128, 490, 476, tone="white", radius=22, accent_top=T.PRIMARY, border_w=1.6)
@@ -278,7 +370,7 @@ def slide_01_cover(prs):
     _bar(s, 1018, 454, 156, 38, "[4, 7] 选", "mint", size=16.5)
 
     add_text(s, 752, 506, 438, 28, "最多不相交区间 = **3 个**（绿色互不重叠）", size=17, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
-    add_chip(s, 758, 544, 426, 42, "配套洛谷：P1223 排队接水 · P1803 线段覆盖", tone="amber", size=16.5)
+    add_chip(s, 752, 544, 438, 42, "配套洛谷：P1223 · P3817 · P2240 · P1803", tone="amber", size=16.5)
 
 
 def slide_02_roadmap(prs):
@@ -286,10 +378,10 @@ def slide_02_roadmap(prs):
     _hdr(s, "01 · 学习地图", "这一讲学完，你能掌握什么？")
 
     cards = [
-        ("01", "贪心直觉与反例思维", "理解“局部最优”何时等于全局最优，\n学会第一时间举小反例排雷。", "sky", 64, 156),
-        ("02", "邻项交换证明法", "用 2 行不等式推导出排序关键字，\n完整推导并 AC 洛谷 P1223。", "violet", 656, 156),
-        ("03", "区间贪心三大模型", "吃透最多不相交（P1803）、区间选点、\n区间覆盖三大高频经典套路。", "mint", 64, 352),
-        ("04", "验证心法与 DP 辨析", "学会暴力对拍抓出假贪心，\n分清什么时候必须退回 DP 保稳。", "amber", 656, 352),
+        ("01", "贪心直觉与反例思维", "用决策树看懂“局部最优”为何会翻车，\n学会第一时间举小反例排雷。", "sky", 64, 156),
+        ("02", "邻项交换与线性/性价比", "推导 P1223，吃透 P3817 削右端贪心\n与 P2240 交叉相乘性价比排序。", "violet", 656, 156),
+        ("03", "区间贪心四大模型", "调度 (P1803)、选点、覆盖与区间分组，\n一张总表彻底分清排 `l` 还是排 `r`。", "mint", 64, 352),
+        ("04", "验证心法与 DP 辨析", "学会暴力对拍抓出假贪心，\n分清 01 背包与部分背包的分水岭。", "amber", 656, 352),
     ]
     for num, title, desc, tone, x, y in cards:
         add_card(s, x, y, 560, 174, tone="white", radius=16, accent_left=T.TONES[tone]["strong"])
@@ -340,36 +432,112 @@ def slide_03_what_is_greedy(prs):
 
 
 def slide_04_counterexample(prs):
+    """升级版：左右对照决策树原生矢量图（粉色贪心路径 vs 绿色最优路径）."""
     s = add_blank_slide(prs)
-    _hdr(s, "02 · 经典反例", "`{1, 3, 4}` 凑 `6` 元：贪心当场阵亡！")
+    _hdr(s, "02 · 经典反例", "`{1, 3, 4}` 凑 `6` 元：贪心决策树当场阵亡！")
 
-    add_card(s, 64, 154, T.CONTENT_W, 92, tone="white", radius=16, accent_left=T.PRIMARY)
+    add_card(s, 64, 142, T.CONTENT_W, 60, tone="white", radius=14, accent_left=T.PRIMARY)
     add_text(
-        s, 96, 162, 1088, 76,
-        "问题：有面额 **`{1 元, 3 元, 4 元}`** 的硬币（每种无限个），要凑出 **`6 元`**，最少需要几枚？",
-        size=22, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+        s, 94, 142, 1092, 60,
+        "问题：面额 **`{1 元, 3 元, 4 元}`**（每种无限个），凑出 **`6 元`**，最少需要几枚？（节点数字 = 剩余金额）",
+        size=20.5, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
     )
 
-    # 左卡：贪心方案（3 枚）
-    add_card(s, 64, 278, 560, 248, tone="pink", radius=16, accent_top=T.TONES["pink"]["strong"])
-    add_text(s, 94, 304, 500, 34, "贪心策略：每次挑最大面额", size=23, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
-    _bar(s, 128, 366, 196, 62, "4 元", "pink", size=22)
-    _bar(s, 346, 366, 98, 62, "1 元", "pink", size=20)
-    _bar(s, 462, 366, 98, 62, "1 元", "pink", size=20)
-    add_text(s, 94, 452, 500, 44, "共用了 **3 枚**（`4 + 1 + 1 = 6`） → **不是最优！**", size=19.5, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+    # ---------- 左卡：粉色贪心决策树（6 → 4 → 1 → 1，共 3 枚） ----------
+    add_card(s, 64, 216, 560, 344, tone="white", radius=16, accent_top=T.TONES["pink"]["strong"])
+    add_text(
+        s, 90, 232, 508, 32,
+        "贪心路径：每步只抓最大面额",
+        size=22, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+    )
 
-    # 右卡：最优方案（2 枚）
-    add_card(s, 656, 278, 560, 248, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
-    add_text(s, 686, 304, 500, 34, "全局真正最优解", size=23, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
-    _bar(s, 772, 366, 152, 62, "3 元", "mint", size=22)
-    _bar(s, 948, 366, 152, 62, "3 元", "mint", size=22)
-    add_text(s, 686, 452, 500, 44, "只需 **2 枚**（`3 + 3 = 6`） → **打脸贪心！**", size=19.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+    # 列提示（起点 / 第 1 步 / 第 2 步 / 第 3 步）
+    lx = [126, 268, 410, 552]
+    for cx, lbl in zip(lx, ["剩余", "第 1 枚", "第 2 枚", "第 3 步"]):
+        add_text(s, cx - 44, 274, 88, 22, lbl, size=16, color=T.TEXT_MUTED, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+
+    ry, dy_alt, r = 342, 438, 24
+    # 第 1 层：先画底层连线箭头
+    x1, y1, x2, y2 = _rim_edge(lx[0], ry, lx[1], ry, r, r)
+    add_arrow(s, x1, y1, x2, y2, color=T.TONES["pink"]["strong"], width_px=2.8)
+    x1, y1, x2, y2 = _rim_edge(lx[0], ry, lx[1], dy_alt, r, r)
+    add_line(s, x1, y1, x2, y2, color=T.TONES["slate"]["border"], width_px=2.0, dash=True)
+    # 第 2、3 层连线箭头
+    x1, y1, x2, y2 = _rim_edge(lx[1], ry, lx[2], ry, r, r)
+    add_arrow(s, x1, y1, x2, y2, color=T.TONES["pink"]["strong"], width_px=2.8)
+    x1, y1, x2, y2 = _rim_edge(lx[2], ry, lx[3], ry, r, r)
+    add_arrow(s, x1, y1, x2, y2, color=T.TONES["pink"]["strong"], width_px=2.8)
+
+    # 边权胶囊（严格偏离连线，不压线！）
+    add_chip(s, 173, 304, 48, 26, "-4", tone="pink", size=16)
+    add_chip(s, 315, 304, 48, 26, "-1", tone="pink", size=16)
+    add_chip(s, 457, 304, 48, 26, "-1", tone="pink", size=16)
+    add_chip(s, 124, 396, 86, 26, "-3 跳过", tone="slate", size=16)
+
+    # 前景圆形节点
+    _draw_node(s, lx[0], ry, r, "6", tone="slate", size=20)
+    _draw_node(s, lx[1], ry, r, "2", tone="pink", size=20)
+    _draw_node(s, lx[2], ry, r, "1", tone="pink", size=20)
+    _draw_node(s, lx[3], ry, r, "0", tone="pink", size=20)
+    _draw_node(s, lx[1], dy_alt, r, "3", tone="slate", size=19, border_w=1.6)
+
+    # 说明小字（避开节点与边）
+    add_text(s, 308, 384, 276, 30, "剩 2 元时 4 和 3 都超了，", size=16.5, color=T.TONES["pink"]["text"], valign=MSO_ANCHOR.MIDDLE)
+    add_text(s, 308, 412, 276, 30, "被迫连抓两枚 1 元！", size=16.5, color=T.TONES["pink"]["text"], bold=True, valign=MSO_ANCHOR.MIDDLE)
+
+    add_rect(s, 90, 488, 508, 52, fill=T.TONES["pink"]["fill"], border=T.TONES["pink"]["border"], border_w=1.4, radius=10)
+    add_text(
+        s, 100, 488, 488, 52,
+        "贪心：**6 → 4 → 1 → 1**（`4+1+1`） · 共 **3 枚 ×**",
+        size=18.5, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+    )
+
+    # ---------- 右卡：绿色最优决策树（6 → 3 → 3，共 2 枚） ----------
+    add_card(s, 656, 216, 560, 344, tone="white", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_text(
+        s, 682, 232, 508, 32,
+        "全局最优：放弃 4 元，改选 3 元",
+        size=22, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+    )
+
+    rx = [736, 936, 1136]
+    for cx, lbl in zip(rx, ["剩余", "第 1 枚", "第 2 枚"]):
+        add_text(s, cx - 44, 274, 88, 22, lbl, size=16, color=T.TEXT_MUTED, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+
+    # 底层连线箭头
+    x1, y1, x2, y2 = _rim_edge(rx[0], ry, rx[1], ry, r, r)
+    add_arrow(s, x1, y1, x2, y2, color=T.TONES["mint"]["strong"], width_px=2.8)
+    x1, y1, x2, y2 = _rim_edge(rx[1], ry, rx[2], ry, r, r)
+    add_arrow(s, x1, y1, x2, y2, color=T.TONES["mint"]["strong"], width_px=2.8)
+    x1, y1, x2, y2 = _rim_edge(rx[0], ry, rx[1], dy_alt, r, r)
+    add_line(s, x1, y1, x2, y2, color=T.TONES["pink"]["border"], width_px=2.2, dash=True)
+
+    # 边权胶囊
+    add_chip(s, 812, 304, 48, 26, "-3", tone="mint", size=16)
+    add_chip(s, 1012, 304, 48, 26, "-3", tone="mint", size=16)
+    add_chip(s, 728, 396, 102, 26, "-4 陷阱", tone="pink", size=16)
+
+    # 前景圆形节点
+    _draw_node(s, rx[0], ry, r, "6", tone="slate", size=20)
+    _draw_node(s, rx[1], ry, r, "3", tone="mint", size=20)
+    _draw_node(s, rx[2], ry, r, "0", tone="mint", size=20)
+    _draw_node(s, rx[1], dy_alt, r, "2", tone="pink", size=19, border_w=1.6)
+
+    add_text(s, 976, 398, 212, 30, "贪心走这里 → 需 3 枚", size=16.5, color=T.TONES["pink"]["text"], valign=MSO_ANCHOR.MIDDLE)
+    add_text(s, 976, 428, 212, 30, "跳过 4 元 → 刚好 2 枚！", size=16.5, color=T.TONES["mint"]["text"], bold=True, valign=MSO_ANCHOR.MIDDLE)
+
+    add_rect(s, 682, 488, 508, 52, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["border"], border_w=1.4, radius=10)
+    add_text(
+        s, 692, 488, 488, 52,
+        "最优：**6 → 3 → 3**（`3+3`） · 共 **2 枚 √**",
+        size=18.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+    )
 
     add_callout(
-        s, 64, 558, T.CONTENT_W, 84,
-        "核心教训：拿走 `4` 元后剩下 `2` 元，迫使你只能抓两枚 `1` 元！\n"
+        s, 64, 578, T.CONTENT_W, 74,
+        "教训：**拿走 `4` 元的“局部爽快”，直接堵死了 `3 + 3` 的全局捷径！**\n"
         "遇到任意面额凑钱题，贪心不可靠，必须改用**完全背包 DP**（第 25 讲）求解。",
-        tone="amber", size=20,
+        tone="amber", size=19.5,
     )
     _ftr(s, 4)
 
@@ -453,7 +621,6 @@ def slide_07_queue_water_proof(prs):
     s = add_blank_slide(prs)
     _hdr(s, "03 · 邻项交换推导", "排队接水：分别算出 `A` 前与 `B` 前的等待")
 
-    # 顶部示意图：两人在队列中，后面跟着 k 个人
     add_card(s, 64, 152, T.CONTENT_W, 92, tone="white", radius=16, accent_left=T.PRIMARY)
     add_text(s, 92, 162, 190, 72, "队列局部：", size=21, color=T.TEXT, bold=True, valign=MSO_ANCHOR.MIDDLE)
     _bar(s, 250, 174, 146, 48, "前面已排好", "slate", size=17)
@@ -462,7 +629,6 @@ def slide_07_queue_water_proof(prs):
     _bar(s, 680, 174, 210, 48, "后面还有 k 个人", "amber", size=17.5)
     add_text(s, 916, 162, 270, 72, "只比较 **`A, B`** 互换！", size=20, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
 
-    # 左卡：方案 1 (A 在前)
     add_card(s, 64, 274, 560, 272, tone="white", radius=16, accent_top=T.PRIMARY)
     add_text(s, 94, 300, 500, 34, "方案 1：`A` 在前，`B` 在后", size=23, color=T.PRIMARY_DARK, bold=True, valign=MSO_ANCHOR.MIDDLE)
     add_bullets(
@@ -477,7 +643,6 @@ def slide_07_queue_water_proof(prs):
     add_rect(s, 94, 482, 500, 46, fill=T.TONES["sky"]["fill"], border=T.TONES["sky"]["border"], border_w=1.3, radius=10)
     add_text(s, 104, 482, 480, 46, "代价 1 = **`t_{A} + k × (t_{A} + t_{B})`**", size=19.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
 
-    # 右卡：方案 2 (B 在前)
     add_card(s, 656, 274, 560, 272, tone="white", radius=16, accent_top=T.TONES["pink"]["strong"])
     add_text(s, 686, 300, 500, 34, "方案 2：`B` 在前，`A` 在后", size=23, color=T.TONES["pink"]["text"], bold=True, valign=MSO_ANCHOR.MIDDLE)
     add_bullets(
@@ -513,7 +678,6 @@ def slide_08_queue_water_result(prs):
         size=23.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
     )
 
-    # 下方双卡：结论 + 并列处理
     add_card(s, 64, 376, 560, 182, tone="sky", radius=16, accent_left=T.PRIMARY)
     add_text(s, 94, 402, 500, 32, "结论：接水时间升序排序", size=22.5, color=T.PRIMARY_DARK, bold=True, valign=MSO_ANCHOR.MIDDLE)
     add_bullets(
@@ -753,16 +917,427 @@ def slide_13_p1223_code_3(prs):
 
 
 # =====================================================================
-# 05 · 区间贪心模型一：最多不相交区间（洛谷 P1803）
+# 05 · 线性相邻局部贪心：洛谷 P3817《小 A 的糖果》
 # =====================================================================
-def slide_14_interval_wrong_l(prs):
+def slide_14_p3817_diagram(prs):
     s = add_blank_slide(prs)
-    _hdr(s, "05 · 区间模型一", "反例 A：按左端点 `l` 升序选，为什么错？")
+    _hdr(s, "05 · 线性局部贪心", "洛谷 P3817：超上限 `x`，为何优先削右边 `a[i]`？")
+
+    # 左卡：削左边 vs 削右边矢量对照（以 x = 5, [4, 4, 4] 为例）
+    add_card(s, 64, 150, 654, 404, tone="white", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_text(
+        s, 84, 166, 614, 32,
+        "相邻满足 `a[i-1] + a[i] ≤ x`（例：`x = 5`, `[4, 4, 4]`）",
+        size=18.5, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+    )
+
+    # 坏方案（削左边 a[1]）
+    add_rect(s, 86, 212, 610, 150, fill=T.TONES["pink"]["fill"], border=T.TONES["pink"]["border"], border_w=1.3, radius=12)
+    add_text(s, 106, 222, 570, 28, "方案 A：超了 `3`，削左边 `a[1]`（`4 → 1`）", size=18.5, color=T.TONES["pink"]["text"], bold=True, valign=MSO_ANCHOR.MIDDLE)
+    # 底层配对括号线（严格对称于 cell[1] 中心 x = 242）
+    add_line(s, 138, 328, 236, 328, color=T.TONES["mint"]["strong"], width_px=2.4)
+    add_line(s, 248, 328, 346, 328, color=T.TONES["pink"]["strong"], width_px=2.4)
+    add_array_strip(s, 114, 268, ["1", "4", "4"], cell_w=76, cell_h=48, gap=14, tones=["pink", "white", "white"], size=21)
+    add_text(s, 132, 330, 110, 26, "1+4=5 √", size=16.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER)
+    add_text(s, 242, 330, 110, 26, "4+4=8 ×", size=16.5, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER)
+    add_rect(s, 404, 266, 272, 64, fill=T.WHITE, border=T.TONES["pink"]["border"], border_w=1.2, radius=10)
+    add_text(s, 412, 270, 256, 56, "只救了第 1 对！\n还要再吃 3 颗 → 共 **6 颗**", size=17, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.28)
+
+    # 好方案（削右边 a[2]）
+    add_rect(s, 86, 380, 610, 154, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["border"], border_w=1.3, radius=12)
+    add_text(s, 106, 390, 570, 28, "方案 B：超了 `3`，削右边 `a[2]`（`4 → 1`）", size=18.5, color=T.TONES["mint"]["text"], bold=True, valign=MSO_ANCHOR.MIDDLE)
+    add_line(s, 138, 496, 236, 496, color=T.TONES["mint"]["strong"], width_px=2.4)
+    add_line(s, 248, 496, 346, 496, color=T.TONES["mint"]["strong"], width_px=2.4)
+    add_array_strip(s, 114, 436, ["4", "1", "4"], cell_w=76, cell_h=48, gap=14, tones=["white", "mint", "white"], size=21)
+    add_text(s, 132, 498, 110, 26, "4+1=5 √", size=16.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER)
+    add_text(s, 242, 498, 110, 26, "1+4=5 √", size=16.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER)
+    add_rect(s, 404, 434, 272, 64, fill=T.WHITE, border=T.TONES["mint"]["strong"], border_w=1.4, radius=10)
+    add_text(s, 412, 438, 256, 56, "一石二鸟惠及下一对！\n直接全达标 → 共 **3 颗**", size=17, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.28)
+
+    # 右卡：i=1 / a[1] > x 特殊情形
+    add_card(s, 742, 150, 474, 404, tone="white", radius=16, accent_top=T.TONES["amber"]["strong"])
+    add_text(s, 768, 166, 422, 32, "特例：`a[1] > x` 怎么办？", size=21.5, color=T.TONES["amber"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+    add_text(s, 768, 206, 422, 28, "例：`x = 3`，`a = [5, 2]`（超额 `d = 4`）", size=18, color=T.TEXT_SUB, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+
+    add_array_strip(s, 816, 254, ["5", "2"], indices=["a[1]", "a[2]"], cell_w=92, cell_h=50, gap=24, tones=["pink", "amber"], size=21, center_in=(768, 422), index_size=16)
+    add_arrow(s, 979, 312, 979, 344, color=T.TONES["amber"]["strong"], width_px=2.6)
+    add_chip(s, 804, 348, 350, 34, "a[2] 最多只能减到 0（不够扣 4！）", tone="pink", size=16.5)
+    add_array_strip(s, 816, 412, ["3", "0"], indices=["剩 3", "清 0"], cell_w=92, cell_h=50, gap=24, tones=["mint", "mint"], size=21, center_in=(768, 422), index_size=16)
+
+    add_rect(s, 768, 476, 422, 60, fill=T.TONES["amber"]["fill"], border=T.TONES["amber"]["border"], border_w=1.3, radius=10)
+    add_text(
+        s, 778, 478, 402, 56,
+        "等价预处理：开扫前先 **`a[1] = min(a[1], x)`**\n"
+        "保证之后每步 **`a[i] ≥ d`**，永不减成负数！",
+        size=16.5, color=T.TONES["amber"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.30,
+    )
+
+    add_callout(
+        s, 64, 574, T.CONTENT_W, 74,
+        "贪心口诀：**从左向右扫，每当 `a[i-1] + a[i] > x`，先压平 `a[1]` 再专削右盒 `a[i]`！**\n"
+        "只改右边，对前面已满足的 `(i-2, i-1)` 毫无影响，同时让下一对 `(i, i+1)` 白嫖红利！",
+        tone="sky", size=19.5,
+    )
+    _ftr(s, 14)
+
+
+def slide_15_p3817_trace(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "05 · P3817 样例手推", "官方样例 `n = 6, x = 1`：一步不漏算到 `11`")
+
+    add_text(
+        s, 64, 146, 1152, 32,
+        "输入：`n = 6, x = 1`，初始数组 **`a = [1, 6, 1, 2, 0, 4]`**（1-indexed）",
+        size=20.5, color=T.TEXT, bold=True, valign=MSO_ANCHOR.MIDDLE,
+    )
+
+    add_table(
+        s, 64, 190, 1152, 316,
+        headers=["检查位置", "当前对值", "是否 `> x (1)`", "削减量 `d`", "操作后 `a[i]`", "累计 `ans`"],
+        rows=[
+            ["预处理 `i=1`", "`a[1] = 1`", "否 (`1 ≤ 1`)", "0", "`a[1] = 1`", "0"],
+            ["`i = 2`", "`1 + 6 = 7`", "是！", "6", "`a[2] = 0`", "6"],
+            ["`i = 3`", "`0 + 1 = 1`", "否 (`1 ≤ 1`)", "0", "`a[3] = 1`", "6"],
+            ["`i = 4`", "`1 + 2 = 3`", "是！", "2", "`a[4] = 0`", "8"],
+            ["`i = 5`", "`0 + 0 = 0`", "否 (`0 ≤ 1`)", "0", "`a[5] = 0`", "8"],
+            ["`i = 6`", "`0 + 4 = 4`", "是！", "3", "`a[6] = 1`", "**11**"],
+        ],
+        col_widths=[166, 196, 200, 160, 220, 210],
+        header_size=19, cell_size=18.5,
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
+        row_tones=[None, "mint", None, "mint", None, "sky"],
+    )
+
+    add_card(s, 64, 526, 560, 122, tone="mint", radius=14, accent_left=T.TONES["mint"]["strong"])
+    add_text(s, 92, 540, 504, 30, "最终数组核验", size=20.5, color=T.TONES["mint"]["text"], bold=True, valign=MSO_ANCHOR.MIDDLE)
+    add_text(
+        s, 92, 578, 504, 56,
+        "`a = [1, 0, 1, 0, 0, 1]`，任意相邻和都 `≤ 1`！\n共吃糖果 **`6 + 2 + 3 = 11`**（与官方样例一致）",
+        size=18.5, color=T.TEXT, line_spacing=1.35,
+    )
+
+    add_card(s, 656, 526, 560, 122, tone="pink", radius=14, accent_left=T.TONES["pink"]["strong"])
+    add_text(s, 684, 540, 504, 30, "为什么必须开 `long long`？", size=20.5, color=T.TONES["pink"]["text"], bold=True, valign=MSO_ANCHOR.MIDDLE)
+    add_text(
+        s, 684, 578, 504, 56,
+        "`n ≤ 10^{5}`，`a[i] ≤ 10^{9}`，最坏吃掉约 **`10^{14}`** 颗！\n远超 `int` 上限 (`2.1 × 10^{9}`) → **`a[], x, ans` 全开 `ll`！**",
+        size=18.5, color=T.TEXT, line_spacing=1.35,
+    )
+    _ftr(s, 15)
+
+
+def slide_16_p3817_code_1(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "05 · P3817 完整代码 (1/2)", "数组 `ll` 定义、读入与 `a[1] > x` 预处理（行 1–17）")
+
+    add_code_box(
+        s, 64, 148, 704, P3817_CODE[:17],
+        title="p3817_candy.cpp (1/2)", hl_lines=[4, 5, 9, 13, 15, 16],
+        size_px=17.5, line_h_px=24.0, head_h=34, pad_y=9, start_ln=1, title_size=CODE_TITLE_SZ,
+    )
+    add_callout(
+        s, 64, 620, 704, 44,
+        "第 13–17 行先把 `a[1]` 压到 `≤ x`，从根源杜绝 `a[i]` 减成负数！",
+        tone="amber", size=17.8,
+    )
+
+    add_card(s, 792, 148, 424, 236, title="逐行要点解析", tone="white", radius=16, accent_left=T.PRIMARY, title_size=22.5)
+    add_bullets(
+        s, 816, 202, 376, 162,
+        [
+            "`Maxn = 100000`，开 `[Maxn + 5]`。",
+            "`a[], x, ans` 全用 `ll` 防溢出。",
+            "第 13 行拦截 **`a[1] > x`** 特例。",
+            "压平后 `a[1] ≤ x` 一定成立！",
+        ],
+        size=18.8, space_after=10, line_spacing=1.34,
+    )
+
+    add_card(s, 792, 404, 424, 258, title="为什么不用单独特判 `n=1`？", tone="sky", radius=16, accent_left=T.PRIMARY, title_size=21.5)
+    add_bullets(
+        s, 816, 460, 376, 180,
+        [
+            "题面保证 `2 ≤ n ≤ 10^{5}`。",
+            "因为 `a[2] ≥ 0`，任何合法解都必须满足 `a[1] ≤ x`！",
+            "先削掉多余的 `a[1] - x`，既最省又让后续写起来极干净。",
+        ],
+        size=18.5, space_after=12, line_spacing=1.36,
+    )
+    _ftr(s, 16)
+
+
+def slide_17_p3817_code_2(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "05 · P3817 完整代码 (2/2)", "从左向右一遍扫描专削右盒 `a[i]`（行 18–29）")
+
+    add_code_box(
+        s, 64, 148, 704, P3817_CODE[17:],
+        title="p3817_candy.cpp (2/2)", hl_lines=[3, 5, 6, 7],
+        size_px=18.5, line_h_px=29.0, head_h=36, pad_y=14, start_ln=18, title_size=CODE_TITLE_SZ,
+    )
+    add_callout(
+        s, 64, 574, 704, 80,
+        "时间复杂度：**`O(n)`**（甚至不用排序！） · 空间复杂度：**`O(n)`**\n"
+        "注意第 22 行 `d` 同样开 **`ll`**，防止 `a[i-1] + a[i]` 超 `int` 溢出。",
+        tone="mint", size=18.8,
+    )
+
+    add_card(s, 792, 148, 424, 240, title="数学不变量验证", tone="white", radius=16, accent_left=T.TONES["mint"]["strong"], title_size=22.5)
+    add_bullets(
+        s, 816, 202, 376, 168,
+        [
+            "进循环时总有 **`a[i - 1] ≤ x`**。",
+            "所以 `d = a[i-1] + a[i] - x ≤ a[i]`。",
+            "执行 `a[i] -= d` 后必有 **`a[i] ≥ 0`**！",
+        ],
+        size=18.8, bullet_color=T.TONES["mint"]["strong"], space_after=12, line_spacing=1.36,
+    )
+
+    add_card(s, 792, 408, 424, 246, title="样例与边界自测", tone="amber", radius=16, accent_left=T.TONES["amber"]["strong"], title_size=22.5)
+    add_bullets(
+        s, 816, 464, 376, 170,
+        [
+            "`n=3, x=3, [2,2,2]` → **`1`**。",
+            "`n=6, x=1, [1,6,1,2,0,4]` → **`11`**。",
+            "`n=2, x=3, [5,2]` → **`4`** (`[3,0]`)。",
+        ],
+        size=18.8, bullet_color=T.TONES["amber"]["strong"], space_after=12, line_spacing=1.36,
+    )
+    _ftr(s, 17)
+
+
+# =====================================================================
+# 06 · 性价比贪心：洛谷 P2240《部分背包问题》
+# =====================================================================
+def slide_18_p2240_diagram(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "06 · 性价比贪心", "洛谷 P2240：按单价 `v/w` 降序，最后一块按比例切！")
+
+    add_card(s, 64, 148, T.CONTENT_W, 404, tone="white", radius=16, accent_top=T.PRIMARY)
+    add_text(
+        s, 94, 162, 1092, 30,
+        "官方样例：`n = 4`，背包容量 **`T = 50`**（每堆金币可任意分割），按 `v / w` 降序排列：",
+        size=19.5, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+    )
+
+    # 对齐比例：x0 = 260，12 px / 单位重量（T=50 对应 600 px -> 260..860）
+    x0, sc = 260, 12.0
+    # 底层虚线：标出 T = 50 截断线
+    add_line(s, x0 + 50 * sc, 206, x0 + 50 * sc, 514, color=T.TONES["pink"]["strong"], width_px=2.2, dash=True)
+    # 剪刀切割参考线（在堆 3 的 20 处）
+    add_line(s, x0 + 20 * sc, 310, x0 + 20 * sc, 372, color=T.TONES["amber"]["strong"], width_px=2.6, dash=True)
+
+    rows = [
+        ("堆 1 (10, 60)", 10, "mint", "整堆 +60", "单价 6.00", 208),
+        ("堆 2 (20, 100)", 20, "sky", "整堆拿 +100.00", "单价 5.00", 264),
+        ("堆 3 (30, 120)", 30, "amber", "", "单价 4.00", 320),
+        ("堆 4 (15, 45)", 15, "slate", "已满，不拿", "单价 3.00", 376),
+    ]
+    for lbl, w_val, tone, btxt, unit_txt, ry in rows:
+        add_text(s, 84, ry, 164, 42, lbl, size=16.5, color=T.TEXT, bold=True, align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE)
+        if w_val == 30:
+            _bar(s, x0, ry, 20 * sc, 42, "切走 20 → +80.00", "amber", size=17)
+            _bar(s, x0 + 20 * sc, ry, 10 * sc, 42, "剩 10 舍弃", "slate", size=16)
+        else:
+            _bar(s, x0, ry, w_val * sc, 42, btxt, tone, size=16.5)
+        add_chip(s, 888, ry + 5, 136, 32, unit_txt, tone=tone, size=16)
+
+    # 右侧解释列
+    add_text(s, 1038, 208, 152, 42, "剩容量 40", size=16.5, color=T.TONES["mint"]["text"], bold=True, valign=MSO_ANCHOR.MIDDLE)
+    add_text(s, 1038, 264, 152, 42, "剩容量 20", size=16.5, color=T.PRIMARY_DARK, bold=True, valign=MSO_ANCHOR.MIDDLE)
+    add_text(s, 1038, 320, 152, 42, "切 20/30 满!", size=16.5, color=T.TONES["amber"]["text"], bold=True, valign=MSO_ANCHOR.MIDDLE)
+    add_text(s, 1038, 376, 152, 42, "剩容量 0", size=16.5, color=T.TEXT_MUTED, valign=MSO_ANCHOR.MIDDLE)
+
+    # 底部背包容量标尺条（总宽 600 px = T=50）
+    add_line(s, 86, 444, 1184, 444, color=T.LINE, width_px=1.4)
+    add_text(s, 84, 462, 164, 46, "背包总容量 T=50", size=17.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE)
+    _bar(s, x0, 462, 10 * sc, 46, "10", "mint", size=17.5)
+    _bar(s, x0 + 10 * sc, 462, 20 * sc, 46, "20 (+100)", "sky", size=17.5)
+    _bar(s, x0 + 30 * sc, 462, 20 * sc, 46, "20/30 (+80)", "amber", size=17.5)
+    add_rect(s, 888, 460, 296, 50, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["strong"], border_w=1.6, radius=10)
+    add_text(s, 896, 460, 280, 50, "总价值 = **`240.00`**", size=20.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+
+    add_callout(
+        s, 64, 574, T.CONTENT_W, 74,
+        "核心直觉：**背包每一份容量都是等价的！**把每 1 单位重量都换给单价 **`v/w`** 最高的金币，总价值必然最大！\n"
+        "用交叉相乘 `1LL * x.v * y.w > 1LL * y.v * x.w` 替代浮点除法，彻底杜绝精度误差！",
+        tone="sky", size=19.2,
+    )
+    _ftr(s, 18)
+
+
+def slide_19_p2240_vs_01(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "06 · 性价比反例", "为何 01 背包（不可切割）不能用性价比贪心？")
+
+    add_card(s, 64, 144, T.CONTENT_W, 70, tone="white", radius=14, accent_left=T.TONES["violet"]["strong"])
+    add_text(
+        s, 94, 148, 1092, 62,
+        "反例：背包容量 **`W = 10`**，物品不可切割\n"
+        "A `(重 6, 值 60)` 单价 `10`  ·  B `(重 5, 值 45)` 单价 `9`  ·  C `(重 5, 值 45)` 单价 `9`",
+        size=18.2, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.28,
+    )
+
+    # 左卡：贪心按单价先拿 A
+    add_card(s, 64, 232, 560, 312, tone="white", radius=16, accent_top=T.TONES["pink"]["strong"])
+    add_text(s, 92, 254, 504, 32, "性价比贪心：先抓单价最高的 A", size=22, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+    # 比例 48 px / unit -> W=10 为 480 px (x=104..584)
+    _bar(s, 104, 316, 6 * 48, 66, "物品 A  (重 6, 值 60)", "pink", size=18.5)
+    add_rect(s, 104 + 6 * 48 + 4, 316, 4 * 48 - 4, 66, fill=T.TONES["slate"]["fill"], border=T.TONES["slate"]["border"], border_w=1.6, radius=9)
+    add_text(s, 104 + 6 * 48 + 4, 316, 4 * 48 - 4, 66, "空余 4\n放不下 B/C！", size=17, color=T.TONES["slate"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.22)
+    for tlbl, tx in [("0", 104), ("6", 104 + 6 * 48), ("10", 104 + 10 * 48)]:
+        add_text(s, tx - 20, 396, 40, 26, tlbl, size=16.5, color=T.TEXT_MUTED, align=PP_ALIGN.CENTER, latin_family=T.F_CODE)
+    add_rect(s, 92, 444, 504, 72, fill=T.TONES["pink"]["fill"], border=T.TONES["pink"]["border"], border_w=1.4, radius=10)
+    add_text(s, 102, 448, 484, 64, "浪费了 4 格容量 → 总价值 **`60`** ×\n（若能切割，还能再塞 `4/5` 个 B 得 `96`！）", size=18, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.32)
+
+    # 右卡：最优拿 B + C
+    add_card(s, 656, 232, 560, 312, tone="white", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_text(s, 684, 254, 504, 32, "01 背包最优：改拿两件 B 和 C", size=22, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+    _bar(s, 696, 316, 5 * 48 - 3, 66, "物品 B  (重 5, 值 45)", "mint", size=18.5)
+    _bar(s, 696 + 5 * 48 + 3, 316, 5 * 48 - 3, 66, "物品 C  (重 5, 值 45)", "mint", size=18.5)
+    for tlbl, tx in [("0", 696), ("5", 696 + 5 * 48), ("10", 696 + 10 * 48)]:
+        add_text(s, tx - 20, 396, 40, 26, tlbl, size=16.5, color=T.TEXT_MUTED, align=PP_ALIGN.CENTER, latin_family=T.F_CODE)
+    add_rect(s, 684, 444, 504, 72, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["border"], border_w=1.4, radius=10)
+    add_text(s, 694, 448, 484, 64, "严丝合缝装满 10 格 → 总价值 **`90`** √\n比贪心多赚 **`+30`**！", size=18, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.32)
+
+    add_callout(
+        s, 64, 568, T.CONTENT_W, 80,
+        "分水岭：**能切割（部分背包）** → 单价贪心 `O(n log n)` 必对；\n"
+        "**不能切割（01 背包）** → 高单价大件留空隙，必须用 **DP**（第 24 讲）！",
+        tone="amber", size=19.8,
+    )
+    _ftr(s, 19)
+
+
+def slide_20_p2240_code_1(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "06 · P2240 完整代码 (1/3)", "结构体 `Coin` 与无误差交叉相乘 `cmp`（行 1–11）")
+
+    add_code_box(
+        s, 64, 148, 704, P2240_CODE[:11],
+        title="p2240_knapsack.cpp (1/3)", hl_lines=[4, 6, 8, 10],
+        size_px=18.2, line_h_px=29.2, head_h=36, pad_y=14, start_ln=1, title_size=CODE_TITLE_SZ,
+    )
+    add_callout(
+        s, 64, 548, 704, 102,
+        "核心技巧：比较 `x.v / x.w > y.v / y.w`（正数 `w`）\n"
+        "等价于 `1LL * x.v * y.w > 1LL * y.v * x.w`，彻底避开浮点误差！",
+        tone="violet", size=19,
+    )
+
+    add_card(s, 792, 148, 424, 240, title="为什么不用 `double`？", tone="white", radius=16, accent_left=T.TONES["violet"]["strong"], title_size=22)
+    add_bullets(
+        s, 816, 202, 376, 168,
+        [
+            "浮点除法 `1.0 * v / w` 可能产生微差。",
+            "极端相等时可能破坏 **`sort` 严格弱序**。",
+            "乘 `1LL` 转 `long long`，精确无误。",
+        ],
+        size=18.6, bullet_color=T.TONES["violet"]["strong"], space_after=12, line_spacing=1.35,
+    )
+
+    add_card(s, 792, 408, 424, 242, title="前提与防错检查", tone="amber", radius=16, accent_left=T.TONES["amber"]["strong"], title_size=22)
+    add_bullets(
+        s, 816, 464, 376, 164,
+        [
+            "前提：`x.w > 0, y.w > 0`（乘正数）。",
+            "比值相等时返回 `false`，满足严格弱序。",
+            "绝不能写成 **`>=`**！",
+        ],
+        size=18.8, bullet_color=T.TONES["amber"]["strong"], space_after=12, line_spacing=1.36,
+    )
+    _ftr(s, 20)
+
+
+def slide_21_p2240_code_2(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "06 · P2240 完整代码 (2/3)", "读入数据、性价比排序与主循环头（行 12–21）")
+
+    add_code_box(
+        s, 64, 148, 704, P2240_CODE[11:21],
+        title="p2240_knapsack.cpp (2/3)", hl_lines=[6, 7, 8, 9],
+        size_px=18.5, line_h_px=29.5, head_h=36, pad_y=14, start_ln=12, title_size=CODE_TITLE_SZ,
+    )
+    add_callout(
+        s, 64, 540, 704, 110,
+        "第 17 行输入顺序：P2240 先读 **重量 `w`** 再读 **价值 `v`**！\n"
+        "第 20 行加上 `&& T > 0`，背包一旦装满立即提前退出！",
+        tone="sky", size=19,
+    )
+
+    add_card(s, 792, 148, 424, 240, title="逐行要点解析", tone="white", radius=16, accent_left=T.PRIMARY, title_size=22.5)
+    add_bullets(
+        s, 816, 202, 376, 168,
+        [
+            "第 18 行：`sort` 按 `v/w` 降序排列。",
+            "第 19 行：`ans` 必须开 **`double`**。",
+            "第 20 行：双条件防无谓循环或除零。",
+        ],
+        size=19, space_after=12, line_spacing=1.36,
+    )
+
+    add_card(s, 792, 408, 424, 242, title="读题核对（易反坑）", tone="pink", radius=16, accent_left=T.TONES["pink"]["strong"], title_size=22)
+    add_bullets(
+        s, 816, 464, 376, 164,
+        [
+            "别把 `w` 和 `v` 的读入顺序写反！",
+            "一旦写反，单价倒过来 → 答案全错。",
+            "写完顺手对照样例 `10 60` 验一遍。",
+        ],
+        size=18.8, bullet_color=T.TONES["pink"]["strong"], space_after=12, line_spacing=1.36,
+    )
+    _ftr(s, 21)
+
+
+def slide_22_p2240_code_3(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "06 · P2240 完整代码 (3/3)", "整堆拿 vs 按比例切割 + 保留两位输出（行 22–35）")
+
+    add_code_box(
+        s, 64, 148, 704, P2240_CODE[21:],
+        title="p2240_knapsack.cpp (3/3)", hl_lines=[1, 3, 4, 8, 9, 12],
+        size_px=17.8, line_h_px=26.6, head_h=36, pad_y=12, start_ln=22, title_size=CODE_TITLE_SZ,
+    )
+    add_callout(
+        s, 64, 608, 704, 54,
+        "第 29 行务必写 `1.0 * a[i].v * T / a[i].w`，防止整除截断小数！",
+        tone="mint", size=18.5,
+    )
+
+    add_card(s, 792, 148, 424, 242, title="两条分支职责", tone="white", radius=16, accent_left=T.TONES["mint"]["strong"], title_size=22.5)
+    add_bullets(
+        s, 816, 202, 376, 170,
+        [
+            "**`a[i].w <= T`**：整堆拿走，更新 `T`。",
+            "**`else`**：切走最后 `T` 重量，置 `T = 0`。",
+            "第 33 行：固定保留 2 位小数输出。",
+        ],
+        size=18.8, bullet_color=T.TONES["mint"]["strong"], space_after=12, line_spacing=1.36,
+    )
+
+    add_card(s, 792, 410, 424, 252, title="样例与边界核对", tone="amber", radius=16, accent_left=T.TONES["amber"]["strong"], title_size=22)
+    add_bullets(
+        s, 816, 464, 376, 176,
+        [
+            "官方样例 `n=4, T=50` → **`240.00`**。",
+            "容量够全拿：`T=100` → **`325.00`**。",
+            "小数切割：`T=10, (30,100)` → **`33.33`**。",
+        ],
+        size=18.6, bullet_color=T.TONES["amber"]["strong"], space_after=12, line_spacing=1.36,
+    )
+    _ftr(s, 22)
+
+
+# =====================================================================
+# 07 · 区间贪心模型一：最多不相交区间（洛谷 P1803）
+# =====================================================================
+def slide_23_interval_wrong_l(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "07 · 区间模型一", "反例 A：按左端点 `l` 升序选，为什么错？")
 
     add_card(s, 64, 158, T.CONTENT_W, 336, tone="white", radius=16, accent_top=T.TONES["pink"]["strong"])
     add_text(s, 96, 184, 1088, 34, "反例输入：`[1, 10]`, `[2, 4]`, `[5, 7]`, `[8, 10]` —— 哪条最坑？", size=22, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
 
-    # 先画背景数轴与刻度虚线，再画区间条（按 [1,10] 精确比例 111.1 px/unit）
     for tx in (140, 251, 473, 584, 807, 918, 1140):
         add_line(s, tx, 250, tx, 412, color=T.LINE, width_px=1.4, dash=True)
     add_line(s, 140, 412, 1140, 412, color=T.TEXT_MUTED, width_px=2.2)
@@ -780,17 +1355,16 @@ def slide_14_interval_wrong_l(prs):
         "**真正最优解 = 3 条（绿色），按左端点 `l` 排只选到 1 条 → 直接 WA！**",
         tone="pink", size=20.5,
     )
-    _ftr(s, 14)
+    _ftr(s, 23)
 
 
-def slide_15_interval_wrong_len(prs):
+def slide_24_interval_wrong_len(prs):
     s = add_blank_slide(prs)
-    _hdr(s, "05 · 区间模型一", "反例 B：按长度 `r - l` 升序选，为什么也错？")
+    _hdr(s, "07 · 区间模型一", "反例 B：按长度 `r - l` 升序选，为什么也错？")
 
     add_card(s, 64, 158, T.CONTENT_W, 336, tone="white", radius=16, accent_top=T.TONES["amber"]["strong"])
     add_text(s, 96, 184, 1088, 34, "反例输入：`[1, 5]`, `[4, 6]`, `[5, 9]` —— 最短的反而害死你！", size=22, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
 
-    # 先画背景参考线，再画矩形
     add_line(s, 640, 248, 640, 412, color=T.TONES["amber"]["strong"], width_px=2.0, dash=True)
     add_line(s, 140, 412, 1140, 412, color=T.TEXT_MUTED, width_px=2.2)
     for tick, tx in [("1", 140), ("4", 515), ("5", 640), ("6", 765), ("9", 1140)]:
@@ -806,12 +1380,12 @@ def slide_15_interval_wrong_len(prs):
         "正确钥匙只有一把：**按右端点 `r` 升序** — 早结束，才能给后面腾出最大空间！",
         tone="mint", size=20.5,
     )
-    _ftr(s, 15)
+    _ftr(s, 24)
 
 
-def slide_16_interval_proof(prs):
+def slide_25_interval_proof(prs):
     s = add_blank_slide(prs)
-    _hdr(s, "05 · 正确性证明", "替换论证：把 `opt_{1}` 换成最早结束的 `g_{1}`")
+    _hdr(s, "07 · 正确性证明", "替换论证：把 `opt_{1}` 换成最早结束的 `g_{1}`")
 
     add_card(s, 64, 156, T.CONTENT_W, 294, tone="white", radius=16, accent_top=T.TONES["mint"]["strong"])
     add_text(
@@ -820,7 +1394,6 @@ def slide_16_interval_proof(prs):
         size=20.5, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
     )
 
-    # 先画垂直虚线（放在矩形底层，紧贴两区间上下边！）
     add_line(s, 456, 232, 456, 376, color=T.TONES["mint"]["strong"], width_px=2.6, dash=True)
     _bar(s, 116, 238, 340, 56, "贪心第 1 条 g_{1}（结束最靠左）", "mint", size=18.5)
     _bar(s, 210, 314, 370, 56, "假设某最优解第 1 条 opt_{1}", "violet", size=18.5)
@@ -843,12 +1416,12 @@ def slide_16_interval_proof(prs):
         ],
         size=19.5, space_after=8, line_spacing=1.35,
     )
-    _ftr(s, 16)
+    _ftr(s, 25)
 
 
-def slide_17_interval_endpoint_rule(prs):
+def slide_26_interval_endpoint_rule(prs):
     s = add_blank_slide(prs)
-    _hdr(s, "05 · 细节把控", "选完 `g_{1}` 后维护 `lastR`：写 `>=` 还是 `>`？")
+    _hdr(s, "07 · 细节把控", "选完 `g_{1}` 后维护 `lastR`：写 `>=` 还是 `>`？")
 
     add_card(s, 64, 162, 560, 316, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
     add_text(s, 94, 190, 500, 34, "允许端点相接（洛谷 P1803）", size=23, color=T.TONES["mint"]["text"], bold=True, valign=MSO_ANCHOR.MIDDLE)
@@ -873,12 +1446,12 @@ def slide_17_interval_endpoint_rule(prs):
         "但若其他题坐标可能低至 `-10^{9}`，务必把初值改成 **`lastR = -2000000000`**！",
         tone="sky", size=19.5, align=PP_ALIGN.LEFT,
     )
-    _ftr(s, 17)
+    _ftr(s, 26)
 
 
-def slide_18_interval_trace(prs):
+def slide_27_interval_trace(prs):
     s = add_blank_slide(prs)
-    _hdr(s, "05 · 逐条手推表", "按 `r` 升序排完后，逐条检查 `l >= lastR`")
+    _hdr(s, "07 · 逐条手推表", "按 `r` 升序排完后，逐条检查 `l >= lastR`")
 
     add_table(
         s, 64, 158, T.CONTENT_W, 356,
@@ -902,12 +1475,12 @@ def slide_18_interval_trace(prs):
         "注意：整个 `for` 循环只扫描一遍数组，选定后**无需回头**修改之前的决策。",
         tone="mint", size=20.5,
     )
-    _ftr(s, 18)
+    _ftr(s, 27)
 
 
-def slide_19_p1803_code_1(prs):
+def slide_28_p1803_code_1(prs):
     s = add_blank_slide(prs)
-    _hdr(s, "05 · P1803 完整代码 (1/2)", "结构体 `Seg`、右端点排序与读入（行 1–15）")
+    _hdr(s, "07 · P1803 完整代码 (1/2)", "结构体 `Seg`、右端点排序与读入（行 1–15）")
 
     add_code_box(
         s, 64, 148, 704, P1803_CODE[:15],
@@ -942,12 +1515,12 @@ def slide_19_p1803_code_1(prs):
         ],
         size=19, space_after=12, line_spacing=1.36,
     )
-    _ftr(s, 19)
+    _ftr(s, 28)
 
 
-def slide_20_p1803_code_2(prs):
+def slide_29_p1803_code_2(prs):
     s = add_blank_slide(prs)
-    _hdr(s, "05 · P1803 完整代码 (2/2)", "排序后一遍扫描选最多区间（行 16–30）")
+    _hdr(s, "07 · P1803 完整代码 (2/2)", "排序后一遍扫描选最多区间（行 16–30）")
 
     add_code_box(
         s, 64, 148, 704, P1803_CODE[15:],
@@ -981,15 +1554,15 @@ def slide_20_p1803_code_2(prs):
         ],
         size=19, bullet_color=T.TONES["amber"]["strong"], space_after=12, line_spacing=1.36,
     )
-    _ftr(s, 20)
+    _ftr(s, 29)
 
 
 # =====================================================================
-# 06 · 区间贪心模型二：区间选点
+# 08 · 区间贪心模型二：区间选点
 # =====================================================================
-def slide_21_points_diagram(prs):
+def slide_30_points_diagram(prs):
     s = add_blank_slide(prs)
-    _hdr(s, "06 · 区间模型二", "区间选点：最少放几个点，盖住所有区间？")
+    _hdr(s, "08 · 区间模型二", "区间选点：最少放几个点，盖住所有区间？")
 
     add_card(s, 64, 156, T.CONTENT_W, 338, tone="white", radius=16, accent_top=T.TONES["violet"]["strong"])
     add_text(
@@ -998,22 +1571,18 @@ def slide_21_points_diagram(prs):
         size=20.5, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
     )
 
-    # 先画背景竖直虚线（严格放在矩形底层！按 [1,9] 精确比例 73.75 px/unit）
     add_line(s, 351, 232, 351, 412, color=T.TONES["pink"]["strong"], width_px=2.4, dash=True)
     add_line(s, 720, 232, 720, 412, color=T.TONES["pink"]["strong"], width_px=2.4, dash=True)
 
-    # 再画前景区间矩形
     _bar(s, 130, 244, 221, 46, "区间 1: [1, 4]", "sky", size=18)
     _bar(s, 278, 304, 221, 46, "[3, 6]（含点 4！）", "mint", size=17.5)
     _bar(s, 425, 364, 295, 46, "区间 3: [5, 9]", "sky", size=18)
 
-    # 红点标记在虚线上
     add_circle(s, 351, 267, 10, fill=T.TONES["pink"]["strong"], border=T.WHITE, border_w=2.2)
     add_circle(s, 720, 387, 10, fill=T.TONES["pink"]["strong"], border=T.WHITE, border_w=2.2)
     add_chip(s, 287, 422, 128, 38, "点 1 = 4", tone="pink", size=17)
     add_chip(s, 656, 422, 128, 38, "点 2 = 9", tone="pink", size=17)
 
-    # 右侧解释卡
     add_rect(s, 796, 240, 388, 174, fill=T.TONES["violet"]["fill"], border=T.TONES["violet"]["border"], border_w=1.4, radius=14)
     add_text(
         s, 816, 256, 348, 142,
@@ -1028,12 +1597,12 @@ def slide_21_points_diagram(prs):
         "若当前区间左端大于上一个点（**`s[i].l > lastP`**），就在它的最右端 **`s[i].r`** 新放一个点！",
         tone="violet", size=20.5,
     )
-    _ftr(s, 21)
+    _ftr(s, 30)
 
 
-def slide_22_points_duality(prs):
+def slide_31_points_duality(prs):
     s = add_blank_slide(prs)
-    _hdr(s, "06 · 对偶结论", "为什么最少点数 = 最多不相交区间数？")
+    _hdr(s, "08 · 对偶结论", "为什么最少点数 = 最多不相交区间数？")
 
     add_card(s, 64, 160, 560, 310, tone="white", radius=16, accent_left=T.PRIMARY)
     add_text(s, 94, 188, 500, 34, "下界证明：点数 ≥ 最多不相交数 `k`", size=22.5, color=T.PRIMARY_DARK, bold=True, valign=MSO_ANCHOR.MIDDLE)
@@ -1066,12 +1635,12 @@ def slide_22_points_duality(prs):
         "而 P1803（允许端点相接）写 **`l >= lastR`**，只差一个等号，千万别混！",
         tone="amber", size=19.5, align=PP_ALIGN.LEFT,
     )
-    _ftr(s, 22)
+    _ftr(s, 31)
 
 
-def slide_23_points_trace(prs):
+def slide_32_points_trace(prs):
     s = add_blank_slide(prs)
-    _hdr(s, "06 · 区间选点手推", "4 条闭区间按 `r` 升序：逐条判断是否放新点")
+    _hdr(s, "08 · 区间选点手推", "4 条闭区间按 `r` 升序：逐条判断是否放新点")
 
     add_table(
         s, 64, 158, T.CONTENT_W, 336,
@@ -1094,12 +1663,12 @@ def slide_23_points_trace(prs):
         "最终仅需 **`2` 个点（4 和 9）**就能扎穿全部 4 条区间！",
         tone="violet", size=20,
     )
-    _ftr(s, 23)
+    _ftr(s, 32)
 
 
-def slide_24_points_code_1(prs):
+def slide_33_points_code_1(prs):
     s = add_blank_slide(prs)
-    _hdr(s, "06 · 区间选点代码 (1/2)", "结构体与按右端点升序排序（行 1–15）")
+    _hdr(s, "08 · 区间选点代码 (1/2)", "结构体与按右端点升序排序（行 1–15）")
 
     add_code_box(
         s, 64, 148, 704, POINTS_CODE[:15],
@@ -1133,12 +1702,12 @@ def slide_24_points_code_1(prs):
         ],
         size=19.5, space_after=14, line_spacing=1.38,
     )
-    _ftr(s, 24)
+    _ftr(s, 33)
 
 
-def slide_25_points_code_2(prs):
+def slide_34_points_code_2(prs):
     s = add_blank_slide(prs)
-    _hdr(s, "06 · 区间选点代码 (2/2)", "贪心放点主循环与边界核对（行 16–30）")
+    _hdr(s, "08 · 区间选点代码 (2/2)", "贪心放点主循环与边界核对（行 16–30）")
 
     add_code_box(
         s, 64, 148, 704, POINTS_CODE[15:],
@@ -1172,15 +1741,15 @@ def slide_25_points_code_2(prs):
         ],
         size=19, bullet_color=T.TONES["mint"]["strong"], space_after=12, line_spacing=1.36,
     )
-    _ftr(s, 25)
+    _ftr(s, 34)
 
 
 # =====================================================================
-# 07 · 区间贪心模型三：区间覆盖
+# 09 · 区间贪心模型三：区间覆盖
 # =====================================================================
-def slide_26_cover_diagram(prs):
+def slide_35_cover_diagram(prs):
     s = add_blank_slide(prs)
-    _hdr(s, "07 · 区间模型三", "区间覆盖：最少区间严丝合缝盖住 `[0, T]`")
+    _hdr(s, "09 · 区间模型三", "区间覆盖：最少区间严丝合缝盖住 `[0, T]`")
 
     add_card(s, 64, 154, T.CONTENT_W, 276, tone="white", radius=16, accent_top=T.TONES["amber"]["strong"])
     add_text(
@@ -1189,20 +1758,17 @@ def slide_26_cover_diagram(prs):
         size=20.5, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
     )
 
-    # 先画垂直虚线与目标轴（底层）
     for tx in (140, 540, 840, 1140):
         add_line(s, tx, 224, tx, 382, color=T.LINE, width_px=1.6, dash=True)
     add_line(s, 140, 382, 1140, 382, color=T.TEXT_MUTED, width_px=2.4)
     for lbl, tx in [("0", 140), ("3", 440), ("4", 540), ("7", 840), ("10", 1140)]:
         add_text(s, tx - 24, 388, 48, 28, lbl, size=17, color=T.TEXT_MUTED, align=PP_ALIGN.CENTER, latin_family=T.F_CODE)
 
-    # 前景区间条
     _bar(s, 140, 228, 300, 38, "[0, 3] 较短，跳过", "slate", size=17)
     _bar(s, 140, 276, 400, 38, "第 1 选: [0, 4]（最远!）", "mint", size=17.5)
     _bar(s, 640, 276, 500, 38, "第 3 选: [5, 10]（到终点!）", "violet", size=17.5)
     _bar(s, 340, 326, 500, 38, "第 2 选: [2, 7]（l ≤ 4 中最远）", "sky", size=17.5)
 
-    # 下方双卡
     add_card(s, 64, 458, 560, 184, tone="amber", radius=16, accent_left=T.TONES["amber"]["strong"])
     add_text(s, 94, 484, 500, 32, "排序方向与前两个模型相反！", size=22.5, color=T.TONES["amber"]["text"], bold=True, valign=MSO_ANCHOR.MIDDLE)
     add_bullets(
@@ -1224,12 +1790,12 @@ def slide_26_cover_diagram(prs):
         ],
         size=19.5, bullet_color=T.TONES["pink"]["strong"], space_after=10, line_spacing=1.35,
     )
-    _ftr(s, 26)
+    _ftr(s, 35)
 
 
-def slide_27_cover_trace(prs):
+def slide_36_cover_trace(prs):
     s = add_blank_slide(prs)
-    _hdr(s, "07 · 区间覆盖手推", "目标 `[0, 10]`：按 `l` 排序后推进 `cur` 与 `far`")
+    _hdr(s, "09 · 区间覆盖手推", "目标 `[0, 10]`：按 `l` 排序后推进 `cur` 与 `far`")
 
     add_table(
         s, 64, 158, T.CONTENT_W, 332,
@@ -1253,12 +1819,12 @@ def slide_27_cover_trace(prs):
         "如果某一轮出现断层（例如 `[0, 4]` 后下一条是 `[6, 10]`），则 `far == cur == 4`，立刻输出 **`-1`**！",
         tone="pink", size=19.5, align=PP_ALIGN.LEFT,
     )
-    _ftr(s, 27)
+    _ftr(s, 36)
 
 
-def slide_28_cover_code_1(prs):
+def slide_37_cover_code_1(prs):
     s = add_blank_slide(prs)
-    _hdr(s, "07 · 区间覆盖代码 (1/3)", "结构体、按左端点升序与读入 `n, T`（行 1–15）")
+    _hdr(s, "09 · 区间覆盖代码 (1/3)", "结构体、按左端点升序与读入 `n, T`（行 1–15）")
 
     add_code_box(
         s, 64, 148, 704, COVER_CODE[:15],
@@ -1292,12 +1858,12 @@ def slide_28_cover_code_1(prs):
         ],
         size=19.5, space_after=12, line_spacing=1.38,
     )
-    _ftr(s, 28)
+    _ftr(s, 37)
 
 
-def slide_29_cover_code_2(prs):
+def slide_38_cover_code_2(prs):
     s = add_blank_slide(prs)
-    _hdr(s, "07 · 区间覆盖代码 (2/3)", "排序与双指针找最远右端 `far`（行 16–27）")
+    _hdr(s, "09 · 区间覆盖代码 (2/3)", "排序与双指针找最远右端 `far`（行 16–27）")
 
     add_code_box(
         s, 64, 148, 704, COVER_CODE[15:27],
@@ -1332,12 +1898,12 @@ def slide_29_cover_code_2(prs):
         ],
         size=19, bullet_color=T.TONES["mint"]["strong"], space_after=12, line_spacing=1.36,
     )
-    _ftr(s, 29)
+    _ftr(s, 38)
 
 
-def slide_30_cover_code_3(prs):
+def slide_39_cover_code_3(prs):
     s = add_blank_slide(prs)
-    _hdr(s, "07 · 区间覆盖代码 (3/3)", "无解拦截 `-1` 与推进终点 `cur`（行 28–38）")
+    _hdr(s, "09 · 区间覆盖代码 (3/3)", "无解拦截 `-1` 与推进终点 `cur`（行 28–38）")
 
     add_code_box(
         s, 64, 148, 704, COVER_CODE[27:],
@@ -1376,42 +1942,165 @@ def slide_30_cover_code_3(prs):
         ],
         size=19, bullet_color=T.TONES["amber"]["strong"], space_after=12, line_spacing=1.38,
     )
-    _ftr(s, 30)
+    _ftr(s, 39)
 
 
 # =====================================================================
-# 08 · 三大模型速查 + 09 · 验证心法与 DP 辨析
+# 10 · 区间贪心模型四：区间分组
 # =====================================================================
-def slide_31_three_models_table(prs):
+def slide_40_group_diagram(prs):
     s = add_blank_slide(prs)
-    _hdr(s, "08 · 三大模型速查", "一张表彻底分清区间贪心三大模型")
+    _hdr(s, "10 · 区间模型四", "区间分组：最少分几组，使同组互不相交？")
 
-    add_table(
-        s, 64, 164, T.CONTENT_W, 318,
-        headers=["模型", "优化目标", "排序键", "核心判断与更新", "无解判定"],
-        rows=[
-            ["调度 (P1803)", "最多互不重叠", "**`r` 升序**", "`l >= lastR` 选，`lastR = r`", "不会无解"],
-            ["区间选点", "最少点全覆盖", "**`r` 升序**", "`l > lastP` 放，`lastP = r`", "不会无解"],
-            ["区间覆盖", "最少段盖 `[0,T]`", "**`l` 升序**", "`l <= cur` 取最远，`cur = far`", "`far==cur` → `-1`"],
-        ],
-        col_widths=[184, 210, 150, 398, 210],
-        header_size=19.5, cell_size=18.5,
-        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
-        row_tones=["mint", "violet", "amber"],
+    add_card(s, 64, 148, T.CONTENT_W, 394, tone="white", radius=16, accent_top=T.TONES["sky"]["strong"])
+    add_text(
+        s, 94, 162, 1092, 30,
+        "按左端点 `l` 升序依次分配：`[1, 5]`, `[2, 4]`, `[3, 7]`, `[5, 8]`, `[6, 9]`",
+        size=20, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+    )
+
+    # 坐标轴参数：t=0 -> x=180, t=10 -> x=1080 (90 px / unit? 右侧要放 end=x 芯片，改为 x0=180, sc=82 px/unit -> t=10 为 1000)
+    x0, sc = 184, 82.0
+
+    # 先画竖向峰值扫描虚线（t = 3.5 -> 184 + 287 = 471）严格放在底层！
+    scan_x = x0 + 3.5 * sc
+    add_line(s, scan_x, 232, scan_x, 466, color=T.TONES["pink"]["strong"], width_px=2.8, dash=True)
+    add_chip(s, scan_x - 134, 200, 268, 30, "扫描线 t = 3.5：重叠 3 条！", tone="pink", size=16)
+
+    # 时间轴底线与刻度（底层）
+    add_line(s, x0, 466, x0 + 10 * sc, 466, color=T.TEXT_MUTED, width_px=2.2)
+    for t in range(11):
+        tx = x0 + t * sc
+        add_line(s, tx, 460, tx, 472, color=T.TEXT_MUTED, width_px=1.6)
+        add_text(s, tx - 18, 474, 36, 26, str(t), size=16, color=T.TEXT_MUTED, align=PP_ALIGN.CENTER, latin_family=T.F_CODE)
+
+    # 分组行背景淡带 + 组名标签
+    group_rows = [
+        ("组 1", 248, "sky", "end = 9"),
+        ("组 2", 318, "mint", "end = 8"),
+        ("组 3", 388, "violet", "end = 7"),
+    ]
+    for gname, ry, gtone, gend in group_rows:
+        add_chip(s, 86, ry + 6, 80, 38, gname, tone=gtone, size=17)
+        add_chip(s, 1028, ry + 6, 152, 38, gend, tone=gtone, size=16.5)
+
+    # 前景区间条（全部精确按 [l, r] 比例放置）
+    _bar(s, x0 + 1 * sc, 248, 4 * sc, 50, "[1, 5] (第 1 放)", "sky", size=17.5)
+    _bar(s, x0 + 6 * sc, 248, 3 * sc, 50, "[6, 9] (复用组 1)", "sky", size=16.5)
+
+    _bar(s, x0 + 2 * sc, 318, 2 * sc, 50, "[2, 4] (第 2)", "mint", size=16.5)
+    _bar(s, x0 + 5 * sc, 318, 3 * sc, 50, "[5, 8] (复用组 2)", "mint", size=16.5)
+
+    _bar(s, x0 + 3 * sc, 388, 4 * sc, 50, "[3, 7] (新开组 3)", "violet", size=17.5)
+
+    add_text(
+        s, 94, 506, 1092, 26,
+        "提示：每个区间优先塞进**当前结束最早（`end` 最小）**的组；塞不下就新开一组！（同色 = 同组，零冲突）",
+        size=16.5, color=T.TEXT_SUB, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
     )
 
     add_callout(
-        s, 64, 518, T.CONTENT_W, 118,
-        "速记口诀：**挑互不冲突 / 放最少点 → 按右端点 `r` 升序；拼起来盖满整段 → 按左端点 `l` 升序！**\n"
-        "遇到变形题（如开闭区间、整数网格点 `cur + 1`），动手用 2 条边界区间试一下 `>=` 与 `>`！",
-        tone="sky", size=20,
+        s, 64, 562, T.CONTENT_W, 84,
+        "下界证明：在 `t = 3.5` 时刻有 **3 条区间同时存在**，至少需要 3 组！\n"
+        "贪心恰好分出了 **3 组** → 结论：**最少组数 = 最大同时重叠区间数**！",
+        tone="mint", size=20,
     )
-    _ftr(s, 31)
+    _ftr(s, 40)
 
 
-def slide_32_how_to_verify(prs):
+def slide_41_group_algo(prs):
     s = add_blank_slide(prs)
-    _hdr(s, "09 · 考场验证心法", "怎么确定自己的贪心是对的？三步排雷！")
+    _hdr(s, "10 · 区间分组思路", "左端点排序 + 小根堆 vs 差分扫描线")
+
+    # 顶部双卡对比两种实现思路
+    add_card(s, 64, 150, 560, 272, tone="white", radius=16, accent_top=T.PRIMARY)
+    add_badge_title_row(s, 90, 174, 508, "1", "左端点排序 + 小根堆（可输出分组方案）", tone="sky", r=17, num_size=16, title_size=20.5)
+    add_bullets(
+        s, 90, 226, 508, 178,
+        [
+            "所有区间按左端点 **`l` 升序**排序。",
+            "小根堆维护每组最晚结束时间 `end`。",
+            "堆顶 `minEnd ≤ l`：弹出旧 `end` 压入 `r`。",
+            "否则：直接压入 `r`（新开一组）。",
+        ],
+        size=18.0, space_after=11, line_spacing=1.34,
+    )
+
+    add_card(s, 656, 150, 560, 272, tone="white", radius=16, accent_top=T.TONES["violet"]["strong"])
+    add_badge_title_row(s, 682, 174, 508, "2", "差分 / 扫描线（只求最少组数更短！）", tone="violet", r=17, num_size=16, title_size=20.5)
+    add_bullets(
+        s, 682, 226, 508, 178,
+        [
+            "拆成两个事件：`(l, +1)` 与 `(r, -1)`。",
+            "按坐标排（允许相接时 **`-1` 在 `+1` 前**）。",
+            "累加 `cnt += delta`，记录峰值 `maxCnt`。",
+            "无需建堆，代码极短、同样 `O(n log n)`！",
+        ],
+        size=18.0, bullet_color=T.TONES["violet"]["strong"], space_after=11, line_spacing=1.34,
+    )
+
+    # 中部：5 条区间的小根堆演化条（原生矢量示意）
+    add_card(s, 64, 438, T.CONTENT_W, 122, tone="white", radius=16, accent_left=T.TONES["mint"]["strong"])
+    add_text(s, 88, 448, 1100, 28, "上页 5 条区间的小根堆状态演化（始终只看堆顶最小 `end`）：", size=18.5, color=T.TONES["mint"]["text"], bold=True, valign=MSO_ANCHOR.MIDDLE)
+
+    heap_steps = [
+        ("[1, 5] 开组", "{ 5 }", "sky", 88, 170),
+        ("[2, 4] 开组", "{ 4, 5 }", "mint", 296, 176),
+        ("[3, 7] 开组", "{ 4, 5, 7 }", "violet", 510, 198),
+        ("[5, 8] 顶 4≤5", "{ 5, 7, 8 }", "mint", 746, 198),
+        ("[6, 9] 顶 5≤6", "{ 7, 8, 9 }", "sky", 982, 206),
+    ]
+    for idx, (top_lbl, h_txt, htone, hx, hw) in enumerate(heap_steps):
+        add_text(s, hx, 480, hw, 22, top_lbl, size=16, color=T.TEXT_MUTED, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+        add_rect(s, hx, 504, hw, 42, fill=T.TONES[htone]["fill"], border=T.TONES[htone]["strong"], border_w=1.6, radius=9)
+        add_text(s, hx + 4, 504, hw - 8, 42, h_txt, size=17.5, color=T.TONES[htone]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
+        if idx < len(heap_steps) - 1:
+            nx = heap_steps[idx + 1][3]
+            add_arrow(s, hx + hw + 5, 525, nx - 5, 525, color=T.PRIMARY, width_px=2.2)
+
+    add_callout(
+        s, 64, 576, T.CONTENT_W, 78,
+        "预告：**第 12 讲《优先队列与堆》**将用 `priority_queue` 小根堆完整实现！\n"
+        "严格不相交（端点冲突）时：条件改 **`minEnd < l`**（差分同坐标 `+1` 排 `-1` 前）。",
+        tone="amber", size=18.5,
+    )
+    _ftr(s, 41)
+
+
+# =====================================================================
+# 11 · 四大模型速查 + 12 · 验证心法与 DP 辨析
+# =====================================================================
+def slide_42_four_models_table(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "11 · 四大模型速查", "一张表彻底分清区间贪心四大模型")
+
+    add_table(
+        s, 64, 158, T.CONTENT_W, 336,
+        headers=["模型", "优化目标", "排序键", "核心判断与更新", "备注 / 无解"],
+        rows=[
+            ["调度 (P1803)", "最多互不重叠", "**`r` 升序**", "`l >= lastR` 选，`lastR = r`", "不会无解"],
+            ["区间选点", "最少点全覆盖", "**`r` 升序**", "`l > lastP` 放，`lastP = r`", "对偶最多不相交"],
+            ["区间覆盖", "最少段盖 `[0,T]`", "**`l` 升序**", "`l <= cur` 取最远，`cur = far`", "`far==cur` → `-1`"],
+            ["区间分组", "最少几组不相交", "**`l` 升序**", "小根堆顶 `<= l` 复用，否则新开", "第 12 讲堆实现"],
+        ],
+        col_widths=[178, 200, 140, 410, 224],
+        header_size=19, cell_size=18,
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
+        row_tones=["mint", "violet", "amber", "sky"],
+    )
+
+    add_callout(
+        s, 64, 520, T.CONTENT_W, 118,
+        "速记口诀：**挑互不冲突 / 放最少点 → 按右端点 `r` 升序；拼整段 / 动态分组 → 按左端点 `l` 升序！**\n"
+        "遇到变形题（开闭区间、整数网格点 `cur + 1`），动手拿 2 条相接区间验一下 `>=` 与 `>`！",
+        tone="sky", size=19.8,
+    )
+    _ftr(s, 42)
+
+
+def slide_43_how_to_verify(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "12 · 考场验证心法", "怎么确定自己的贪心是对的？三步排雷！")
 
     steps = [
         ("1", "举极小反例", "sky", "拿 3~4 个数，\n刻意造“大夹小”、\n“长压短”来攻击自己！", 64),
@@ -1433,12 +2122,12 @@ def slide_32_how_to_verify(prs):
         "马上顺着这组反例分析死因 —— 30 秒救回整道题！",
         tone="pink", size=19.5, align=PP_ALIGN.LEFT,
     )
-    _ftr(s, 32)
+    _ftr(s, 43)
 
 
-def slide_33_greedy_vs_dp(prs):
+def slide_44_greedy_vs_dp(prs):
     s = add_blank_slide(prs)
-    _hdr(s, "09 · 选型辨析", "贪心 vs 动态规划 (DP)：考场怎么选？")
+    _hdr(s, "12 · 选型辨析", "贪心 vs 动态规划 (DP)：考场怎么选？")
 
     add_table(
         s, 64, 162, T.CONTENT_W, 320,
@@ -1446,7 +2135,7 @@ def slide_33_greedy_vs_dp(prs):
         rows=[
             ["决策方式", "每步直接敲定眼前最优，**不回头**", "比较所有可能转移，**全局寻优**"],
             ["正确性保障", "需局部最优推出全局最优（易假）", "状态与转移完整就**一定正确**"],
-            ["典型题型", "排队接水、无权区间调度、选点覆盖", "任意硬币凑钱、01 背包、带权区间"],
+            ["典型题型", "排队接水、部分背包、无权区间", "任意硬币凑钱、01 背包、带权区间"],
             ["时间复杂度", "通常 `O(n)` ~ `O(n log n)`", "通常 `O(n^{2})` 或 `O(n × W)`"],
         ],
         col_widths=[200, 476, 476],
@@ -1457,19 +2146,19 @@ def slide_33_greedy_vs_dp(prs):
 
     add_callout(
         s, 64, 514, T.CONTENT_W, 120,
-        "经典分水岭：**无权区间调度**（每场收益都是 1）→ 贪心 `O(n log n)` 秒杀；\n"
-        "**带权区间调度**（每场收益不同，如 100 元 vs 1 元）→ 贪心立刻失效，必须用 **DP**！",
+        "经典分水岭：**无权区间 / 部分背包** → 贪心 `O(n log n)` 秒杀；\n"
+        "**带权区间 / 01 背包 / 任意面额凑钱** → 贪心立刻失效，必须用 **DP**！",
         tone="violet", size=20,
     )
-    _ftr(s, 33)
+    _ftr(s, 44)
 
 
 # =====================================================================
-# 10 · 结构化避坑卡（2 页 × 3 张 = 6 个高频失误）
+# 13 · 结构化避坑卡（2 页 × 3 张 = 6 个高频失误）
 # =====================================================================
-def slide_34_pitfalls_1(prs):
+def slide_45_pitfalls_1(prs):
     s = add_blank_slide(prs)
-    _hdr(s, "10 · 避坑清单 (1/2)", "写贪心前必查的前 3 个致命失误")
+    _hdr(s, "13 · 避坑清单 (1/2)", "写贪心前必查的前 3 个致命失误")
 
     pitfalls = [
         (
@@ -1482,10 +2171,10 @@ def slide_34_pitfalls_1(prs):
         ),
         (
             "02", "区间排序键选反",
-            "混淆“挑不相交”与“盖满整段”",
+            "混淆“挑不相交”与“覆盖/分组”",
             "P1803 写 return x.l < y.l;",
-            "调度/选点排 r，覆盖排 l",
-            "挑点排右端，拼整段排左端！",
+            "调度/选点排 r，覆盖/分组排 l",
+            "挑点排右端，覆盖分组排左端！",
             "amber",
         ),
         (
@@ -1506,12 +2195,12 @@ def slide_34_pitfalls_1(prs):
         "口诀：**先反例排雷  ·  再认清排序键  ·  最后拿两条相接区间验等号！**",
         tone="sky", size=20.5,
     )
-    _ftr(s, 34)
+    _ftr(s, 45)
 
 
-def slide_35_pitfalls_2(prs):
+def slide_46_pitfalls_2(prs):
     s = add_blank_slide(prs)
-    _hdr(s, "10 · 避坑清单 (2/2)", "提交 AC 前必查的后 3 个代码失误")
+    _hdr(s, "13 · 避坑清单 (2/2)", "提交 AC 前必查的后 3 个代码失误")
 
     pitfalls = [
         (
@@ -1523,19 +2212,19 @@ def slide_35_pitfalls_2(prs):
             "sky",
         ),
         (
-            "05", "等待漏乘或爆 int",
-            "累加只加 t[i]，或用 int 存总和",
-            "int tot = 0; tot += a[i].t;",
-            "ll tot = 0; tot += t * (n - i);",
+            "05", "累加强制爆 int",
+            "P1223/P3817 用 int 存总和或 a[]",
+            "int ans = 0; a[i] -= d;",
+            "typedef long long ll; ll ans;",
             "先算清最坏总和，该开 ll 全开！",
             "amber",
         ),
         (
-            "06", "覆盖漏判无解",
-            "出现断层时 cur 不动陷入死循环",
-            "cur = far; ans++; // 无拦截",
-            "if (far == cur) { cout<<-1; }",
-            "覆盖题必写 far == cur 断层退出！",
+            "06", "浮点比价/漏判无解",
+            "用 double 排单价或覆盖漏断层",
+            "return 1.0 * x.v / x.w > ...;",
+            "1LL * x.v * y.w\n> 1LL * y.v * x.w",
+            "比值改交叉相乘，覆盖必判 -1！",
             "mint",
         ),
     ]
@@ -1545,36 +2234,37 @@ def slide_35_pitfalls_2(prs):
 
     add_callout(
         s, 64, 582, T.CONTENT_W, 66,
-        "提交前 10 秒自检：负数坐标初值设 `-2e9` 了吗？平均数强转 `(double)` 了吗？",
+        "提交前 10 秒自检：负数初值设 `-2e9` 了吗？`P2240` 输出强转 `1.0 *` 了吗？",
         tone="amber", size=20,
     )
-    _ftr(s, 35)
+    _ftr(s, 46)
 
 
 # =====================================================================
-# 11 · 总结与练习
+# 14 · 总结与练习
 # =====================================================================
-def slide_36_summary(prs):
+def slide_47_summary(prs):
     s = add_blank_slide(prs)
-    _hdr(s, "11 · 总结与练习", "一页回顾第 8 讲 & 洛谷必刷题单")
+    _hdr(s, "14 · 总结与练习", "一页回顾第 8 讲 & 洛谷必刷题单")
 
-    add_card(s, 64, 152, 560, 408, title="一定要带走的 4 个核心", tone="white", radius=16, accent_top=T.PRIMARY, title_size=23)
+    add_card(s, 64, 152, 560, 408, title="一定要带走的 5 个核心", tone="white", radius=16, accent_top=T.PRIMARY, title_size=23)
     add_bullets(
-        s, 92, 212, 504, 214,
+        s, 92, 208, 504, 224,
         [
-            "**核心警觉**：先找反例（`{1, 3, 4}` 凑 `6`）。",
+            "**反例警觉**：`{1, 3, 4}` 凑 `6`、01 背包反例。",
             "**邻项交换**：比较 `(A, B)` 与 `(B, A)` 推 `cmp`。",
-            "**调度 / 选点**：按右端 **`r`** 排，区分 `>=` 与 `>`。",
-            "**区间覆盖**：按左端 **`l`** 排，断层输出 `-1`。",
+            "**线性局部**：`P3817` 削右端 `a[i]` 兼顾下一对。",
+            "**性价比**：`P2240` 交叉相乘排 `v/w` 降序。",
+            "**区间四大模型**：调度/选点排 `r`，覆盖/分组排 `l`。",
         ],
-        size=19.5, space_after=14, line_spacing=1.38,
+        size=18.6, space_after=11, line_spacing=1.35,
     )
-    add_rect(s, 92, 434, 504, 98, fill=T.TONES["sky"]["fill"], border=T.TONES["sky"]["border"], border_w=1.4, radius=12)
+    add_rect(s, 92, 444, 504, 92, fill=T.TONES["sky"]["fill"], border=T.TONES["sky"]["border"], border_w=1.4, radius=12)
     add_text(
-        s, 106, 444, 476, 78,
-        "速记口诀：**调度选点排右端，覆盖整段排左端；**\n"
+        s, 106, 452, 476, 76,
+        "速记口诀：**调度选点排右端，覆盖分组排左端；**\n"
         "拿不准对错先找小反例，绝不盲写！",
-        size=18.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.45,
+        size=18.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.42,
     )
 
     add_card(s, 656, 152, 560, 408, title="洛谷课后必刷题单", tone="sky", radius=16, accent_top=T.TONES["mint"]["strong"], title_size=23)
@@ -1583,10 +2273,10 @@ def slide_36_summary(prs):
         headers=["题号", "题目名称", "巩固重点"],
         rows=[
             ["P1223", "排队接水", "邻项交换 + `ll`"],
+            ["P3817", "小 A 的糖果", "线性削右端 + `ll`"],
+            ["P2240", "部分背包问题", "交叉相乘性价比"],
             ["P1803", "线段覆盖", "区间调度模板"],
             ["P1094", "纪念品分组", "排序 + 首尾配对"],
-            ["P2240", "部分背包问题", "性价比降序贪心"],
-            ["P3817", "小 A 的糖果", "相邻局部线性贪心"],
         ],
         col_widths=[108, 178, 226],
         header_size=19, cell_size=18,
@@ -1595,7 +2285,7 @@ def slide_36_summary(prs):
     )
     add_text(
         s, 672, 512, 528, 34,
-        "顺序：P1223 → P1803 → P1094 → P2240 → P3817",
+        "建议顺序：P1223 → P3817 → P2240 → P1803 → P1094",
         size=16.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
     )
 
@@ -1604,7 +2294,7 @@ def slide_36_summary(prs):
         "下一讲 · 第 9 讲《二分查找与二分答案》：在单调性上把暴力查找压成 `O(log n)`！",
         tone="mint", size=20.5,
     )
-    _ftr(s, 36)
+    _ftr(s, 47)
 
 
 def build():
@@ -1623,29 +2313,40 @@ def build():
         slide_11_p1223_code_1,
         slide_12_p1223_code_2,
         slide_13_p1223_code_3,
-        slide_14_interval_wrong_l,
-        slide_15_interval_wrong_len,
-        slide_16_interval_proof,
-        slide_17_interval_endpoint_rule,
-        slide_18_interval_trace,
-        slide_19_p1803_code_1,
-        slide_20_p1803_code_2,
-        slide_21_points_diagram,
-        slide_22_points_duality,
-        slide_23_points_trace,
-        slide_24_points_code_1,
-        slide_25_points_code_2,
-        slide_26_cover_diagram,
-        slide_27_cover_trace,
-        slide_28_cover_code_1,
-        slide_29_cover_code_2,
-        slide_30_cover_code_3,
-        slide_31_three_models_table,
-        slide_32_how_to_verify,
-        slide_33_greedy_vs_dp,
-        slide_34_pitfalls_1,
-        slide_35_pitfalls_2,
-        slide_36_summary,
+        slide_14_p3817_diagram,
+        slide_15_p3817_trace,
+        slide_16_p3817_code_1,
+        slide_17_p3817_code_2,
+        slide_18_p2240_diagram,
+        slide_19_p2240_vs_01,
+        slide_20_p2240_code_1,
+        slide_21_p2240_code_2,
+        slide_22_p2240_code_3,
+        slide_23_interval_wrong_l,
+        slide_24_interval_wrong_len,
+        slide_25_interval_proof,
+        slide_26_interval_endpoint_rule,
+        slide_27_interval_trace,
+        slide_28_p1803_code_1,
+        slide_29_p1803_code_2,
+        slide_30_points_diagram,
+        slide_31_points_duality,
+        slide_32_points_trace,
+        slide_33_points_code_1,
+        slide_34_points_code_2,
+        slide_35_cover_diagram,
+        slide_36_cover_trace,
+        slide_37_cover_code_1,
+        slide_38_cover_code_2,
+        slide_39_cover_code_3,
+        slide_40_group_diagram,
+        slide_41_group_algo,
+        slide_42_four_models_table,
+        slide_43_how_to_verify,
+        slide_44_greedy_vs_dp,
+        slide_45_pitfalls_1,
+        slide_46_pitfalls_2,
+        slide_47_summary,
     ]
     assert len(slides) == TOTAL, f"Expected {TOTAL} slides, got {len(slides)}"
     for fn in slides:

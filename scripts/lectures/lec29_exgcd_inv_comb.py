@@ -1203,7 +1203,7 @@ def slide_28_p3811_code_2(prs):
     add_code_box(
         s, 64, 152, 668, P3811_CODE[10:],
         title="p3811_inv.cpp (行 11–17)", hl_lines=[3, 5],
-        size_px=18.5, line_h_px=31.0, head_h=36, pad_y=12, start_ln=11, title_size=15.5,
+        size_px=18.5, line_h_px=28.5, head_h=36, pad_y=12, start_ln=11, title_size=15.5,
     )
     add_card(s, 756, 152, 460, 260, tone="white", radius=16, accent_left=T.TONES["amber"]["strong"])
     add_badge_title_row(s, 782, 174, 408, "!", "300 万行输出卡常秘诀", tone="amber", r=18, num_size=16.5, title_size=22)

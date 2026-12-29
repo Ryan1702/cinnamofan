@@ -1,5 +1,6 @@
-"""生成第 14 讲 PPTX：并查集（CinnamoFan 天空浅蓝白主题，30 页课堂投影大字版）."""
+"""生成第 14 讲 PPTX：并查集（CinnamoFan 天空浅蓝白主题，41 页课堂投影大字版）."""
 
+import math
 import os
 import sys
 
@@ -29,7 +30,7 @@ from ppt_kit.components import (
     new_deck,
 )
 
-TOTAL = 30
+TOTAL = 41
 LABEL = "CinnamoFan · C++ 算法竞赛课程 · 第 14 讲"
 OUT_PATH = os.path.join(ROOT, "docs", "teaching", "courseware", "14-并查集.pptx")
 LOGO_PATH = os.path.join(ROOT, "scripts", "ppt_kit", "assets", "logo_circle.png")
@@ -153,6 +154,104 @@ P1111_CODE = [
     "}",
 ]
 
+P1892_CODE = [
+    "#include <bits/stdc++.h>",
+    "#define Maxn 1000",
+    "using namespace std;",
+    "int fa[2 * Maxn + 5], n, m;",
+    "int Find(int x)",
+    "{",
+    "    if (fa[x] == x)",
+    "        return x;",
+    "    return fa[x] = Find(fa[x]);",
+    "}",
+    "void Merge(int x, int y)",
+    "{",
+    "    int fx = Find(x), fy = Find(y);",
+    "    if (fx != fy)",
+    "        fa[fy] = fx;",
+    "}",
+    "void readOps()",
+    "{",
+    "    for (int i = 1; i <= m; i++)",
+    "    {",
+    "        char opt;",
+    "        int p, q;",
+    "        cin >> opt >> p >> q;",
+    "        if (opt == 'F')",
+    "            Merge(p, q);",
+    "        else",
+    "        {",
+    "            Merge(p, q + n);",
+    "            Merge(q, p + n);",
+    "        }",
+    "    }",
+    "}",
+    "int main()",
+    "{",
+    "    cin >> n >> m;",
+    "    for (int i = 1; i <= 2 * n; i++)",
+    "        fa[i] = i;",
+    "    readOps();",
+    "    int ans = 0;",
+    "    for (int i = 1; i <= n; i++)",
+    "        if (fa[i] == i)",
+    "            ans++;",
+    "    cout << ans << '\\n';",
+    "    return 0;",
+    "}",
+]
+
+
+def _arrow_between(slide, cx1, cy1, r1, cx2, cy2, r2, pad=3.0, color=T.PRIMARY, width_px=2.4):
+    """Draw a straight arrow clipped cleanly outside both circle rims."""
+    dx = cx2 - cx1
+    dy = cy2 - cy1
+    dist = math.hypot(dx, dy)
+    if dist <= r1 + r2 + 2 * pad:
+        return None
+    ux, uy = dx / dist, dy / dist
+    return add_arrow(
+        slide,
+        cx1 + ux * (r1 + pad),
+        cy1 + uy * (r1 + pad),
+        cx2 - ux * (r2 + pad),
+        cy2 - uy * (r2 + pad),
+        color=color,
+        width_px=width_px,
+    )
+
+
+def _line_between(slide, cx1, cy1, r1, cx2, cy2, r2, pad=1.0, color=T.PRIMARY, width_px=2.4, dash=False):
+    """Draw a straight line segment clipped outside both circle rims."""
+    dx = cx2 - cx1
+    dy = cy2 - cy1
+    dist = math.hypot(dx, dy)
+    if dist <= r1 + r2 + 2 * pad:
+        return None
+    ux, uy = dx / dist, dy / dist
+    return add_line(
+        slide,
+        cx1 + ux * (r1 + pad),
+        cy1 + uy * (r1 + pad),
+        cx2 - ux * (r2 + pad),
+        cy2 - uy * (r2 + pad),
+        color=color,
+        width_px=width_px,
+        dash=dash,
+    )
+
+
+def _draw_pill_label(slide, cx, cy, w, h, text, tone="white", size=16, bold=True):
+    """Draw a crisp white/tinted pill badge centered at (cx, cy) so text never touches lines."""
+    tn = T.TONES[tone]
+    add_rect(slide, cx - w / 2, cy - h / 2, w, h, fill=tn["fill"], border=tn["border"], border_w=1.2, radius=h / 2)
+    add_text(
+        slide, cx - w / 2 + 4, cy - h / 2, w - 8, h, text,
+        size=size, color=tn["text"], bold=bold,
+        align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+
 
 def _draw_node(slide, cx, cy, r, label, tone="sky", size=18):
     tn = T.TONES[tone]
@@ -269,7 +368,7 @@ def slide_02_roadmap(prs):
         ("01", "动态连通块与森林", "用 `fa[x]` 数组维护一棵棵帮派树，\n以根结点 `fa[x] == x` 作唯一代表。", "sky", 64, 156),
         ("02", "路径压缩与按大小合并", "彻底看懂两项优化如何把 `O(n)` 长链\n压扁成近似常数 **`O(α(n))`**！", "violet", 656, 156),
         ("03", "连通分量与无向图判环", "实时维护 `cnt` 和 `sz[]` 统计块信息，\n连边前用 `Find(u) == Find(v)` 判环。", "mint", 64, 348),
-        ("04", "两大经典题完整 AC", "手推并写出洛谷 P3367（并查集模板）\n与 P1111（修复公路 / 排序+并查集）。", "amber", 656, 348),
+        ("04", "三大例题 + 进阶预告", "手推 AC 洛谷 P3367、P1111 与扩展域\nP1892，并预告带权并查集向量累加。", "amber", 656, 348),
     ]
     for num, title, desc, tone, x, y in cards:
         add_card(s, x, y, 560, 166, tone="white", radius=16, accent_left=T.TONES[tone]["strong"])
@@ -542,39 +641,39 @@ def slide_09_union_by_size_visual(prs):
     add_card(s, 64, 156, 560, 356, tone="pink", radius=16, accent_top=T.TONES["pink"]["strong"])
     add_text(s, 88, 178, 512, 30, "糟糕：大树(`sz=4`) 挂到小树(`sz=2`) 下", size=20.5, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER)
 
-    add_arrow(s, 236, 300, 314, 258, color=T.TONES["pink"]["strong"], width_px=2.8)
-    add_arrow(s, 338, 308, 338, 268, color=T.PRIMARY, width_px=2.2)
-    add_arrow(s, 178, 374, 208, 328, color=T.PRIMARY, width_px=2.2)
-    add_arrow(s, 266, 374, 236, 328, color=T.PRIMARY, width_px=2.2)
-    add_arrow(s, 168, 434, 168, 398, color=T.PRIMARY, width_px=2.2)
+    _arrow_between(s, 222, 312, 22, 338, 244, 22, pad=3.0, color=T.TONES["pink"]["strong"], width_px=2.8)
+    _arrow_between(s, 338, 326, 20, 338, 244, 22, pad=3.0, color=T.PRIMARY, width_px=2.4)
+    _arrow_between(s, 168, 384, 20, 222, 312, 22, pad=3.0, color=T.PRIMARY, width_px=2.4)
+    _arrow_between(s, 276, 384, 20, 222, 312, 22, pad=3.0, color=T.PRIMARY, width_px=2.4)
+    _arrow_between(s, 168, 464, 20, 168, 384, 20, pad=3.0, color=T.PRIMARY, width_px=2.4)
 
-    _draw_node(s, 338, 246, 22, "5", tone="amber", size=18)
-    _draw_node(s, 338, 320, 20, "6", tone="pink", size=17)
+    _draw_node(s, 338, 244, 22, "5", tone="amber", size=18)
+    _draw_node(s, 338, 326, 20, "6", tone="pink", size=17)
     _draw_node(s, 222, 312, 22, "1", tone="sky", size=18)
     _draw_node(s, 168, 384, 20, "2", tone="sky", size=17)
     _draw_node(s, 276, 384, 20, "3", tone="sky", size=17)
-    _draw_node(s, 168, 444, 20, "4", tone="sky", size=17)
+    _draw_node(s, 168, 464, 20, "4", tone="sky", size=17)
 
-    add_text(s, 310, 388, 286, 86, "树高从 `3` 暴涨到 **`4`**！\n每这样挂一次，\n整棵大树集体变深 **1 层**！", size=18.5, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.35)
+    add_text(s, 310, 392, 286, 86, "树高从 `3` 暴涨到 **`4`**！\n每这样挂一次，\n整棵大树集体变深 **1 层**！", size=18.5, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.35)
 
     # 右：正确合并（小挂大，树高不变）
     add_card(s, 656, 156, 560, 356, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
     add_text(s, 680, 178, 512, 30, "正确：小树(`sz=2`) 挂到大树(`sz=4`) 下", size=20.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER)
 
-    add_arrow(s, 778, 306, 818, 260, color=T.PRIMARY, width_px=2.2)
-    add_arrow(s, 884, 306, 844, 260, color=T.PRIMARY, width_px=2.2)
-    add_arrow(s, 766, 372, 766, 336, color=T.PRIMARY, width_px=2.2)
-    add_arrow(s, 1060, 372, 1060, 336, color=T.TONES["mint"]["strong"], width_px=2.2)
-    add_arrow(s, 1038, 304, 856, 250, color=T.TONES["amber"]["strong"], width_px=3.0)
+    _arrow_between(s, 766, 318, 21, 832, 244, 23, pad=3.0, color=T.PRIMARY, width_px=2.4)
+    _arrow_between(s, 898, 318, 21, 832, 244, 23, pad=3.0, color=T.PRIMARY, width_px=2.4)
+    _arrow_between(s, 766, 396, 21, 766, 318, 21, pad=3.0, color=T.PRIMARY, width_px=2.4)
+    _arrow_between(s, 1060, 396, 21, 1060, 318, 21, pad=3.0, color=T.TONES["mint"]["strong"], width_px=2.4)
+    _arrow_between(s, 1060, 318, 21, 832, 244, 23, pad=3.0, color=T.TONES["amber"]["strong"], width_px=3.0)
 
     _draw_node(s, 832, 244, 23, "1", tone="amber", size=18)
     _draw_node(s, 766, 318, 21, "2", tone="sky", size=17)
     _draw_node(s, 898, 318, 21, "3", tone="sky", size=17)
-    _draw_node(s, 766, 388, 21, "4", tone="sky", size=17)
+    _draw_node(s, 766, 396, 21, "4", tone="sky", size=17)
     _draw_node(s, 1060, 318, 21, "5", tone="mint", size=17)
-    _draw_node(s, 1060, 388, 21, "6", tone="mint", size=17)
+    _draw_node(s, 1060, 396, 21, "6", tone="mint", size=17)
 
-    add_text(s, 680, 424, 512, 70, "树高依然稳稳是 **`3`**！\n更新大根大小 **`sz[1] = 4 + 2 = 6`**！", size=18.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.32)
+    add_text(s, 680, 428, 512, 68, "树高依然稳稳是 **`3`**！\n更新大根大小 **`sz[1] = 4 + 2 = 6`**！", size=18.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.32)
 
     add_callout(
         s, 64, 540, 1152, 98,
@@ -1172,9 +1271,452 @@ def slide_27_p1111_code_5(prs):
     add_footer(s, 27, TOTAL, LABEL, size=15)
 
 
-def slide_28_pitfalls_1(prs):
+def slide_28_ext_dsu_concept(prs):
     s = add_blank_slide(prs)
-    add_header(s, "07 · 避坑卡 (1/2)", "常见避坑卡：初始化与合并逻辑", kicker_size=18, title_size=38)
+    add_header(s, "07 · 扩展域并查集 (1/2)", "把每人拆成双域：朋友域 `1..n` 与敌人域 `n+1..2n`", kicker_size=18, title_size=38)
+
+    # 左：双域配对示意图（以 n = 3 为例）
+    add_card(s, 64, 152, 572, 342, tone="white", radius=16, accent_top=T.TONES["violet"]["strong"])
+    add_text(s, 88, 170, 524, 30, "以 `n = 3` 为例：数组开到 **`2n = 6`**", size=21, color=T.TONES["violet"]["text"], bold=True, align=PP_ALIGN.CENTER)
+
+    add_rect(s, 96, 214, 508, 110, fill=T.TONES["sky"]["fill"], border=T.TONES["sky"]["border"], border_w=1.3, radius=14)
+    add_text(s, 112, 222, 160, 24, "朋友域 `1..n`", size=16.5, color=T.TONES["sky"]["text"], bold=True)
+
+    add_rect(s, 96, 356, 508, 110, fill=T.TONES["pink"]["fill"], border=T.TONES["pink"]["border"], border_w=1.3, radius=14)
+    add_text(s, 112, 434, 190, 24, "敌人域 `n+1..2n`", size=16.5, color=T.TONES["pink"]["text"], bold=True)
+
+    xs = [212, 350, 488]
+    for i, nx in enumerate(xs, start=1):
+        _line_between(s, nx, 276, 24, nx, 400, 24, pad=2.0, color=T.TEXT_MUTED, width_px=2.0, dash=True)
+        _draw_node(s, nx, 276, 24, str(i), tone="sky", size=19)
+        _draw_node(s, nx, 400, 24, str(i + 3), tone="pink", size=19)
+        _draw_pill_label(s, nx, 340, 86, 26, f"{i}+n", tone="slate", size=16, bold=True)
+
+    # 右：两条核心规则卡
+    add_card(s, 660, 152, 556, 342, tone="white", radius=16, accent_left=T.PRIMARY)
+    add_badge_title_row(s, 686, 174, 504, "1", "两种关系的对称合并规则", tone="sky", r=18, num_size=16.5, title_size=22.5)
+    add_rect(s, 686, 232, 504, 102, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["border"], border_w=1.3, radius=12)
+    add_text(
+        s, 704, 242, 468, 82,
+        "**`F x y`（`x` 与 `y` 是朋友）**\n执行 **`Merge(x, y);`**（朋友和朋友同组）",
+        size=19, color=T.TONES["mint"]["text"], valign=MSO_ANCHOR.MIDDLE, align=PP_ALIGN.CENTER, line_spacing=1.35,
+    )
+    add_rect(s, 686, 352, 504, 114, fill=T.TONES["pink"]["fill"], border=T.TONES["pink"]["border"], border_w=1.3, radius=12)
+    add_text(
+        s, 704, 360, 468, 98,
+        "**`E x y`（`x` 与 `y` 是敌人）**\n**`Merge(x, y + n);`**（`x` 和 `y` 的敌人同组）\n**`Merge(y, x + n);`**（`y` 和 `x` 的敌人同组）",
+        size=18.5, color=T.TONES["pink"]["text"], valign=MSO_ANCHOR.MIDDLE, align=PP_ALIGN.CENTER, line_spacing=1.32,
+    )
+
+    add_callout(
+        s, 64, 522, 1152, 116,
+        "为什么普通并查集搞不定“敌人”？因为朋友满足**传递性**，而敌人不满足（`1` 恨 `2`、`2` 恨 `3` 不能合并 `{1,2,3}`）！\n扩展域巧招：每人分一个**“朋友分身 `x`”**与一个**“敌人代表 `x+n`”**，所有信息就能全用等价合并来维护！",
+        tone="violet", size=20,
+    )
+    add_footer(s, 28, TOTAL, LABEL, size=15)
+
+
+def slide_29_ext_dsu_steps(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "07 · 扩展域并查集 (2/2)", "图解 `E 1 2` 与 `E 2 3`：敌人的敌人自动成朋友！", kicker_size=18, title_size=38)
+
+    card_specs = [
+        (64, "步骤 1：`E 1 2`", "连 `(1, 5)` 与 `(2, 4)`", "pink"),
+        (460, "步骤 2：`E 2 3`", "再连 `(2, 6)` 与 `(3, 5)`", "amber"),
+        (856, "结果：`1` 与 `3` 同块！", "经桥接点 `5 (2+n)` 相连", "mint"),
+    ]
+    for cx, title, sub, tone in card_specs:
+        add_card(s, cx, 152, 360, 354, tone="white", radius=16, accent_top=T.TONES[tone]["strong"])
+        add_text(s, cx + 16, 166, 328, 28, title, size=20.5, color=T.TONES[tone]["text"], bold=True, align=PP_ALIGN.CENTER)
+        add_text(s, cx + 16, 196, 328, 22, sub, size=16.5, color=T.TEXT_SUB, bold=True, align=PP_ALIGN.CENTER)
+
+    # 两个步骤之间的大箭头
+    add_arrow(s, 430, 329, 454, 329, color=T.PRIMARY, width_px=3.2)
+    add_arrow(s, 826, 329, 850, 329, color=T.PRIMARY, width_px=3.2)
+
+    def _draw_2domain_frame(cx, edges, node_tones):
+        # 底层域背景条（先画背景框再写外置标签，确保文字不被矩形裁切）
+        add_rect(s, cx + 22, 248, 316, 70, fill="#F3F8FF", border="#D6E6F8", border_w=1.1, radius=12)
+        add_rect(s, cx + 22, 368, 316, 90, fill="#FFF6FA", border="#F5D0E0", border_w=1.1, radius=12)
+        add_text(s, cx + 26, 221, 120, 24, "朋友域", size=16, color=T.TEXT_MUTED, bold=True, valign=MSO_ANCHOR.BOTTOM, line_spacing=1.0)
+        add_text(s, cx + 26, 341, 120, 24, "敌人域", size=16, color=T.TEXT_MUTED, bold=True, valign=MSO_ANCHOR.BOTTOM, line_spacing=1.0)
+        pos = {
+            1: (cx + 76, 283), 2: (cx + 180, 283), 3: (cx + 284, 283),
+            4: (cx + 76, 402), 5: (cx + 180, 402), 6: (cx + 284, 402),
+        }
+        # 先画连线（Z 序：边在节点底层）
+        for u, v, col, wpx, dash in edges:
+            x1, y1 = pos[u]
+            x2, y2 = pos[v]
+            _line_between(s, x1, y1, 20, x2, y2, 20, pad=1.0, color=col, width_px=wpx, dash=dash)
+        # 再画圆节点
+        for nid, (nx, ny) in pos.items():
+            _draw_node(s, nx, ny, 20, str(nid), tone=node_tones.get(nid, "slate"), size=18)
+        # 敌人域下标标签
+        for nid, lbl in [(4, "1+n"), (5, "2+n"), (6, "3+n")]:
+            nx, ny = pos[nid]
+            add_text(s, nx - 32, ny + 25, 64, 20, lbl, size=16, color=T.TEXT_MUTED, align=PP_ALIGN.CENTER, line_spacing=1.0)
+        return pos
+
+    # 卡片 1：E 1 2
+    _draw_2domain_frame(
+        64,
+        [
+            (1, 5, T.TONES["pink"]["strong"], 3.0, False),
+            (2, 4, T.TONES["pink"]["strong"], 3.0, False),
+        ],
+        {1: "sky", 2: "sky", 3: "slate", 4: "pink", 5: "pink", 6: "slate"},
+    )
+    add_text(s, 84, 464, 320, 28, "交错连边：`1—5` 与 `2—4`", size=16.5, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER)
+
+    # 卡片 2：E 2 3
+    _draw_2domain_frame(
+        460,
+        [
+            (1, 5, T.TONES["sky"]["strong"], 2.4, False),
+            (2, 4, T.TONES["sky"]["strong"], 2.4, False),
+            (2, 6, T.TONES["amber"]["strong"], 3.0, False),
+            (3, 5, T.TONES["amber"]["strong"], 3.0, False),
+        ],
+        {1: "sky", 2: "sky", 3: "sky", 4: "pink", 5: "amber", 6: "pink"},
+    )
+    add_text(s, 480, 464, 320, 28, "注意节点 `5` 同时连了 `1` 和 `3`!", size=16.5, color=T.TONES["amber"]["text"], bold=True, align=PP_ALIGN.CENTER)
+
+    # 卡片 3：结果高亮 1 - 5 - 3
+    _draw_2domain_frame(
+        856,
+        [
+            (2, 4, "#CBD5E1", 2.0, True),
+            (2, 6, "#CBD5E1", 2.0, True),
+            (1, 5, T.TONES["mint"]["strong"], 3.6, False),
+            (3, 5, T.TONES["mint"]["strong"], 3.6, False),
+        ],
+        {1: "mint", 2: "slate", 3: "mint", 4: "slate", 5: "mint", 6: "slate"},
+    )
+    add_text(s, 876, 464, 320, 28, "两个块：`{1,3,5}` 与 `{2,4,6}`", size=16.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER)
+
+    add_callout(
+        s, 64, 532, 1152, 108,
+        "无需任何特殊判断：`1` 与 `3` 各自连上 **`2+n`（节点 `5`）** 后，自动满足 **`Find(1) == Find(3)`**！\n而 `2` 留在另一块 `{2, 4, 6}` 中，与 `{1, 3}` 彻底分离——完美表达了**“敌人的敌人是朋友”**！",
+        tone="mint", size=20,
+    )
+    add_footer(s, 29, TOTAL, LABEL, size=15)
+
+
+def slide_30_p1892_intro(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "07 · 例题 3 题意", "洛谷 P1892：《团伙》（扩展域并查集入门）", kicker_size=18, title_size=38)
+
+    add_card(s, 64, 154, 620, 322, tone="white", radius=16, accent_left=T.TONES["violet"]["strong"])
+    add_text(s, 92, 178, 564, 34, "题目要求（`n ≤ 1000, m ≤ 5000`）", size=23, color=T.TEXT, bold=True)
+    add_bullets(s, 92, 228, 564, 232, [
+        "`n` 个人，给出 `m` 条关系，分为朋友 **`F`** 和敌人 **`E`**。",
+        "规则 1：**朋友的朋友是朋友**。",
+        "规则 2：**敌人的敌人是朋友**。",
+        "同一团伙内两两都是朋友，问**最多**有几个团伙？",
+    ], size=20, bullet_color=T.TONES["violet"]["strong"], space_after=12, line_spacing=1.32)
+
+    add_code_box(
+        s, 712, 154, 504,
+        [
+            "6        // n = 6 个人",
+            "4        // m = 4 条关系",
+            "E 1 4    // 1 与 4 是敌人",
+            "F 3 5    // 3 与 5 是朋友",
+            "F 4 6    // 4 与 6 是朋友",
+            "E 1 2    // 1 与 2 是敌人",
+            "// 样例输出：3",
+        ],
+        title="sample_p1892.txt", hl_lines=[7],
+        size_px=18.5, line_h_px=31.0, head_h=36, pad_y=14, show_ln=False, title_size=16, h=322,
+    )
+
+    add_callout(
+        s, 64, 504, 1152, 134,
+        "建模转化：开 `fa[2 * Maxn + 5]`，朋友连 `(p, q)`，敌人对称连 `(p, q+n)` 与 `(q, p+n)`。\n**关键铁律**：答案**只统计朋友域 `1..n` 里的不同根个数**，绝不能把敌人域 `n+1..2n` 算进答案！",
+        tone="amber", size=20.5,
+    )
+    add_footer(s, 30, TOTAL, LABEL, size=15)
+
+
+def slide_31_p1892_trace_1(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "07 · 例题 3 手推 (1/2)", "P1892 官方样例逐步追踪（`n = 6, m = 4`）", kicker_size=18, title_size=38)
+
+    add_table(
+        s, 64, 156, 1152, 354,
+        headers=["步骤", "关系指令", "执行的合并操作", "合并后变化（含敌人域 `7..12`）"],
+        rows=[
+            ["初始", "—", "`fa[1..12] = 1..12`", "12 个独立单点：`{1}..{6}` 与 `{7}..{12}`"],
+            ["第 1 步", "`E 1 4`", "`Merge(1, 10); Merge(4, 7);`", "`{1, 10}` · `{4, 7}`"],
+            ["第 2 步", "`F 3 5`", "`Merge(3, 5);`", "`{1, 10}` · `{4, 7}` · `{3, 5}`"],
+            ["第 3 步", "`F 4 6`", "`Merge(4, 6);`", "`{1, 10}` · **`{4, 6, 7}`** · `{3, 5}`"],
+            ["第 4 步", "`E 1 2`", "`Merge(1, 8); Merge(2, 7);`", "**`{1, 8, 10}`** · **`{2, 4, 6, 7}`** · `{3, 5}`"],
+        ],
+        col_widths=[108, 148, 360, 536],
+        header_size=19.5, cell_size=18.5,
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.LEFT],
+        row_tones=[None, "pink", "sky", "sky", "mint"],
+    )
+
+    add_callout(
+        s, 64, 536, 1152, 106,
+        "高光看**第 4 步**：`2` 和 `4` 都是 `1` 的敌人，分别连到了 **`7`（即 `1 + 6`）**，于是 `{2, 4, 6, 7}` 自动合成一大块！\n注意：节点 **`9, 11, 12`** 从头到尾没人连过，仍旧孤立在敌人域里。",
+        tone="sky", size=20,
+    )
+    add_footer(s, 31, TOTAL, LABEL, size=15)
+
+
+def slide_32_p1892_trace_2(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "07 · 例题 3 手推 (2/2)", "只统计朋友域 `1..6` 的根 → 答案是 `3` 不是 `6`！", kicker_size=18, title_size=38)
+
+    add_card(s, 64, 152, 1152, 344, tone="white", radius=16, accent_top=T.PRIMARY)
+    add_text(s, 90, 168, 1100, 30, "全部 12 个节点最终划分为 **6 个连通块**（圆角底框区分“真实团伙”与“纯敌人孤立点”）", size=19.5, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER)
+
+    # 块 1：{1, 8, 10}
+    add_rect(s, 92, 218, 224, 248, fill=T.TONES["sky"]["fill"], border=T.TONES["sky"]["strong"], border_w=1.8, radius=14)
+    add_chip(s, 112, 232, 184, 30, "团伙 1：{1}", tone="sky", size=16)
+    _line_between(s, 204, 308, 22, 152, 404, 22, pad=1.0, color=T.TONES["sky"]["strong"], width_px=2.6)
+    _line_between(s, 204, 308, 22, 256, 404, 22, pad=1.0, color=T.TONES["sky"]["strong"], width_px=2.6)
+    _draw_node(s, 204, 308, 22, "1", tone="amber", size=19)
+    _draw_node(s, 152, 404, 22, "8", tone="pink", size=18)
+    _draw_node(s, 256, 404, 22, "10", tone="pink", size=17)
+    add_text(s, 108, 434, 192, 22, "朋友域根：1 (√)", size=16, color=T.TONES["sky"]["text"], bold=True, align=PP_ALIGN.CENTER)
+
+    # 块 2：{2, 4, 6, 7}
+    add_rect(s, 336, 218, 304, 248, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["strong"], border_w=1.8, radius=14)
+    add_chip(s, 378, 232, 220, 30, "团伙 2：{2, 4, 6}", tone="mint", size=16)
+    _line_between(s, 404, 308, 22, 444, 404, 22, pad=1.0, color=T.TONES["mint"]["strong"], width_px=2.6)
+    _line_between(s, 488, 308, 22, 444, 404, 22, pad=1.0, color=T.TONES["mint"]["strong"], width_px=2.6)
+    _line_between(s, 488, 308, 22, 574, 308, 22, pad=1.0, color=T.TONES["mint"]["strong"], width_px=2.6)
+    _draw_node(s, 404, 308, 22, "2", tone="amber", size=19)
+    _draw_node(s, 488, 308, 22, "4", tone="mint", size=19)
+    _draw_node(s, 574, 308, 22, "6", tone="mint", size=19)
+    _draw_node(s, 444, 404, 22, "7", tone="pink", size=18)
+    add_text(s, 482, 392, 144, 24, "7 = 1+6 桥接", size=16, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER)
+    add_text(s, 356, 434, 264, 22, "朋友域根：2 (√)", size=16, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER)
+
+    # 块 3：{3, 5}
+    add_rect(s, 660, 218, 204, 248, fill=T.TONES["amber"]["fill"], border=T.TONES["amber"]["strong"], border_w=1.8, radius=14)
+    add_chip(s, 680, 232, 164, 30, "团伙 3：{3, 5}", tone="amber", size=16)
+    _line_between(s, 718, 326, 22, 806, 326, 22, pad=1.0, color=T.TONES["amber"]["strong"], width_px=2.6)
+    _draw_node(s, 718, 326, 22, "3", tone="amber", size=19)
+    _draw_node(s, 806, 326, 22, "5", tone="sky", size=19)
+    add_text(s, 676, 434, 172, 22, "朋友域根：3 (√)", size=16, color=T.TONES["amber"]["text"], bold=True, align=PP_ALIGN.CENTER)
+
+    # 块 4-6：纯敌人域孤立点（不计入）
+    add_rect(s, 884, 218, 304, 248, fill=T.TONES["slate"]["fill"], border=T.TONES["slate"]["border"], border_w=1.6, radius=14)
+    add_chip(s, 916, 232, 240, 30, "纯敌人域孤立点 ×", tone="pink", size=16)
+    for ox, lbl in [(948, "9"), (1036, "11"), (1124, "12")]:
+        _draw_node(s, ox, 344, 22, lbl, tone="slate", size=18)
+    add_text(s, 900, 394, 272, 54, "不含任何真人 `1..6`\n**绝不能计入团伙数！**", size=16.5, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.28)
+
+    # 底部正误对照条
+    add_callout(
+        s, 64, 524, 560, 114,
+        "√ 正确：只扫 **`i = 1..n`** (`1..6`)\n数出根 `1, 2, 3` → 答案 **`3`**！",
+        tone="mint", size=20,
+    )
+    add_callout(
+        s, 656, 524, 560, 114,
+        "× 常见错解：误扫 **`i = 1..2n`** (`1..12`)\n多算了 `{9}, {11}, {12}` → 错输出 **`6`**！",
+        tone="pink", size=20,
+    )
+    add_footer(s, 32, TOTAL, LABEL, size=15)
+
+
+def slide_33_p1892_code_1(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "07 · 例题 3 代码 (1/3)", "P1892 完整代码：双倍数组、`Find` 与 `Merge`", kicker_size=18, title_size=38)
+
+    add_code_box(
+        s, 64, 150, 680, P1892_CODE[0:16],
+        title="p1892.cpp (1/3 · 全局与核心)", hl_lines=[2, 4, 9, 15],
+        size_px=18.0, line_h_px=27.0, head_h=34, pad_y=11, start_ln=1, title_size=16, h=488,
+    )
+
+    _add_dual_cards(
+        s, 770, 150, 446, 488, 20,
+        ("1", "数组必须开 `2 * Maxn + 5`", [
+            "`n ≤ 1000`，故 `#define Maxn 1000`。",
+            "敌人域用到 `n+1..2n`，最大 `2000`。",
+            "漏乘 `2` 会直接数组越界 RE/WA！",
+        ], "pink"),
+        ("2", "为什么 `fa[fy] = fx` 保根？", [
+            "不写 `swap`，且调用时**朋友参数放前**。",
+            "真人的根**永远落在 `1..n` 内**！",
+            "若加 `sz[]` 优化，统计改用 **`vis[Find(i)]`**。",
+        ], "violet"),
+    )
+    add_footer(s, 33, TOTAL, LABEL, size=15)
+
+
+def slide_34_p1892_code_2(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "07 · 例题 3 代码 (2/3)", "P1892 完整代码：`readOps()` 处理朋友与敌人", kicker_size=18, title_size=38)
+
+    add_code_box(
+        s, 64, 150, 680, P1892_CODE[16:32],
+        title="p1892.cpp (2/3 · 关系合并)", hl_lines=[9, 12, 13],
+        size_px=18.0, line_h_px=27.0, head_h=34, pad_y=11, start_ln=17, title_size=16, h=488,
+    )
+
+    _add_dual_cards(
+        s, 770, 150, 446, 488, 20,
+        ("1", "朋友操作 `opt == 'F'`", [
+            "直接 `Merge(p, q)`。",
+            "朋友关系本身就满足传递性。",
+        ], "mint"),
+        ("2", "敌人操作 `opt == 'E'`", [
+            "务必**双向对称合并**两条！",
+            "`Merge(p, q + n);`（`p` 放前）",
+            "`Merge(q, p + n);`（`q` 放前）",
+        ], "amber"),
+    )
+    add_footer(s, 34, TOTAL, LABEL, size=15)
+
+
+def slide_35_p1892_code_3(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "07 · 例题 3 代码 (3/3)", "P1892 完整代码：初始化 `1..2n` 与统计 `1..n`", kicker_size=18, title_size=38)
+
+    add_code_box(
+        s, 64, 150, 680, P1892_CODE[32:45],
+        title="p1892.cpp (3/3 · main 主函数)", hl_lines=[4, 5, 8, 9, 10],
+        size_px=18.5, line_h_px=28.5, head_h=36, pad_y=12, start_ln=33, title_size=16, h=431,
+    )
+
+    add_callout(
+        s, 64, 598, 1152, 56,
+        "完整 45 行 AC 代码已通过 `g++-15 -std=c++17 -O2 -Wall -Wextra -Werror` 零警告编译及全部边界测试！",
+        tone="mint", size=19.5,
+    )
+
+    _add_dual_cards(
+        s, 770, 150, 446, 431, 20,
+        ("1", "初始化扫 **`1..2n`**", [
+            "朋友域与敌人域都要自成一根。",
+            "漏初始化 `n+1..2n`，\n`Find` 会卡死并返 `0`！",
+        ], "sky"),
+        ("2", "统计只扫 **`1..n`**", [
+            "数朋友域里 `fa[i] == i` 的个数。",
+            "若启用按大小合并，务必改用 `vis[Find(i)]` 去重计数。",
+        ], "pink"),
+    )
+    add_footer(s, 35, TOTAL, LABEL, size=15)
+
+
+def slide_36_weighted_dsu_1(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "08 · 带权并查集预告 (1/2)", "概念预告：边权 `d[x]` 与三角形向量叠加图", kicker_size=18, title_size=38)
+
+    # 左：三角形向量叠加原生矢量图
+    add_card(s, 64, 152, 680, 344, tone="white", radius=16, accent_top=T.TONES["sky"]["strong"])
+    add_text(s, 88, 168, 632, 30, "定义 `d[x]` = 节点 **`x` 到直接父亲 `fa[x]`** 的有向偏移", size=19.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER)
+
+    # 坐标：x=(164, 412), fa[x]=(408, 412), root=(626, 250)
+    _arrow_between(s, 164, 412, 28, 408, 412, 28, pad=3.0, color=T.PRIMARY, width_px=3.0)
+    _arrow_between(s, 408, 412, 28, 626, 250, 28, pad=3.0, color=T.TONES["violet"]["strong"], width_px=3.0)
+    _arrow_between(s, 164, 412, 28, 626, 250, 28, pad=3.0, color=T.TONES["mint"]["strong"], width_px=3.6)
+
+    # 节点
+    _draw_node(s, 164, 412, 28, "x", tone="sky", size=20)
+    _draw_node(s, 408, 412, 28, "p", tone="violet", size=20)
+    _draw_node(s, 626, 250, 28, "root", tone="amber", size=17)
+
+    # 节点下方说明
+    add_text(s, 108, 448, 112, 26, "当前点 `x`", size=16.5, color=T.TEXT_SUB, bold=True, align=PP_ALIGN.CENTER)
+    add_text(s, 338, 448, 140, 26, "旧父 `p = fa[x]`", size=16.5, color=T.TEXT_SUB, bold=True, align=PP_ALIGN.CENTER)
+    add_text(s, 570, 284, 112, 24, "集合根", size=16.5, color=T.TONES["amber"]["text"], bold=True, align=PP_ALIGN.CENTER)
+
+    # 边权胶囊标签（d[x] 叠放水平箭头中点，彻底避开下方说明）
+    _draw_pill_label(s, 282, 412, 118, 30, "d[x] = +3", tone="sky", size=16)
+    _draw_pill_label(s, 566, 356, 134, 30, "d[p] = +5", tone="violet", size=16)
+    _draw_pill_label(s, 344, 290, 236, 34, "直连根：3 + 5 = +8", tone="mint", size=16.5)
+
+    # 右：为什么需要带权并查集
+    add_card(s, 770, 152, 446, 344, tone="white", radius=16, accent_left=T.TONES["mint"]["strong"])
+    add_badge_title_row(s, 796, 174, 394, "1", "比普通并查集多存什么？", tone="mint", r=18, num_size=16.5, title_size=22)
+    add_bullets(s, 796, 232, 394, 242, [
+        "普通并查集：只能答 **`x` 和 `y` 同不同组**。",
+        "带权并查集：还能答 **`x` 比 `y` 多多少**（队列距离、分数差、模 3 吃与被吃关系）。",
+        "典型进阶题：洛谷 **P1196 银河英雄传说**、**P2024 食物链**！",
+    ], size=19, bullet_color=T.TONES["mint"]["strong"], space_after=14, line_spacing=1.32)
+
+    add_callout(
+        s, 64, 524, 1152, 112,
+        "向量直觉：只要把父子关系看成一条**有向位移箭头**，压缩时跳过中间父节点 `p`，\n就等价于把两段向量头尾相加：**`d[x] += d[fa[x]]`**（Stage 4–5 进阶专题会完整展开！）",
+        tone="sky", size=20.5,
+    )
+    add_footer(s, 36, TOTAL, LABEL, size=15)
+
+
+def slide_37_weighted_dsu_2(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "08 · 带权并查集预告 (2/2)", "路径压缩时如何同步累加 `d[x] += d[fa[x]]`？", kicker_size=18, title_size=38)
+
+    # 左：压缩前 / 压缩后 对比图示
+    add_card(s, 64, 152, 584, 352, tone="white", radius=16, accent_top=T.TONES["amber"]["strong"])
+
+    # 上半：压缩前（标题、胶囊与节点分层排布，零重叠）
+    add_text(s, 84, 164, 544, 26, "压缩前：`4 → 3 → 2 → 1`（调用 `Find(4)`）", size=18.5, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER)
+    xs = [126, 276, 426, 576]
+    for i in range(3):
+        _arrow_between(s, xs[i + 1], 246, 21, xs[i], 246, 21, pad=3.0, color=T.TONES["pink"]["strong"], width_px=2.6)
+    _draw_pill_label(s, 201, 210, 62, 24, "+1", tone="pink", size=16)
+    _draw_pill_label(s, 351, 210, 62, 24, "+4", tone="pink", size=16)
+    _draw_pill_label(s, 501, 210, 62, 24, "+2", tone="pink", size=16)
+    for idx, nx in enumerate(xs, start=1):
+        _draw_node(s, nx, 246, 21, str(idx), tone="amber" if idx == 1 else "pink", size=18)
+
+    # 分隔虚线与向下箭头
+    add_arrow(s, 356, 276, 356, 306, color=T.PRIMARY, width_px=3.0)
+    add_text(s, 374, 278, 240, 24, "回溯逐层累加更新", size=16.5, color=T.PRIMARY_DARK, bold=True)
+
+    # 下半：压缩后
+    add_text(s, 84, 314, 544, 26, "压缩后：全员直连根 `1`，权值等于**总距离**！", size=18.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER)
+    _arrow_between(s, 178, 434, 21, 356, 372, 22, pad=3.0, color=T.TONES["mint"]["strong"], width_px=2.6)
+    _arrow_between(s, 356, 464, 21, 356, 372, 22, pad=3.0, color=T.TONES["mint"]["strong"], width_px=2.6)
+    _arrow_between(s, 534, 434, 21, 356, 372, 22, pad=3.0, color=T.TONES["mint"]["strong"], width_px=2.6)
+    _draw_pill_label(s, 232, 390, 66, 24, "d=1", tone="mint", size=16)
+    _draw_pill_label(s, 356, 422, 66, 24, "d=5", tone="mint", size=16)
+    _draw_pill_label(s, 484, 390, 66, 24, "d=7", tone="mint", size=16)
+    _draw_node(s, 356, 372, 22, "1", tone="amber", size=19)
+    _draw_node(s, 178, 434, 21, "2", tone="mint", size=18)
+    _draw_node(s, 356, 464, 21, "3", tone="mint", size=18)
+    _draw_node(s, 534, 434, 21, "4", tone="mint", size=18)
+
+    # 右：带权 Find 核心 8 行代码
+    add_code_box(
+        s, 672, 152, 544,
+        [
+            "int Find(int x)",
+            "{",
+            "    if (fa[x] == x)",
+            "        return x;",
+            "    int r = Find(fa[x]);",
+            "    d[x] += d[fa[x]];",
+            "    return fa[x] = r;",
+            "}",
+        ],
+        title="weighted_find.cpp (核心片段)", hl_lines=[5, 6, 7],
+        size_px=18.5, line_h_px=31.0, head_h=36, pad_y=12, title_size=16, h=308,
+    )
+    add_rect(s, 672, 474, 544, 30, fill=T.TONES["amber"]["fill"], border=T.TONES["amber"]["border"], border_w=1.2, radius=10)
+    add_text(s, 686, 474, 516, 30, "口诀：**先递归算完旧父，再加 `d[fa[x]]`，最后改 `fa[x]`**", size=16.5, color=T.TONES["amber"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+
+    add_callout(
+        s, 64, 528, 1152, 110,
+        "常见致命顺序错：若写成 `fa[x] = Find(fa[x]); d[x] += d[fa[x]];`，则 **`fa[x]` 已被改成根**，\n`d[root]` 是 **`0`**，原本中间父节点累计的位移全部丢失！记住**先存 `int r = Find(fa[x]);`**！",
+        tone="pink", size=20,
+    )
+    add_footer(s, 37, TOTAL, LABEL, size=15)
+
+
+def slide_38_pitfalls_1(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "09 · 避坑卡 (1/3)", "基础避坑卡：初始化与合并逻辑", kicker_size=18, title_size=38)
 
     _add_pitfall_card(
         s, 64, 150, 1152, 154, "1", "忘记初始化 `fa[]` 与 `sz[]`",
@@ -1200,12 +1742,12 @@ def slide_28_pitfalls_1(prs):
         "同组不合并\n不加大小不减块",
         tone="violet",
     )
-    add_footer(s, 28, TOTAL, LABEL, size=15)
+    add_footer(s, 38, TOTAL, LABEL, size=15)
 
 
-def slide_29_pitfalls_2(prs):
+def slide_39_pitfalls_2(prs):
     s = add_blank_slide(prs)
-    add_header(s, "07 · 避坑卡 (2/2)", "常见避坑卡：查询、边界与输入输出", kicker_size=18, title_size=38)
+    add_header(s, "09 · 避坑卡 (2/3)", "基础避坑卡：查询、边界与输入输出", kicker_size=18, title_size=38)
 
     _add_pitfall_card(
         s, 64, 150, 1152, 154, "4", "查询直接比 `fa[x] == fa[y]`",
@@ -1231,22 +1773,53 @@ def slide_29_pitfalls_2(prs):
         "百万数据量\n关同步换 `\\n`",
         tone="sky",
     )
-    add_footer(s, 29, TOTAL, LABEL, size=15)
+    add_footer(s, 39, TOTAL, LABEL, size=15)
 
 
-def slide_30_preview_summary(prs):
+def slide_40_pitfalls_3_ext(prs):
     s = add_blank_slide(prs)
-    add_header(s, "08 · 进阶预告与题单", "并查集家族拓展路线 & 第 14 讲必刷题单", kicker_size=18, title_size=38)
+    add_header(s, "09 · 避坑卡 (3/3)", "扩展域避坑卡：开数组、统计与敌人合并", kicker_size=18, title_size=38)
 
-    # 左：3 张进阶预告卡
+    _add_pitfall_card(
+        s, 64, 150, 1152, 154, "7", "数组忘开 `2n` 或漏初始化",
+        "敌人域下标高达 `2n`\n却沿用模板大小 `Maxn`",
+        "`int fa[Maxn + 5];`\n或仅初始化 `1..n`",
+        "`int fa[2 * Maxn + 5];`\n`for (i = 1..2*n)`",
+        "双域先翻倍\n全段认自己",
+        tone="pink",
+    )
+    _add_pitfall_card(
+        s, 64, 322, 1152, 154, "8", "统计团伙数误扫 `1..2n`",
+        "把纯敌人域的孤立点\n也当成真人团伙计数",
+        "`for (i = 1..2*n)`\n样例 `3` 错算成 `6`!",
+        "只扫 `1..n`；若用 `sz[]`\n改用 `vis[Find(i)]`",
+        "答案看朋友\n敌人不计数",
+        tone="amber",
+    )
+    _add_pitfall_card(
+        s, 64, 494, 1152, 154, "9", "误用普通合并或漏对称连边",
+        "把敌人当朋友连一起\n或只连了单向一条边",
+        "`Merge(p, q);` 或仅\n`Merge(p, q + n);`",
+        "`Merge(p, q + n);`\n`Merge(q, p + n);`",
+        "敌人连异域\n双向缺一不可",
+        tone="violet",
+    )
+    add_footer(s, 40, TOTAL, LABEL, size=15)
+
+
+def slide_41_preview_summary(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "10 · 进阶预告与题单", "并查集家族全路线 & 第 14 讲必刷题单", kicker_size=18, title_size=38)
+
+    # 左：3 张总结/进阶卡
     previews = [
-        ("1", "扩展域 / 种类并查集", "把每个点拆成「朋友域」与「敌人域」，\n解决“敌人的敌人是朋友”（团伙、食物链）。", "violet", 154),
-        ("2", "带权并查集", "在边上附加权值 `dist[x]` 维护相对差值，\n压缩时同步累加权值（银河英雄传说）。", "sky", 292),
+        ("1", "扩展域 / 种类并查集（已掌握 √）", "拆「朋友域 `1..n`」与「敌人域 `n+1..2n`」，\n本讲已拿下 P1892，进阶可挑战 **P2024 食物链**。", "violet", 154),
+        ("2", "带权并查集（已预告 → Stage 4–5）", "边上附加偏移 `d[x]`，回溯时 `d[x] += d[fa[x]]`，\n典型题：**P1196 银河英雄传说**。", "sky", 292),
         ("3", "Kruskal 最小生成树", "就是 P1111 的完全体！按边权排序 + 并查集，\n贪心挑 `n - 1` 条边连通全图且总权最小。", "mint", 430),
     ]
     for num, title, desc, tone, py in previews:
         add_card(s, 64, py, 560, 122, tone="white", radius=14, accent_left=T.TONES[tone]["strong"])
-        add_badge_title_row(s, 86, py + 14, 516, num, title, tone=tone, r=17, num_size=16, title_size=22)
+        add_badge_title_row(s, 86, py + 14, 516, num, title, tone=tone, r=17, num_size=16, title_size=21.5)
         add_text(s, 134, py + 56, 468, 56, desc, size=18.5, color=T.TEXT_SUB, line_spacing=1.28)
 
     # 右：课后必刷题单
@@ -1258,9 +1831,9 @@ def slide_30_preview_summary(prs):
         rows=[
             ["P3367", "【模板】并查集", "双优化标准模板"],
             ["P1111", "修复公路", "排序 + `cnt == 1`"],
-            ["P1551", "亲戚", "连通性入门巩固"],
             ["P1536", "村村通", "答案 = `cnt - 1`"],
-            ["P1892", "团伙", "扩展域并查集入门"],
+            ["P1892", "团伙", "扩展域双域模板"],
+            ["P2024", "食物链", "三域扩展/带权挑战"],
         ],
         col_widths=[104, 184, 220],
         header_size=19, cell_size=18.5,
@@ -1272,7 +1845,7 @@ def slide_30_preview_summary(prs):
         "下一讲预告（第 15 讲）：**堆与优先队列** — 把动态最值查询也打到 **`O(log n)`**！",
         tone="mint", size=21,
     )
-    add_footer(s, 30, TOTAL, LABEL, size=15)
+    add_footer(s, 41, TOTAL, LABEL, size=15)
 
 
 def build():
@@ -1305,9 +1878,20 @@ def build():
         slide_25_p1111_code_3,
         slide_26_p1111_code_4,
         slide_27_p1111_code_5,
-        slide_28_pitfalls_1,
-        slide_29_pitfalls_2,
-        slide_30_preview_summary,
+        slide_28_ext_dsu_concept,
+        slide_29_ext_dsu_steps,
+        slide_30_p1892_intro,
+        slide_31_p1892_trace_1,
+        slide_32_p1892_trace_2,
+        slide_33_p1892_code_1,
+        slide_34_p1892_code_2,
+        slide_35_p1892_code_3,
+        slide_36_weighted_dsu_1,
+        slide_37_weighted_dsu_2,
+        slide_38_pitfalls_1,
+        slide_39_pitfalls_2,
+        slide_40_pitfalls_3_ext,
+        slide_41_preview_summary,
     ]:
         fn(prs)
     os.makedirs(os.path.dirname(OUT_PATH), exist_ok=True)

@@ -1,4 +1,4 @@
-"""生成第 16 讲 PPTX：树状数组与线段树入门（CinnamoFan 天空浅蓝白主题，46 页投影大字旗舰版）."""
+"""生成第 16 讲 PPTX：树状数组与线段树入门（CinnamoFan 天空浅蓝白主题，61 页投影大字旗舰版）."""
 
 import os
 import sys
@@ -28,7 +28,7 @@ from ppt_kit.components import (
     new_deck,
 )
 
-TOTAL = 46
+TOTAL = 61
 LABEL = "CinnamoFan · C++ 算法竞赛课程 · 第 16 讲"
 OUT_PATH = os.path.join(ROOT, "docs", "teaching", "courseware", "16-树状数组与线段树入门.pptx")
 LOGO_PATH = os.path.join(ROOT, "scripts", "ppt_kit", "assets", "logo_circle.png")
@@ -241,6 +241,168 @@ P3372_CODE = [
     "}",
 ]
 
+P1908_CODE = [
+    "#include <bits/stdc++.h>",
+    "#define Maxn 500000",
+    "using namespace std;",
+    "typedef long long ll;",
+    "int n, m, a[Maxn + 5], b[Maxn + 5];",
+    "ll t[Maxn + 5];",
+    "int lowbit(int x)",
+    "{",
+    "    return x & -x;",
+    "}",
+    "void add(int x, ll v)",
+    "{",
+    "    for (; x <= m; x += lowbit(x))",
+    "        t[x] += v;",
+    "}",
+    "ll ask(int x)",
+    "{",
+    "    ll ret = 0;",
+    "    for (; x > 0; x -= lowbit(x))",
+    "        ret += t[x];",
+    "    return ret;",
+    "}",
+    "int main()",
+    "{",
+    "    ios::sync_with_stdio(false);",
+    "    cin.tie(0);",
+    "    cin >> n;",
+    "    for (int i = 1; i <= n; i++)",
+    "    {",
+    "        cin >> a[i];",
+    "        b[i] = a[i];",
+    "    }",
+    "    sort(b + 1, b + n + 1);",
+    "    m = unique(b + 1, b + n + 1) - b - 1;",
+    "    ll ans = 0;",
+    "    for (int i = 1; i <= n; i++)",
+    "    {",
+    "        int rk = lower_bound(b + 1, b + m + 1, a[i]) - b;",
+    "        add(rk, 1);",
+    "        ans += i - ask(rk);",
+    "    }",
+    "    cout << ans << '\\n';",
+    "    return 0;",
+    "}",
+]
+
+P3373_CODE = [
+    "#include <bits/stdc++.h>",
+    "#define Maxn 100000",
+    "using namespace std;",
+    "typedef long long ll;",
+    "int n, q;",
+    "ll mod, a[Maxn + 5];",
+    "struct node",
+    "{",
+    "    int l, r;",
+    "    ll sum, mul, add;",
+    "} t[Maxn << 2];",
+    "void pushup(int u)",
+    "{",
+    "    t[u].sum = (t[u << 1].sum + t[u << 1 | 1].sum) % mod;",
+    "}",
+    "void apply(int u, ll m, ll d)",
+    "{",
+    "    ll len = t[u].r - t[u].l + 1;",
+    "    t[u].sum = (t[u].sum * m + len * d) % mod;",
+    "    t[u].mul = t[u].mul * m % mod;",
+    "    t[u].add = (t[u].add * m + d) % mod;",
+    "}",
+    "void pushdown(int u)",
+    "{",
+    "    if (t[u].mul == 1 && t[u].add == 0)",
+    "        return;",
+    "    apply(u << 1, t[u].mul, t[u].add);",
+    "    apply(u << 1 | 1, t[u].mul, t[u].add);",
+    "    t[u].mul = 1;",
+    "    t[u].add = 0;",
+    "}",
+    "void build(int u, int l, int r)",
+    "{",
+    "    t[u] = {l, r, a[l] % mod, 1, 0};",
+    "    if (l == r)",
+    "        return;",
+    "    int mid = (l + r) >> 1;",
+    "    build(u << 1, l, mid);",
+    "    build(u << 1 | 1, mid + 1, r);",
+    "    pushup(u);",
+    "}",
+    "void updateMul(int u, int L, int R, ll v)",
+    "{",
+    "    if (L <= t[u].l && t[u].r <= R)",
+    "    {",
+    "        apply(u, v, 0);",
+    "        return;",
+    "    }",
+    "    pushdown(u);",
+    "    int mid = (t[u].l + t[u].r) >> 1;",
+    "    if (L <= mid)",
+    "        updateMul(u << 1, L, R, v);",
+    "    if (R > mid)",
+    "        updateMul(u << 1 | 1, L, R, v);",
+    "    pushup(u);",
+    "}",
+    "void updateAdd(int u, int L, int R, ll v)",
+    "{",
+    "    if (L <= t[u].l && t[u].r <= R)",
+    "    {",
+    "        apply(u, 1, v);",
+    "        return;",
+    "    }",
+    "    pushdown(u);",
+    "    int mid = (t[u].l + t[u].r) >> 1;",
+    "    if (L <= mid)",
+    "        updateAdd(u << 1, L, R, v);",
+    "    if (R > mid)",
+    "        updateAdd(u << 1 | 1, L, R, v);",
+    "    pushup(u);",
+    "}",
+    "ll query(int u, int L, int R)",
+    "{",
+    "    if (L <= t[u].l && t[u].r <= R)",
+    "        return t[u].sum;",
+    "    pushdown(u);",
+    "    int mid = (t[u].l + t[u].r) >> 1;",
+    "    ll ret = 0;",
+    "    if (L <= mid)",
+    "        ret = (ret + query(u << 1, L, R)) % mod;",
+    "    if (R > mid)",
+    "        ret = (ret + query(u << 1 | 1, L, R)) % mod;",
+    "    return ret;",
+    "}",
+    "int main()",
+    "{",
+    "    ios::sync_with_stdio(false);",
+    "    cin.tie(0);",
+    "    cin >> n >> q >> mod;",
+    "    for (int i = 1; i <= n; i++)",
+    "        cin >> a[i];",
+    "    build(1, 1, n);",
+    "    while (q--)",
+    "    {",
+    "        int op, l, r;",
+    "        ll v;",
+    "        cin >> op >> l >> r;",
+    "        if (op == 1)",
+    "        {",
+    "            cin >> v;",
+    "            updateMul(1, l, r, v % mod);",
+    "        }",
+    "        else if (op == 2)",
+    "        {",
+    "            cin >> v;",
+    "            updateAdd(1, l, r, v % mod);",
+    "        }",
+    "        else",
+    "            cout << query(1, l, r) << '\\n';",
+    "    }",
+    "    return 0;",
+    "}",
+]
+
 
 # =====================================================================
 # 共享投影大字布局辅助函数
@@ -442,7 +604,7 @@ def slide_01_cover(prs):
 
     add_rect(s, 754, 492, 428, 44, fill=T.TONES["sky"]["fill"], border=T.TONES["sky"]["border"], radius=10)
     add_text(s, 762, 492, 412, 44, "单点改 / 区间改 / 区间查 全程 **`O(log n)`**", size=17, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
-    add_chip(s, 754, 548, 428, 40, "配套：洛谷 P3374 & P3368 & P3372", tone="amber", size=16.5)
+    add_chip(s, 754, 548, 428, 40, "P3374 · P3368 · P1908 · P3372 · P3373", tone="amber", size=16.0)
 
 
 def slide_02_roadmap(prs):
@@ -451,9 +613,9 @@ def slide_02_roadmap(prs):
 
     cards = [
         ("01", "`lowbit` 与树状数组", "吃透 `x & -x` 二进制规律，\n画通 `t[1..8]` 叠层管辖图与 `add / ask`。", "mint", 64, 156),
-        ("02", "差分扩展与 P3374 模板", "联动差分实现区间加单点查（P3368），\n逐行精讲 AC 洛谷 P3374！", "sky", 656, 156),
-        ("03", "线段树 5 函数与懒标记", "理解 `4n` 堆式编号、`pushup`、`build`、\n`query`、`pushdown` 与 `update`。", "violet", 64, 356),
-        ("04", "P3372 全 93 行与避坑", "100% 对齐 `线段树.cpp` 大字逐行拆解，\n附 6 张四段式避坑卡与题单！", "amber", 656, 356),
+        ("02", "差分与逆序对（P3368/P1908）", "差分实现区间加单点查，\n离散化 + 桶 BIT 精确统计逆序对！", "sky", 656, 156),
+        ("03", "线段树 5 函数与懒标记", "理解 `4n` 堆式编号、`pushup`、`build`、\n`query`、`pushdown` 与 P3372 原版模板。", "violet", 64, 356),
+        ("04", "双懒标记 P3373 与避坑", "乘加双标记顺序推导与完整代码，\n附 6 张四段式避坑卡与题单！", "amber", 656, 356),
     ]
     for num, title, desc, tone, x, y in cards:
         add_card(s, x, y, 560, 174, tone="white", radius=16, accent_left=T.TONES[tone]["strong"])
@@ -941,7 +1103,166 @@ def slide_17_p3374_code3(prs):
 
 
 # =====================================================================
-# Part 2: 线段树原理与 5 大函数 (Slides 18–28)
+# Part 1.5: 树状数组求逆序对（离散化 + BIT，洛谷 P1908）(Slides 18–22)
+# =====================================================================
+def slide_p1908_intro(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "05B · 例题：P1908 逆序对", "值域达 `10^{9}`？离散化三步曲 + 桶 BIT")
+
+    add_card(s, 64, 152, 560, 272, tone="white", radius=16, accent_left=T.PRIMARY)
+    add_badge_title_row(s, 92, 176, 504, "题", "什么是逆序对？（`n ≤ 5 × 10^{5}`）", tone="sky", r=19, num_size=17, title_size=22.5)
+    add_bullets(s, 92, 232, 504, 178, [
+        "满足 **`i < j`** 且 **`a[i] > a[j]`** 的下标对 `(i, j)`。",
+        "数值范围 **`|a[i]| ≤ 10^{9}`**，不能直接开桶数组。",
+        "答案上限约 **`1.25 × 10^{11}`**，**必开 `ll`** 防爆！",
+    ], size=19.0, bullet_color=T.PRIMARY, space_after=13, line_spacing=1.30)
+
+    add_card(s, 656, 152, 560, 272, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_badge_title_row(s, 684, 176, 504, "法", "离散化三步曲（保序压缩值域）", tone="mint", r=19, num_size=17, title_size=22.5)
+    add_bullets(s, 684, 232, 504, 178, [
+        "① **排序**：`sort(b + 1, b + n + 1)`。",
+        "② **去重**：`m = unique(b + 1, b + n + 1) - b - 1`。",
+        "③ **排名**：`lower_bound(b + 1, b + m + 1, x) - b`。",
+    ], size=17.5, bullet_color=T.TONES["mint"]["strong"], space_after=15, line_spacing=1.30)
+
+    add_card(s, 64, 446, 1152, 118, tone="amber", radius=14, accent_left=T.TONES["amber"]["strong"])
+    add_chip(s, 88, 485, 162, 40, "核心计数公式", tone="amber", size=17)
+    add_text(s, 270, 456, 924, 98, "从左到右遍历第 `i` 个数：先 **`add(rk, 1)`** 把它放进值域桶，`ask(rk)` 统计已插入且 **`≤ a[i]`** 的个数，\n因此前面**严格大于 `a[i]`** 的个数 = **`i - ask(rk)`**（包含自身后，等值元素已被 `ask(rk)` 减掉）！", size=19.5, color=T.TEXT, bold=False, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.36)
+
+    add_callout(s, 64, 582, 1152, 68, "为什么必须先 `sort` 再 **`unique`**？去重后相等元素共享**同一排名 `rk`**，避免桶浪费且绝不把相等对误算为逆序对！", tone="violet", size=19.5)
+    _ftr(s, 18)
+
+
+def slide_p1908_diagram(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "05B · P1908 过程图解", "桶 BIT 逐个插入演示：`[5, 2, 4, 1, 3]`")
+
+    # 顶栏图例与原序列排名映射
+    add_card(s, 64, 144, 1152, 54, tone="sky", radius=12)
+    add_text(s, 84, 144, 620, 54, "排序去重 `b = [1, 2, 3, 4, 5]` → 排名 `rk = [5, 2, 4, 1, 3]`", size=18.5, color=T.PRIMARY_DARK, bold=True, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+    add_chip(s, 728, 154, 146, 34, "新插入 rk", tone="sky", size=16)
+    add_chip(s, 888, 154, 146, 34, "已插 ≤ rk", tone="mint", size=16)
+    add_chip(s, 1048, 154, 152, 34, "已插 > rk ★", tone="pink", size=16)
+
+    # 5 行逐步状态矢量图（主体 y = 212..556）
+    add_card(s, 64, 212, 1152, 352, tone="white", radius=16)
+
+    # 列头
+    add_text(s, 84, 222, 198, 28, "当前读入元素", size=16.5, color=T.TEXT_MUTED, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+    bx0, cw, gap = 310, 68, 10
+    for k in range(5):
+        add_text(s, bx0 + k * (cw + gap), 222, cw, 28, f"桶[{k+1}]", size=16, color=T.TEXT_MUTED, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
+    add_text(s, 718, 222, 234, 28, "查询 `i - ask(rk)`", size=16.5, color=T.TEXT_MUTED, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+    add_text(s, 962, 222, 236, 28, "新增逆序对", size=16.5, color=T.TEXT_MUTED, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+
+    # 5 行数据：i, val, rk, bucket_vals, ask_val, new_inv, pairs_txt
+    rows = [
+        (1, 5, 5, [0, 0, 0, 0, 1], 1, 0, "无"),
+        (2, 2, 2, [0, 1, 0, 0, 1], 1, 1, "(5,2)"),
+        (3, 4, 4, [0, 1, 0, 1, 1], 2, 1, "(5,4)"),
+        (4, 1, 1, [1, 1, 0, 1, 1], 1, 3, "(5,1)(2,1)(4,1)"),
+        (5, 3, 3, [1, 1, 1, 1, 1], 3, 2, "(5,3)(4,3)"),
+    ]
+    for ri, (i_idx, val, rk, cnts, ask_v, inv_v, pairs_t) in enumerate(rows):
+        ry = 258 + ri * 60
+        # 左侧输入标签
+        add_rect(s, 84, ry, 198, 46, fill=T.TONES["slate"]["fill"], border=T.TONES["slate"]["border"], border_w=1.2, radius=9)
+        add_text(s, 88, ry, 190, 46, f"i={i_idx}: a={val} (rk={rk})", size=16.5, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE, line_spacing=1.0)
+
+        # 矢量箭头指向桶阵列
+        add_arrow(s, 286, ry + 23, 306, ry + 23, color=T.PRIMARY_LIGHT, width_px=2.0)
+
+        # 5 个桶格
+        for k in range(5):
+            cx = bx0 + k * (cw + gap)
+            cval = cnts[k]
+            col_rk = k + 1
+            if col_rk == rk:
+                tn_k, bw_k = "sky", 2.4
+            elif cval == 1 and col_rk > rk:
+                tn_k, bw_k = "pink", 2.2
+            elif cval == 1 and col_rk < rk:
+                tn_k, bw_k = "mint", 1.8
+            else:
+                tn_k, bw_k = "white", 1.2
+            tn = T.TONES[tn_k]
+            add_rect(s, cx, ry, cw, 46, fill=tn["fill"], border=tn["strong"] if tn_k != "white" else T.CARD_BORDER, border_w=bw_k, radius=9)
+            add_text(s, cx, ry, cw, 46, str(cval), size=18.5, color=tn["text"] if cval == 1 else T.TEXT_MUTED, bold=(cval == 1), align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE, line_spacing=1.0)
+
+        # 右侧公式与新增逆序对
+        add_arrow(s, 694, ry + 23, 714, ry + 23, color=T.TONES["pink"]["strong"] if inv_v > 0 else T.CARD_BORDER, width_px=2.0)
+        add_rect(s, 718, ry, 234, 46, fill=T.TONES["white"]["fill"], border=T.CARD_BORDER, border_w=1.2, radius=9)
+        add_text(s, 722, ry, 226, 46, f"{i_idx} - ask({rk}) = {i_idx} - {ask_v} = {inv_v}", size=16.5, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE, line_spacing=1.0)
+
+        p_tone = "pink" if inv_v > 0 else "slate"
+        add_rect(s, 962, ry, 236, 46, fill=T.TONES[p_tone]["fill"], border=T.TONES[p_tone]["border"], border_w=1.2, radius=9)
+        add_text(s, 966, ry, 228, 46, f"+{inv_v}  {pairs_t}", size=16.0, color=T.TONES[p_tone]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE, line_spacing=1.0)
+
+    # 底部总计与重复元素注记（左右双卡）
+    add_card(s, 64, 580, 560, 74, tone="mint", radius=14, accent_left=T.TONES["mint"]["strong"])
+    add_text(s, 88, 586, 514, 62, "总逆序对 = **`0 + 1 + 1 + 3 + 2 = 7`**\n（每一行粉色格子数之和，恰好等于 **`7`**！）", size=18.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.28)
+
+    add_card(s, 656, 580, 560, 74, tone="amber", radius=14, accent_left=T.TONES["amber"]["strong"])
+    add_text(s, 680, 586, 514, 62, "重复值如 `[2, 2, 1]`：`unique` 后 `b=[1,2]`，\n第二个 `2` 的 `rk=2`，`2 - ask(2) = 0`，**不误计！**", size=17.5, color=T.TONES["amber"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.28)
+    _ftr(s, 19)
+
+
+def slide_p1908_code1(prs):
+    _code_split_slide(
+        prs, 20, "05B · P1908 完整代码 (1/3)", "P1908 第 1–15 行：桶数组与 `add`",
+        P1908_CODE[:15],
+        start_ln=1, code_title="p1908_inv.cpp (1/3)", hl_lines=[5, 6, 13, 14],
+        card1=("1", "两个原数组 `a[]` 与 `b[]`", [
+            "`a[]` 保留**原始顺序**用于遍历。",
+            "`b[]` 专门拿去排序去重，构建值域字典！",
+        ], "sky", 19.5),
+        card2=("2", "循环上限从 `n` 改为 `m`", [
+            "`m` 是去重后**不同元素个数**（`m ≤ n`）。",
+            "桶 BIT 只维护下标 **`1..m`**，紧凑又快！",
+        ], "mint", 19.5),
+        code_w=626, size_px=18.0, line_h_px=28.0, head_h=36, pad_y=12, code_y=152, card1_h=230,
+        bottom_left=None,
+    )
+
+
+def slide_p1908_code2(prs):
+    _code_split_slide(
+        prs, 21, "05B · P1908 完整代码 (2/3)", "P1908 第 16–32 行：`ask` 与读入备份",
+        P1908_CODE[15:32],
+        start_ln=16, code_title="p1908_inv.cpp (2/3)", hl_lines=[3, 4, 10, 11, 15, 16],
+        card1=("1", "`ask(x)` 与快读保持一致", [
+            "完全复用 `P3374` 的 **`ask(x)`** 前缀求和模板。",
+            "`n ≤ 5 × 10^{5}` 必加 `sync_with_stdio(false)`。",
+        ], "mint", 19.5),
+        card2=("2", "边读入边备份 `b[i] = a[i]`", [
+            "严格使用 **`1-indexed`**，方便 `b + 1` 排序与去重。",
+            "数组大小 `Maxn + 5`，防越界零风险。",
+        ], "sky", 19.5),
+        code_w=594, size_px=17.5, line_h_px=25.5, head_h=34, pad_y=10, code_y=146, card1_h=234,
+        bottom_left=None,
+    )
+
+
+def slide_p1908_code3(prs):
+    _code_split_slide(
+        prs, 22, "05B · P1908 完整代码 (3/3)", "P1908 第 33–44 行：离散化与统计 `ans`",
+        P1908_CODE[32:],
+        start_ln=33, code_title="p1908_inv.cpp (3/3)", hl_lines=[1, 2, 3, 6, 7, 8],
+        card1=("1", "离散化三步曲（第 33–38 行）", [
+            "`sort` + `unique` 后 **`m`** 是严格递增元素数。",
+            "`lower_bound(..., a[i]) - b` 直接得到 **`1..m`** 排名！",
+        ], "sky", 19.0),
+        card2=("2", "防爆 `ll` 与重复元素验证", [
+            "**`ll ans = 0;`** 防 `1.25 × 10^{11}` 爆 `int`。",
+            "样例 `[5,4,2,6,3,1]` 输出 **`11`**，全降序亦零溢出！",
+        ], "mint", 19.0),
+        code_w=706, size_px=18.0, line_h_px=28.5, head_h=36, pad_y=12, code_y=152, card1_h=228,
+        bottom_left=("**复杂度**：时间 **`O(n log n)`**，空间 **`O(n)`**！\n先 `add(rk, 1)` 再 `i - ask(rk)`，相等值**绝不计入**逆序对！", "amber", 18.5),
+    )
+
+
+# =====================================================================
+# Part 3: 线段树原理与 5 大函数 (Slides 23–33)
 # =====================================================================
 def slide_18_why_segtree(prs):
     s = add_blank_slide(prs)
@@ -964,7 +1285,7 @@ def slide_18_why_segtree(prs):
     ], size=20, bullet_color=T.PRIMARY, space_after=15, line_spacing=1.36)
 
     add_callout(s, 64, 544, 1152, 96, "学习策略：**树状数组当“快刀”，线段树当“万能瑞士军刀”！**\n下面按经典模板 5 大函数（**`pushup` / `pushdown` / `build` / `update` / `query`**）逐一吃透！", tone="sky", size=20.5)
-    _ftr(s, 18)
+    _ftr(s, 23)
 
 
 def slide_19_segtree_struct(prs):
@@ -995,7 +1316,7 @@ def slide_19_segtree_struct(prs):
     add_text(s, 808, 174, 368, 66, "左儿子：**`u << 1`**（即 `2u`）\n右儿子：**`u << 1 | 1`**（即 `2u + 1`）", size=18, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.32)
 
     add_callout(s, 64, 582, 1152, 68, "根节点固定为 **`u = 1`**，管辖整段 `[1, n]`；每个非叶子节点均从 **`mid = (l + r) >> 1`** 一分为二！", tone="sky", size=20)
-    _ftr(s, 19)
+    _ftr(s, 24)
 
 
 def slide_20_why_4n(prs):
@@ -1029,12 +1350,12 @@ def slide_20_why_4n(prs):
         aligns=[PP_ALIGN.CENTER] * 5,
         row_tones=["amber"],
     )
-    _ftr(s, 20)
+    _ftr(s, 25)
 
 
 def slide_21_node_pushup(prs):
     _code_split_slide(
-        prs, 21, "07 · 核心函数 1：`pushup`", "结构体设计 `struct node` 与上传汇总",
+        prs, 26, "07 · 核心函数 1：`pushup`", "结构体设计 `struct node` 与上传汇总",
         [
             "struct node",
             "{",
@@ -1057,13 +1378,13 @@ def slide_21_node_pushup(prs):
             "以后题目改成**区间最大值**，只需把 `+` 换成 `max(...)`！",
         ], "mint", 19.5),
         code_w=560, size_px=18.0, line_h_px=28.5, head_h=36, pad_y=14, code_y=154, card1_h=236,
-        bottom_left=("**注**：第 30 页保留 `线段树.cpp` 原版单行写法！", "violet", 19.0),
+        bottom_left=("**注**：第 35 页保留 `线段树.cpp` 原版单行写法！", "violet", 19.0),
     )
 
 
 def slide_22_build_code(prs):
     _code_split_slide(
-        prs, 22, "07 · 核心函数 2：`build`", "递归建树 `build(u, l, r)` 逐行拆解",
+        prs, 27, "07 · 核心函数 2：`build`", "递归建树 `build(u, l, r)` 逐行拆解",
         [
             "void build(int u, int l, int r)",
             "{",
@@ -1122,7 +1443,7 @@ def slide_23_build_complexity(prs):
         "线段树 **`build`**：严格 **`O(n)`**！",
         "对比：BIT 逐点 `add` 建树是 `O(n log n)`。",
     ], size=20, bullet_color=T.TONES["mint"]["strong"], space_after=10, line_spacing=1.35)
-    _ftr(s, 23)
+    _ftr(s, 28)
 
 
 def slide_24_query_tree(prs):
@@ -1151,12 +1472,12 @@ def slide_24_query_tree(prs):
     add_text(s, 854, 174, 316, 66, "绿色：完全包含 → 直接返回!\n橙色：部分相交 → 先 `pushdown` 再拆", size=16.5, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.35)
 
     add_callout(s, 64, 582, 1152, 68, "返回总和：**`5 + 4 + 2 = 11`**！数学可证：任意查询 `[L, R]` 在树的**每一层最多访问 4 个节点** → 总时间 **`O(log n)`**！", tone="mint", size=20)
-    _ftr(s, 24)
+    _ftr(s, 29)
 
 
 def slide_25_query_code(prs):
     _code_split_slide(
-        prs, 25, "07 · 核心函数 3：`query`", "区间查询 `query(u, L, R)` 黄金三步",
+        prs, 30, "07 · 核心函数 3：`query`", "区间查询 `query(u, L, R)` 黄金三步",
         [
             "ll query(int u, int L, int R)",
             "{",
@@ -1212,7 +1533,7 @@ def slide_26_lazy_concept(prs):
     add_card(s, 64, 494, 1152, 150, tone="amber", radius=16, accent_left=T.TONES["amber"]["strong"])
     add_chip(s, 92, 520, 152, 38, "生活神比喻", tone="amber", size=17.5)
     add_text(s, 92, 566, 1096, 62, "老板给某部门全体每人发 100 元：**懒老板**只改“部门总工资表”，在经理门口贴条 **`欠每人 100`**。\n只有以后有人真要查某员工工资时，经理才撕掉纸条把钱发给下级小组 —— **这就是 `pushdown`！**", size=19.8, color=T.TEXT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.38)
-    _ftr(s, 26)
+    _ftr(s, 31)
 
 
 def slide_27_pushdown_visual(prs):
@@ -1244,7 +1565,7 @@ def slide_27_pushdown_visual(prs):
 
     add_card(s, 654, 558, 562, 88, tone="amber", radius=14, accent_left=T.TONES["amber"]["strong"])
     add_text(s, 678, 568, 514, 68, "下传完立刻 **`t[u].tag = 0;`**！\n忘记清零会导致下次路过时重复加钱翻倍 WA！", size=19, color=T.TONES["amber"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.32)
-    _ftr(s, 27)
+    _ftr(s, 32)
 
 
 def slide_28_update_tree(prs):
@@ -1272,11 +1593,11 @@ def slide_28_update_tree(prs):
     add_text(s, 854, 174, 316, 66, "原 sum = 15 → 新 sum = **21**\n三个绿色区间恰好覆盖 `[2, 4]`！", size=16.8, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.35)
 
     add_callout(s, 64, 582, 1152, 68, "对比记忆：`update` 和 `query` 骨架几乎一模一样！只多了两步：完全包含时**打 `tag`**、递归末尾**`pushup(u)`**！", tone="sky", size=20)
-    _ftr(s, 28)
+    _ftr(s, 33)
 
 
 # =====================================================================
-# Part 3: 洛谷 P3372 完整 93 行逐行精讲（100% 对齐 线段树.cpp）(Slides 29–36)
+# Part 4: 洛谷 P3372 完整 93 行逐行精讲（100% 对齐 线段树.cpp）(Slides 34–41)
 # =====================================================================
 def slide_29_p3372_intro(prs):
     s = add_blank_slide(prs)
@@ -1294,7 +1615,7 @@ def slide_29_p3372_intro(prs):
     add_badge_title_row(s, 684, 176, 504, "!", "接下来 7 页：100% 原版模板精讲", tone="pink", r=19, num_size=17, title_size=23)
     add_bullets(s, 684, 232, 504, 170, [
         "`a[], sum, tag, v, ret` **全开 `ll`** 防爆 `int`。",
-        "随后第 30–36 页 **100% 逐行对齐 `线段树.cpp`**（全 93 行）！",
+        "随后第 35–41 页 **100% 逐行对齐 `线段树.cpp`**（全 93 行）！",
         "每个函数独占一页大字，边看代码边核对状态！",
     ], size=19.8, bullet_color=T.TONES["pink"]["strong"], space_after=12, line_spacing=1.34)
 
@@ -1311,12 +1632,12 @@ def slide_29_p3372_intro(prs):
         aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
         row_tones=["mint", None, "mint"],
     )
-    _ftr(s, 29)
+    _ftr(s, 34)
 
 
 def slide_30_p3372_part1(prs):
     _code_split_slide(
-        prs, 30, "09 · 线段树.cpp (1/7)", "第 1–14 行：全局定义、`node` 与 `pushup`",
+        prs, 35, "09 · 线段树.cpp (1/7)", "第 1–14 行：全局定义、`node` 与 `pushup`",
         P3372_CODE[0:14],
         start_ln=1, code_title="线段树.cpp (lines 1-14)", hl_lines=[2, 5, 8, 9, 10, 13],
         card1=("1", "空间与类型检查清单", [
@@ -1360,12 +1681,12 @@ def slide_31_p3372_part2(prs):
         "第 24 行 **`t[u].tag = 0;`** 必清零，防重复下传！",
     ], size=18.5, bullet_color=T.TONES["pink"]["strong"], space_after=6, line_spacing=1.28)
 
-    _ftr(s, 31)
+    _ftr(s, 36)
 
 
 def slide_32_p3372_part3(prs):
     _code_split_slide(
-        prs, 32, "09 · 线段树.cpp (3/7)", "第 26–35 行：`build` 递归建树",
+        prs, 37, "09 · 线段树.cpp (3/7)", "第 26–35 行：`build` 递归建树",
         P3372_CODE[25:35],
         start_ln=26, code_title="线段树.cpp (lines 26-35)", hl_lines=[3, 4, 7, 8, 9],
         card1=("1", "逐行核对建树流程", [
@@ -1383,7 +1704,7 @@ def slide_32_p3372_part3(prs):
 
 def slide_33_p3372_part4(prs):
     _code_split_slide(
-        prs, 33, "09 · 线段树.cpp (4/7)", "第 36–51 行：`update` 区间修改",
+        prs, 38, "09 · 线段树.cpp (4/7)", "第 36–51 行：`update` 区间修改",
         P3372_CODE[35:51],
         start_ln=36, code_title="线段树.cpp (lines 36-51)", hl_lines=[3, 5, 6, 9, 15],
         card1=("1", "命中即停（第 38–43 行）", [
@@ -1401,7 +1722,7 @@ def slide_33_p3372_part4(prs):
 
 def slide_34_p3372_part5(prs):
     _code_split_slide(
-        prs, 34, "09 · 线段树.cpp (5/7)", "第 52–66 行：`query` 区间求和",
+        prs, 39, "09 · 线段树.cpp (5/7)", "第 52–66 行：`query` 区间求和",
         P3372_CODE[51:66],
         start_ln=52, code_title="线段树.cpp (lines 52-66)", hl_lines=[3, 5, 7, 10, 12],
         card1=("1", "为什么 `query` 不用 `pushup`？", [
@@ -1420,7 +1741,7 @@ def slide_34_p3372_part5(prs):
 
 def slide_35_p3372_part6(prs):
     _code_split_slide(
-        prs, 35, "09 · 线段树.cpp (6/7)", "第 67–81 行：`main()` 读入与操作 1",
+        prs, 40, "09 · 线段树.cpp (6/7)", "第 67–81 行：`main()` 读入与操作 1",
         P3372_CODE[66:81],
         start_ln=67, code_title="线段树.cpp (lines 67-81)", hl_lines=[5, 6, 7, 12, 15],
         card1=("1", "建树前的 3 步固定模板", [
@@ -1439,7 +1760,7 @@ def slide_35_p3372_part6(prs):
 
 def slide_36_p3372_part7(prs):
     _code_split_slide(
-        prs, 36, "09 · 线段树.cpp (7/7)", "第 82–93 行：`main()` 操作 2 与收尾",
+        prs, 41, "09 · 线段树.cpp (7/7)", "第 82–93 行：`main()` 操作 2 与收尾",
         P3372_CODE[81:],
         start_ln=82, code_title="线段树.cpp (lines 82-93)", hl_lines=[2, 6, 8],
         card1=("1", "操作 2：查询与换行", [
@@ -1451,12 +1772,264 @@ def slide_36_p3372_part7(prs):
             "官方样例输出：**`11`、`8`、`20`**（编译 0 警告已实测通过）！",
         ], "violet", 19.5),
         code_w=594, size_px=18.5, line_h_px=28.0, head_h=36, pad_y=12, code_y=148, card1_h=236,
-        bottom_left=("**恭喜通关！** 93 行 `线段树.cpp`\n已 100% 完整呈现在第 30–36 页！", "mint", 19.0),
+        bottom_left=("**恭喜通关！** 93 行 `线段树.cpp`\n已 100% 完整呈现在第 35–41 页！", "mint", 19.0),
     )
 
 
 # =====================================================================
-# Part 4: 全景对比、6 张四段式避坑卡与总结 (Slides 37–46)
+# Part 5: 线段树双懒标记：区间乘 + 区间加（洛谷 P3373）(Slides 42–51)
+# =====================================================================
+def slide_p3373_intro(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "09B · 进阶模板：P3373", "线段树双懒标记：区间乘 + 区间加")
+
+    add_card(s, 64, 152, 560, 272, tone="white", radius=16, accent_left=T.TONES["violet"]["strong"])
+    add_badge_title_row(s, 92, 176, 504, "题", "题目要求（`n, q ≤ 10^{5}`，对 `m` 取模）", tone="violet", r=19, num_size=17, title_size=22.5)
+    add_bullets(s, 92, 232, 504, 178, [
+        "**操作 1**：`1 x y k` —— `[x, y]` 每个数 **`× k`**。",
+        "**操作 2**：`2 x y k` —— `[x, y]` 每个数 **`+ k`**。",
+        "**操作 3**：`3 x y` —— 输出 `[x, y]` 和 **`% mod`**。",
+    ], size=19.8, bullet_color=T.TONES["violet"]["strong"], space_after=12, line_spacing=1.34)
+
+    add_card(s, 656, 152, 560, 272, tone="amber", radius=16, accent_top=T.TONES["amber"]["strong"])
+    add_badge_title_row(s, 684, 176, 504, "!", "双懒标记 3 条黄金铁律", tone="amber", r=19, num_size=17, title_size=22.5)
+    add_bullets(s, 684, 232, 504, 178, [
+        "节点维护统一仿射变换：**`v → v × mul + add`**。",
+        "**`mul` 初值与清零值必须是 `1`**（写成 `0` 全清零！）。",
+        "每步乘加都 **`% mod`**，所有值与标记开 **`ll`**！",
+    ], size=19.5, bullet_color=T.TONES["amber"]["strong"], space_after=12, line_spacing=1.34)
+
+    add_table(
+        s, 64, 448, 1152, 198,
+        headers=["官方样例操作（`mod = 38`，初值 `[1,5,4,2,3]`）", "操作后序列", "输出"],
+        rows=[
+            ["`2 1 4 1` → `3 2 5`（`[1,4]+1`，查 `[2,5]`）", "`[2, 6, 5, 3, 3]`", "**`17`**"],
+            ["`1 2 4 2`（`[2,4] × 2`）", "`[2, 12, 10, 6, 3]`", "—"],
+            ["`2 3 5 5` → `3 1 4`（`[3,5]+5`，查 `[1,4]`）", "`[2, 12, 15, 11, 8]`", "**`2`**"],
+        ],
+        col_widths=[530, 420, 202],
+        header_size=19.0, cell_size=18.5,
+        aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
+        row_tones=["mint", None, "mint"],
+    )
+    _ftr(s, 42)
+
+
+def slide_p3373_order_diagram(prs):
+    s = add_blank_slide(prs)
+    _hdr(s, "09B · P3373 核心推导", "下传顺序对比：先 `+3` 再 `×2` 到底等于几？")
+
+    # 顶部真实值基准条
+    add_card(s, 64, 144, 1152, 82, tone="sky", radius=14)
+    add_chip(s, 86, 166, 134, 38, "真实基准", tone="sky", size=17)
+
+    add_rect(s, 240, 156, 250, 58, fill=T.WHITE, border=T.PRIMARY_LIGHT, border_w=1.8, radius=10)
+    add_text(s, 244, 156, 242, 58, "原 **`[4, 6]`**\n`len = 2, sum = 10`", size=16.0, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.18)
+
+    add_arrow(s, 496, 185, 558, 185, color=T.PRIMARY, width_px=2.6)
+    add_text(s, 502, 153, 52, 26, "+3", size=16.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
+
+    add_rect(s, 564, 156, 224, 58, fill=T.WHITE, border=T.PRIMARY_LIGHT, border_w=1.8, radius=10)
+    add_text(s, 568, 156, 216, 58, "加 3 后 **`[7, 9]`**\n`sum = 16`", size=16.0, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.18)
+
+    add_arrow(s, 794, 185, 856, 185, color=T.PRIMARY, width_px=2.6)
+    add_text(s, 800, 153, 52, 26, "×2", size=16.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
+
+    add_rect(s, 862, 156, 332, 58, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["strong"], border_w=2.2, radius=10)
+    add_text(s, 866, 156, 324, 58, "`[(4+3)×2, (6+3)×2] = [14, 18]`\n**真实总和 = 32**", size=16.0, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.18)
+
+    # 左卡：正确顺序（先乘后加）
+    cw, cy, ch = 562, 246, 320
+    add_card(s, 64, cy, cw, ch, tone="white", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_badge_title_row(s, 88, cy + 16, cw - 48, "√", "正确：先乘后加（`v = v × mul + add`）", tone="mint", r=17, num_size=16, title_size=21.0, title_color=T.TONES["mint"]["text"])
+
+    lx = 92
+    lw = cw - 56
+    ok_steps = [
+        ("初值 `(1, 0)` → 执行 ① **`+3`**", "`(mul=1, add=3)`", "slate"),
+        ("执行 ② **`×2`**：`mul` 与 **`add`** 同乘", "`(mul=2, add=6)`", "mint"),
+        ("新和 `10×2 + 2×6 = 20 + 12`", "**`= 32` √**", "mint"),
+    ]
+    for si, (desc, res, tone_s) in enumerate(ok_steps):
+        sy = cy + 68 + si * 78
+        if si > 0:
+            add_arrow(s, lx + lw / 2, sy - 20, lx + lw / 2, sy - 2, color=T.TONES["mint"]["strong"], width_px=2.4)
+        tn_s = T.TONES[tone_s]
+        add_rect(s, lx, sy, lw, 56, fill=tn_s["fill"], border=tn_s["strong"] if si == 2 else tn_s["border"], border_w=2.2 if si == 2 else 1.4, radius=10)
+        add_text(s, lx + 14, sy, lw * 0.62, 56, desc, size=16.5, color=T.TEXT, bold=True, align=PP_ALIGN.LEFT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+        add_text(s, lx + lw * 0.62, sy, lw * 0.36, 56, res, size=16.5, color=tn_s["text"], bold=True, align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+
+    # 右卡：错误顺序（漏乘 add）
+    rx = 654
+    add_card(s, rx, cy, cw, ch, tone="white", radius=16, accent_top=T.TONES["pink"]["strong"])
+    add_badge_title_row(s, rx + 24, cy + 16, cw - 48, "X", "错误：先加后乘 / 忘把 `add` 也乘 `mul`", tone="pink", r=17, num_size=16, title_size=21.0, title_color=T.TONES["pink"]["text"])
+
+    rrx = rx + 28
+    bad_steps = [
+        ("初值 `(1, 0)` → 执行 ① **`+3`**", "`(mul=1, add=3)`", "slate"),
+        ("执行 ② **`×2`**：**忘把 `add` 乘 2!**", "`(mul=2, add=3)`", "pink"),
+        ("新和 `10×2 + 2×3 = 20 + 6`", "**`= 26 ≠ 32`**", "pink"),
+    ]
+    for si, (desc, res, tone_s) in enumerate(bad_steps):
+        sy = cy + 68 + si * 78
+        if si > 0:
+            add_arrow(s, rrx + lw / 2, sy - 20, rrx + lw / 2, sy - 2, color=T.TONES["pink"]["strong"], width_px=2.4)
+        tn_s = T.TONES[tone_s]
+        add_rect(s, rrx, sy, lw, 56, fill=tn_s["fill"], border=tn_s["strong"] if si == 2 else tn_s["border"], border_w=2.2 if si == 2 else 1.4, radius=10)
+        add_text(s, rrx + 14, sy, lw * 0.62, 56, desc, size=16.5, color=T.TEXT, bold=True, align=PP_ALIGN.LEFT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+        add_text(s, rrx + lw * 0.62, sy, lw * 0.36, 56, res, size=16.5, color=tn_s["text"], bold=True, align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+
+    add_callout(s, 64, 586, 1152, 66, "**`(v × m1 + d1) × m2 + d2 = v × (m1 × m2) + (d1 × m2 + d2)`** —— 乘标记一来，旧 `mul, add` **一起乘**！", tone="violet", size=19.0)
+    _ftr(s, 43)
+
+
+def slide_p3373_code1(prs):
+    _code_split_slide(
+        prs, 44, "09B · P3373 代码 (1/8)", "第 1–15 行：取模、`node` 与 `pushup`",
+        P3373_CODE[:15],
+        start_ln=1, code_title="p3373_segtree2.cpp (1/8)", hl_lines=[6, 10, 14],
+        card1=("1", "结构体新增 `mul` 与 `add`", [
+            "`node` 维护 **`sum, mul, add`**（均 `ll`）。",
+            "表示欠儿子的组合操作：`v → v × mul + add`。",
+        ], "violet", 19.0),
+        card2=("2", "处处取模防爆 `ll`", [
+            "`mod` 用 **`ll`** 存储（兼容 `571373` 与 `10^{9}+7`）。",
+            "`pushup` 合并时立刻 **`% mod`**，防止越界。",
+        ], "sky", 19.0),
+        code_w=706, size_px=18.0, line_h_px=25.5, head_h=34, pad_y=10, code_y=146, card1_h=236,
+        bottom_left=("**注意**：`mul` 单位元是 **`1`**，不是 `0`！", "amber", 18.5),
+    )
+
+
+def slide_p3373_code2(prs):
+    _code_split_slide(
+        prs, 45, "09B · P3373 代码 (2/8)", "第 16–31 行：`apply` 与 `pushdown`",
+        P3373_CODE[15:31],
+        start_ln=16, code_title="p3373_segtree2.cpp (2/8)", hl_lines=[4, 5, 6, 10, 14, 15],
+        card1=("1", "封装 `apply(u, m, d)`", [
+            "同时更新 `sum`、`mul` 与 **`add × m + d`**。",
+            "即使 `m = 0`（全区间清零）也完全正确！",
+        ], "mint", 19.0),
+        card2=("2", "`pushdown` 清空为 **`(1, 0)`**", [
+            "第 25 行：`(mul == 1 && add == 0)` 无标记直接返回。",
+            "第 29–30 行：清空成 **`mul = 1, add = 0`**！",
+        ], "pink", 19.0),
+        code_w=646, size_px=17.8, line_h_px=25.8, head_h=34, pad_y=10, code_y=146, card1_h=236,
+        bottom_left=None,
+    )
+
+
+def slide_p3373_code3(prs):
+    _code_split_slide(
+        prs, 46, "09B · P3373 代码 (3/8)", "第 32–41 行：`build` 初始化双懒标记",
+        P3373_CODE[31:41],
+        start_ln=32, code_title="p3373_segtree2.cpp (3/8)", hl_lines=[3, 7, 8, 9],
+        card1=("1", "初始 `mul = 1, add = 0`", [
+            "第 34 行：**`{l, r, a[l] % mod, 1, 0}`**！",
+            "若误把 `mul` 写成 `0`，整棵树一 `pushdown` 就全变 0！",
+        ], "amber", 19.5),
+        card2=("2", "先取模再回溯 `pushup`", [
+            "叶子 `a[l]` 先 **`% mod`**，保证 `sum < mod`。",
+            "复杂度仍为严格 **`O(n)`**。",
+        ], "mint", 19.5),
+        code_w=626, size_px=18.5, line_h_px=29.0, head_h=36, pad_y=14, code_y=154, card1_h=232,
+        bottom_left=("**溢出演算**：当 `mod = 10^{9}+7` 时，`sum × m + len × d ≈ 10^{18} < LLONG_MAX`（`9.22 × 10^{18}`），安全！", "sky", 18.0),
+    )
+
+
+def slide_p3373_code4(prs):
+    _code_split_slide(
+        prs, 47, "09B · P3373 代码 (4/8)", "第 42–56 行：`updateMul` 区间乘法",
+        P3373_CODE[41:56],
+        start_ln=42, code_title="p3373_segtree2.cpp (4/8)", hl_lines=[3, 5, 8, 14],
+        card1=("1", "完全包含：调用 `apply(u, v, 0)`", [
+            "把区间乘 `v` 视作仿射变换 **`(m = v, d = 0)`**。",
+            "同步更新 `sum`、`mul` 与 **`add ×= v`**！",
+        ], "violet", 19.0),
+        card2=("2", "骨架完全沿用 `P3372`", [
+            "未全包时先 **`pushdown(u)`**，再递归左右子树。",
+            "返回前必补 **`pushup(u)`** 汇总最新 `sum`。",
+        ], "mint", 19.0),
+        code_w=620, size_px=18.0, line_h_px=25.5, head_h=34, pad_y=10, code_y=146, card1_h=236,
+        bottom_left=("**记住**：乘法改区间时，**旧 `add` 标记也会自动乘上 `v`**！", "amber", 18.5),
+    )
+
+
+def slide_p3373_code5(prs):
+    _code_split_slide(
+        prs, 48, "09B · P3373 代码 (5/8)", "第 57–71 行：`updateAdd` 区间加法",
+        P3373_CODE[56:71],
+        start_ln=57, code_title="p3373_segtree2.cpp (5/8)", hl_lines=[3, 5, 8, 14],
+        card1=("1", "完全包含：调用 `apply(u, 1, v)`", [
+            "把区间加 `v` 视作仿射变换 **`(m = 1, d = v)`**。",
+            "`sum += len × v`、`mul` 不变、**`add += v`**！",
+        ], "sky", 19.0),
+        card2=("2", "乘与加为何能任意交替？", [
+            "因为 **`apply`** 统一维护了“先乘后加”的闭环。",
+            "不管外部先加后乘还是先乘后加，标记始终正确！",
+        ], "mint", 19.0),
+        code_w=620, size_px=18.0, line_h_px=25.5, head_h=34, pad_y=10, code_y=146, card1_h=236,
+        bottom_left=("**进阶**：也可合并为单个 `update(u, L, R, m, d)` 函数省一半行数！", "slate", 18.5),
+    )
+
+
+def slide_p3373_code6(prs):
+    _code_split_slide(
+        prs, 49, "09B · P3373 代码 (6/8)", "第 72–84 行：`query` 区间求和取模",
+        P3373_CODE[71:84],
+        start_ln=72, code_title="p3373_segtree2.cpp (6/8)", hl_lines=[3, 4, 5, 9, 11],
+        card1=("1", "每合并一次立刻 **`% mod`**", [
+            "左儿子返回值与右儿子返回值相加后立刻取模。",
+            "若 `mod` 很大，`ret` 也不会逼近溢出边界。",
+        ], "sky", 19.0),
+        card2=("2", "下传仍不能省！", [
+            "只有完全包含 `[L, R]` 时 `t[u].sum` 才是最新。",
+            "一旦往下拆分，先 **`pushdown(u)`** 再递归！",
+        ], "amber", 19.0),
+        code_w=626, size_px=18.0, line_h_px=27.5, head_h=36, pad_y=12, code_y=152, card1_h=232,
+        bottom_left=("**核对**：单次 `query` 时间复杂度严格 **`O(log n)`**。", "mint", 19.0),
+    )
+
+
+def slide_p3373_code7(prs):
+    _code_split_slide(
+        prs, 50, "09B · P3373 代码 (7/8)", "第 85–97 行：`main()` 读入与建树",
+        P3373_CODE[84:97],
+        start_ln=85, code_title="p3373_segtree2.cpp (7/8)", hl_lines=[5, 8, 13],
+        card1=("1", "读入顺序别搞反！", [
+            "洛谷 `P3373` 第一行依次是 **`n, q, mod`**。",
+            "先读完 `a[1..n]` 再调用 **`build(1, 1, n);`**。",
+        ], "amber", 19.0),
+        card2=("2", "快读与循环读操作", [
+            "大数据量必加 `sync_with_stdio(false);`。",
+            "每轮先读 **`op, l, r`**，再按需读 `v`。",
+        ], "violet", 19.0),
+        code_w=604, size_px=18.0, line_h_px=27.5, head_h=36, pad_y=12, code_y=152, card1_h=232,
+        bottom_left=("**提醒**：操作 3 没有参数 `k`，**不要**提前统一 `cin >> v;`！", "amber", 18.5),
+    )
+
+
+def slide_p3373_code8(prs):
+    _code_split_slide(
+        prs, 51, "09B · P3373 代码 (8/8)", "第 98–112 行：`main()` 操作分发与收尾",
+        P3373_CODE[97:],
+        start_ln=98, code_title="p3373_segtree2.cpp (8/8)", hl_lines=[1, 4, 6, 9, 12],
+        card1=("1", "先 `v % mod` 再进树", [
+            "`op == 1`：`updateMul(1, l, r, v % mod)`。",
+            "`op == 2`：`updateAdd(1, l, r, v % mod)`。",
+            "`op == 3`：输出 **`query(1, l, r) << '\\n'`**。",
+        ], "mint", 19.0),
+        card2=("2", "编译与多模数自测通过", [
+            "已用 `g++-15 -std=c++17 -O2 -Wall -Wextra -Werror` 通过。",
+            "样例 **`17`、`2`**；`571373` 与 `10^{9}+7` 全 AC！",
+        ], "sky", 19.0),
+        code_w=604, size_px=18.0, line_h_px=25.5, head_h=34, pad_y=10, code_y=146, card1_h=236,
+        bottom_left=("**双懒标记通关！** 区间乘加模版直接套用！", "mint", 18.5),
+    )
+
+
+# =====================================================================
+# Part 6: 全景对比、6 张四段式避坑卡与总结 (Slides 52–61)
 # =====================================================================
 def slide_37_compare_perf(prs):
     s = add_blank_slide(prs)
@@ -1478,7 +2051,7 @@ def slide_37_compare_perf(prs):
     )
 
     add_callout(s, 64, 554, 1152, 88, "同样都是 `O(log n)`，**`n = 5 × 10^{5}` 时 BIT 通常比线段树快 2~4 倍、内存少 4 倍以上**！\n卡常题或单点改区间和题，树状数组永远是第一选择！", tone="mint", size=20.5)
-    _ftr(s, 37)
+    _ftr(s, 52)
 
 
 def slide_38_compare_scenarios(prs):
@@ -1501,12 +2074,12 @@ def slide_38_compare_scenarios(prs):
     )
 
     add_callout(s, 64, 554, 1152, 88, "考场黄金法则：**“能用前缀和不用 BIT，能用 BIT 不用线段树；**\n**一旦碰到区间最值、区间赋值或复杂懒标记，果断敲 `线段树.cpp`！”**", tone="amber", size=20.5)
-    _ftr(s, 38)
+    _ftr(s, 53)
 
 
 def slide_39_pitfall_1(prs):
     _pitfall_slide(
-        prs, 39, "11 · 避坑卡 (1/6)", "线段树空间只开 `2n` 导致 RE",
+        prs, 54, "11 · 避坑卡 (1/6)", "线段树空间只开 `2n` 导致 RE",
         "以为 `n` 个叶子对应二叉树最多 `2n` 个节点，忽略了 `n` 不是 `2` 的幂时会多出一层“尾巴”。",
         [
             "struct node",
@@ -1529,7 +2102,7 @@ def slide_39_pitfall_1(prs):
 
 def slide_40_pitfall_2(prs):
     _pitfall_slide(
-        prs, 40, "11 · 避坑卡 (2/6)", "`pushdown` 懒标记误写成赋值 `=`",
+        prs, 55, "11 · 避坑卡 (2/6)", "`pushdown` 懒标记误写成赋值 `=`",
         "对同一区间连续两次 `update` 后再 `pushdown`，误以为子节点原本没有待下传的 `tag`。",
         [
             "t[u << 1].tag = v;",
@@ -1550,7 +2123,7 @@ def slide_40_pitfall_2(prs):
 
 def slide_41_pitfall_3(prs):
     _pitfall_slide(
-        prs, 41, "11 · 避坑卡 (3/6)", "下传完忘清零父节点 `t[u].tag`",
+        prs, 56, "11 · 避坑卡 (3/6)", "下传完忘清零父节点 `t[u].tag`",
         "写了左儿子和右儿子的 `sum +=` 与 `tag +=`，手快直接结束了 `pushdown`，忘了撕掉父节点欠条。",
         [
             "t[u << 1].tag += v;",
@@ -1571,7 +2144,7 @@ def slide_41_pitfall_3(prs):
 
 def slide_42_pitfall_4(prs):
     _pitfall_slide(
-        prs, 42, "11 · 避坑卡 (4/6)", "区间加时忘乘区间长度 `(r - l + 1)`",
+        prs, 57, "11 · 避坑卡 (4/6)", "区间加时忘乘区间长度 `(r - l + 1)`",
         "区间 `[l, r]` 每个元素都 `+v`，误把整个区间的总和只加了 `v`，或算长度时漏掉了 **`+ 1`**。",
         [
             "t[u].sum += v;",
@@ -1592,7 +2165,7 @@ def slide_42_pitfall_4(prs):
 
 def slide_43_pitfall_5(prs):
     _pitfall_slide(
-        prs, 43, "11 · 避坑卡 (5/6)", "递归前漏 `pushdown` 或返回前漏 `pushup`",
+        prs, 58, "11 · 避坑卡 (5/6)", "递归前漏 `pushdown` 或返回前漏 `pushup`",
         "改完子树后忘了回溯更新父亲的 `sum`，或在 `query` 拆分前没把父亲的旧账发给儿子。",
         [
             "// update 拆分分支",
@@ -1615,7 +2188,7 @@ def slide_43_pitfall_5(prs):
 
 def slide_44_pitfall_6(prs):
     _pitfall_slide(
-        prs, 44, "11 · 避坑卡 (6/6)", "BIT 传入 `x = 0` 死循环与爆 `int`",
+        prs, 59, "11 · 避坑卡 (6/6)", "BIT 传入 `x = 0` 死循环与爆 `int`",
         "题目下标从 `0` 开始却没整体 `+1` 直接传给 `add(0, v)`，或求和数组开 `int` 导致负数溢出。",
         [
             "int t[Maxn + 5];",
@@ -1645,21 +2218,21 @@ def slide_45_cheatsheet(prs):
         "**单点加**：`x <= n; x += lowbit(x)`。",
         "**前缀和**：`x > 0; x -= lowbit(x)`。",
         "**区间和**：`ask(r) - ask(l - 1)`。",
-        "**差分扩展**：`add(l, v)` / `add(r + 1, -v)`。",
-    ], size=19.0, bullet_color=T.TONES["mint"]["strong"], space_after=14, line_spacing=1.32)
+        "**差分 / 逆序对**：端点加减；`i - ask(rk)`。",
+    ], size=18.5, bullet_color=T.TONES["mint"]["strong"], space_after=14, line_spacing=1.30)
 
     add_card(s, 656, 152, 560, 416, tone="sky", radius=16, accent_top=T.PRIMARY)
     add_badge_title_row(s, 684, 176, 504, "2", "线段树（`线段树.cpp`）五件套", tone="sky", r=19, num_size=17, title_size=24)
     add_bullets(s, 684, 236, 504, 308, [
         "**空间结构**：`struct node t[Maxn << 2];`。",
         "**`pushup`**：左右儿子合并更新父亲。",
-        "**`pushdown`**：儿子 `sum += len * v`、`tag += v`、父清零。",
+        "**`pushdown`**：`sum+=len*v`、`tag+=v`、清零。",
         "**`build`**：`O(n)` 后序建树，初值 `{l, r, a[l], 0}`。",
-        "**改 / 查**：全包停；拆前 `pushdown`；改后 `pushup`。",
-    ], size=19.0, bullet_color=T.PRIMARY, space_after=14, line_spacing=1.32)
+        "**双懒标记**：`mul=1`；`add = add * m + d`。",
+    ], size=18.5, bullet_color=T.PRIMARY, space_after=14, line_spacing=1.30)
 
     add_callout(s, 64, 588, 1152, 60, "共同底线：**下标统一从 `1` 开始** · **总和与标记统一开 `long long`** · **大数据加快速 IO 与 `'\\n'`**！", tone="amber", size=20)
-    _ftr(s, 45)
+    _ftr(s, 60)
 
 
 def slide_46_practice(prs):
@@ -1673,8 +2246,8 @@ def slide_46_practice(prs):
             ["P3374", "【模板】树状数组 1", "单点加 + 区间求和", "BIT"],
             ["P3368", "【模板】树状数组 2", "差分 + 区间加单点查", "BIT + 差分"],
             ["P3372", "【模板】线段树 1", "区间加 + 区间和懒标记", "`线段树.cpp`"],
-            ["P3373", "【模板】线段树 2", "乘加双懒标记（进阶）", "线段树"],
-            ["P1908", "逆序对", "离散化 + 树状数组计数", "BIT"],
+            ["P3373", "【模板】线段树 2", "乘加双懒标记（√ 已精讲）", "线段树"],
+            ["P1908", "逆序对", "离散化 + 桶 BIT（√ 已精讲）", "BIT"],
         ],
         col_widths=[146, 326, 420, 260],
         header_size=19.5, cell_size=19,
@@ -1682,8 +2255,8 @@ def slide_46_practice(prs):
         row_tones=["mint", "mint", "sky", "violet", "amber"],
     )
 
-    add_callout(s, 64, 542, 1152, 102, "从第 15 讲 **ST 表** 到第 16 讲 **树状数组与线段树**，你已彻底解锁中级数据结构两大支柱！\n把 `P3374`、`P3368`、`P3372` 亲手盲敲 AC 一遍，再向**动态最值与图论 / DP** 冲刺吧！", tone="mint", size=20.5)
-    _ftr(s, 46)
+    add_callout(s, 64, 542, 1152, 102, "从第 15 讲 **ST 表** 到第 16 讲 **树状数组与线段树**，你已打通中级数据结构两大支柱！\n把 `P3374`、`P3368`、`P1908`、`P3372`、`P3373` 全部亲手 AC 一遍，再向**动态最值与图论 / DP** 冲刺！", tone="mint", size=20.0)
+    _ftr(s, 61)
 
 
 def build():
@@ -1708,7 +2281,13 @@ def build():
         slide_15_p3374_code1,
         slide_16_p3374_code2,
         slide_17_p3374_code3,
-        # Part 2: 线段树原理 (18–28)
+        # Part 1.5: P1908 逆序对 (18–22)
+        slide_p1908_intro,
+        slide_p1908_diagram,
+        slide_p1908_code1,
+        slide_p1908_code2,
+        slide_p1908_code3,
+        # Part 3: 线段树原理 (23–33)
         slide_18_why_segtree,
         slide_19_segtree_struct,
         slide_20_why_4n,
@@ -1720,7 +2299,7 @@ def build():
         slide_26_lazy_concept,
         slide_27_pushdown_visual,
         slide_28_update_tree,
-        # Part 3: P3372 全 93 行逐行精讲 (29–36)
+        # Part 4: P3372 全 93 行逐行精讲 (34–41)
         slide_29_p3372_intro,
         slide_30_p3372_part1,
         slide_31_p3372_part2,
@@ -1729,7 +2308,18 @@ def build():
         slide_34_p3372_part5,
         slide_35_p3372_part6,
         slide_36_p3372_part7,
-        # Part 4: 对比、避坑卡与总结 (37–46)
+        # Part 5: P3373 双懒标记区间乘加 (42–51)
+        slide_p3373_intro,
+        slide_p3373_order_diagram,
+        slide_p3373_code1,
+        slide_p3373_code2,
+        slide_p3373_code3,
+        slide_p3373_code4,
+        slide_p3373_code5,
+        slide_p3373_code6,
+        slide_p3373_code7,
+        slide_p3373_code8,
+        # Part 6: 对比、避坑卡与总结 (52–61)
         slide_37_compare_perf,
         slide_38_compare_scenarios,
         slide_39_pitfall_1,

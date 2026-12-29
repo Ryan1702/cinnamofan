@@ -1,4 +1,4 @@
-"""生成第 28 讲 PPTX：基础数论（CinnamoFan 天空浅蓝白主题，45 页课堂投影大字版）."""
+"""生成第 28 讲 PPTX：基础数论（CinnamoFan 天空浅蓝白主题，50 页课堂投影大字版）."""
 
 import os
 import sys
@@ -6,7 +6,10 @@ import sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
 
-from pptx.enum.text import MSO_ANCHOR, PP_ALIGN
+from pptx.enum.shapes import MSO_SHAPE
+from pptx.enum.text import MSO_ANCHOR, MSO_AUTO_SIZE, PP_ALIGN
+from pptx.oxml import parse_xml
+from pptx.oxml.ns import nsdecls, qn
 from ppt_kit import theme as T
 from ppt_kit.components import (
     add_array_strip,
@@ -29,7 +32,7 @@ from ppt_kit.components import (
     new_deck,
 )
 
-TOTAL = 45
+TOTAL = 50
 LABEL = "CinnamoFan · C++ 算法竞赛课程 · 第 28 讲"
 OUT_PATH = os.path.join(ROOT, "docs", "teaching", "courseware", "28-基础数论.pptx")
 LOGO_PATH = os.path.join(ROOT, "scripts", "ppt_kit", "assets", "logo_circle.png")
@@ -296,6 +299,93 @@ SAFE_MOD_CODE = [
     "    return 0;",
     "}",
 ]
+
+
+def _add_semi_arc(slide, x_left, x_right, y_base, ry, color, width_px=2.8):
+    """原生 OpenXML custGeom 绘制平滑上半椭圆弧（100% 可编辑矢量、零阴影）."""
+    w = x_right - x_left
+    h = ry
+    shp = slide.shapes.add_shape(
+        MSO_SHAPE.RECTANGLE, T.px(x_left), T.px(y_base - h), T.px(w), T.px(h)
+    )
+    sp = shp._element
+    spPr = sp.spPr
+    for tag in ("a:prstGeom", "a:custGeom"):
+        old = spPr.find(qn(tag))
+        if old is not None:
+            spPr.remove(old)
+    cust_xml = (
+        f'<a:custGeom {nsdecls("a")}>'
+        '<a:avLst/><a:gdLst/><a:ahLst/><a:cxnLst/>'
+        '<a:rect l="0" t="0" r="r" b="b"/>'
+        '<a:pathLst>'
+        '<a:path w="10000" h="10000" extrusionOk="0">'
+        '<a:moveTo><a:pt x="0" y="10000"/></a:moveTo>'
+        '<a:cubicBezTo>'
+        '<a:pt x="0" y="4477"/>'
+        '<a:pt x="2239" y="0"/>'
+        '<a:pt x="5000" y="0"/>'
+        '</a:cubicBezTo>'
+        '<a:cubicBezTo>'
+        '<a:pt x="7761" y="0"/>'
+        '<a:pt x="10000" y="4477"/>'
+        '<a:pt x="10000" y="10000"/>'
+        '</a:cubicBezTo>'
+        '</a:path>'
+        '</a:pathLst>'
+        '</a:custGeom>'
+    )
+    spPr.append(parse_xml(cust_xml))
+    shp.fill.background()
+    shp.line.color.rgb = T.rgb(color)
+    shp.line.width = T.px(width_px)
+    shp.shadow.inherit = False
+    style = sp.find(qn("p:style"))
+    if style is not None:
+        eff_ref = style.find(qn("a:effectRef"))
+        if eff_ref is not None:
+            eff_ref.set("idx", "0")
+    for old in spPr.findall(qn("a:effectLst")):
+        spPr.remove(old)
+    spPr.append(parse_xml(f'<a:effectLst {nsdecls("a")}/>'))
+    return shp
+
+
+def _draw_math_circle(slide, cx, cy, r, label, tone="sky", size=21, border_w=2.2):
+    """带居中 Menlo 数字的圆节点（用于约数对称图与分解树）."""
+    tn = T.TONES[tone]
+    add_circle(slide, cx, cy, r, fill=tn["fill"], border=tn["strong"], border_w=border_w)
+    add_text(
+        slide, cx - r, cy - r, 2 * r, 2 * r, label,
+        size=size, color=tn["text"], bold=True,
+        align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+        line_spacing=1.0, latin_family=T.F_CODE,
+    )
+
+
+def _add_sieve_cell(slide, x, y, w, h, num_str, tag_str, tone="white", bold_border=False):
+    """埃氏筛 / 欧拉筛 2..20 对比专用单元格：大数字 + 语义次数标签."""
+    tn = T.TONES[tone]
+    add_rect(
+        slide, x, y, w, h,
+        fill=tn["fill"],
+        border=tn["strong"] if tone != "white" else T.CARD_BORDER,
+        border_w=2.6 if bold_border else (1.8 if tone != "white" else 1.2),
+        radius=9,
+    )
+    add_text(
+        slide, x + 2, y + 4, w - 4, h * 0.50, num_str,
+        size=20, color=tn["text"] if tone != "white" else T.TEXT, bold=True,
+        align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+        line_spacing=1.0, latin_family=T.F_CODE,
+    )
+    add_text(
+        slide, x + 2, y + h * 0.52, w - 4, h * 0.42, tag_str,
+        size=16, color=tn["text"] if tone in ("pink", "mint", "amber", "sky") else T.TEXT_MUTED,
+        bold=(tone == "pink"),
+        align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+        line_spacing=1.0,
+    )
 
 
 def _add_dual_cards(slide, x, y, w, h, gap, top_spec, bot_spec, bullet_size=19.5):
@@ -569,6 +659,70 @@ def slide_06_all_divisors(prs):
     add_footer(s, 6, TOTAL, LABEL, size=15)
 
 
+def slide_07_divisor_arcs(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "02 · 约数对称图", "约数成对对称：以 `√36 = 6` 为对称轴配对", kicker_size=18, title_size=38)
+
+    add_card(s, 64, 150, 1152, 412, tone="white", radius=16, accent_top=T.PRIMARY)
+    add_text(
+        s, 92, 158, 1096, 26,
+        "每一对乘积都等于 `36`：小因子在左（`≤ 6`），大因子在右（`≥ 6`），**恰好一一对称**",
+        size=17.5, color=T.TEXT_SUB, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+    )
+
+    # 9 个约数节点坐标（以 cx = 640 为对称中心，间距 114 px）
+    vals = ["1", "2", "3", "4", "6", "9", "12", "18", "36"]
+    step = 114
+    cx_axis = 640
+    xs = [cx_axis + (i - 4) * step for i in range(9)]
+    y_node = 472
+    r_node = 28
+    y_base = y_node - r_node  # 弧线端点精准落在圆节点正上方
+
+    # Z-order 第 1 层：对称虚线轴 + 水平基准虚线
+    add_line(s, cx_axis, 200, cx_axis, 514, color=T.TONES["amber"]["strong"], width_px=2.2, dash=True)
+    add_line(s, xs[0], y_node, xs[-1], y_node, color=T.LINE, width_px=2.0, dash=True)
+
+    # Z-order 第 2 层：4 条成对平滑矢量弧线
+    pair_specs = [
+        (0, 8, 200, "sky", "1 × 36 = 36"),
+        (1, 7, 148, "violet", "2 × 18 = 36"),
+        (2, 6, 96, "mint", "3 × 12 = 36"),
+        (3, 5, 46, "amber", "4 × 9 = 36"),
+    ]
+    for li, ri, ry, tone, label in pair_specs:
+        _add_semi_arc(s, xs[li], xs[ri], y_base, ry, T.TONES[tone]["strong"], width_px=3.0)
+
+    # Z-order 第 3 层：对称轴顶部标签、弧顶白底公式胶囊、前景约数圆节点
+    add_chip(s, cx_axis - 94, 194, 188, 28, "对称轴 √36 = 6", tone="amber", size=16)
+
+    for li, ri, ry, tone, label in pair_specs:
+        tn = T.TONES[tone]
+        py = y_base - ry - 14
+        add_rect(s, cx_axis - 74, py, 148, 28, fill=T.WHITE, border=tn["strong"], border_w=1.6, radius=14)
+        add_text(
+            s, cx_axis - 74, py, 148, 28, label,
+            size=16, color=tn["text"], bold=True,
+            align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+        )
+
+    node_tones = ["sky", "sky", "sky", "sky", "amber", "mint", "mint", "mint", "mint"]
+    for i, (val, nx, nt) in enumerate(zip(vals, xs, node_tones)):
+        _draw_math_circle(s, nx, y_node, r_node, val, tone=nt, size=21, border_w=2.6 if i == 4 else 2.2)
+
+    # 底部区域引导标签（不压任何线）
+    add_chip(s, 178, 514, 240, 32, "← 只需枚举 i ≤ √36", tone="sky", size=16.5)
+    add_chip(s, 520, 514, 240, 32, "6 × 6 = 36 · 只计 1 次", tone="amber", size=16.5)
+    add_chip(s, 862, 514, 240, 32, "配对得到 36 / i →", tone="mint", size=16.5)
+
+    add_callout(
+        s, 64, 582, 1152, 66,
+        "枚举 **`i = 1..√n`** 就能成对抓出全部约数；**当 `i == n / i` 时落在对称轴上，务必去重只计 1 次！**",
+        tone="mint", size=20,
+    )
+    add_footer(s, 7, TOTAL, LABEL, size=15)
+
+
 def slide_07_all_divisors_code(prs):
     s = add_blank_slide(prs)
     add_header(s, "02 · 约数代码", "求全部约数 C++17 完整代码（升序输出）", kicker_size=18, title_size=38)
@@ -592,11 +746,11 @@ def slide_07_all_divisors_code(prs):
         ], "mint"),
         bullet_size=19.0,
     )
-    add_footer(s, 7, TOTAL, LABEL, size=15)
+    add_footer(s, 8, TOTAL, LABEL, size=15)
 
 
 # =====================================================================
-# 03 素数筛法深度对比（Slides 08–21）
+# 03 素数筛法深度对比（Slides 09–24）
 # =====================================================================
 def slide_08_sieve_idea(prs):
     s = add_blank_slide(prs)
@@ -633,7 +787,7 @@ def slide_08_sieve_idea(prs):
         add_rect(s, bx, 524, bw, 84, fill=tn["fill"], border=tn["strong"], border_w=1.8, radius=14)
         add_text(s, bx + 8, 532, bw - 16, 36, btitle, size=20, color=tn["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
         add_text(s, bx + 8, 568, bw - 16, 30, bsub, size=17, color=T.TEXT_SUB, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
-    add_footer(s, 8, TOTAL, LABEL, size=15)
+    add_footer(s, 9, TOTAL, LABEL, size=15)
 
 
 def slide_09_eratos_visual(prs):
@@ -678,7 +832,7 @@ def slide_09_eratos_visual(prs):
         add_text(s, 886, ly - 2, 314, 30, desc, size=17.5, color=T.TEXT_SUB, valign=MSO_ANCHOR.MIDDLE)
 
     add_callout(s, 64, 594, 1152, 60, "优化直觉：划 `i` 的倍数时，**`2i, 3i, ..., (i-1)i`** 肯定已被更小的素因子划掉了！", tone="amber", size=20)
-    add_footer(s, 9, TOTAL, LABEL, size=15)
+    add_footer(s, 10, TOTAL, LABEL, size=15)
 
 
 def slide_10_eratos_code(prs):
@@ -704,7 +858,7 @@ def slide_10_eratos_code(prs):
         ], "mint"),
         bullet_size=19.0,
     )
-    add_footer(s, 10, TOTAL, LABEL, size=15)
+    add_footer(s, 11, TOTAL, LABEL, size=15)
 
 
 def slide_11_eratos_complexity(prs):
@@ -734,7 +888,7 @@ def slide_11_eratos_complexity(prs):
         "虽然 `log log(10^{8}) ≈ 2.9` 看着不大，但在竞赛 `1s` 时限和 `10^{8}` 规模下，\n我们更想追求一个**理论最优、每个合数只被筛掉唯一一次**的严格线性算法 —— **欧拉线性筛**！",
         size=19.5, color=T.TEXT_SUB, line_spacing=1.45,
     )
-    add_footer(s, 11, TOTAL, LABEL, size=15)
+    add_footer(s, 12, TOTAL, LABEL, size=15)
 
 
 def slide_12_euler_idea(prs):
@@ -764,7 +918,7 @@ def slide_12_euler_idea(prs):
         add_text(s, x + 24, 398, 320, 114, desc, size=19, color=T.TEXT_SUB, line_spacing=1.42)
 
     add_callout(s, 64, 566, 1152, 74, "灵魂一句：**`if (i % primes[j] == 0) break;`** —— 下面两页严格证明它为何**不重不漏**！", tone="violet", size=20.5)
-    add_footer(s, 12, TOTAL, LABEL, size=15)
+    add_footer(s, 13, TOTAL, LABEL, size=15)
 
 
 def slide_13_euler_proof_unique(prs):
@@ -795,7 +949,7 @@ def slide_13_euler_proof_unique(prs):
     ], size=19.5, bullet_color=T.TONES["violet"]["strong"], space_after=12)
 
     add_callout(s, 64, 574, 1152, 70, "推论：合数 `x` 只可能在 **`p = spf(x)`、`i = x / spf(x)`** 这一唯一组合下被标记，**绝不重复**！", tone="mint", size=20.5)
-    add_footer(s, 13, TOTAL, LABEL, size=15)
+    add_footer(s, 14, TOTAL, LABEL, size=15)
 
 
 def slide_14_euler_proof_complete(prs):
@@ -821,7 +975,133 @@ def slide_14_euler_proof_complete(prs):
     ], size=19.5, bullet_color=T.TONES["amber"]["strong"], space_after=12, line_spacing=1.32)
 
     add_callout(s, 64, 572, 1152, 72, "不重 + 不漏 → 每个合数被标记次数 **严格等于 `1`**，总时间复杂度严格 **`O(n)`**！", tone="mint", size=21)
-    add_footer(s, 14, TOTAL, LABEL, size=15)
+    add_footer(s, 15, TOTAL, LABEL, size=15)
+
+
+def slide_16_break_branch(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "03 · 停机分叉图", "为什么 `i = 6` 遇到 `p = 2` 必须立刻 `break`？", kicker_size=18, title_size=38)
+
+    add_card(s, 64, 148, 1152, 412, tone="white", radius=16, accent_top=T.PRIMARY)
+
+    # 顶排状态输入条（Z-order：箭头在底层，节点与数组格在前景）
+    add_arrow(s, 404, 198, 456, 198, color=T.PRIMARY, width_px=2.6)
+    add_rect(s, 96, 174, 308, 48, fill=T.TONES["sky"]["fill"], border=T.TONES["sky"]["strong"], border_w=1.8, radius=12)
+    add_text(
+        s, 108, 174, 284, 48, "当前外层：`i = 6`（合数）",
+        size=18.5, color=T.TONES["sky"]["text"], bold=True,
+        align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+    add_text(
+        s, 464, 182, 226, 32, "已得素数表 `primes[]`：",
+        size=17.5, color=T.TEXT_SUB, bold=True, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+    for idx, (pv, ptone) in enumerate([("2", "mint"), ("3", "slate"), ("5", "slate")]):
+        px = 696 + idx * 72
+        tn = T.TONES[ptone]
+        add_rect(s, px, 175, 58, 46, fill=tn["fill"], border=tn["strong"], border_w=2.0 if idx == 0 else 1.4, radius=10)
+        add_text(
+            s, px, 175, 58, 46, pv,
+            size=20, color=tn["text"], bold=True,
+            align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0, latin_family=T.F_CODE,
+        )
+    add_text(
+        s, 922, 182, 260, 32, "当前指针：`j = 1`（指向 `2`）",
+        size=17, color=T.TONES["mint"]["text"], bold=True, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+    add_line(s, 96, 236, 1184, 236, color=T.LINE, width_px=1.4, dash=True)
+
+    # Z-order：主流程与分叉连线先画
+    add_arrow(s, 356, 338, 404, 338, color=T.PRIMARY, width_px=2.8)
+    # YES 上分叉（实线绿）
+    add_line(s, 672, 316, 706, 316, color=T.TONES["mint"]["strong"], width_px=2.8)
+    add_line(s, 706, 316, 706, 286, color=T.TONES["mint"]["strong"], width_px=2.8)
+    add_arrow(s, 706, 286, 756, 286, color=T.TONES["mint"]["strong"], width_px=2.8)
+    # 被阻止的下分叉（虚线粉）
+    add_line(s, 672, 360, 706, 360, color=T.TONES["pink"]["strong"], width_px=2.4, dash=True)
+    add_line(s, 706, 360, 706, 396, color=T.TONES["pink"]["strong"], width_px=2.4, dash=True)
+    add_arrow(s, 706, 396, 756, 396, color=T.TONES["pink"]["strong"], width_px=2.4)
+    # 从阻止框向下指向“留给 i = 9, p = 2”
+    add_arrow(s, 970, 440, 970, 468, color=T.TONES["mint"]["strong"], width_px=2.6)
+
+    # 前景流程节点
+    # 左：j = 1, p = 2 标记 12
+    add_rect(s, 96, 286, 260, 104, fill=T.TONES["sky"]["fill"], border=T.TONES["sky"]["strong"], border_w=2.0, radius=14)
+    add_text(
+        s, 108, 298, 236, 32, "`j = 1, p = 2`：筛合数",
+        size=18.5, color=T.TONES["sky"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+    add_text(
+        s, 106, 332, 240, 48, "`vis[6×2] = vis[12] = true`\n（`spf(12) = 2` 正确 √）",
+        size=16, color=T.TEXT_SUB, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.24,
+    )
+
+    # 中：判断节点
+    add_rect(s, 404, 286, 268, 104, fill=T.TONES["amber"]["fill"], border=T.TONES["amber"]["strong"], border_w=2.2, radius=14)
+    add_text(
+        s, 412, 298, 252, 34, "`i % primes[j] == 0` ?",
+        size=18.5, color=T.TONES["amber"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+    add_rect(s, 444, 340, 188, 36, fill=T.WHITE, border=T.TONES["amber"]["strong"], border_w=1.4, radius=10)
+    add_text(
+        s, 448, 340, 180, 36, "`6 % 2 == 0` · 命中！",
+        size=16.5, color=T.TONES["amber"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+
+    # 分叉小标签（白底防压线）
+    add_chip(s, 680, 250, 62, 26, "YES", tone="mint", size=16)
+    add_chip(s, 678, 406, 62, 26, "阻止", tone="pink", size=16)
+
+    # 右上：立刻 break
+    add_rect(s, 756, 248, 428, 76, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["strong"], border_w=2.2, radius=14)
+    add_text(
+        s, 772, 256, 396, 32, "√ 立刻执行 **`break`**！跳出内层循环",
+        size=19, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+    add_text(
+        s, 772, 288, 396, 28, "确保合数不会被非最小质因子抢先筛掉",
+        size=16.5, color=T.TEXT_SUB, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+
+    # 右中：被阻止的 6 × 3 = 18
+    add_rect(s, 756, 348, 428, 92, fill=T.TONES["pink"]["fill"], border=T.TONES["pink"]["strong"], border_w=2.0, radius=14)
+    add_text(
+        s, 772, 358, 396, 32, "× 不执行 `j = 2 (p = 3)`：`6 × 3 = 18`",
+        size=18.5, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+    add_text(
+        s, 772, 392, 396, 36, "因为 `18 = 2 × 9`，最小质因子是 **`2`** 而非 `3`！",
+        size=16.5, color=T.TEXT_SUB, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+
+    # 底排左：顺带阻止 6 × 5 = 30
+    add_rect(s, 96, 468, 576, 72, fill=T.TONES["slate"]["fill"], border=T.TONES["slate"]["border"], border_w=1.5, radius=12)
+    add_text(
+        s, 114, 476, 540, 28, "顺带阻止 `j = 3 (p = 5)`：`6 × 5 = 30`",
+        size=17.5, color=T.TONES["slate"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+    add_text(
+        s, 114, 504, 540, 28, "同样留给最小质因子 `2`：在 **`i = 15, p = 2`** 处唯一筛掉！",
+        size=16, color=T.TEXT_SUB, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+
+    # 底排右：18 的真正归宿
+    add_rect(s, 756, 468, 428, 72, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["strong"], border_w=1.8, radius=12)
+    add_text(
+        s, 772, 476, 396, 28, "√ `18` 留给 **`i = 9, p = 2`** 唯一筛掉",
+        size=17.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+    add_text(
+        s, 772, 504, 396, 28, "`9 % 2 != 0` 未停 → `9 × 2 = 18` 精准命中！",
+        size=16, color=T.TEXT_SUB, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+
+    add_callout(
+        s, 64, 582, 1152, 66,
+        "核心本质：若 `p` 整除 `i`，后续任何素数 `q > p` 乘出的 `i × q` **最小质因子仍是 `p`**（绝非 `q`），因此必须停机！",
+        tone="violet", size=19.5,
+    )
+    add_footer(s, 16, TOTAL, LABEL, size=15)
 
 
 def slide_15_euler_trace_1(prs):
@@ -848,7 +1128,7 @@ def slide_15_euler_trace_1(prs):
         "仔细看 **`i = 4`**：因为 `4 % 2 == 0` 立刻停了，所以 **`4 × 3 = 12` 没被筛**！\n谁来负责筛掉 `12`？当然是下一页的 **`i = 6, p = 2`**！",
         tone="sky", size=20.5,
     )
-    add_footer(s, 15, TOTAL, LABEL, size=15)
+    add_footer(s, 17, TOTAL, LABEL, size=15)
 
 
 def slide_16_euler_trace_2(prs):
@@ -875,7 +1155,78 @@ def slide_16_euler_trace_2(prs):
         "最终核对：**`12` 只在 `i = 6` 被筛 1 次；`18` 只在 `i = 9` 被筛 1 次**！\n同时看 `i = 9`：用 `2` 筛完 `18` 没触发 `break`，接着用 `3` 筛掉 `27` 才 `break`！",
         tone="mint", size=20.5,
     )
-    add_footer(s, 16, TOTAL, LABEL, size=15)
+    add_footer(s, 18, TOTAL, LABEL, size=15)
+
+
+def slide_19_sieve_compare_grid(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "03 · 筛法直观对比", "`2 ~ 20` 标色网格：埃氏筛 vs 欧拉线性筛", kicker_size=18, title_size=38)
+
+    # 左卡：埃氏筛（2p 起划，清晰标出 6,10,12,15,18,20 被划 2 次）
+    add_card(s, 64, 148, 560, 420, tone="white", radius=16, accent_top=T.TONES["pink"]["strong"])
+    add_badge_title_row(s, 88, 162, 512, "×", "埃氏筛（从 `2p` 划素数 `2,3,5` 倍数）", tone="pink", r=16, num_size=16, title_size=20.5)
+    add_text(
+        s, 88, 200, 512, 24,
+        "合数标记总计 **`17` 次**（`6, 10, 12, 15, 18, 20` 被重复划 **2 次**）",
+        size=16, color=T.TEXT_SUB, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+
+    eratos_cells = [
+        ("1", "非素", "slate", False), ("2", "素数", "mint", False), ("3", "素数", "mint", False),
+        ("4", "1×(2)", "sky", False), ("5", "素数", "mint", False),
+        ("6", "2×(2,3)", "pink", False), ("7", "素数", "mint", False), ("8", "1×(2)", "sky", False),
+        ("9", "1×(3)", "amber", False), ("10", "2×(2,5)", "pink", False),
+        ("11", "素数", "mint", False), ("12", "2×(2,3)", "pink", True), ("13", "素数", "mint", False),
+        ("14", "1×(2)", "sky", False), ("15", "2×(3,5)", "pink", False),
+        ("16", "1×(2)", "sky", False), ("17", "素数", "mint", False), ("18", "2×(2,3)", "pink", True),
+        ("19", "素数", "mint", False), ("20", "2×(2,5)", "pink", True),
+    ]
+    cw, ch, gap = 92, 64, 10
+    for idx, (num_s, tag_s, tone_k, bb) in enumerate(eratos_cells):
+        r_i, c_i = divmod(idx, 5)
+        _add_sieve_cell(s, 94 + c_i * (cw + gap), 232 + r_i * (ch + gap), cw, ch, num_s, tag_s, tone=tone_k, bold_border=bb)
+
+    add_text(
+        s, 84, 530, 520, 28,
+        "注：改从 `i×i` 划后 `6,10,15,20` 仅 1 次，但 **`12, 18` 仍划 2 次**！",
+        size=16, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+
+    # 右卡：欧拉线性筛（每个合数严格被最小质因子划 1 次）
+    add_card(s, 656, 148, 560, 420, tone="white", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_badge_title_row(s, 680, 162, 512, "√", "欧拉线性筛（仅最小质因子标记）", tone="mint", r=16, num_size=16, title_size=20.5)
+    add_text(
+        s, 680, 200, 512, 24,
+        "合数标记总计 **`11` 次**（11 个合数，**零重复**）",
+        size=16, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+
+    euler_cells = [
+        ("1", "非素", "slate", False), ("2", "素数", "mint", False), ("3", "素数", "mint", False),
+        ("4", "1×(2)", "sky", False), ("5", "素数", "mint", False),
+        ("6", "1×(2)", "sky", False), ("7", "素数", "mint", False), ("8", "1×(2)", "sky", False),
+        ("9", "1×(3)", "amber", False), ("10", "1×(2)", "sky", False),
+        ("11", "素数", "mint", False), ("12", "1×(2)", "sky", True), ("13", "素数", "mint", False),
+        ("14", "1×(2)", "sky", False), ("15", "1×(3)", "amber", False),
+        ("16", "1×(2)", "sky", False), ("17", "素数", "mint", False), ("18", "1×(2)", "sky", True),
+        ("19", "素数", "mint", False), ("20", "1×(2)", "sky", True),
+    ]
+    for idx, (num_s, tag_s, tone_k, bb) in enumerate(euler_cells):
+        r_i, c_i = divmod(idx, 5)
+        _add_sieve_cell(s, 686 + c_i * (cw + gap), 232 + r_i * (ch + gap), cw, ch, num_s, tag_s, tone=tone_k, bold_border=bb)
+
+    add_text(
+        s, 676, 530, 520, 28,
+        "图例：绿 素数 · 蓝 `spf=2` · 黄 `spf=3` · 粉 重复划",
+        size=16, color=T.TEXT_SUB, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+
+    add_callout(
+        s, 64, 586, 1152, 62,
+        "粗框重点 **`12, 18, 20`**：右图全部变为唯一 **`1×(2)`** 标记；`n = 10^{8}` 时杜绝重复标记提速显著！",
+        tone="mint", size=19.5,
+    )
+    add_footer(s, 19, TOTAL, LABEL, size=15)
 
 
 def slide_17_sieve_compare(prs):
@@ -903,7 +1254,7 @@ def slide_17_sieve_compare(prs):
         "竞赛黄金建议：**把欧拉线性筛背成肌肉记忆！**\n仅 12 行代码，AC 洛谷 P3383，还能顺手解决第 29 讲欧拉函数与质因子快分问题。",
         tone="sky", size=20.5,
     )
-    add_footer(s, 17, TOTAL, LABEL, size=15)
+    add_footer(s, 20, TOTAL, LABEL, size=15)
 
 
 def slide_18_p3383_intro(prs):
@@ -929,7 +1280,7 @@ def slide_18_p3383_intro(prs):
     ], size=19.5, bullet_color=T.TONES["amber"]["strong"], space_after=12)
 
     add_callout(s, 64, 568, 1152, 74, "速度账本：`q ≤ 10^{6}` 务必写 **`ios::sync_with_stdio(false); cin.tie(0);`** 且输出用 **`'\\n'`**！", tone="mint", size=20.5)
-    add_footer(s, 18, TOTAL, LABEL, size=15)
+    add_footer(s, 21, TOTAL, LABEL, size=15)
 
 
 def slide_19_p3383_code_1(prs):
@@ -956,7 +1307,7 @@ def slide_19_p3383_code_1(prs):
         bullet_size=19.0,
     )
     add_callout(s, 64, 614, 1152, 48, "千万别把 `primes` 也开成 `10^{8}`，那样直接多浪费 **`376 MB`** 内存！", tone="pink", size=19)
-    add_footer(s, 19, TOTAL, LABEL, size=15)
+    add_footer(s, 22, TOTAL, LABEL, size=15)
 
 
 def slide_20_p3383_code_2(prs):
@@ -984,7 +1335,7 @@ def slide_20_p3383_code_2(prs):
         "先标记 `vis[i * primes[j]] = true;`，\n再判断 `i % primes[j] == 0` 触发 `break`！",
         size=18.5, color=T.TEXT_SUB, line_spacing=1.35,
     )
-    add_footer(s, 20, TOTAL, LABEL, size=15)
+    add_footer(s, 23, TOTAL, LABEL, size=15)
 
 
 def slide_21_p3383_code_3(prs):
@@ -1010,11 +1361,11 @@ def slide_21_p3383_code_3(prs):
         ], "mint"),
         bullet_size=19.0,
     )
-    add_footer(s, 21, TOTAL, LABEL, size=15)
+    add_footer(s, 24, TOTAL, LABEL, size=15)
 
 
 # =====================================================================
-# 04 唯一分解定理与试除质因数分解（Slides 22–28）
+# 04 唯一分解定理与试除质因数分解（Slides 25–32）
 # =====================================================================
 def slide_22_fta_theory(prs):
     s = add_blank_slide(prs)
@@ -1049,7 +1400,121 @@ def slide_22_fta_theory(prs):
         "`lcm(a, b)`：每个素因子指数取 **`max`**。",
         "因为 `min(x, y) + max(x, y) = x + y`，故 `gcd × lcm = a × b`！",
     ], size=19.0, bullet_color=T.TONES["violet"]["strong"], space_after=10)
-    add_footer(s, 22, TOTAL, LABEL, size=15)
+    add_footer(s, 25, TOTAL, LABEL, size=15)
+
+
+def slide_26_factor_tree(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "04 · 质因数分解树", "分解树直觉：`360` 拆到叶子全为素数！", kicker_size=18, title_size=38)
+
+    # 左卡：分解树原生矢量图
+    add_card(s, 64, 150, 680, 414, tone="white", radius=16, accent_top=T.PRIMARY)
+    add_text(
+        s, 88, 162, 632, 26,
+        "`360 = 36 × 10` → 逐层拆分，彩色叶节点全部是**素数**",
+        size=16.5, color=T.TEXT_SUB, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+
+    # 树节点精确坐标（零交叉、对称排布）
+    pos = {
+        "360": (404, 228),
+        "36":  (282, 322),
+        "10":  (568, 322),
+        "6a":  (186, 414),
+        "6b":  (378, 414),
+        "2c":  (512, 414),
+        "5":   (624, 414),
+        "2a":  (132, 504),
+        "3a":  (240, 504),
+        "2b":  (324, 504),
+        "3b":  (432, 504),
+    }
+    edges = [
+        ("360", "36"), ("360", "10"),
+        ("36", "6a"), ("36", "6b"),
+        ("10", "2c"), ("10", "5"),
+        ("6a", "2a"), ("6a", "3a"),
+        ("6b", "2b"), ("6b", "3b"),
+    ]
+    # Z-order 第 1 层：连线
+    for u, v in edges:
+        add_line(s, pos[u][0], pos[u][1], pos[v][0], pos[v][1], color="#9BBCE0", width_px=2.4)
+
+    # 同级乘号提示（空白中点，零压线）
+    for mx, my in [(425, 322), (282, 414), (568, 414), (186, 504), (378, 504)]:
+        add_text(
+            s, mx - 12, my - 12, 24, 24, "×",
+            size=17, color=T.TEXT_MUTED, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+        )
+
+    # Z-order 第 2 层：圆节点（内部节点灰/蓝，素数叶节点高饱和语义描边）
+    nodes = [
+        ("360", "360", 32, "sky", 20, 2.4),
+        ("36", "36", 28, "slate", 19, 1.8),
+        ("10", "10", 28, "slate", 19, 1.8),
+        ("6a", "6", 26, "slate", 19, 1.8),
+        ("6b", "6", 26, "slate", 19, 1.8),
+        ("2c", "2", 26, "mint", 21, 2.8),
+        ("5", "5", 26, "amber", 21, 2.8),
+        ("2a", "2", 25, "mint", 21, 2.8),
+        ("3a", "3", 25, "violet", 21, 2.8),
+        ("2b", "2", 25, "mint", 21, 2.8),
+        ("3b", "3", 25, "violet", 21, 2.8),
+    ]
+    for key, label, r, tone, fsz, bw in nodes:
+        _draw_math_circle(s, pos[key][0], pos[key][1], r, label, tone=tone, size=fsz, border_w=bw)
+
+    # 右卡：叶节点统计 + 约数个数核对
+    add_card(s, 770, 150, 446, 414, tone="white", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_badge_title_row(s, 794, 170, 398, "√", "叶节点汇总与约数核对", tone="mint", r=17, num_size=16, title_size=22)
+
+    tallies = [
+        ("mint", "2", "出现 **3** 次（绿叶）", "`2^{3} = 8`"),
+        ("violet", "3", "出现 **2** 次（紫叶）", "`3^{2} = 9`"),
+        ("amber", "5", "出现 **1** 次（黄叶）", "`5^{1} = 5`"),
+    ]
+    for idx, (tk, pval, desc, pow_s) in enumerate(tallies):
+        ty = 224 + idx * 54
+        tn = T.TONES[tk]
+        add_rect(s, 796, ty, 394, 44, fill=tn["fill"], border=tn["border"], border_w=1.3, radius=10)
+        _draw_math_circle(s, 822, ty + 22, 16, pval, tone=tk, size=16.5, border_w=2.0)
+        add_text(
+            s, 848, ty, 206, 44, desc,
+            size=17, color=T.TEXT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+        )
+        add_text(
+            s, 1054, ty, 122, 44, pow_s,
+            size=17.5, color=tn["text"], bold=True, align=PP_ALIGN.RIGHT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+        )
+
+    # 唯一分解式汇总框
+    add_rect(s, 796, 396, 394, 64, fill=T.TONES["sky"]["fill"], border=T.TONES["sky"]["strong"], border_w=1.6, radius=12)
+    add_text(
+        s, 804, 400, 378, 32, "`360 = 2^{3} × 3^{2} × 5`",
+        size=21, color=T.TONES["sky"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+    add_text(
+        s, 804, 432, 378, 24, "验算：`8 × 9 × 5 = 360`（完全相等）",
+        size=16, color=T.TEXT_SUB, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+
+    # 约数个数核对框
+    add_rect(s, 796, 474, 394, 72, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["strong"], border_w=1.6, radius=12)
+    add_text(
+        s, 804, 482, 378, 26, "约数个数定理核对：",
+        size=16.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+    add_text(
+        s, 804, 510, 378, 30, "`(3+1)(2+1)(1+1) = 4 × 3 × 2 =` **`24`**",
+        size=18.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+
+    add_callout(
+        s, 64, 586, 1152, 62,
+        "不管第一刀怎么拆（`36×10` 还是 `18×20`），拆到底得到的**素数叶子多重集合永远唯一** —— 这就是算术基本定理！",
+        tone="sky", size=19.5,
+    )
+    add_footer(s, 26, TOTAL, LABEL, size=15)
 
 
 def slide_23_factorize_why(prs):
@@ -1075,7 +1540,7 @@ def slide_23_factorize_why(prs):
     ], size=19.5, bullet_color=T.TONES["amber"]["strong"], space_after=12)
 
     add_callout(s, 64, 568, 1152, 74, "时间复杂度 **`O(√n)`**：因为 `n` 在不断除以因子变小，实际跑得比 `√n` 更快！", tone="sky", size=20.5)
-    add_footer(s, 23, TOTAL, LABEL, size=15)
+    add_footer(s, 27, TOTAL, LABEL, size=15)
 
 
 def slide_24_factorize_code_1(prs):
@@ -1101,7 +1566,7 @@ def slide_24_factorize_code_1(prs):
         ], "mint"),
         bullet_size=19.0,
     )
-    add_footer(s, 24, TOTAL, LABEL, size=15)
+    add_footer(s, 28, TOTAL, LABEL, size=15)
 
 
 def slide_25_factorize_code_2(prs):
@@ -1135,7 +1600,7 @@ def slide_25_factorize_code_2(prs):
         ], "mint"),
         bullet_size=18.5,
     )
-    add_footer(s, 25, TOTAL, LABEL, size=15)
+    add_footer(s, 29, TOTAL, LABEL, size=15)
 
 
 def slide_26_divisor_count_sum(prs):
@@ -1176,7 +1641,7 @@ def slide_26_divisor_count_sum(prs):
     ], size=19.0, bullet_color=T.TONES["violet"]["strong"], space_after=10)
 
     add_callout(s, 64, 572, 1152, 70, "实战提醒：题目若要求对 `MOD = 10^{9} + 7` 取模，约数个数/和连乘时记得每步取模！", tone="amber", size=20)
-    add_footer(s, 26, TOTAL, LABEL, size=15)
+    add_footer(s, 30, TOTAL, LABEL, size=15)
 
 
 def slide_27_divisor_formula_trace(prs):
@@ -1204,7 +1669,7 @@ def slide_27_divisor_formula_trace(prs):
         "逐个枚举核对 **`n = 12`**：全部约数是 `1, 2, 3, 4, 6, 12`（共 **`6` 个**）。\n相加求和：`1 + 2 + 3 + 4 + 6 + 12 =` **`28`** —— 与公式 `(1+2+4)(1+3) = 28` **分毫不差**！",
         size=20, color=T.TONES["mint"]["text"], bold=True, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.42,
     )
-    add_footer(s, 27, TOTAL, LABEL, size=15)
+    add_footer(s, 31, TOTAL, LABEL, size=15)
 
 
 def slide_28_divisor_code(prs):
@@ -1230,11 +1695,11 @@ def slide_28_divisor_code(prs):
         ], "pink"),
         bullet_size=19.0,
     )
-    add_footer(s, 28, TOTAL, LABEL, size=15)
+    add_footer(s, 32, TOTAL, LABEL, size=15)
 
 
 # =====================================================================
-# 05 最大公约数 GCD 与最小公倍数 LCM（Slides 29–38）
+# 05 最大公约数 GCD 与最小公倍数 LCM（Slides 33–43）
 # =====================================================================
 def slide_29_gcd_intro(prs):
     s = add_blank_slide(prs)
@@ -1263,7 +1728,7 @@ def slide_29_gcd_intro(prs):
         "**交换与结合**：`gcd(a, b) = gcd(b, a)`；`gcd(a, b, c) = gcd(gcd(a, b), c)`。",
         "**提取公因子**：`gcd(k·a, k·b) = k × gcd(a, b)`（`k > 0`），这正是 P1029 化简的钥匙！",
     ], size=19.5, bullet_color=T.TONES["mint"]["strong"], space_after=10)
-    add_footer(s, 29, TOTAL, LABEL, size=15)
+    add_footer(s, 33, TOTAL, LABEL, size=15)
 
 
 def slide_30_euclid_proof(prs):
@@ -1294,7 +1759,7 @@ def slide_30_euclid_proof(prs):
     ], size=19.0, bullet_color=T.TONES["violet"]["strong"], space_after=10)
 
     add_callout(s, 64, 568, 1152, 74, "当 `b` 减到 `0` 时，`gcd(a, 0) = a`，此时 **`a` 就是原两数的最大公约数**！", tone="mint", size=21)
-    add_footer(s, 30, TOTAL, LABEL, size=15)
+    add_footer(s, 34, TOTAL, LABEL, size=15)
 
 
 def slide_31_euclid_complexity(prs):
@@ -1305,8 +1770,8 @@ def slide_31_euclid_complexity(prs):
     add_badge_title_row(s, 88, 180, 512, "1", "核心引理：每取模 1 次至少减半", tone="sky", r=19, num_size=17, title_size=22)
     add_bullets(s, 90, 236, 508, 182, [
         "假设 `a ≥ b > 0`，看余数 `r = a % b`：",
-        "情况 1：若 **`b ≤ a / 2`**，则 `r < b ≤ a / 2`。",
-        "情况 2：若 **`b > a / 2`**，则 `r = a - b < a / 2`！",
+        "情况 1：若 **`b ≤ a/2`**，则 `r < b ≤ a/2`。",
+        "情况 2：若 **`b > a/2`**，则 `r = a - b < a/2`！",
     ], size=19.5, bullet_color=T.PRIMARY, space_after=12)
 
     add_card(s, 656, 154, 560, 286, tone="white", radius=16, accent_top=T.TONES["mint"]["strong"])
@@ -1324,7 +1789,7 @@ def slide_31_euclid_complexity(prs):
         "即使 `a, b ≤ 10^{18}`（`long long` 极限），最多也只要约 **`2 × log_{2}(10^{18}) ≈ 120` 步**！\n比试除法快了整整十亿倍 —— 写进程序里几乎等同于 `O(1)` 瞬间返回！",
         size=19.5, color=T.TEXT, line_spacing=1.42,
     )
-    add_footer(s, 31, TOTAL, LABEL, size=15)
+    add_footer(s, 35, TOTAL, LABEL, size=15)
 
 
 def slide_32_gcd_trace(prs):
@@ -1352,7 +1817,129 @@ def slide_32_gcd_trace(prs):
         "如果初始 **`a < b`** 怎么办？不用自己写 `swap`！\n看 **`gcd(18, 48)`**：第 1 步 `18 % 48 = 18`，立刻自动变成 **`gcd(48, 18)`**，结果照样是 **`6`**！",
         size=20, color=T.PRIMARY_DARK, bold=True, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.42,
     )
-    add_footer(s, 32, TOTAL, LABEL, size=15)
+    add_footer(s, 36, TOTAL, LABEL, size=15)
+
+
+def slide_37_gcd_rect(prs):
+    s = add_blank_slide(prs)
+    add_header(s, "05 · GCD 几何直觉", "`gcd(48, 18) = 6`：矩形切正方形铺满图", kicker_size=18, title_size=38)
+
+    # 左卡：严格等比例 14 px/单位（48×18 → 672×252 px，每块正方形 w == h 精确相等）
+    add_card(s, 64, 150, 782, 414, tone="white", radius=16, accent_top=T.PRIMARY)
+    x0, y0 = 136, 224
+    sc = 14
+    W, H = 48 * sc, 18 * sc  # 672, 252
+
+    # 外部总尺寸标注线（顶 48，左 18）
+    add_line(s, x0, y0 - 26, x0 + W, y0 - 26, color=T.PRIMARY, width_px=1.6)
+    add_line(s, x0, y0 - 34, x0, y0 - 18, color=T.PRIMARY, width_px=1.6)
+    add_line(s, x0 + W, y0 - 34, x0 + W, y0 - 18, color=T.PRIMARY, width_px=1.6)
+    add_rect(s, x0 + W / 2 - 44, y0 - 41, 88, 30, fill=T.WHITE, border=T.CARD_BORDER, border_w=1.2, radius=10)
+    add_text(
+        s, x0 + W / 2 - 44, y0 - 41, 88, 30, "总宽 48",
+        size=16, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+
+    add_line(s, x0 - 28, y0, x0 - 28, y0 + H, color=T.PRIMARY, width_px=1.6)
+    add_line(s, x0 - 36, y0, x0 - 20, y0, color=T.PRIMARY, width_px=1.6)
+    add_line(s, x0 - 36, y0 + H, x0 - 20, y0 + H, color=T.PRIMARY, width_px=1.6)
+    add_rect(s, x0 - 50, y0 + H / 2 - 16, 44, 32, fill=T.WHITE, border=T.CARD_BORDER, border_w=1.2, radius=8)
+    add_text(
+        s, x0 - 50, y0 + H / 2 - 16, 44, 32, "18",
+        size=18, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0, latin_family=T.F_CODE,
+    )
+
+    # 切块正方形（严格按比例 w == h）
+    squares = [
+        (x0, y0, 18 * sc, "sky", "18 × 18", "第 1 刀", 23, 17),
+        (x0 + 18 * sc, y0, 18 * sc, "sky", "18 × 18", "第 2 刀", 23, 17),
+        (x0 + 36 * sc, y0, 12 * sc, "violet", "12 × 12", "第 3 刀", 20, 16),
+        (x0 + 36 * sc, y0 + 12 * sc, 6 * sc, "mint", "6×6", "4", 18, 16),
+        (x0 + 42 * sc, y0 + 12 * sc, 6 * sc, "mint", "6×6", "5", 18, 16),
+    ]
+    for sx, sy, side, tk, main_lbl, sub_lbl, msz, ssz in squares:
+        tn = T.TONES[tk]
+        add_rect(s, sx, sy, side, side, fill=tn["fill"], border=tn["strong"], border_w=2.2, radius=0)
+        if side >= 120:
+            add_text(
+                s, sx + 4, sy + side * 0.34, side - 8, 36, main_lbl,
+                size=msz, color=tn["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+            )
+            add_text(
+                s, sx + 4, sy + side * 0.56, side - 8, 28, sub_lbl,
+                size=ssz, color=T.TEXT_SUB, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+            )
+        else:
+            add_text(
+                s, sx + 2, sy + 14, side - 4, 30, main_lbl,
+                size=msz, color=tn["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+            )
+            add_text(
+                s, sx + 2, sy + 46, side - 4, 24, "铺满!",
+                size=ssz, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+            )
+
+    # 底部分段刻度（18 / 18 / 12）
+    bt_y = y0 + H + 16
+    for sx, seg_w, lbl, tk in [
+        (x0, 18 * sc, "18", "sky"),
+        (x0 + 18 * sc, 18 * sc, "18", "sky"),
+        (x0 + 36 * sc, 12 * sc, "剩 12", "violet"),
+    ]:
+        tn = T.TONES[tk]
+        add_line(s, sx, bt_y, sx + seg_w, bt_y, color=tn["strong"], width_px=1.6)
+        add_line(s, sx, bt_y - 6, sx, bt_y + 6, color=tn["strong"], width_px=1.6)
+        add_line(s, sx + seg_w, bt_y - 6, sx + seg_w, bt_y + 6, color=tn["strong"], width_px=1.6)
+        add_text(
+            s, sx, bt_y + 8, seg_w, 24, lbl,
+            size=16, color=tn["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+        )
+
+    # 右侧剩余矩形边长刻度（12 / 6）
+    rx = x0 + W + 6
+    add_text(
+        s, rx, y0, 30, 12 * sc, "12",
+        size=16, color=T.TONES["violet"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0, latin_family=T.F_CODE,
+    )
+    add_text(
+        s, rx, y0 + 12 * sc, 30, 6 * sc, "6",
+        size=16, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0, latin_family=T.F_CODE,
+    )
+
+    add_text(
+        s, 96, 532, 720, 24,
+        "严格按比例绘制（`1 单位 = 14 px`），面积核对：`2×18^{2} + 12^{2} + 2×6^{2} = 864 = 48×18`",
+        size=16, color=T.TEXT_MUTED, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+    )
+
+    # 右卡：代数取模同步对照
+    add_card(s, 868, 150, 348, 414, tone="white", radius=16, accent_top=T.TONES["mint"]["strong"])
+    add_badge_title_row(s, 888, 170, 308, "√", "切正方形 = 取模运算", tone="mint", r=17, num_size=16, title_size=21.5)
+
+    step_cards = [
+        ("sky", "第 1 步：`48 % 18 = 12`", "`48 = 2 × 18 + 12`\n切两个 `18×18`，剩 `18×12`"),
+        ("violet", "第 2 步：`18 % 12 = 6`", "`18 = 1 × 12 + 6`\n切一个 `12×12`，剩 `12×6`"),
+        ("mint", "第 3 步：`12 % 6 = 0`", "`12 = 2 × 6 + 0`\n切两个 `6×6`，刚好铺满！"),
+    ]
+    for idx, (tk, stitle, sbody) in enumerate(step_cards):
+        sy = 224 + idx * 110
+        tn = T.TONES[tk]
+        add_rect(s, 888, sy, 308, 96, fill=tn["fill"], border=tn["strong"], border_w=1.8, radius=12)
+        add_text(
+            s, 902, sy + 10, 280, 28, stitle,
+            size=17.5, color=tn["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0,
+        )
+        add_text(
+            s, 902, sy + 40, 280, 48, sbody,
+            size=16.5, color=T.TEXT, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.26,
+        )
+
+    add_callout(
+        s, 64, 586, 1152, 62,
+        "几何本质：刚好无余数铺满 **`48 × 18`** 矩形的**最大正方形边长**，正是 **`gcd(48, 18) = 6`**（共 `8 × 3 = 24` 格）！",
+        tone="mint", size=19.5,
+    )
+    add_footer(s, 37, TOTAL, LABEL, size=15)
 
 
 def slide_33_gcd_code(prs):
@@ -1378,7 +1965,7 @@ def slide_33_gcd_code(prs):
         ], "mint"),
         bullet_size=19.0,
     )
-    add_footer(s, 33, TOTAL, LABEL, size=15)
+    add_footer(s, 38, TOTAL, LABEL, size=15)
 
 
 def slide_34_lcm_overflow(prs):
@@ -1419,7 +2006,7 @@ def slide_34_lcm_overflow(prs):
         "**先乘**：`a × b = 10^{20}`，超出 `long long` 上限 **`9.22 × 10^{18}`** → 溢出成负数/垃圾值！",
         "**先除**：`(a / gcd) × b = (10^{10} / 10^{10}) × 10^{10} =` **`10^{10}`**（`gcd` 必整除 `a`，无余数损耗！）。",
     ], size=19.5, bullet_color=T.PRIMARY, space_after=10)
-    add_footer(s, 34, TOTAL, LABEL, size=15)
+    add_footer(s, 39, TOTAL, LABEL, size=15)
 
 
 def slide_35_p1029_intro(prs):
@@ -1448,7 +2035,7 @@ def slide_35_p1029_intro(prs):
         "枚举优化：从 `a = 1` 枚举到 **`√k`**，复杂度瞬间降为 **`O(√k log k)`**！\n当 `k % a == 0` 令 `b = k / a`，若 **`gcd(a, b) == 1`**：\n`a != b` 时 `(a, b)` 和 `(b, a)` 是两对 → **`ans += 2`**；  `a == b` 时只算 1 对 → **`ans += 1`**！",
         tone="mint", size=20.5,
     )
-    add_footer(s, 35, TOTAL, LABEL, size=15)
+    add_footer(s, 40, TOTAL, LABEL, size=15)
 
 
 def slide_36_p1029_trace(prs):
@@ -1475,7 +2062,7 @@ def slide_36_p1029_trace(prs):
         "再核对无解边界 **`x0 = 4, y0 = 10`**：因为 `10 % 4 != 0`，`lcm` 不是 `gcd` 的倍数，直接输出 **`0`**！\n`3 60` 最终 `ans = 2 + 2 =` **`4`**；`5 5` 最终 **`ans = 1`**！",
         tone="sky", size=20.5,
     )
-    add_footer(s, 36, TOTAL, LABEL, size=15)
+    add_footer(s, 41, TOTAL, LABEL, size=15)
 
 
 def slide_37_p1029_code_1(prs):
@@ -1501,7 +2088,7 @@ def slide_37_p1029_code_1(prs):
         ], "sky"),
         bullet_size=19.0,
     )
-    add_footer(s, 37, TOTAL, LABEL, size=15)
+    add_footer(s, 42, TOTAL, LABEL, size=15)
 
 
 def slide_38_p1029_code_2(prs):
@@ -1528,11 +2115,11 @@ def slide_38_p1029_code_2(prs):
         bullet_size=19.0,
     )
     add_callout(s, 64, 614, 1152, 48, "总时间复杂度：**`O(√(y0 / x0) log(y0 / x0))`**，毫秒级 AC！", tone="mint", size=19.5)
-    add_footer(s, 38, TOTAL, LABEL, size=15)
+    add_footer(s, 43, TOTAL, LABEL, size=15)
 
 
 # =====================================================================
-# 07 同余运算与负数取模规则（Slides 39–41）
+# 07 同余运算与负数取模规则（Slides 44–46）
 # =====================================================================
 def slide_39_congruence_rules(prs):
     s = add_blank_slide(prs)
@@ -1565,7 +2152,7 @@ def slide_39_congruence_rules(prs):
         "日常直觉：12 小时制时钟就是 **`mod 12`** —— `10 点 + 5 小时 ≡ 3 点 (mod 12)`！",
         tone="sky", size=20.5,
     )
-    add_footer(s, 39, TOTAL, LABEL, size=15)
+    add_footer(s, 44, TOTAL, LABEL, size=15)
 
 
 def slide_40_congruence_no_div(prs):
@@ -1595,7 +2182,7 @@ def slide_40_congruence_no_div(prs):
         "除以 `b` 等价于乘上 `b` 的**乘法逆元** `b^{-1}`（满足 `b × b^{-1} ≡ 1 (mod m)`）！\n例如 `mod 7` 下 `2 × 4 = 8 ≡ 1`，所以 **`10 / 2 ≡ 10 × 4 = 40 ≡ 5 (mod 7)`**，完美对齐！",
         size=19.5, color=T.TEXT, line_spacing=1.38,
     )
-    add_footer(s, 40, TOTAL, LABEL, size=15)
+    add_footer(s, 45, TOTAL, LABEL, size=15)
 
 
 def slide_41_neg_mod(prs):
@@ -1631,11 +2218,11 @@ def slide_41_neg_mod(prs):
         "原因：C++ 标准规定**整除向 0 取整**，所以 `a % m` 的符号与被除数 `a` 相同！\n用 **`((a % m) + m) % m`** 后，结果一定稳稳落在 **`[0, m - 1]`**：\n`(-1 % 5 + 5) % 5 = (-1 + 5) % 5 =` **`4`**；   `(2 % 5 + 5) % 5 = 7 % 5 =` **`2`**！",
         tone="sky", size=20,
     )
-    add_footer(s, 41, TOTAL, LABEL, size=15)
+    add_footer(s, 46, TOTAL, LABEL, size=15)
 
 
 # =====================================================================
-# 08 工具箱、避坑卡与总结题单（Slides 42–45）
+# 08 工具箱、避坑卡与总结题单（Slides 47–50）
 # =====================================================================
 def slide_42_toolbox(prs):
     s = add_blank_slide(prs)
@@ -1671,7 +2258,7 @@ def slide_42_toolbox(prs):
     )
 
     add_callout(s, 64, 620, 1152, 42, "建议：把这 7 个短函数整理进个人模板文件，做数论题直接调用！", tone="sky", size=18.5)
-    add_footer(s, 42, TOTAL, LABEL, size=15)
+    add_footer(s, 47, TOTAL, LABEL, size=15)
 
 
 def slide_43_pitfalls_1(prs):
@@ -1702,7 +2289,7 @@ def slide_43_pitfalls_1(prs):
         "循环刚退出\n必查大于一",
         tone="violet",
     )
-    add_footer(s, 43, TOTAL, LABEL, size=15)
+    add_footer(s, 48, TOTAL, LABEL, size=15)
 
 
 def slide_44_pitfalls_2(prs):
@@ -1733,7 +2320,7 @@ def slide_44_pitfalls_2(prs):
         "防负加再模\n除法等逆元",
         tone="sky",
     )
-    add_footer(s, 44, TOTAL, LABEL, size=15)
+    add_footer(s, 49, TOTAL, LABEL, size=15)
 
 
 def slide_45_summary(prs):
@@ -1767,12 +2354,12 @@ def slide_45_summary(prs):
     )
     add_text(
         s, 684, 522, 504, 34,
-        "下一讲（第 29 讲）：**进阶数论（exgcd / 逆元 / 组合数）**",
-        size=18.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+        "下一讲（第 29 讲）：**exgcd / 逆元 / 组合数**",
+        size=18.0, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
     )
 
     add_callout(s, 64, 588, 1152, 62, "打牢基础数论地基，下一讲我们将用扩展欧几里得与费马小定理彻底攻克模意义下的除法！", tone="mint", size=20.5)
-    add_footer(s, 45, TOTAL, LABEL, size=15)
+    add_footer(s, 50, TOTAL, LABEL, size=15)
 
 
 def build():
@@ -1784,6 +2371,7 @@ def build():
         slide_04_prime_intro,
         slide_05_is_prime_code,
         slide_06_all_divisors,
+        slide_07_divisor_arcs,
         slide_07_all_divisors_code,
         slide_08_sieve_idea,
         slide_09_eratos_visual,
@@ -1792,14 +2380,17 @@ def build():
         slide_12_euler_idea,
         slide_13_euler_proof_unique,
         slide_14_euler_proof_complete,
+        slide_16_break_branch,
         slide_15_euler_trace_1,
         slide_16_euler_trace_2,
+        slide_19_sieve_compare_grid,
         slide_17_sieve_compare,
         slide_18_p3383_intro,
         slide_19_p3383_code_1,
         slide_20_p3383_code_2,
         slide_21_p3383_code_3,
         slide_22_fta_theory,
+        slide_26_factor_tree,
         slide_23_factorize_why,
         slide_24_factorize_code_1,
         slide_25_factorize_code_2,
@@ -1810,6 +2401,7 @@ def build():
         slide_30_euclid_proof,
         slide_31_euclid_complexity,
         slide_32_gcd_trace,
+        slide_37_gcd_rect,
         slide_33_gcd_code,
         slide_34_lcm_overflow,
         slide_35_p1029_intro,
