@@ -30,7 +30,7 @@ from ppt_kit.components import (
 )
 
 TOTAL = 51
-LABEL = "CinnamoFan · C++ 算法零基础课程 · 第 23 讲"
+LABEL = "CinnamoFan · C++ 算法竞赛课程 · 第 23 讲"
 OUT_PATH = os.path.join(ROOT, "docs", "teaching", "courseware", "23-字符串哈希、KMP与Trie.pptx")
 LOGO_PATH = os.path.join(ROOT, "scripts", "ppt_kit", "assets", "logo_circle.png")
 
@@ -326,8 +326,8 @@ def slide_01_cover(prs, pno):
     add_rect(s, 960, 0, 320, 6, fill="#F497BE", border=None)
 
     if os.path.exists(LOGO_PATH):
-        s.shapes.add_picture(LOGO_PATH, T.px(68), T.px(88), width=T.px(92), height=T.px(92))
-    add_chip(s, 178, 115, 272, 40, "CinnamoFan · 第 23 讲", tone="sky", size=17)
+        s.shapes.add_picture(LOGO_PATH, T.px(68), T.px(84), width=T.px(92), height=T.px(92))
+    add_chip(s, 178, 111, 276, 38, "CinnamoFan · 第 23 讲", tone="sky", size=17)
 
     add_text(s, 72, 208, 630, 146, "字符串哈希、\nKMP 与 Trie", size=54, color=T.TEXT, bold=True, line_spacing=1.18)
     add_text(s, 72, 372, 620, 36, "String Hash, KMP & Trie", size=21, color=T.PRIMARY, latin_family=T.F_CODE)
@@ -342,7 +342,7 @@ def slide_01_cover(prs, pno):
     add_chip(s, 254, 540, 168, 42, "KMP 线性匹配", tone="mint", size=17)
     add_chip(s, 436, 540, 152, 42, "Trie 前缀树", tone="violet", size=17)
 
-    add_text(s, 72, 640, 620, 32, "C++ 算法零基础课程  ·  作者：Wu Youfan (Ryan1702)", size=16.5, color=T.TEXT_MUTED)
+    add_text(s, 72, 640, 620, 32, "C++ 算法竞赛课程  ·  作者：Wu Youfan (Ryan1702)", size=16.5, color=T.TEXT_MUTED)
 
     add_card(s, 736, 128, 480, 474, tone="white", radius=22, accent_top=T.PRIMARY, border_w=1.6)
     add_text(s, 764, 158, 424, 32, "本讲三大核心武器预览", size=21, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER)

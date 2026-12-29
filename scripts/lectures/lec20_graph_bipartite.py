@@ -31,7 +31,7 @@ from ppt_kit.components import (
 )
 
 TOTAL = 50
-LABEL = "CinnamoFan · C++ 算法零基础课程 · 第 20 讲"
+LABEL = "CinnamoFan · C++ 算法竞赛课程 · 第 20 讲"
 OUT_PATH = os.path.join(ROOT, "docs", "teaching", "courseware", "20-图论基础、存图与二分图判定.pptx")
 LOGO_PATH = os.path.join(ROOT, "scripts", "ppt_kit", "assets", "logo_circle.png")
 
@@ -503,8 +503,8 @@ def slide_01_cover(prs):
     add_rect(s, 960, 0, 320, 6, fill="#F497BE", border=None)
 
     if os.path.exists(LOGO_PATH):
-        s.shapes.add_picture(LOGO_PATH, T.px(68), T.px(88), width=T.px(92), height=T.px(92))
-    add_chip(s, 178, 115, 272, 40, "CinnamoFan · 第 20 讲", tone="sky", size=17)
+        s.shapes.add_picture(LOGO_PATH, T.px(68), T.px(84), width=T.px(92), height=T.px(92))
+    add_chip(s, 178, 111, 276, 38, "CinnamoFan · 第 20 讲", tone="sky", size=17)
 
     add_text(s, 72, 208, 636, 146, "图论基础、存图\n与二分图判定", size=52, color=T.TEXT, bold=True, line_spacing=1.18)
     add_text(s, 72, 372, 620, 36, "Graph Basics, Storage & Bipartite Check", size=20.5, color=T.PRIMARY, latin_family=T.F_CODE)
@@ -519,7 +519,7 @@ def slide_01_cover(prs):
     add_chip(s, 248, 540, 158, 42, "DFS / BFS", tone="mint", size=17)
     add_chip(s, 420, 540, 162, 42, "二分图染色", tone="pink", size=17)
 
-    add_text(s, 72, 640, 620, 32, "C++ 算法零基础课程  ·  作者：Wu Youfan (Ryan1702)", size=16.5, color=T.TEXT_MUTED)
+    add_text(s, 72, 640, 620, 32, "C++ 算法竞赛课程  ·  作者：Wu Youfan (Ryan1702)", size=16.5, color=T.TEXT_MUTED)
 
     # 右侧预览卡：二分图双色连边（先画边，再画圆点）
     add_card(s, 736, 128, 480, 474, tone="white", radius=22, accent_top=T.PRIMARY, border_w=1.6)

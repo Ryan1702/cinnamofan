@@ -29,7 +29,7 @@ from ppt_kit.components import (
 )
 
 TOTAL = 36
-LABEL = "CinnamoFan · C++ 算法零基础课程 · 第 10 讲"
+LABEL = "CinnamoFan · C++ 算法竞赛课程 · 第 10 讲"
 OUT_PATH = os.path.join(ROOT, "docs", "teaching", "courseware", "10-双指针与滑动窗口.pptx")
 LOGO_PATH = os.path.join(ROOT, "scripts", "ppt_kit", "assets", "logo_circle.png")
 
@@ -324,8 +324,8 @@ def slide_01_cover(prs):
     add_rect(s, 960, 0, 320, 6, fill="#F497BE", border=None)
 
     if os.path.exists(LOGO_PATH):
-        s.shapes.add_picture(LOGO_PATH, T.px(68), T.px(82), width=T.px(92), height=T.px(92))
-    add_chip(s, 178, 110, 276, 38, "CinnamoFan · 第 10 讲", tone="sky", size=17)
+        s.shapes.add_picture(LOGO_PATH, T.px(68), T.px(84), width=T.px(92), height=T.px(92))
+    add_chip(s, 178, 111, 276, 38, "CinnamoFan · 第 10 讲", tone="sky", size=17)
 
     add_text(s, 72, 200, 640, 144, "双指针与\n滑动窗口", size=54, color=T.TEXT, bold=True, line_spacing=1.2)
     add_text(s, 72, 368, 600, 36, "Two Pointers & Sliding Window", size=22, color=T.PRIMARY, latin_family=T.F_CODE)
@@ -341,7 +341,7 @@ def slide_01_cover(prs):
     add_chip(s, 376, 548, 138, 40, "相等段计数", tone="violet", size=16.5)
     add_chip(s, 528, 548, 138, 40, "快慢指针", tone="amber", size=16.5)
 
-    add_text(s, 72, 640, 620, 32, "C++ 算法零基础课程  ·  作者：Wu Youfan (Ryan1702)", size=16, color=T.TEXT_MUTED)
+    add_text(s, 72, 640, 620, 32, "C++ 算法竞赛课程  ·  作者：Wu Youfan (Ryan1702)", size=16, color=T.TEXT_MUTED)
 
     add_card(s, 734, 130, 482, 468, tone="white", radius=22, accent_top=T.PRIMARY, border_w=1.6)
     add_text(s, 764, 158, 422, 34, "本讲核心模型预览", size=23, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER)

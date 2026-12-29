@@ -30,7 +30,7 @@ from ppt_kit.components import (
 )
 
 TOTAL = 41
-LABEL = "CinnamoFan · C++ 算法零基础课程 · 第 4 讲"
+LABEL = "CinnamoFan · C++ 算法竞赛课程 · 第 04 讲"
 OUT_PATH = os.path.join(ROOT, "docs", "teaching", "courseware", "04-枚举优化与高精度运算.pptx")
 LOGO_PATH = os.path.join(ROOT, "scripts", "ppt_kit", "assets", "logo_circle.png")
 
@@ -313,8 +313,8 @@ def slide_01_cover(prs):
     add_rect(s, 960, 0, 320, 6, fill="#F497BE", border=None)
 
     if os.path.exists(LOGO_PATH):
-        s.shapes.add_picture(LOGO_PATH, T.px(68), T.px(82), width=T.px(92), height=T.px(92))
-    add_chip(s, 178, 110, 270, 38, "CinnamoFan · 第 04 讲", tone="sky", size=17)
+        s.shapes.add_picture(LOGO_PATH, T.px(68), T.px(84), width=T.px(92), height=T.px(92))
+    add_chip(s, 178, 111, 276, 38, "CinnamoFan · 第 04 讲", tone="sky", size=17)
 
     add_text(
         s, 72, 200, 660, 140,
@@ -339,7 +339,7 @@ def slide_01_cover(prs):
 
     add_text(
         s, 72, 642, 620, 32,
-        "C++ 算法零基础课程  ·  作者：Wu Youfan (Ryan1702)",
+        "C++ 算法竞赛课程  ·  作者：Wu Youfan (Ryan1702)",
         size=16, color=T.TEXT_MUTED,
     )
 

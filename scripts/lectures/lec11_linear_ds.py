@@ -29,7 +29,7 @@ from ppt_kit.components import (
 )
 
 TOTAL = 38
-LABEL = "CinnamoFan · C++ 算法零基础课程 · 第 11 讲"
+LABEL = "CinnamoFan · C++ 算法竞赛课程 · 第 11 讲"
 OUT_PATH = os.path.join(ROOT, "docs", "teaching", "courseware", "11-链表、栈与队列.pptx")
 LOGO_PATH = os.path.join(ROOT, "scripts", "ppt_kit", "assets", "logo_circle.png")
 
@@ -328,7 +328,7 @@ def slide_01_cover(prs):
 
     if os.path.exists(LOGO_PATH):
         s.shapes.add_picture(LOGO_PATH, T.px(68), T.px(84), width=T.px(92), height=T.px(92))
-    add_chip(s, 178, 112, 260, 38, "CinnamoFan · 第 11 讲", tone="sky", size=17)
+    add_chip(s, 178, 111, 276, 38, "CinnamoFan · 第 11 讲", tone="sky", size=17)
 
     add_text(s, 72, 200, 620, 144, "链表、栈\n与队列", size=56, color=T.TEXT, bold=True, line_spacing=1.2)
     add_text(s, 72, 366, 620, 36, "Linked List, Stack & Queue", size=21, color=T.PRIMARY, latin_family=T.F_CODE)
@@ -343,7 +343,7 @@ def slide_01_cover(prs):
     add_chip(s, 254, 544, 160, 42, "栈（LIFO）", tone="violet", size=17)
     add_chip(s, 428, 544, 168, 42, "队列（FIFO）", tone="mint", size=17)
 
-    add_text(s, 72, 642, 620, 30, "C++ 算法零基础课程  ·  作者：Wu Youfan (Ryan1702)", size=16.5, color=T.TEXT_MUTED)
+    add_text(s, 72, 642, 620, 30, "C++ 算法竞赛课程  ·  作者：Wu Youfan (Ryan1702)", size=16.5, color=T.TEXT_MUTED)
 
     # 右侧预览卡
     add_card(s, 726, 128, 490, 476, tone="white", radius=22, accent_top=T.PRIMARY, border_w=1.6)

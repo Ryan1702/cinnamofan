@@ -1,9 +1,19 @@
 # 课程 PPT 课件
 
-全新重制的 **CinnamoFan · C++ 算法零基础课程** 配套课件（全套 **30 讲，共 1,249 页**），统一采用天空浅蓝白主题、macOS 零回落双字体（`Hiragino Sans GB` + `Menlo`）、Vim `=` 规范排版与通过 C++17 零警告编译验证的完整代码。
+全新重制的 **CinnamoFan · C++ 算法竞赛课程** 配套课件（目前已上线 **35 讲，共 1,441 页**，含先导篇 `Pre-01`–`Pre-05` 与正课 `01`–`30`），统一采用天空浅蓝白主题、统一眉注角标、macOS 零回落双字体（`Hiragino Sans GB` + `Menlo`）、Vim `=` 规范排版与通过 C++17 零警告编译验证的完整代码。
 
 !!! tip "浏览与下载说明"
     每讲均同时提供两种格式：点击 **在线浏览** 可直接在新标签页打开高清矢量 PDF（无需下载，支持翻页与选中复制代码）；点击 **PPTX** 可下载可编辑源文件，用于课堂放映或二次修改。
+
+## 先导模块：纯零基础 C++ 语法筑基（Pre-01 ~ Pre-05）
+
+| 讲次 | 主题 | 页数 | 配套例题 / 核心实战 | 在线浏览 / 下载 |
+| :---: | :--- | :---: | :--- | :---: |
+| Pre-01 | 编程环境、变量类型与输入输出 | 42 页 | A+B（防爆与多测）、华氏转摄氏、三位数逆序、`scanf / printf` 格式化 | [:material-file-pdf-box: 在线浏览](Pre-01-编程环境、变量类型与输入输出.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](Pre-01-编程环境、变量类型与输入输出.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| Pre-02 | 分支判断、布尔逻辑与边界思维 | 42 页 | 闰年判定、阶梯水电费、三角形类型判定、`switch` 月份天数查询 | [:material-file-pdf-box: 在线浏览](Pre-02-分支判断、布尔逻辑与边界思维.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](Pre-02-分支判断、布尔逻辑与边界思维.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| Pre-03 | 循环结构、嵌套枚举与一维数组 | 42 页 | 区间极值统计、桶计数打表、原地逆序与去重、菱形与九九乘法表 | [:material-file-pdf-box: 在线浏览](Pre-03-循环结构、嵌套枚举与一维数组.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](Pre-03-循环结构、嵌套枚举与一维数组.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| Pre-04 | 函数封装、作用域与递归初体验 | 41 页 | 区间回文质数、引用交换与数组统计、汉诺塔（7 步展开）、欧几里得 `gcd / lcm` | [:material-file-pdf-box: 在线浏览](Pre-04-函数封装、作用域与递归初体验.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](Pre-04-函数封装、作用域与递归初体验.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| Pre-05 | 结构体、二维数组与零基础调试心法 | 42 页 | 学生成绩表结构体、矩阵转置与 4 邻居计数、`string` 统计、三 Bug 综合调试实战 | [:material-file-pdf-box: 在线浏览](Pre-05-结构体、二维数组与零基础调试心法.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](Pre-05-结构体、二维数组与零基础调试心法.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
 
 ## 模块一：算法入门与编程思维（第 01–05 讲）
 
@@ -57,10 +67,10 @@
 | 第 26 讲 | 区间 DP 与树形 DP | 46 页 | 洛谷 P1880《石子合并》、P1352《没有上司的舞会》 | [:material-file-pdf-box: 在线浏览](26-区间DP与树形DP.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](26-区间DP与树形DP.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
 | 第 27 讲 | 动态规划综合与优化 | 43 页 | 最短哈密顿路径状压 DP、01 背包具体方案还原 | [:material-file-pdf-box: 在线浏览](27-动态规划综合与优化.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](27-动态规划综合与优化.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
 
-## 模块六：数学专题与实战收官（第 28–30 讲）
+## 模块六：数论、组合与矩阵专题（第 28–30 讲）
 
 | 讲次 | 主题 | 页数 | 配套例题 | 在线浏览 / 下载 |
 | :---: | :--- | :---: | :--- | :---: |
 | 第 28 讲 | 基础数论 | 45 页 | 洛谷 P3383《线性筛素数》、质因数分解、P1029《GCD 与 LCM》 | [:material-file-pdf-box: 在线浏览](28-基础数论.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](28-基础数论.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
-| 第 29 讲 | 进阶数论与组合计数 | 57 页 | 洛谷 P3811《乘法逆元》、组合数取模、P1962《斐波那契数列》 | [:material-file-pdf-box: 在线浏览](29-进阶数论与组合计数.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](29-进阶数论与组合计数.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
-| 第 30 讲 | 上机考试与竞赛实战指南 | 46 页 | 随机对拍四件套、考场综合建模示范与选型速查 | [:material-file-pdf-box: 在线浏览](30-上机考试与竞赛实战指南.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](30-上机考试与竞赛实战指南.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 29 讲 | 扩欧、乘法逆元与组合计数 | 43 页 | 洛谷 P1082《同余方程》、P3811《乘法逆元》、杨辉三角与阶乘逆元 `C(n, m)` | [:material-file-pdf-box: 在线浏览](29-扩欧、乘法逆元与组合计数.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](29-扩欧、乘法逆元与组合计数.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 30 讲 | 容斥原理与矩阵快速幂 | 43 页 | 洛谷 P1595《信封问题》、P1962《斐波那契数列》、P1939《矩阵加速》、邻接矩阵 `A^{k}` | [:material-file-pdf-box: 在线浏览](30-容斥原理与矩阵快速幂.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](30-容斥原理与矩阵快速幂.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |

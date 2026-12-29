@@ -29,7 +29,7 @@ from ppt_kit.components import (
 )
 
 TOTAL = 46
-LABEL = "CinnamoFan · C++ 算法零基础课程 · 第 16 讲"
+LABEL = "CinnamoFan · C++ 算法竞赛课程 · 第 16 讲"
 OUT_PATH = os.path.join(ROOT, "docs", "teaching", "courseware", "16-树状数组与线段树入门.pptx")
 LOGO_PATH = os.path.join(ROOT, "scripts", "ppt_kit", "assets", "logo_circle.png")
 
@@ -407,8 +407,8 @@ def slide_01_cover(prs):
     add_rect(s, 960, 0, 320, 6, fill="#F497BE", border=None)
 
     if os.path.exists(LOGO_PATH):
-        s.shapes.add_picture(LOGO_PATH, T.px(68), T.px(82), width=T.px(92), height=T.px(92))
-    add_chip(s, 178, 109, 276, 38, "CinnamoFan · 第 16 讲", tone="sky", size=17)
+        s.shapes.add_picture(LOGO_PATH, T.px(68), T.px(84), width=T.px(92), height=T.px(92))
+    add_chip(s, 178, 111, 276, 38, "CinnamoFan · 第 16 讲", tone="sky", size=17)
 
     add_text(s, 72, 200, 640, 146, "树状数组与\n线段树入门", size=54, color=T.TEXT, bold=True, line_spacing=1.18)
     add_text(s, 72, 368, 620, 36, "Fenwick Tree (BIT) & Segment Tree", size=22, color=T.PRIMARY, latin_family=T.F_CODE)
@@ -419,7 +419,7 @@ def slide_01_cover(prs):
     add_chip(s, 286, 540, 170, 42, "线段树 5 函数", tone="sky", size=16.5)
     add_chip(s, 472, 540, 160, 42, "Lazy 懒标记", tone="violet", size=16.5)
 
-    add_text(s, 72, 640, 620, 32, "C++ 算法零基础课程  ·  作者：Wu Youfan (Ryan1702)", size=16.5, color=T.TEXT_MUTED)
+    add_text(s, 72, 640, 620, 32, "C++ 算法竞赛课程  ·  作者：Wu Youfan (Ryan1702)", size=16.5, color=T.TEXT_MUTED)
 
     # 右侧预览卡：迷你线段树
     add_card(s, 720, 128, 496, 476, tone="white", radius=22, accent_top=T.PRIMARY, border_w=1.6)

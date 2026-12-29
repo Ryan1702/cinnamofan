@@ -28,7 +28,7 @@ from ppt_kit.components import (
 )
 
 TOTAL = 36
-LABEL = "CinnamoFan · C++ 算法零基础课程 · 第 8 讲"
+LABEL = "CinnamoFan · C++ 算法竞赛课程 · 第 08 讲"
 OUT_PATH = os.path.join(ROOT, "docs", "teaching", "courseware", "08-贪心算法.pptx")
 LOGO_PATH = os.path.join(ROOT, "scripts", "ppt_kit", "assets", "logo_circle.png")
 
@@ -248,7 +248,7 @@ def slide_01_cover(prs):
 
     if os.path.exists(LOGO_PATH):
         s.shapes.add_picture(LOGO_PATH, T.px(68), T.px(84), width=T.px(92), height=T.px(92))
-    add_chip(s, 178, 112, 260, 38, "CinnamoFan · 第 08 讲", tone="sky", size=17)
+    add_chip(s, 178, 111, 276, 38, "CinnamoFan · 第 08 讲", tone="sky", size=17)
 
     add_text(s, 72, 200, 640, 144, "贪心算法\n与区间模型", size=54, color=T.TEXT, bold=True, line_spacing=1.22)
     add_text(s, 72, 366, 620, 36, "Greedy Algorithms & Interval Scheduling", size=20.5, color=T.PRIMARY, latin_family=T.F_CODE)
@@ -263,7 +263,7 @@ def slide_01_cover(prs):
     add_chip(s, 254, 544, 168, 42, "排序贪心模型", tone="mint", size=17)
     add_chip(s, 436, 544, 168, 42, "区间三大模型", tone="violet", size=17)
 
-    add_text(s, 72, 642, 620, 30, "C++ 算法零基础课程  ·  作者：Wu Youfan (Ryan1702)", size=16.5, color=T.TEXT_MUTED)
+    add_text(s, 72, 642, 620, 30, "C++ 算法竞赛课程  ·  作者：Wu Youfan (Ryan1702)", size=16.5, color=T.TEXT_MUTED)
 
     # 右侧预览卡：区间调度甘特图（按右端点排序选出最多 3 个）
     add_card(s, 726, 128, 490, 476, tone="white", radius=22, accent_top=T.PRIMARY, border_w=1.6)
@@ -1586,7 +1586,7 @@ def slide_36_summary(prs):
             ["P1803", "线段覆盖", "区间调度模板"],
             ["P1094", "纪念品分组", "排序 + 首尾配对"],
             ["P2240", "部分背包问题", "性价比降序贪心"],
-            ["P1090", "合并果子", "哈夫曼贪心（堆）"],
+            ["P3817", "小 A 的糖果", "相邻局部线性贪心"],
         ],
         col_widths=[108, 178, 226],
         header_size=19, cell_size=18,
@@ -1595,7 +1595,7 @@ def slide_36_summary(prs):
     )
     add_text(
         s, 672, 512, 528, 34,
-        "顺序：P1223 → P1803 → P1094 → P2240 → P1090",
+        "顺序：P1223 → P1803 → P1094 → P2240 → P3817",
         size=16.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
     )
 

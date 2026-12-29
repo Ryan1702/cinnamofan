@@ -29,7 +29,7 @@ from ppt_kit.components import (
 )
 
 TOTAL = 36
-LABEL = "CinnamoFan · C++ 算法零基础课程 · 第 9 讲"
+LABEL = "CinnamoFan · C++ 算法竞赛课程 · 第 09 讲"
 OUT_PATH = os.path.join(ROOT, "docs", "teaching", "courseware", "09-二分查找与二分答案.pptx")
 LOGO_PATH = os.path.join(ROOT, "scripts", "ppt_kit", "assets", "logo_circle.png")
 
@@ -279,7 +279,7 @@ def slide_01_cover(prs):
 
     if os.path.exists(LOGO_PATH):
         s.shapes.add_picture(LOGO_PATH, T.px(68), T.px(84), width=T.px(92), height=T.px(92))
-    add_chip(s, 178, 112, 260, 38, "CinnamoFan · 第 09 讲", tone="sky", size=17)
+    add_chip(s, 178, 111, 276, 38, "CinnamoFan · 第 09 讲", tone="sky", size=17)
 
     add_text(s, 72, 200, 630, 144, "二分查找与\n二分答案", size=54, color=T.TEXT, bold=True, line_spacing=1.22)
     add_text(s, 72, 366, 620, 36, "Binary Search & Binary Search on Answer", size=20.0, color=T.PRIMARY, latin_family=T.F_CODE)
@@ -294,7 +294,7 @@ def slide_01_cover(prs):
     add_chip(s, 254, 544, 168, 42, "二分答案四步", tone="mint", size=17)
     add_chip(s, 436, 544, 168, 42, "实数 100 次", tone="violet", size=17)
 
-    add_text(s, 72, 642, 620, 30, "C++ 算法零基础课程  ·  作者：Wu Youfan (Ryan1702)", size=16.5, color=T.TEXT_MUTED)
+    add_text(s, 72, 642, 620, 30, "C++ 算法竞赛课程  ·  作者：Wu Youfan (Ryan1702)", size=16.5, color=T.TEXT_MUTED)
 
     # 右侧预览卡：0 0 0 1 1 1 1 单调判定条
     add_card(s, 726, 128, 490, 476, tone="white", radius=22, accent_top=T.PRIMARY, border_w=1.6)

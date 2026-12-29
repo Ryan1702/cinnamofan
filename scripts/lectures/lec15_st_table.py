@@ -29,7 +29,7 @@ from ppt_kit.components import (
 )
 
 TOTAL = 29
-LABEL = "CinnamoFan · C++ 算法零基础课程 · 第 15 讲"
+LABEL = "CinnamoFan · C++ 算法竞赛课程 · 第 15 讲"
 OUT_PATH = os.path.join(ROOT, "docs", "teaching", "courseware", "15-倍增思想与ST表.pptx")
 LOGO_PATH = os.path.join(ROOT, "scripts", "ppt_kit", "assets", "logo_circle.png")
 
@@ -163,8 +163,8 @@ def slide_01_cover(prs):
     add_rect(s, 960, 0, 320, 6, fill="#F497BE", border=None)
 
     if os.path.exists(LOGO_PATH):
-        s.shapes.add_picture(LOGO_PATH, T.px(68), T.px(88), width=T.px(92), height=T.px(92))
-    add_chip(s, 178, 115, 276, 40, "CinnamoFan · 第 15 讲", tone="sky", size=17)
+        s.shapes.add_picture(LOGO_PATH, T.px(68), T.px(84), width=T.px(92), height=T.px(92))
+    add_chip(s, 178, 111, 276, 38, "CinnamoFan · 第 15 讲", tone="sky", size=17)
 
     add_text(s, 72, 206, 620, 138, "倍增思想与\nST 表", size=56, color=T.TEXT, bold=True, line_spacing=1.18)
     add_text(s, 72, 366, 620, 36, "Binary Lifting & Sparse Table", size=22, color=T.PRIMARY, latin_family=T.F_CODE)
@@ -179,7 +179,7 @@ def slide_01_cover(prs):
     add_chip(s, 238, 540, 172, 42, "ST 表预处理", tone="mint", size=17)
     add_chip(s, 424, 540, 168, 42, "O(1) RMQ", tone="violet", size=17)
 
-    add_text(s, 72, 640, 620, 32, "C++ 算法零基础课程  ·  作者：Wu Youfan (Ryan1702)", size=16.5, color=T.TEXT_MUTED)
+    add_text(s, 72, 640, 620, 32, "C++ 算法竞赛课程  ·  作者：Wu Youfan (Ryan1702)", size=16.5, color=T.TEXT_MUTED)
 
     # 右侧预览卡：重叠覆盖 [l, r]
     add_card(s, 732, 132, 484, 464, tone="white", radius=22, accent_top=T.PRIMARY, border_w=1.6)

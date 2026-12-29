@@ -32,7 +32,7 @@ from ppt_kit.components import (
 )
 
 TOTAL = 37
-LABEL = "CinnamoFan · C++ 算法零基础课程 · 第 17 讲"
+LABEL = "CinnamoFan · C++ 算法竞赛课程 · 第 17 讲"
 OUT_PATH = os.path.join(ROOT, "docs", "teaching", "courseware", "17-DFS回溯与搜索剪枝.pptx")
 LOGO_PATH = os.path.join(ROOT, "scripts", "ppt_kit", "assets", "logo_circle.png")
 
@@ -227,7 +227,7 @@ def slide_01_cover(prs):
 
     if os.path.exists(LOGO_PATH):
         s.shapes.add_picture(LOGO_PATH, T.px(68), T.px(84), width=T.px(92), height=T.px(92))
-    add_chip(s, 178, 112, 272, 38, "CinnamoFan · 第 17 讲", tone="sky", size=17)
+    add_chip(s, 178, 111, 276, 38, "CinnamoFan · 第 17 讲", tone="sky", size=17)
 
     add_text(s, 72, 198, 640, 146, "DFS 回溯\n与搜索剪枝", size=56, color=T.TEXT, bold=True, line_spacing=1.20)
     add_text(s, 72, 368, 620, 34, "Depth-First Search, Backtracking & Pruning", size=20, color=T.PRIMARY, latin_family=T.F_CODE)
@@ -242,7 +242,7 @@ def slide_01_cover(prs):
     add_chip(s, 260, 542, 160, 42, "网格连通块", tone="mint", size=17)
     add_chip(s, 434, 542, 144, 42, "搜索剪枝", tone="violet", size=17)
 
-    add_text(s, 72, 644, 620, 30, "C++ 算法零基础课程  ·  作者：Wu Youfan (Ryan1702)", size=16.5, color=T.TEXT_MUTED)
+    add_text(s, 72, 644, 620, 30, "C++ 算法竞赛课程  ·  作者：Wu Youfan (Ryan1702)", size=16.5, color=T.TEXT_MUTED)
 
     # 右侧预览卡：迷你搜索树（严格先边后点）
     add_card(s, 738, 128, 478, 472, tone="white", radius=22, accent_top=T.PRIMARY, border_w=1.6)

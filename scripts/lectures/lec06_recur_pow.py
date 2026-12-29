@@ -30,7 +30,7 @@ from ppt_kit.components import (
 )
 
 TOTAL = 35
-LABEL = "CinnamoFan · C++ 算法零基础课程 · 第 6 讲"
+LABEL = "CinnamoFan · C++ 算法竞赛课程 · 第 06 讲"
 OUT_PATH = os.path.join(ROOT, "docs", "teaching", "courseware", "06-递推、递归与快速幂.pptx")
 LOGO_PATH = os.path.join(ROOT, "scripts", "ppt_kit", "assets", "logo_circle.png")
 
@@ -227,7 +227,7 @@ def slide_01_cover(prs):
 
     if os.path.exists(LOGO_PATH):
         s.shapes.add_picture(LOGO_PATH, T.px(68), T.px(84), width=T.px(92), height=T.px(92))
-    add_chip(s, 178, 112, 276, 38, "CinnamoFan · 第 06 讲", tone="sky", size=17)
+    add_chip(s, 178, 111, 276, 38, "CinnamoFan · 第 06 讲", tone="sky", size=17)
 
     add_text(
         s, 72, 200, 640, 148,
@@ -251,9 +251,9 @@ def slide_01_cover(prs):
     add_chip(s, 432, 542, 174, 42, "快速幂与取模", tone="violet", size=16.5)
 
     add_text(
-        s, 72, 640, 620, 32,
-        "C++ 算法零基础课程  ·  作者：Wu Youfan (Ryan1702)",
-        size=16.5, color=T.TEXT_MUTED,
+        s, 72, 640, 640, 30,
+        "C++ 算法竞赛课程  ·  作者：Wu Youfan (Ryan1702)",
+        size=16.5, color=T.TEXT_MUTED, line_spacing=1.0,
     )
 
     # 右侧预览卡

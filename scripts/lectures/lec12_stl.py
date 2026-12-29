@@ -30,7 +30,7 @@ from ppt_kit.components import (
 )
 
 TOTAL = 38
-LABEL = "CinnamoFan · C++ 算法零基础课程 · 第 12 讲"
+LABEL = "CinnamoFan · C++ 算法竞赛课程 · 第 12 讲"
 OUT_PATH = os.path.join(ROOT, "docs", "teaching", "courseware", "12-STL常用容器与算法工具.pptx")
 LOGO_PATH = os.path.join(ROOT, "scripts", "ppt_kit", "assets", "logo_circle.png")
 
@@ -104,13 +104,13 @@ P5250_CODE = [
     "                cout << \"Empty\\n\";",
     "                continue;",
     "            }",
-    "            auto it = s.lower_bound(len);",
-    "            auto best = it;",
+    "            set<int>::iterator it = s.lower_bound(len);",
+    "            set<int>::iterator best = it;",
     "            if (it == s.end())",
     "                best = prev(it);",
     "            else if (it != s.begin())",
     "            {",
-    "                auto pre = prev(it);",
+    "                set<int>::iterator pre = prev(it);",
     "                if (len - *pre <= *it - len)",
     "                    best = pre;",
     "            }",
@@ -234,7 +234,7 @@ def slide_01_cover(prs):
 
     if os.path.exists(LOGO_PATH):
         s.shapes.add_picture(LOGO_PATH, T.px(68), T.px(84), width=T.px(92), height=T.px(92))
-    add_chip(s, 178, 112, 276, 38, "CinnamoFan · 第 12 讲", tone="sky", size=17)
+    add_chip(s, 178, 111, 276, 38, "CinnamoFan · 第 12 讲", tone="sky", size=17)
 
     add_text(s, 72, 202, 650, 146, "STL 常用容器\n与算法工具", size=54, color=T.TEXT, bold=True, line_spacing=1.22)
     add_text(s, 72, 366, 630, 36, "C++ STL Containers & Algorithms", size=22, color=T.PRIMARY, latin_family=T.F_CODE)
@@ -249,7 +249,7 @@ def slide_01_cover(prs):
     add_chip(s, 254, 542, 190, 42, "priority_queue", tone="amber", size=16.5)
     add_chip(s, 458, 542, 154, 42, "set / map", tone="mint", size=16.5)
 
-    add_text(s, 72, 638, 620, 32, "C++ 算法零基础课程  ·  作者：Wu Youfan (Ryan1702)", size=16.5, color=T.TEXT_MUTED)
+    add_text(s, 72, 638, 620, 32, "C++ 算法竞赛课程  ·  作者：Wu Youfan (Ryan1702)", size=16.5, color=T.TEXT_MUTED)
 
     # 右侧预览卡：STL 兵器库
     add_card(s, 726, 126, 492, 474, tone="white", radius=22, accent_top=T.PRIMARY, border_w=1.6)
@@ -379,24 +379,24 @@ def slide_04_half_open_range(prs, page_no):
 
 def slide_05_iterators(prs, page_no):
     s = add_blank_slide(prs)
-    _hdr(s, "02 · 迭代器语法", "用 `auto` 省掉超长类型名，轻松玩转遍历")
+    _hdr(s, "02 · 迭代器语法", "显式迭代器类型与安全遍历写法")
 
     add_code_box(
         s, 64, 154, 656,
         [
-            "auto it = s.begin();     // 指向第 1 个元素",
-            "int val = *it;           // 解引用取值",
-            "auto nxt = next(it);     // 后一个位置",
-            "auto pre = prev(it);     // 前一个位置",
-            "if (it == s.end())       // 统一判“没找到”",
+            "set<int>::iterator it = s.begin(); // 第 1 个元素",
+            "int val = *it;                     // 解引用取值",
+            "it = next(it);                     // 后一个位置",
+            "it = prev(it);                     // 前一个位置",
+            "if (it == s.end())                 // 判“没找到”",
             "    cout << \"None\\n\";",
-            "for (auto x : v)         // C++11 范围 for",
-            "    cout << x << ' ';",
-            "for (auto &x : v)        // 加 & 才能改原值!",
-            "    x += 1;",
+            "for (it = s.begin(); it != s.end(); it++)",
+            "    cout << *it << ' ';            // 显式遍历 set",
+            "for (int i = 0; i < (int)v.size(); i++)",
+            "    v[i] += 1;                     // 下标改原值",
         ],
         title="iterator_basics.cpp", hl_lines=[1, 5, 7, 9],
-        size_px=17.8, line_h_px=28.0, head_h=36, pad_y=12, show_ln=True, title_size=CODE_TITLE_SZ,
+        size_px=17.5, line_h_px=28.0, head_h=36, pad_y=12, show_ln=True, title_size=CODE_TITLE_SZ,
     )
 
     add_card(s, 748, 154, 468, 286, title="两类常用迭代器差异", tone="white", radius=16, accent_left=T.TONES["violet"]["strong"], title_size=23)
@@ -426,8 +426,8 @@ def slide_05_iterators(prs, page_no):
 
     add_callout(
         s, 64, 514, 656, 124,
-        "特别注意第 9 行：范围 `for` 里想**修改容器元素**必须写 `auto &x`；\n"
-        "不加 `&` 改的只是拷贝出来的临时变量，原容器纹丝不动！",
+        "特别注意第 9 行：想**修改元素**用下标 `v[i]` 或引用；\n"
+        "`auto` 仅作长类型简写，竞赛日常优先显式类型更清晰！",
         tone="amber", size=19.5, align=PP_ALIGN.LEFT,
     )
     _ftr(s, page_no)
@@ -980,8 +980,8 @@ def slide_18_set_basics(prs, page_no):
             "s.insert(5); s.insert(2); s.insert(5);",
             "// 此时 s 为 {2, 5}（自动升序 + 去重!）",
             "s.count(2);                 // 存在返回 1",
-            "auto it = s.lower_bound(3); // 第一个 >= 3",
-            "auto up = s.upper_bound(3); // 第一个 > 3",
+            "set<int>::iterator it = s.lower_bound(3); // >= 3",
+            "set<int>::iterator up = s.upper_bound(3); // > 3",
             "s.erase(2);                 // 按值删 O(log n)",
             "int mn = *s.begin();        // 最小值",
             "int mx = *s.rbegin();       // 最大值",
@@ -1032,7 +1032,7 @@ def slide_19_multiset_erase(prs, page_no):
             "// 错误: 把 3 个 2 全部删光!",
             "ms.erase(2);",
             "// 正确: 只删找到的那 1 个 2!",
-            "auto it = ms.find(2);",
+            "multiset<int>::iterator it = ms.find(2);",
             "if (it != ms.end()) ms.erase(it);",
         ],
         title="multiset_erase.cpp", hl_lines=[3, 5, 6],
@@ -1260,11 +1260,12 @@ def slide_25_map_basics(prs, page_no):
             "    cout << \"Not found\\n\";   // 安全查询!",
             "mp.erase(\"Alice\");           // 按键删除",
             "int sz = mp.size();          // 键的总个数",
-            "for (auto [k, v] : mp)       // C++17 绑定",
-            "    cout << k << ' ' << v << '\\n';",
+            "map<string, int>::iterator it;",
+            "for (it = mp.begin(); it != mp.end(); it++)",
+            "    cout << it->first << ' ' << it->second << '\\n';",
         ],
-        title="map_basics.cpp", hl_lines=[2, 3, 7],
-        size_px=17.8, line_h_px=28.0, head_h=36, pad_y=12, show_ln=True, title_size=CODE_TITLE_SZ,
+        title="map_basics.cpp", hl_lines=[2, 3, 7, 8],
+        size_px=17.5, line_h_px=27.0, head_h=36, pad_y=11, show_ln=True, title_size=CODE_TITLE_SZ,
     )
     add_callout(
         s, 64, 480, 684, 158,
@@ -1285,13 +1286,13 @@ def slide_25_map_basics(prs, page_no):
         size=19, bullet_color=T.TONES["mint"]["strong"], space_after=12, line_spacing=1.35,
     )
 
-    add_card(s, 772, 402, 444, 238, title="C++17 绑定小提醒", tone="sky", radius=16, accent_left=T.PRIMARY, title_size=22.5)
+    add_card(s, 772, 402, 444, 238, title="`map` 遍历与风格规范", tone="sky", radius=16, accent_left=T.PRIMARY, title_size=22.5)
     add_bullets(
         s, 798, 456, 392, 168,
         [
-            "`auto [k, v]` 需 `-std=c++17`。",
-            "旧标准写 `it->first` 和 `it->second`。",
-            "想改值记得加引用：`auto &[k, v]`。",
+            "键取 **`it->first`**，值取 **`it->second`**。",
+            "改值可直接写 `it->second += 1;`。",
+            "统一显式迭代器，不用 `auto [k, v]`。",
         ],
         size=19, space_after=10, line_spacing=1.34,
     )
@@ -1423,11 +1424,11 @@ def slide_29_p5266_code_2(prs, page_no):
 
     add_card(s, 792, 412, 424, 248, title="为什么不用 `mp.count` 查两遍？", tone="sky", radius=16, accent_left=T.PRIMARY, title_size=22)
     add_bullets(
-        s, 818, 456, 372, 178,
+        s, 818, 468, 372, 170,
         [
-            "写成 `auto it = mp.find(name);`",
-            "一次查存在 + 读 **`it->second`**，",
-            "在极卡常题里比 `find` + `mp[name]` 快一倍！",
+            "用显式迭代器接 `mp.find(name)`，",
+            "一次判存在 + 读 **`it->second`**，",
+            "卡常题比 `find` + `mp[name]` 快一倍！",
         ],
         size=19, space_after=12, line_spacing=1.36,
     )

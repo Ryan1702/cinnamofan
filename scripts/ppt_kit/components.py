@@ -442,7 +442,7 @@ def add_header(slide, kicker: str, title: str, kicker_size: float = 16, title_si
     add_rect(slide, T.MARGIN_X, 124, T.CONTENT_W, 1.8, fill=T.LINE, border=None)
 
 
-def add_footer(slide, page_no: int, total: int, label: str = "CinnamoFan · C++ 算法零基础课程 · 第 1 讲", size: float = 14):
+def add_footer(slide, page_no: int, total: int, label: str = "CinnamoFan · C++ 算法竞赛课程 · 第 01 讲", size: float = 15):
     add_rect(slide, T.MARGIN_X, 672, T.CONTENT_W, 1.0, fill=T.LINE, border=None)
     add_text(
         slide, T.MARGIN_X, 680, 760, 26, label,

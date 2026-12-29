@@ -36,7 +36,7 @@ from ppt_kit.components import (
 )
 
 TOTAL = 36
-LABEL = "CinnamoFan · C++ 算法零基础课程 · 第 1 讲"
+LABEL = "CinnamoFan · C++ 算法竞赛课程 · 第 01 讲"
 OUT_PATH = os.path.join(ROOT, "docs", "teaching", "courseware", "01-算法入门、复杂度与模拟.pptx")
 LOGO_PATH = os.path.join(ROOT, "scripts", "ppt_kit", "assets", "logo_circle.png")
 
@@ -427,8 +427,8 @@ def slide_01_cover(prs):
     add_rect(s, 960, 0, 320, 6, fill="#F497BE", border=None)
 
     if os.path.exists(LOGO_PATH):
-        s.shapes.add_picture(LOGO_PATH, T.px(68), T.px(84), width=T.px(96), height=T.px(96))
-    add_chip(s, 182, 114, 272, 38, "CinnamoFan · 第 01 讲", tone="sky", size=17)
+        s.shapes.add_picture(LOGO_PATH, T.px(68), T.px(84), width=T.px(92), height=T.px(92))
+    add_chip(s, 178, 111, 276, 38, "CinnamoFan · 第 01 讲", tone="sky", size=17)
 
     add_text(
         s, 72, 206, 650, 144,
@@ -452,9 +452,9 @@ def slide_01_cover(prs):
     add_chip(s, 448, 546, 174, 42, "方向数组网格", tone="violet", size=17)
 
     add_text(
-        s, 72, 642, 620, 30,
-        "C++ 算法零基础课程  ·  作者：Wu Youfan (Ryan1702)",
-        size=16.5, color=T.TEXT_MUTED,
+        s, 72, 640, 640, 30,
+        "C++ 算法竞赛课程  ·  作者：Wu Youfan (Ryan1702)",
+        size=16.5, color=T.TEXT_MUTED, line_spacing=1.0,
     )
 
     # 右侧主题模型预览卡

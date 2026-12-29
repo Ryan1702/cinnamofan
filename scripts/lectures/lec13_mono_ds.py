@@ -29,7 +29,7 @@ from ppt_kit.components import (
 )
 
 TOTAL = 34
-LABEL = "CinnamoFan · C++ 算法零基础课程 · 第 13 讲"
+LABEL = "CinnamoFan · C++ 算法竞赛课程 · 第 13 讲"
 OUT_PATH = os.path.join(ROOT, "docs", "teaching", "courseware", "13-单调栈与单调队列.pptx")
 LOGO_PATH = os.path.join(ROOT, "scripts", "ppt_kit", "assets", "logo_circle.png")
 
@@ -179,8 +179,8 @@ def slide_01_cover(prs):
     add_rect(s, 960, 0, 320, 6, fill="#F497BE", border=None)
 
     if os.path.exists(LOGO_PATH):
-        s.shapes.add_picture(LOGO_PATH, T.px(68), T.px(84), width=T.px(94), height=T.px(94))
-    add_chip(s, 180, 110, 276, 40, "CinnamoFan · 第 13 讲", tone="sky", size=17.5)
+        s.shapes.add_picture(LOGO_PATH, T.px(68), T.px(84), width=T.px(92), height=T.px(92))
+    add_chip(s, 178, 111, 276, 38, "CinnamoFan · 第 13 讲", tone="sky", size=17)
 
     add_text(s, 72, 200, 620, 152, "单调栈与\n单调队列", size=58, color=T.TEXT, bold=True, line_spacing=1.18)
     add_text(s, 72, 372, 600, 38, "Monotonic Stack & Queue", size=22, color=T.PRIMARY, latin_family=T.F_CODE)
@@ -191,7 +191,7 @@ def slide_01_cover(prs):
     add_chip(s, 266, 548, 176, 44, "滑动窗口最值", tone="mint", size=17)
     add_chip(s, 458, 548, 182, 44, "摊还 O(n) 证明", tone="violet", size=17)
 
-    add_text(s, 72, 642, 620, 32, "C++ 算法零基础课程  ·  Wu Youfan (Ryan1702)", size=17, color=T.TEXT_MUTED)
+    add_text(s, 72, 642, 620, 32, "C++ 算法竞赛课程  ·  作者：Wu Youfan (Ryan1702)", size=17, color=T.TEXT_MUTED)
 
     # 右侧预览卡
     add_card(s, 726, 122, 490, 492, tone="white", radius=22, accent_top=T.PRIMARY, border_w=1.6)

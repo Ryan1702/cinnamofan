@@ -31,7 +31,7 @@ from ppt_kit.components import (
 )
 
 TOTAL = 48
-LABEL = "CinnamoFan · C++ 算法零基础课程 · 第 21 讲"
+LABEL = "CinnamoFan · C++ 算法竞赛课程 · 第 21 讲"
 OUT_PATH = os.path.join(ROOT, "docs", "teaching", "courseware", "21-拓扑排序与最小生成树.pptx")
 LOGO_PATH = os.path.join(ROOT, "scripts", "ppt_kit", "assets", "logo_circle.png")
 
@@ -477,7 +477,7 @@ def slide_01_cover(prs):
 
     if os.path.exists(LOGO_PATH):
         s.shapes.add_picture(LOGO_PATH, T.px(68), T.px(84), width=T.px(92), height=T.px(92))
-    add_chip(s, 178, 112, 272, 40, "CinnamoFan · 第 21 讲", tone="sky", size=17)
+    add_chip(s, 178, 111, 276, 38, "CinnamoFan · 第 21 讲", tone="sky", size=17)
 
     add_text(s, 72, 204, 640, 146, "拓扑排序与\n最小生成树", size=54, color=T.TEXT, bold=True, line_spacing=1.18)
     add_text(s, 72, 368, 630, 36, "Topological Sort & Minimum Spanning Tree", size=20, color=T.PRIMARY, latin_family=T.F_CODE)
@@ -491,7 +491,7 @@ def slide_01_cover(prs):
     add_chip(s, 72, 540, 168, 42, "DAG 与 Kahn", tone="sky", size=16.5)
     add_chip(s, 254, 540, 178, 42, "Kruskal + DSU", tone="mint", size=16.5)
     add_chip(s, 446, 540, 164, 42, "Prim 双版本", tone="violet", size=16.5)
-    add_text(s, 72, 642, 620, 30, "C++ 算法零基础课程  ·  作者：Wu Youfan (Ryan1702)", size=16, color=T.TEXT_MUTED)
+    add_text(s, 72, 642, 620, 30, "C++ 算法竞赛课程  ·  作者：Wu Youfan (Ryan1702)", size=16, color=T.TEXT_MUTED)
 
     # 右侧预览卡
     add_card(s, 742, 128, 474, 476, tone="white", radius=22, accent_top=T.PRIMARY, border_w=1.6)

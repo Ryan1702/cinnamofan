@@ -74,7 +74,7 @@ def add_bullets(
     return tb
 
 TOTAL = 29
-LABEL = "CinnamoFan · C++ 算法零基础课程 · 第 3 讲"
+LABEL = "CinnamoFan · C++ 算法竞赛课程 · 第 03 讲"
 OUT_PATH = os.path.join(ROOT, "docs", "teaching", "courseware", "03-位运算与二进制思维.pptx")
 LOGO_PATH = os.path.join(ROOT, "scripts", "ppt_kit", "assets", "logo_circle.png")
 
@@ -216,7 +216,7 @@ def slide_01_cover(prs):
 
     if os.path.exists(LOGO_PATH):
         s.shapes.add_picture(LOGO_PATH, T.px(68), T.px(84), width=T.px(92), height=T.px(92))
-    add_chip(s, 178, 112, 276, 38, "CinnamoFan · 第 03 讲", tone="sky", size=17)
+    add_chip(s, 178, 111, 276, 38, "CinnamoFan · 第 03 讲", tone="sky", size=17)
 
     add_text(
         s, 72, 200, 640, 146,
@@ -240,9 +240,9 @@ def slide_01_cover(prs):
     add_chip(s, 442, 542, 188, 42, "二进制子集枚举", tone="violet", size=16.5)
 
     add_text(
-        s, 72, 640, 620, 32,
-        "C++ 算法零基础课程  ·  作者：Wu Youfan (Ryan1702)",
-        size=16.5, color=T.TEXT_MUTED,
+        s, 72, 640, 640, 30,
+        "C++ 算法竞赛课程  ·  作者：Wu Youfan (Ryan1702)",
+        size=16.5, color=T.TEXT_MUTED, line_spacing=1.0,
     )
 
     # 右侧预览卡：8 位开关条
