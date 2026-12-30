@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">01 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">学习地图</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">交互题三大核心模块与本地联调路线</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 42 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">02 / 26</tspan></tspan></text>
+  </g>
+  <g id="s2-cards" data-pptx-bounds="64 148 1152 224">
+    <rect x="64" y="148" width="372" height="224" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="148" width="340" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="178.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="184.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="186.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">协议与刷缓冲</tspan></tspan></text>
+    <rect x="84" y="211" width="168" height="28" rx="14" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="168" y="231" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="168" dy="0"><tspan fill="#2563EB" font-weight="bold">防</tspan><tspan fill="#2563EB" font-weight="bold"> ILE </tspan><tspan fill="#2563EB" font-weight="bold">铁律</tspan></tspan></text>
+    <text x="84" y="267.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="84" dy="0"><tspan fill="#526A85">掌握</tspan><tspan fill="#526A85"> endl </tspan><tspan fill="#526A85">与</tspan><tspan fill="#526A85"> fflush(stdout)</tspan><tspan fill="#526A85">，</tspan></tspan><tspan x="84" dy="24.85" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">区分离线固定与自适应评测机。</tspan></tspan></text>
+    <rect x="454" y="148" width="372" height="224" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="470" y="148" width="340" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="490.5" cy="178.5" r="16.5" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="490.5" y="184.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="490.5" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">2</tspan></tspan></text>
+    <text x="521" y="186.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="521" dy="0"><tspan fill="#1B3550" font-weight="bold">信息论下界</tspan></tspan></text>
+    <rect x="474" y="211" width="168" height="28" rx="14" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="558" y="231" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="558" dy="0"><tspan fill="#6D28D9" font-weight="bold">每次切一半</tspan></tspan></text>
+    <text x="474" y="267.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="474" dy="0"><tspan fill="#526A85">用</tspan><tspan fill="#526A85"> log</tspan><tspan fill="#526A85" baseline-shift="sub">2</tspan><tspan fill="#526A85">(|Ω|) </tspan><tspan fill="#526A85">反推最少询问次数，</tspan></tspan><tspan x="474" dy="24.85" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">母题：猜数二分与</tspan><tspan fill="#526A85"> CF 1486C2</tspan><tspan fill="#526A85">。</tspan></tspan></text>
+    <rect x="844" y="148" width="372" height="224" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="860" y="148" width="340" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="880.5" cy="178.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="880.5" y="184.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="880.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">3</tspan></tspan></text>
+    <text x="911" y="186.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="911" dy="0"><tspan fill="#1B3550" font-weight="bold">本地评测模拟器</tspan></tspan></text>
+    <rect x="864" y="211" width="168" height="28" rx="14" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="948" y="231" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="948" dy="0"><tspan fill="#047857" font-weight="bold">管道自动联调</tspan></tspan></text>
+    <text x="864" y="267.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="864" dy="0"><tspan fill="#526A85">手写</tspan><tspan fill="#526A85"> judge.cpp + Python </tspan><tspan fill="#526A85">管道，</tspan></tspan><tspan x="864" dy="24.85" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">本机秒测询问上限与边界。</tspan></tspan></text>
+  </g>
+  <g id="s2-flow" data-pptx-bounds="64 404 1152 148">
+    <rect x="64" y="404" width="1152" height="148" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="88" y="422" width="224" height="28" rx="14" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="200" y="442" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="200" dy="0"><tspan fill="#2563EB" font-weight="bold">交互题解题标准流水线</tspan></tspan></text>
+    <rect x="88" y="462" width="242" height="70" rx="14" fill="#F1F5F9" stroke="#64748B" stroke-width="1.8" />
+    <text x="209" y="493.325" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="209" dy="0"><tspan fill="#475569" font-weight="bold">读清协议</tspan></tspan></text>
+    <text x="209" y="516.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="209" dy="0"><tspan fill="#526A85">格式</tspan><tspan fill="#526A85">/</tspan><tspan fill="#526A85">上限</tspan><tspan fill="#526A85">/</tspan><tspan fill="#526A85">特判</tspan></tspan></text>
+    <line x1="334" y1="497" x2="360" y2="497" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="364" y="462" width="242" height="70" rx="14" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="485" y="493.325" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="485" dy="0"><tspan fill="#6D28D9" font-weight="bold">算信息下界</tspan></tspan></text>
+    <text x="485" y="516.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="485" dy="0"><tspan fill="#526A85">ceil(log</tspan><tspan fill="#526A85" baseline-shift="sub">2</tspan><tspan fill="#526A85">|Ω|) </tspan><tspan fill="#526A85">校准</tspan></tspan></text>
+    <line x1="610" y1="497" x2="636" y2="497" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="640" y="462" width="242" height="70" rx="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="761" y="493.325" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="761" dy="0"><tspan fill="#2563EB" font-weight="bold">设计切半</tspan></tspan></text>
+    <text x="761" y="516.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="761" dy="0"><tspan fill="#526A85">二分</tspan><tspan fill="#526A85">/</tspan><tspan fill="#526A85">分组询问</tspan></tspan></text>
+    <line x1="886" y1="497" x2="912" y2="497" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="916" y="462" width="242" height="70" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="1037" y="493.325" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1037" dy="0"><tspan fill="#047857" font-weight="bold">管道联调</tspan></tspan></text>
+    <text x="1037" y="516.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1037" dy="0"><tspan fill="#526A85">judge </tspan><tspan fill="#526A85">查越界</tspan></tspan></text>
+  </g>
+  <g id="s2-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#E86CA0" stroke="none" />
+    <text x="642" y="629.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#BE2E6B" font-weight="bold">特别注意：平时写</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#BE2E6B" font-size="18" font-weight="bold">'\n'</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">是为了快，但</tspan><tspan fill="#BE2E6B" font-weight="bold">交互题每次提问必须立刻</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#BE2E6B" font-size="18" font-weight="bold">endl</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">或</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#BE2E6B" font-size="18" font-weight="bold">cout.flush()</tspan><tspan fill="#BE2E6B" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

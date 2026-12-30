@@ -1,6 +1,6 @@
 # 课程 PPT 课件
 
-全新重制的 **CinnamoFan · C++ 算法竞赛课程** 配套课件（目前已上线 **45 讲，共 1,939 页**，含先导篇 `Pre-01`–`Pre-05` 与正课 `01`–`40`），统一采用天空浅蓝白主题、统一眉注角标、macOS 零回落双字体（`Hiragino Sans GB` + `Menlo`）、Vim `=` 规范排版与通过 C++17 零警告编译验证的完整代码。
+全新重制的 **CinnamoFan · C++ 算法竞赛课程** 配套课件（目前已上线 **55 讲，共 2,265 页**，含先导篇 `Pre-01`–`Pre-05` 与正课 `01`–`50`），统一采用天空浅蓝白主题、统一眉注角标、macOS 零回落双字体（`Hiragino Sans GB` + `Menlo`）、Vim `=` 规范排版与通过 C++17 零警告编译验证的完整代码。
 
 !!! tip "浏览与下载说明"
     每讲均同时提供两种格式：点击 **在线浏览** 可直接在新标签页打开高清矢量 PDF（无需下载，支持翻页与选中复制代码）；点击 **PPTX** 可下载可编辑源文件，用于课堂放映或二次修改。
@@ -75,7 +75,7 @@
 | 第 29 讲 | 扩欧、乘法逆元与组合计数 | 43 页 | 洛谷 P1082《同余方程》、P3811《乘法逆元》、杨辉三角与阶乘逆元 `C(n, m)` | [:material-file-pdf-box: 在线浏览](29-扩欧、乘法逆元与组合计数.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](29-扩欧、乘法逆元与组合计数.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
 | 第 30 讲 | 容斥原理与矩阵快速幂 | 43 页 | 洛谷 P1595《信封问题》、P1962《斐波那契数列》、P1939《矩阵加速》、邻接矩阵 `A^{k}` | [:material-file-pdf-box: 在线浏览](30-容斥原理与矩阵快速幂.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](30-容斥原理与矩阵快速幂.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
 
-## 模块七：提高级完全体与思维破壁（第 31–40 讲）
+## 模块七：提高级完全体与思维破壁（第 31–50 讲）
 
 | 讲次 | 主题 | 页数 | 配套例题 / 核心实战 | 在线浏览 / 下载 |
 | :---: | :--- | :---: | :--- | :---: |
@@ -89,3 +89,13 @@
 | 第 38 讲 | 换根 DP 与树上背包 | 35 页 | 洛谷 P3478《STA-Station》、P2014《选课》、P2607《骑士》（基环树） | [:material-file-pdf-box: 在线浏览](38-换根DP与树上背包.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](38-换根DP与树上背包.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
 | 第 39 讲 | 0-1 Trie 与位运算综合 | 32 页 | 洛谷 P10471《最大异或对》、P4551《最长异或路径》、CF 706D《Vasiliy's Multiset》 | [:material-file-pdf-box: 在线浏览](39-0-1Trie与位运算综合.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](39-0-1Trie与位运算综合.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
 | 第 40 讲 | 中国剩余定理、exCRT 与欧拉定理 | 26 页 | 洛谷 P1495《CRT》、P4777《exCRT》、P5091《扩展欧拉定理》 | [:material-file-pdf-box: 在线浏览](40-中国剩余定理与欧拉定理.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](40-中国剩余定理与欧拉定理.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 41 讲 | 构造算法、不变量与极端原理 | 26 页 | CSES《Permutations》、CF 1339B《Sorted Adjacent Differences》、SPJ `checker.cpp` | [:material-file-pdf-box: 在线浏览](41-构造算法、不变量与极端原理.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](41-构造算法、不变量与极端原理.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 42 讲 | 交互题基础与信息论查询下界 | 26 页 | CF《Guess the Number》、CF 1486C2《Guessing the Greatest》、本地 `judge.cpp` | [:material-file-pdf-box: 在线浏览](42-交互题基础与信息论查询下界.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](42-交互题基础与信息论查询下界.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 43 讲 | 状压 DP 进阶与轮廓线 DP | 30 页 | 洛谷 P1879《玉米田》、P2704《炮兵阵地》、POJ 2411《Mondriaan's Dream》 | [:material-file-pdf-box: 在线浏览](43-状压DP进阶与轮廓线DP.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](43-状压DP进阶与轮廓线DP.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 44 讲 | 树上差分、离线 LCA 与 DFS 序 | 34 页 | 洛谷 P3128《Max Flow P》、Tarjan 离线 LCA（P3379）、DFS 序 + 树状数组 | [:material-file-pdf-box: 在线浏览](44-树上差分、离线LCA与DFS序.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](44-树上差分、离线LCA与DFS序.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 45 讲 | 笛卡尔树与欧拉序 `O(1)` LCA | 30 页 | 洛谷 P5854《笛卡尔树》、SPOJ《HISTOGRA》、欧拉序 ST 表（P3379） | [:material-file-pdf-box: 在线浏览](45-笛卡尔树与欧拉序O(1)LCA.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](45-笛卡尔树与欧拉序O(1)LCA.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 46 讲 | 概率论基础、期望 DP 与线性性神技 | 34 页 | 洛谷 P1297《单选错位》、P4550《收集邮票》、P1850《换教室》 | [:material-file-pdf-box: 在线浏览](46-概率论基础、期望DP与线性性神技.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](46-概率论基础、期望DP与线性性神技.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 47 讲 | 组合博弈论：PN 态与 SG 定理 | 33 页 | 洛谷 P2197《Nim 游戏》、P1247《取火柴游戏》、P2148《E&D》 | [:material-file-pdf-box: 在线浏览](47-组合博弈论、PN态与SG定理.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](47-组合博弈论、PN态与SG定理.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 48 讲 | 数位 DP 与状态记忆化模板 | 36 页 | 洛谷 P2602《数字计数》、P2657《windy 数》、P4124《手机号码》 | [:material-file-pdf-box: 在线浏览](48-数位DP与状态记忆化模板.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](48-数位DP与状态记忆化模板.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 49 讲 | Lucas 定理、卡特兰与斯特林数 | 37 页 | 洛谷 P3807《Lucas 模板》、P1641《生成字符串》、二类斯特林容斥 | [:material-file-pdf-box: 在线浏览](49-Lucas定理、卡特兰与斯特林数.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](49-Lucas定理、卡特兰与斯特林数.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 50 讲 | 贡献法、等价转化与正难则反 | 40 页 | 洛谷 P1197《星球大战》、CF 817D《Imbalanced Array》、CF 1486D《Max Median》 | [:material-file-pdf-box: 在线浏览](50-贡献法、等价转化与正难则反.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](50-贡献法、等价转化与正难则反.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |

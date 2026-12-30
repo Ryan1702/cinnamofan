@@ -1,0 +1,1 @@
+CinnamoFan · 第 50 讲 贡献法、等价转化 与正难则反 Double Counting · Time Reversal · 0/1 Binarization Stage 4 收官核心课：别盯着每个区间找答案，倒过来问每个元素贡献了多少次！ 拆贡献思维 时间倒流 值域 0/1 化

@@ -1,0 +1,1 @@
+CinnamoFan · 第 49 讲 Lucas 定理、卡特兰 与斯特林数 Lucas · Catalan · Stirling · Derangement 把大组合数拆进 p 进制，用折线翻折一眼看穿卡特兰，再用斯特林数统一划分子集。 Lucas 定理 折线翻折法 斯特林与错排

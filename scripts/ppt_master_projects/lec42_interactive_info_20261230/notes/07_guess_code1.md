@@ -1,0 +1,1 @@
+guess_bin.cpp 第 1–12 行：封装 ask() 与 endl 刷缓冲。

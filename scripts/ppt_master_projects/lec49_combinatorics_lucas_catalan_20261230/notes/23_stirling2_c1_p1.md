@@ -1,0 +1,1 @@
+05 · 代码实现 第二类斯特林数代码：快速幂与阶乘预处理（续 1/2） 23 / 37 stirling2.cpp (L1-14) 1 #include <bits/stdc++.h> 2 #define Maxn 1000000

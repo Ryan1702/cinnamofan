@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">02 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">不变量体检</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">四大高频不变量：一眼判死不可能的操作</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 41 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">04 / 26</tspan></tspan></text>
+  </g>
+  <g id="s4-grid" data-pptx-bounds="64 152 1152 424">
+    <rect x="64" y="152" width="564" height="200" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="164" width="5" height="176" rx="2.5" fill="#4A90E2" stroke="none" />
+    <rect x="88" y="170" width="224" height="30" rx="15" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="200" y="191.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="200" dy="0"><tspan fill="#2563EB" font-weight="bold">奇偶性</tspan><tspan fill="#2563EB" font-weight="bold"> Parity</tspan></tspan></text>
+    <text x="88" y="233.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan fill="#1B3550">每次操作同时给两个数各</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">+1</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">或各</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">-1</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550" font-weight="bold">总和奇偶性不变</tspan><tspan fill="#1B3550">。</tspan></tspan><tspan x="88" dy="25.56" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">判死：初末状态总和奇偶不同直接</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">NO</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <rect x="652" y="152" width="564" height="200" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="652" y="164" width="5" height="176" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <rect x="676" y="170" width="224" height="30" rx="15" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="788" y="191.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="788" dy="0"><tspan fill="#6D28D9" font-weight="bold">模同余</tspan><tspan fill="#6D28D9" font-weight="bold"> Modulo</tspan></tspan></text>
+    <text x="676" y="233.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan fill="#1B3550">每次把一个数</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">±k</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">sum mod k</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">恒定不变</tspan><tspan fill="#1B3550">。</tspan></tspan><tspan x="676" dy="25.56" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">扩展：矩阵每行</tspan><tspan fill="#1B3550">/</tspan><tspan fill="#1B3550">列同时操作，查行列余数！</tspan></tspan></text>
+    <rect x="64" y="376" width="564" height="200" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="388" width="5" height="176" rx="2.5" fill="#10B981" stroke="none" />
+    <rect x="88" y="394" width="224" height="30" rx="15" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="200" y="415.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="200" dy="0"><tspan fill="#047857" font-weight="bold">交替和</tspan><tspan fill="#047857" font-weight="bold"> Alt-Sum</tspan></tspan></text>
+    <text x="88" y="457.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan fill="#1B3550">相邻两数同加</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">1</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">a[1] - a[2] + a[3] - ...</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">恒定</tspan><tspan fill="#1B3550">！</tspan></tspan><tspan x="88" dy="25.56" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">等效于给位置黑白染色，黑和减白和不变。</tspan></tspan></text>
+    <rect x="652" y="376" width="564" height="200" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="652" y="388" width="5" height="176" rx="2.5" fill="#E86CA0" stroke="none" />
+    <rect x="676" y="394" width="224" height="30" rx="15" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="788" y="415.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="788" dy="0"><tspan fill="#BE2E6B" font-weight="bold">黑白染色</tspan><tspan fill="#BE2E6B" font-weight="bold"> Coloring</tspan></tspan></text>
+    <text x="676" y="457.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan fill="#1B3550">棋盘缺掉两个</tspan><tspan fill="#1B3550" font-weight="bold">同色角</tspan><tspan fill="#1B3550">后，能否用</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">1 </tspan><tspan fill="#2563EB" font-size="17.5">×</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5"> 2</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">骨牌铺满？</tspan></tspan><tspan x="676" dy="25.56" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">每张骨牌必盖</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">1 </tspan><tspan fill="#2563EB" font-size="17.5">黑</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5"> + 1 </tspan><tspan fill="#2563EB" font-size="17.5">白</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">黑白数不等直接无解！</tspan></tspan></text>
+  </g>
+  <g id="s4-call" data-pptx-bounds="64 598 1152 56">
+    <rect x="64" y="598" width="1152" height="56" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="40" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="632.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">考场直觉：看到「可以执行任意次某操作」，第一反应就是找一个</tspan><tspan fill="#6D28D9" font-weight="bold">操作前</tspan><tspan fill="#6D28D9" font-weight="bold"> = </tspan><tspan fill="#6D28D9" font-weight="bold">操作后</tspan><tspan fill="#6D28D9" font-weight="bold">的体检指标！</tspan></tspan></text>
+  </g>
+</svg>

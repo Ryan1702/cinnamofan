@@ -1,0 +1,1 @@
+CinnamoFan · 第 46 讲 概率论基础、 期望 DP 与线性性 Probability · Linearity of Expectation · Expected DP 先用期望线性性把难题拆成小砖头，再用倒推 DP 与自环消元稳吃省选期望题。 期望线性性 自环消元法 正推与倒推

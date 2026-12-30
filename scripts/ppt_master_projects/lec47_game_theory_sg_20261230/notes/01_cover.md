@@ -1,0 +1,1 @@
+CinnamoFan · 第 47 讲 组合博弈论入门： PN 态与 SG 定理 ICG · P/N States · Nim XOR · Sprague-Grundy 从零建立必胜/必败态 DAG 直觉，掌握异或定理与 SG 函数合并一切独立子游戏。 P/N 态逆推 Nim 异或定理 SG 打表找规律

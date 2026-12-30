@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">06 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">母题二：</tspan><tspan fill="#2563EB" font-weight="bold">P1197</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">四步复活演化图：直观感受</tspan><tspan fill="#1B3550" font-weight="bold"> comp </tspan><tspan fill="#1B3550" font-weight="bold">的增减！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 50 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">18 / 40</tspan></tspan></text>
+  </g>
+  <g id="s18-s0" data-pptx-bounds="64 162 270 286">
+    <rect x="64" y="162" width="270" height="286" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="162" width="238" height="4" rx="2" fill="#64748B" stroke="none" />
+    <text x="199" y="203" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="199" dy="0"><tspan fill="#475569" font-weight="bold">终态</tspan><tspan fill="#475569" font-weight="bold"> ans[2]</tspan></tspan></text>
+    <rect x="94" y="227" width="210" height="46" rx="23" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.2" />
+    <text x="199" y="256.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="199" dy="0"><tspan fill="#475569" font-weight="bold">comp = 3</tspan></tspan></text>
+    <text x="199" y="316.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="199" dy="0"><tspan fill="#1B3550">链</tspan><tspan fill="#1B3550"> 0-1-2-3-4</tspan></tspan><tspan x="199" dy="23.43" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">炸掉</tspan><tspan fill="#1B3550"> {1, 3} </tspan><tspan fill="#1B3550">后剩</tspan></tspan><tspan x="199" dy="23.43" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">{0} {2} {4}</tspan></tspan></text>
+    <line x1="336" y1="305" x2="356" y2="305" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+  </g>
+  <g id="s18-s1" data-pptx-bounds="358 162 270 286">
+    <rect x="358" y="162" width="270" height="286" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="374" y="162" width="238" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <text x="493" y="203" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="493" dy="0"><tspan fill="#2563EB" font-weight="bold">复活</tspan><tspan fill="#2563EB" font-weight="bold"> u = 3</tspan></tspan></text>
+    <rect x="388" y="227" width="210" height="46" rx="23" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="493" y="256.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="493" dy="0"><tspan fill="#2563EB" font-weight="bold">3+1-2 = 2</tspan></tspan></text>
+    <text x="493" y="316.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="493" dy="0"><tspan fill="#1B3550">加点</tspan><tspan fill="#1B3550"> 3 </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> 4 </tspan><tspan fill="#1B3550">块；</tspan></tspan><tspan x="493" dy="23.43" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">连边</tspan><tspan fill="#1B3550"> (3,2)</tspan><tspan fill="#1B3550">、</tspan><tspan fill="#1B3550">(3,4)</tspan></tspan><tspan x="493" dy="23.43" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">剩</tspan><tspan fill="#1B3550"> {0} {2,3,4}</tspan></tspan></text>
+    <line x1="630" y1="305" x2="650" y2="305" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+  </g>
+  <g id="s18-s2" data-pptx-bounds="652 162 270 286">
+    <rect x="652" y="162" width="270" height="286" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="668" y="162" width="238" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <text x="787" y="203" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="787" dy="0"><tspan fill="#6D28D9" font-weight="bold">复活</tspan><tspan fill="#6D28D9" font-weight="bold"> u = 1</tspan></tspan></text>
+    <rect x="682" y="227" width="210" height="46" rx="23" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="787" y="256.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="787" dy="0"><tspan fill="#6D28D9" font-weight="bold">2+1-2 = 1</tspan></tspan></text>
+    <text x="787" y="316.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="787" dy="0"><tspan fill="#1B3550">加点</tspan><tspan fill="#1B3550"> 1 </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> 3 </tspan><tspan fill="#1B3550">块；</tspan></tspan><tspan x="787" dy="23.43" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">连边</tspan><tspan fill="#1B3550"> (1,0)</tspan><tspan fill="#1B3550">、</tspan><tspan fill="#1B3550">(1,2)</tspan></tspan><tspan x="787" dy="23.43" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">剩</tspan><tspan fill="#1B3550"> {0,1,2,3,4}</tspan></tspan></text>
+    <line x1="924" y1="305" x2="944" y2="305" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+  </g>
+  <g id="s18-s3" data-pptx-bounds="946 162 270 286">
+    <rect x="946" y="162" width="270" height="286" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="962" y="162" width="238" height="4" rx="2" fill="#10B981" stroke="none" />
+    <text x="1081" y="203" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1081" dy="0"><tspan fill="#047857" font-weight="bold">正序输出</tspan></tspan></text>
+    <rect x="976" y="227" width="210" height="46" rx="23" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="1081" y="256.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1081" dy="0"><tspan fill="#047857" font-weight="bold">1, 2, 3</tspan></tspan></text>
+    <text x="1081" y="316.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1081" dy="0"><tspan fill="#1B3550">输出</tspan><tspan fill="#1B3550"> ans[0..2]</tspan><tspan fill="#1B3550">：</tspan></tspan><tspan x="1081" dy="23.43" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">炸前</tspan><tspan fill="#1B3550"> 1 </tspan><tspan fill="#1B3550">块</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">炸</tspan><tspan fill="#1B3550">1</tspan><tspan fill="#1B3550">后</tspan></tspan><tspan x="1081" dy="23.43" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">2 </tspan><tspan fill="#1B3550">块</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">炸</tspan><tspan fill="#1B3550">3</tspan><tspan fill="#1B3550">后</tspan><tspan fill="#1B3550"> 3 </tspan><tspan fill="#1B3550">块</tspan></tspan></text>
+  </g>
+  <g id="s18-bot" data-pptx-bounds="64 472 1152 104">
+    <rect x="64" y="472" width="1152" height="104" rx="16" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.4" />
+    <rect x="64" y="484" width="5" height="80" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="92" y="506.28" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="1096"><tspan x="92" dy="0"><tspan fill="#1B3550" font-weight="bold">为什么复活点</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3" font-weight="bold">u</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">绝不会把已经死亡的点连进来？</tspan></tspan><tspan x="92" dy="23.52" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">因为加边时严格判断</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3" font-weight="bold">if (!dead[v] &amp;&amp; merge(u, v)) comp--;</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">——</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">只要</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">dead[v] == 1</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">就直接跳过，</tspan></tspan><tspan x="92" dy="23.52" data-paragraph-join-space="0"><tspan fill="#1B3550">保证当前图与“正序时刻</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">i - 1</tspan><tspan fill="#1B3550">”</tspan><tspan fill="#1B3550"> 100% </tspan><tspan fill="#1B3550">同构！</tspan></tspan></text>
+  </g>
+  <g id="s18-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="629.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">洛谷官样</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="18" font-weight="bold">8</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">点</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="18" font-weight="bold">13</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">边</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="18" font-weight="bold">5</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">次轰炸验证输出：</tspan><tspan font-family="Menlo" fill="#047857" font-size="18" font-weight="bold">1, 1, 1, 2, 3, 3</tspan><tspan fill="#047857" font-weight="bold">（精确无误！）。</tspan></tspan></text>
+  </g>
+</svg>

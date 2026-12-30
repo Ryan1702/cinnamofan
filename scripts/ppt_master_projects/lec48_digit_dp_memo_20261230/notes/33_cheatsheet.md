@@ -1,0 +1,1 @@
+10 · 速查卡片 第 48 讲数位 DP 核心口诀一页速查 33 / 36 差分公式 solve(R) - solve(L - 1) 免减 1 妙招 solve(R) - solve(L) + check(L) 拆位模板

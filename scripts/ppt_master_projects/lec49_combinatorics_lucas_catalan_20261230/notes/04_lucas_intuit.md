@@ -1,0 +1,1 @@
+02 · Lucas 定理 Lucas 定理：把大组合数拆成 p 进制各位相乘 04 / 37 Lucas 定理（设 p 为质数，非负整数 n, m）： C(n, m) ≡ C(n mod p, m mod p) × C(n / p, m / p) (mod p) 例子：C(13, 6) mod 5 → 先把 13 与 6 写成 5 进制！ 5^{1} 2

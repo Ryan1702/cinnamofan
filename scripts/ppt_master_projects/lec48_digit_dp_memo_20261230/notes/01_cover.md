@@ -1,0 +1,1 @@
+CinnamoFan · 第 48 讲 数位 DP 与 状态记忆化模板 Digit DP · Memoized DFS · limit & lead 把区间 [0, R] 看成按十进制位生长的字典树——未贴上界的子树算一次全部复用。 差分前缀和 四参记忆化 前导零处理

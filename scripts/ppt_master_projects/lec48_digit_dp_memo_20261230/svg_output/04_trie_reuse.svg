@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#F59E0B" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+    <marker id="marker-3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+    <marker id="marker-4" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#E86CA0" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">02 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">核心框架</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">破局直觉：数位字典树上的“自由子树”复用</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 48 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">04 / 36</tspan></tspan></text>
+  </g>
+  <g id="s4-viz" data-pptx-bounds="64 152 1152 294">
+    <rect x="64" y="152" width="1152" height="294" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="1120" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <text x="92" y="190.575" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan fill="#2563EB" font-weight="bold">以统计</tspan><tspan fill="#2563EB" font-weight="bold"> [0, 327] </tspan><tspan fill="#2563EB" font-weight="bold">为例：百位选完后，剩下的两位数子树结构完全一样！</tspan></tspan></text>
+    <rect x="130" y="219" width="180" height="42" rx="21" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.2" />
+    <text x="220" y="246.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="220" dy="0"><tspan fill="#B45309" font-weight="bold">百位</tspan><tspan fill="#B45309" font-weight="bold"> = 0</tspan></tspan></text>
+    <line x1="220" y1="263" x2="220" y2="296" fill="none" stroke="#F59E0B" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="108" y="300" width="224" height="120" rx="14" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.4" />
+    <text x="220" y="332.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="220" dy="0"><tspan fill="#1B3550" font-weight="bold">00..99</tspan><tspan fill="#1B3550" font-weight="bold">（前导零</tspan><tspan fill="#1B3550" font-weight="bold">!</tspan><tspan fill="#1B3550" font-weight="bold">）</tspan></tspan></text>
+    <text x="220" y="375.77" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="220" dy="0"><tspan fill="#B45309" font-weight="bold">lead = 1</tspan><tspan fill="#B45309" font-weight="bold">→</tspan><tspan fill="#B45309" font-weight="bold">0</tspan></tspan></text>
+    <rect x="400" y="219" width="180" height="42" rx="21" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="490" y="246.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="490" dy="0"><tspan fill="#047857" font-weight="bold">百位</tspan><tspan fill="#047857" font-weight="bold"> = 1</tspan></tspan></text>
+    <line x1="490" y1="263" x2="490" y2="296" fill="none" stroke="#10B981" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <rect x="378" y="300" width="224" height="120" rx="14" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.4" />
+    <text x="490" y="332.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="490" dy="0"><tspan fill="#1B3550" font-weight="bold">00..99</tspan><tspan fill="#1B3550" font-weight="bold">（全自由</tspan><tspan fill="#1B3550" font-weight="bold">!</tspan><tspan fill="#1B3550" font-weight="bold">）</tspan></tspan></text>
+    <text x="490" y="375.77" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="490" dy="0"><tspan fill="#047857" font-weight="bold">dp[2][state] </tspan><tspan fill="#047857" font-weight="bold">算</tspan></tspan></text>
+    <rect x="670" y="219" width="180" height="42" rx="21" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="760" y="246.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="760" dy="0"><tspan fill="#2563EB" font-weight="bold">百位</tspan><tspan fill="#2563EB" font-weight="bold"> = 2</tspan></tspan></text>
+    <line x1="760" y1="263" x2="760" y2="296" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-3)" />
+    <rect x="648" y="300" width="224" height="120" rx="14" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.4" />
+    <text x="760" y="332.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="760" dy="0"><tspan fill="#1B3550" font-weight="bold">00..99</tspan><tspan fill="#1B3550" font-weight="bold">（全自由</tspan><tspan fill="#1B3550" font-weight="bold">!</tspan><tspan fill="#1B3550" font-weight="bold">）</tspan></tspan></text>
+    <text x="760" y="375.77" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="760" dy="0"><tspan fill="#2563EB" font-weight="bold">dp[2][state] </tspan><tspan fill="#2563EB" font-weight="bold">复用</tspan><tspan fill="#2563EB" font-weight="bold">!</tspan></tspan></text>
+    <line x1="608" y1="360" x2="642" y2="360" fill="none" stroke="#4A90E2" stroke-width="2.6" stroke-opacity="1" marker-end="url(#marker-3)" />
+    <rect x="940" y="219" width="180" height="42" rx="21" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="1030" y="246.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1030" dy="0"><tspan fill="#BE2E6B" font-weight="bold">百位</tspan><tspan fill="#BE2E6B" font-weight="bold"> = 3</tspan></tspan></text>
+    <line x1="1030" y1="263" x2="1030" y2="296" fill="none" stroke="#E86CA0" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-4)" />
+    <rect x="918" y="300" width="224" height="120" rx="14" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.4" />
+    <text x="1030" y="332.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1030" dy="0"><tspan fill="#1B3550" font-weight="bold">00..27</tspan><tspan fill="#1B3550" font-weight="bold">（受上界卡</tspan><tspan fill="#1B3550" font-weight="bold">!</tspan><tspan fill="#1B3550" font-weight="bold">）</tspan></tspan></text>
+    <text x="1030" y="375.77" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1030" dy="0"><tspan fill="#BE2E6B" font-weight="bold">lim = 1 </tspan><tspan fill="#BE2E6B" font-weight="bold">不可复用</tspan></tspan></text>
+  </g>
+  <g id="s4-bot" data-pptx-bounds="64 466 1152 110">
+    <rect x="64" y="466" width="1152" height="110" rx="16" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.4" />
+    <rect x="64" y="478" width="5" height="86" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="92" y="502.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan fill="#1B3550" font-weight="bold">为什么这样就飞快了？</tspan></tspan><tspan x="92" dy="23.46" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">18 </tspan><tspan fill="#1B3550">位数总共最多</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">10</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5" baseline-shift="super">18</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">个数，但剥去受</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">lim</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">限制的唯一</tspan><tspan fill="#1B3550"> 1 </tspan><tspan fill="#1B3550">条主干路径，其余全是</tspan><tspan fill="#1B3550" font-weight="bold">标准</tspan><tspan fill="#1B3550" font-weight="bold"> 0..9 </tspan><tspan fill="#1B3550" font-weight="bold">自由满十叉树</tspan><tspan fill="#1B3550">。</tspan></tspan><tspan x="92" dy="23.46" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">每对</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">(pos, state)</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">最多被真正计算</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550" font-weight="bold">1 </tspan><tspan fill="#1B3550" font-weight="bold">次</tspan><tspan fill="#1B3550">，总状态数只有</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#2563EB" font-size="16.5" font-weight="bold">位数</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5" font-weight="bold"> </tspan><tspan fill="#2563EB" font-size="16.5" font-weight="bold">×</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5" font-weight="bold"> </tspan><tspan fill="#2563EB" font-size="16.5" font-weight="bold">状态数</tspan><tspan fill="#1B3550">，毫秒级通关！</tspan></tspan></text>
+  </g>
+  <g id="s4-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">记住：如果前导位全是</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="17.5" font-weight="bold">0</tspan><tspan fill="#047857" font-weight="bold">，低位可能受“前导零规则”影响，所以通常要求</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="17.5" font-weight="bold">!lim &amp;&amp; !lead</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">才读写</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="17.5" font-weight="bold">dp</tspan><tspan fill="#047857" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

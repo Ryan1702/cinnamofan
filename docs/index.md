@@ -33,7 +33,7 @@ hide:
     <span class="cf-stat__label">知识体系板块</span>
   </div>
   <div class="cf-stat">
-    <span class="cf-stat__num">45 讲</span>
+    <span class="cf-stat__num">55 讲</span>
     <span class="cf-stat__label">全新 C++ 课程 PPT</span>
   </div>
   <div class="cf-stat">
@@ -58,7 +58,7 @@ hide:
 
     ---
 
-    全新重制的 45 讲 C++17 算法教学课件（共 1,939 页，含先导篇 `Pre-01`–`Pre-05` 与正课 `01`–`40`），支持网页直接在线浏览 PDF 与下载可编辑 PPTX
+    全新重制的 50 讲 C++17 算法教学课件（共 2,085 页，含先导篇 `Pre-01`–`Pre-05` 与正课 `01`–`45`），支持网页直接在线浏览 PDF 与下载可编辑 PPTX
 
     [:octicons-arrow-right-24: 进入教学资料](teaching/index.md)
 

@@ -1,0 +1,1 @@
+06 · SG 函数与定理 通用记忆化 SG 模板：先写暴力表，再找规律 18 / 33 sg_memo_template.cpp 1 int sg[Maxn + 5]; 2 int getSg(int x)

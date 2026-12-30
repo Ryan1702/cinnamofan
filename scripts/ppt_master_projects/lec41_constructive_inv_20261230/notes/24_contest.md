@@ -1,0 +1,1 @@
+OI、ICPC 与 Codeforces 三大舞台的构造题实战策略。
