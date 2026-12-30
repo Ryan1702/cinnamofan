@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">04 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">核心不变式</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">为什么扫描线线段树可以完全不写</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="37.5" font-weight="bold">pushdown</tspan><tspan fill="#1B3550" font-weight="bold">？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 37 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">09 / 47</tspan></tspan></text>
+  </g>
+  <g id="s9-l" data-pptx-bounds="64 152 560 422">
+    <rect x="64" y="152" width="560" height="422" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="528" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="100.5" cy="182.5" r="16.5" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="100.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="190.75" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">三大黄金条件缺一不可</tspan></tspan></text>
+    <text x="88" y="237.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="106.1" y="237.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="493.9"><tspan x="106.1" dy="0"><tspan fill="#1B3550" font-weight="bold">成对出现</tspan><tspan fill="#1B3550">：每个区间</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5">+1</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">之后，必有一个</tspan><tspan fill="#1B3550" font-weight="bold">完全相同区间</tspan></tspan><tspan x="106.1" dy="25.8" data-paragraph-join-space="1"><tspan font-family="Menlo" fill="#2563EB" font-size="18.5" font-weight="bold">[L, R]</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">的</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5">-1</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">撤销</tspan></tspan></text>
+    <text x="88" y="303.75" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="106.1" y="303.75" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="493.9"><tspan x="106.1" dy="0"><tspan fill="#1B3550" font-weight="bold">永久标记</tspan><tspan fill="#1B3550">：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5">cnt[u]</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">贴在完全覆盖的节点上，</tspan></tspan><tspan x="106.1" dy="25.8" data-paragraph-join-space="0"><tspan fill="#1B3550" font-weight="bold">绝不下传</tspan><tspan fill="#1B3550">给左右儿子</tspan></tspan></text>
+    <text x="88" y="370.35" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="106.1" y="370.35" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="493.9"><tspan x="106.1" dy="0"><tspan fill="#1B3550" font-weight="bold">只查根节点</tspan><tspan fill="#1B3550">：每次只读取整棵树总覆盖</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5">len[1]</tspan><tspan fill="#1B3550">，</tspan></tspan><tspan x="106.1" dy="25.8" data-paragraph-join-space="0"><tspan fill="#1B3550">从不查询任意子区间</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5">[L', R']</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+  </g>
+  <g id="s9-r" data-pptx-bounds="656 152 560 422">
+    <rect x="656" y="152" width="560" height="422" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="672" y="152" width="528" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="692.5" cy="182.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="692.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="692.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">2</tspan></tspan></text>
+    <text x="723" y="190.75" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="723" dy="0"><tspan fill="#1B3550" font-weight="bold">对比传统懒标记线段树</tspan></tspan></text>
+    <rect x="680" y="219" width="512" height="46.4" fill="#EBF4FF" stroke="none" />
+    <rect x="680" y="219" width="512" height="1.8" fill="#4A90E2" stroke="none" />
+    <rect x="680" y="263.8" width="512" height="1.6" fill="#4A90E2" stroke="none" />
+    <text x="754.66666667" y="248.7625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="754.66666667" dy="0"><tspan fill="#2563EB" font-weight="bold">特性</tspan></tspan></text>
+    <text x="911.11111111" y="248.7625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="911.11111111" dy="0"><tspan fill="#2563EB" font-weight="bold">传统懒标记</tspan></tspan></text>
+    <text x="1092.44444444" y="248.7625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1092.44444444" dy="0"><tspan fill="#2563EB" font-weight="bold">扫描线</tspan><tspan fill="#2563EB" font-weight="bold"> cnt[]</tspan></tspan></text>
+    <rect x="680" y="265.4" width="512" height="46.4" fill="#FFFFFF" stroke="none" />
+    <rect x="680" y="310.8" width="512" height="1" fill="#DFECFB" stroke="none" />
+    <text x="754.66666667" y="294.975" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="754.66666667" dy="0"><tspan fill="#1B3550" font-weight="bold">区间增减</tspan></tspan></text>
+    <text x="911.11111111" y="294.975" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="911.11111111" dy="0"><tspan fill="#1B3550">任意区间任意改</tspan></tspan></text>
+    <text x="1092.44444444" y="294.975" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1092.44444444" dy="0"><tspan fill="#1B3550">同一</tspan><tspan fill="#1B3550"> [L, R] </tspan><tspan fill="#1B3550">成对</tspan><tspan fill="#1B3550"> +1/-1</tspan></tspan></text>
+    <rect x="680" y="311.8" width="512" height="46.4" fill="#ECFDF5" stroke="none" />
+    <rect x="680" y="357.2" width="512" height="1" fill="#DFECFB" stroke="none" />
+    <text x="754.66666667" y="341.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="754.66666667" dy="0"><tspan fill="#047857" font-weight="bold">是否</tspan><tspan fill="#047857" font-weight="bold"> pushdown</tspan></tspan></text>
+    <text x="911.11111111" y="341.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="911.11111111" dy="0"><tspan fill="#1B3550">必须写</tspan></tspan></text>
+    <text x="1092.44444444" y="341.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1092.44444444" dy="0"><tspan fill="#1B3550">完全不需要！</tspan></tspan></text>
+    <rect x="680" y="358.2" width="512" height="46.4" fill="#EBF4FF" stroke="none" />
+    <rect x="680" y="403.6" width="512" height="1" fill="#DFECFB" stroke="none" />
+    <text x="754.66666667" y="387.775" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="754.66666667" dy="0"><tspan fill="#2563EB" font-weight="bold">查询范围</tspan></tspan></text>
+    <text x="911.11111111" y="387.775" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="911.11111111" dy="0"><tspan fill="#1B3550">任意</tspan><tspan fill="#1B3550"> [L, R]</tspan></tspan></text>
+    <text x="1092.44444444" y="387.775" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1092.44444444" dy="0"><tspan fill="#1B3550">仅读根节点</tspan><tspan fill="#1B3550"> len[1]</tspan></tspan></text>
+    <rect x="680" y="404.6" width="512" height="46.4" fill="#F5F3FF" stroke="none" />
+    <rect x="680" y="450" width="512" height="1" fill="#DFECFB" stroke="none" />
+    <text x="754.66666667" y="434.175" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="754.66666667" dy="0"><tspan fill="#6D28D9" font-weight="bold">代码简洁度</tspan></tspan></text>
+    <text x="911.11111111" y="434.175" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="911.11111111" dy="0"><tspan fill="#1B3550">较繁琐</tspan></tspan></text>
+    <text x="1092.44444444" y="434.175" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1092.44444444" dy="0"><tspan fill="#1B3550">少</tspan><tspan fill="#1B3550"> 20 </tspan><tspan fill="#1B3550">行且零</tspan><tspan fill="#1B3550"> bugs</tspan></tspan></text>
+    <text x="936" y="506.875" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="512"><tspan x="936" dy="0"><tspan fill="#2563EB" font-weight="bold">只要节点</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17" font-weight="bold">cnt[u] &gt; 0</tspan><tspan fill="#2563EB" font-weight="bold">，整段全满，儿子里面是多少根本</tspan></tspan><tspan x="936" dy="23.625" data-paragraph-join-space="0"><tspan fill="#2563EB" font-weight="bold">无所谓！</tspan></tspan></text>
+  </g>
+  <g id="s9-call" data-pptx-bounds="64 596 1152 56">
+    <rect x="64" y="596" width="1152" height="56" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="604" width="5" height="40" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="630.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">关键提醒：如果题目改要求「查询被覆盖</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">≥</tspan><tspan fill="#2563EB" font-weight="bold"> 2 </tspan><tspan fill="#2563EB" font-weight="bold">次</tspan><tspan fill="#2563EB" font-weight="bold">的面积」，也只需多记一个</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">len2[u]</tspan><tspan fill="#2563EB" font-weight="bold">，仍无需</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">pushdown</tspan><tspan fill="#2563EB" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

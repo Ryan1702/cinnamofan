@@ -1,0 +1,1 @@
+权值线段树的单点插入/删除不需要 pushdown，甚至可以省掉 pushup；查排名 rank(x) 等价于区间求和 querySum(1, x-1) + 1。

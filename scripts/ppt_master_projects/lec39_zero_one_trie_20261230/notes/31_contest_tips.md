@@ -1,0 +1,1 @@
+OI、ICPC 与 Codeforces 三大赛制 0-1 Trie 实战策略（含全局异或 tag 技巧）。

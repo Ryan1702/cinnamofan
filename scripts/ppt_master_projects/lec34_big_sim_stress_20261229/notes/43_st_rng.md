@@ -1,0 +1,1 @@
+随机引擎千万别再用 srand(time(0)) 配合 rand() % k 了——每秒粒度会导致对拍脚本连撞同一份数据，值域还残缺且取模偏斜。背熟右侧现代 C++17 两行模板：mt19937_64 搭配 steady_clock 纳秒种子与 uniform_int_distribution。

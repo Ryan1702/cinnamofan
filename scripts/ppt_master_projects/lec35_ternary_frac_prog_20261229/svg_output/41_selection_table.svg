@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">10 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">选型与避坑</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">三分法与</tspan><tspan fill="#1B3550" font-weight="bold"> 0-1 </tspan><tspan fill="#1B3550" font-weight="bold">分数规划五大融合模型选型表</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 35 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">41 / 44</tspan></tspan></text>
+  </g>
+  <g id="s41-tbl" data-pptx-bounds="64 152 1152 424">
+    <rect x="64" y="152" width="1152" height="48" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="152" width="1152" height="1.8" fill="#4A90E2" stroke="none" />
+    <rect x="64" y="198.4" width="1152" height="1.6" fill="#4A90E2" stroke="none" />
+    <text x="199.52941176" y="182.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="199.52941176" dy="0"><tspan fill="#2563EB" font-weight="bold">题型特征</tspan></tspan></text>
+    <text x="459.29411765" y="182.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="459.29411765" dy="0"><tspan fill="#2563EB" font-weight="bold">核心算法模型</tspan></tspan></text>
+    <text x="719.05882353" y="182.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="719.05882353" dy="0"><tspan fill="#2563EB" font-weight="bold">关键判定</tspan><tspan fill="#2563EB" font-weight="bold"> / </tspan><tspan fill="#2563EB" font-weight="bold">更新</tspan></tspan></text>
+    <text x="956.23529412" y="182.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="956.23529412" dy="0"><tspan fill="#2563EB" font-weight="bold">精度防坑策略</tspan></tspan></text>
+    <text x="1136.94117647" y="182.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1136.94117647" dy="0"><tspan fill="#2563EB" font-weight="bold">代表母题</tspan></tspan></text>
+    <rect x="64" y="200" width="1152" height="75.2" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="274.2" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="199.52941176" y="243.975" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="199.52941176" dy="0"><tspan fill="#2563EB" font-weight="bold">连续区间严格单峰</tspan><tspan fill="#2563EB" font-weight="bold">/</tspan><tspan fill="#2563EB" font-weight="bold">单谷</tspan></tspan></text>
+    <text x="459.29411765" y="243.975" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="459.29411765" dy="0"><tspan fill="#1B3550">实数三分法</tspan></tspan></text>
+    <text x="719.05882353" y="243.975" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="719.05882353" dy="0"><tspan fill="#1B3550">m1, m2 </tspan><tspan fill="#1B3550">砍掉更差</tspan><tspan fill="#1B3550"> 1/3</tspan></tspan></text>
+    <text x="956.23529412" y="243.975" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="956.23529412" dy="0"><tspan fill="#1B3550">固定</tspan><tspan fill="#1B3550"> 100 </tspan><tspan fill="#1B3550">次迭代</tspan></tspan></text>
+    <text x="1136.94117647" y="243.975" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1136.94117647" dy="0"><tspan fill="#1B3550">洛谷</tspan><tspan fill="#1B3550"> P3382</tspan></tspan></text>
+    <rect x="64" y="275.2" width="1152" height="75.2" fill="#FFFBEB" stroke="none" />
+    <rect x="64" y="349.4" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="199.52941176" y="319.175" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="199.52941176" dy="0"><tspan fill="#B45309" font-weight="bold">离散整数单峰（防平段）</tspan></tspan></text>
+    <text x="459.29411765" y="319.175" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="459.29411765" dy="0"><tspan fill="#1B3550">整数三分</tspan><tspan fill="#1B3550"> + </tspan><tspan fill="#1B3550">暴力</tspan></tspan></text>
+    <text x="719.05882353" y="319.175" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="719.05882353" dy="0"><tspan fill="#1B3550">while (r-l&gt;5) </tspan><tspan fill="#1B3550">后枚举</tspan></tspan></text>
+    <text x="956.23529412" y="319.175" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="956.23529412" dy="0"><tspan fill="#1B3550">小区间全扫防误杀</tspan></tspan></text>
+    <text x="1136.94117647" y="319.175" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1136.94117647" dy="0"><tspan fill="#1B3550">各类离散凸优</tspan></tspan></text>
+    <rect x="64" y="350.4" width="1152" height="75.2" fill="#FFFFFF" stroke="none" />
+    <rect x="64" y="424.6" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="199.52941176" y="394.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="199.52941176" dy="0"><tspan fill="#1B3550">选</tspan><tspan fill="#1B3550"> k </tspan><tspan fill="#1B3550">个最大化比值</tspan></tspan></text>
+    <text x="459.29411765" y="394.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="459.29411765" dy="0"><tspan fill="#1B3550">分数规划</tspan><tspan fill="#1B3550"> + </tspan><tspan fill="#1B3550">排序贪心</tspan></tspan></text>
+    <text x="719.05882353" y="394.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="719.05882353" dy="0"><tspan fill="#1B3550">c</tspan><tspan fill="#1B3550" baseline-shift="sub">i</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">降序取前</tspan><tspan fill="#1B3550"> k </tspan><tspan fill="#1B3550">大</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">≥</tspan><tspan fill="#1B3550"> 0</tspan></tspan></text>
+    <text x="956.23529412" y="394.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="956.23529412" dy="0"><tspan fill="#1B3550">固定</tspan><tspan fill="#1B3550"> 60–70 </tspan><tspan fill="#1B3550">次</tspan></tspan></text>
+    <text x="1136.94117647" y="394.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1136.94117647" dy="0"><tspan fill="#1B3550">Dropping Tests</tspan></tspan></text>
+    <rect x="64" y="425.6" width="1152" height="75.2" fill="#F5F3FF" stroke="none" />
+    <rect x="64" y="499.8" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="199.52941176" y="469.575" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="199.52941176" dy="0"><tspan fill="#6D28D9" font-weight="bold">总重</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">≥</tspan><tspan fill="#6D28D9" font-weight="bold"> W </tspan><tspan fill="#6D28D9" font-weight="bold">最大化比值</tspan></tspan></text>
+    <text x="459.29411765" y="469.575" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="459.29411765" dy="0"><tspan fill="#1B3550">分数规划</tspan><tspan fill="#1B3550"> + 01 </tspan><tspan fill="#1B3550">背包</tspan></tspan></text>
+    <text x="719.05882353" y="469.575" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="719.05882353" dy="0"><tspan fill="#1B3550">封顶</tspan><tspan fill="#1B3550"> dp[min(W, j+w)]</tspan></tspan></text>
+    <text x="956.23529412" y="469.575" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="956.23529412" dy="0"><tspan fill="#1B3550">乘</tspan><tspan fill="#1B3550"> 1000 </tspan><tspan fill="#1B3550">转整数</tspan><tspan fill="#1B3550"> ll</tspan></tspan></text>
+    <text x="1136.94117647" y="469.575" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1136.94117647" dy="0"><tspan fill="#1B3550">洛谷</tspan><tspan fill="#1B3550"> P4377</tspan></tspan></text>
+    <rect x="64" y="500.8" width="1152" height="75.2" fill="#FDF0F6" stroke="none" />
+    <rect x="64" y="575" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="199.52941176" y="544.775" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="199.52941176" dy="0"><tspan fill="#BE2E6B" font-weight="bold">有向图最小平均权环</tspan></tspan></text>
+    <text x="459.29411765" y="544.775" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="459.29411765" dy="0"><tspan fill="#1B3550">分数规划</tspan><tspan fill="#1B3550"> + DFS </tspan><tspan fill="#1B3550">负环</tspan></tspan></text>
+    <text x="719.05882353" y="544.775" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="719.05882353" dy="0"><tspan fill="#1B3550">nw = w - mid </tspan><tspan fill="#1B3550">判负环</tspan></tspan></text>
+    <text x="956.23529412" y="544.775" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="956.23529412" dy="0"><tspan fill="#1B3550">固定</tspan><tspan fill="#1B3550"> 70 </tspan><tspan fill="#1B3550">次避</tspan><tspan fill="#1B3550"> ulp</tspan></tspan></text>
+    <text x="1136.94117647" y="544.775" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1136.94117647" dy="0"><tspan fill="#1B3550">洛谷</tspan><tspan fill="#1B3550"> P3199</tspan></tspan></text>
+  </g>
+  <g id="s41-call" data-pptx-bounds="64 598 1152 58">
+    <rect x="64" y="598" width="1152" height="58" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="42" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="634.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">考场三秒识别：先问「求极值还是判可行？」→</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">极值且单峰选</tspan><tspan fill="#2563EB" font-weight="bold">三分</tspan><tspan fill="#2563EB" font-weight="bold">；含分式</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5" font-weight="bold">∑a / ∑b</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">选</tspan><tspan fill="#2563EB" font-weight="bold">分数规划移项</tspan><tspan fill="#2563EB" font-weight="bold"> + </tspan><tspan fill="#2563EB" font-weight="bold">二分</tspan><tspan fill="#2563EB" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

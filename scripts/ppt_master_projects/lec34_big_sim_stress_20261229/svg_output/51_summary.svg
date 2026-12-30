@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">05 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">总结与行动</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">总结与赛前工程化实战清单</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 34 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">51 / 51</tspan></tspan></text>
+  </g>
+  <g id="sum-c-0" data-pptx-bounds="64 150 273 140">
+    <rect x="64" y="150" width="273" height="140" rx="14" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.4" />
+    <rect x="80" y="150" width="241" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <text x="200.5" y="187" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="200.5" dy="0"><tspan fill="#2563EB" font-weight="bold">DFA </tspan><tspan fill="#2563EB" font-weight="bold">表驱动</tspan></tspan></text>
+    <text x="200.5" y="224.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="200.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-size="16">nxt[st][k]</tspan><tspan fill="#1B3550"> + </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16">act[st][k]</tspan></tspan><tspan x="200.5" dy="22.77" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">状态互斥、</tspan><tspan fill="#1B3550">O(n) </tspan><tspan fill="#1B3550">零漏网</tspan></tspan></text>
+  </g>
+  <g id="sum-c-1" data-pptx-bounds="357 150 273 140">
+    <rect x="357" y="150" width="273" height="140" rx="14" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.4" />
+    <rect x="373" y="150" width="241" height="4" rx="2" fill="#10B981" stroke="none" />
+    <text x="493.5" y="187" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="493.5" dy="0"><tspan fill="#047857" font-weight="bold">递归下降</tspan></tspan></text>
+    <text x="493.5" y="224.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="493.5" dy="0"><tspan fill="#1B3550">三层</tspan><tspan fill="#1B3550"> BNF </tspan><tspan fill="#1B3550">对应三函数</tspan></tspan><tspan x="493.5" dy="22.77" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">调用栈天然管括号与负号</tspan></tspan></text>
+  </g>
+  <g id="sum-c-2" data-pptx-bounds="650 150 273 140">
+    <rect x="650" y="150" width="273" height="140" rx="14" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.4" />
+    <rect x="666" y="150" width="241" height="4" rx="2" fill="#F59E0B" stroke="none" />
+    <text x="786.5" y="187" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="786.5" dy="0"><tspan fill="#B45309" font-weight="bold">周期跳跃</tspan></tspan></text>
+    <text x="786.5" y="224.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="786.5" dy="0"><tspan fill="#1B3550">1461 / 146097 </tspan><tspan fill="#1B3550">双表</tspan></tspan><tspan x="786.5" dy="22.77" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">虚拟</tspan><tspan fill="#1B3550"> 1200 </tspan><tspan fill="#1B3550">对齐</tspan><tspan fill="#1B3550"> O(1) </tspan><tspan fill="#1B3550">秒杀</tspan></tspan></text>
+  </g>
+  <g id="sum-c-3" data-pptx-bounds="943 150 273 140">
+    <rect x="943" y="150" width="273" height="140" rx="14" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.4" />
+    <rect x="959" y="150" width="241" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <text x="1079.5" y="187" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1079.5" dy="0"><tspan fill="#BE2E6B" font-weight="bold">自动化对拍</tspan></tspan></text>
+    <text x="1079.5" y="224.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1079.5" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-size="16">gen + brute + sol + diff</tspan></tspan><tspan x="1079.5" dy="22.77" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">小数据抓</tspan><tspan fill="#1B3550"> WA</tspan><tspan fill="#1B3550">，大数据卡</tspan><tspan fill="#1B3550"> TLE</tspan></tspan></text>
+  </g>
+  <g id="sum-bot-l" data-pptx-bounds="64 314 560 256">
+    <rect x="64" y="314" width="560" height="256" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="326" width="5" height="232" rx="2.5" fill="#4A90E2" stroke="none" />
+    <circle cx="103" cy="351" r="17" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="103" y="357.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="103" dy="0"><tspan fill="#2563EB" font-weight="bold">√</tspan></tspan></text>
+    <text x="134" y="358.875" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="134" dy="0"><tspan fill="#1B3550" font-weight="bold">课后三道必刷练手题</tspan></tspan></text>
+    <text x="88" y="400.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="400.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="495.4"><tspan x="104.6" dy="0"><tspan fill="#1B3550" font-weight="bold">洛谷</tspan><tspan fill="#1B3550" font-weight="bold"> P7075</tspan><tspan fill="#1B3550">《儒略日》：亲手默写</tspan><tspan fill="#1B3550"> 1461 / 146097 </tspan><tspan fill="#1B3550">双表并</tspan></tspan><tspan x="104.6" dy="26" data-paragraph-join-space="0"><tspan fill="#1B3550">通过</tspan><tspan fill="#1B3550"> 100 </tspan><tspan fill="#1B3550">分。</tspan></tspan></text>
+    <text x="88" y="458.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="458.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="495.4"><tspan x="104.6" dy="0"><tspan fill="#1B3550" font-weight="bold">扩展注释过滤机</tspan><tspan fill="#1B3550">：加入</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">CHR</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">与</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">CHR_ESC</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">两态支持</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">'/'</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">与</tspan></tspan><tspan x="104.6" dy="26" data-paragraph-join-space="1"><tspan font-family="Menlo" fill="#2563EB" font-size="17">'\''</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="88" y="516.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="516.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="495.4"><tspan x="104.6" dy="0"><tspan fill="#1B3550" font-weight="bold">扩展表达式求值</tspan><tspan fill="#1B3550">：加入右结合</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">parsePow()</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">支持</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">2 ^ 3 ^ 2</tspan></tspan><tspan x="104.6" dy="26" data-paragraph-join-space="1"><tspan font-family="Menlo" fill="#2563EB" font-size="17">= 512</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+  </g>
+  <g id="sum-bot-r" data-pptx-bounds="656 314 560 256">
+    <rect x="656" y="314" width="560" height="256" rx="16" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.4" />
+    <rect x="656" y="326" width="5" height="232" rx="2.5" fill="#10B981" stroke="none" />
+    <circle cx="695" cy="351" r="17" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="695" y="357.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="695" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">!</tspan></tspan></text>
+    <text x="726" y="358.875" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="726" dy="0"><tspan fill="#1B3550" font-weight="bold">蓝桥杯</tspan><tspan fill="#1B3550" font-weight="bold"> / GPLT / NOIP </tspan><tspan fill="#1B3550" font-weight="bold">赛前清单</tspan></tspan></text>
+    <text x="680" y="400.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="680" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="696.6" y="400.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="495.4"><tspan x="696.6" dy="0"><tspan fill="#1B3550">开考前先敲好</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="17" font-weight="bold">gen.cpp</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">与</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="17" font-weight="bold">check.sh</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">脚手架（</tspan><tspan fill="#1B3550">2 </tspan><tspan fill="#1B3550">分</tspan></tspan><tspan x="696.6" dy="26" data-paragraph-join-space="0"><tspan fill="#1B3550">钟搞定）。</tspan></tspan></text>
+    <text x="680" y="458.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="680" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="696.6" y="458.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="696.6" dy="0"><tspan fill="#1B3550">每写完一个模块先单测</tspan><tspan fill="#1B3550"> 3 </tspan><tspan fill="#1B3550">组边界，不要攒到最后一起调试。</tspan></tspan></text>
+    <text x="680" y="495.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="680" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="696.6" y="495.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="495.4"><tspan x="696.6" dy="0"><tspan fill="#1B3550">停码前</tspan><tspan fill="#1B3550"> 10 </tspan><tspan fill="#1B3550">分钟逐题核对：</tspan><tspan font-family="Menlo" fill="#047857" font-size="17" font-weight="bold">-Werror</tspan><tspan fill="#1B3550" font-weight="bold">、文件名、</tspan><tspan font-family="Menlo" fill="#047857" font-size="17" font-weight="bold">freopen</tspan><tspan fill="#1B3550" font-weight="bold">、删</tspan></tspan><tspan x="696.6" dy="26" data-paragraph-join-space="1"><tspan fill="#1B3550" font-weight="bold">debug</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+  </g>
+  <g id="sum-tip" data-pptx-bounds="64 590 1152 58">
+    <rect x="64" y="590" width="1152" height="58" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="598" width="5" height="42" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="625.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">下一讲预告（第</tspan><tspan fill="#6D28D9" font-weight="bold"> 35 </tspan><tspan fill="#6D28D9" font-weight="bold">讲）：</tspan><tspan fill="#6D28D9" font-weight="bold">三分法、</tspan><tspan fill="#6D28D9" font-weight="bold">0/1 </tspan><tspan fill="#6D28D9" font-weight="bold">分数规划与实数二分精度实战</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">——</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">敬请期待！</tspan></tspan></text>
+  </g>
+</svg>

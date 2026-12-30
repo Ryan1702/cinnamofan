@@ -1,0 +1,1 @@
+对比四种最短路算法：Dijkstra 遇到负权直接错，Bellman-Ford 最稳妥，SPFA 均摊效率高是模板主力。若遇到卡 SPFA 数据，可用栈优化或 DFS 判负环提速。

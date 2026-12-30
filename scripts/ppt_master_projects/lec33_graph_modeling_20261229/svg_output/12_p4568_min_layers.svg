@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">02 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">分层图最短路</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">细节易错点：为什么答案不是</tspan><tspan fill="#1B3550" font-weight="bold"> dis[t][k]</tspan><tspan fill="#1B3550" font-weight="bold">？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 33 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">12 / 53</tspan></tspan></text>
+  </g>
+  <g id="e12-top" data-pptx-bounds="64 150 1152 304">
+    <rect x="64" y="150" width="1152" height="304" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="150" width="1120" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <text x="90" y="184.575" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="90" dy="0"><tspan fill="#1B3550" font-weight="bold">极简反例：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="19" font-weight="bold">n = 2, m = 1, k = 5, s = 0, t = 1</tspan><tspan fill="#1B3550" font-weight="bold">，唯一边</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="19" font-weight="bold">(0, 1, 100)</tspan></tspan></text>
+    <line x1="310" y1="234" x2="600" y2="234" fill="none" stroke="#94A3B8" stroke-width="2.2" stroke-opacity="1" />
+    <line x1="309.6773982" y1="237.57770876" x2="598.35486198" y2="290.06452036" fill="none" stroke="#10B981" stroke-width="3" stroke-dasharray="6 4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="102" y="218" width="118" height="32" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.2" />
+    <text x="161" y="240" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="161" dy="0"><tspan fill="#1B3550" font-weight="bold">j = 0</tspan></tspan></text>
+    <circle cx="290" cy="234" r="20" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="290" y="240" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="290" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">0</tspan></tspan></text>
+    <circle cx="620" cy="234" r="20" fill="#FFFFFF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="620" y="240" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="620" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">1</tspan></tspan></text>
+    <rect x="710" y="218" width="200" height="32" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.2" />
+    <text x="810" y="240" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="810" dy="0"><tspan fill="#1B3550" font-weight="bold">dis = 100</tspan></tspan></text>
+    <rect x="102" y="278" width="118" height="32" rx="16" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="161" y="300" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="161" dy="0"><tspan fill="#047857" font-weight="bold">j = 1</tspan></tspan></text>
+    <circle cx="290" cy="294" r="20" fill="#F1F5F9" stroke="#64748B" stroke-width="2.2" />
+    <text x="290" y="300" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="290" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">0</tspan></tspan></text>
+    <circle cx="620" cy="294" r="20" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="620" y="300" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="620" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">1</tspan></tspan></text>
+    <rect x="710" y="278" width="200" height="32" rx="16" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="810" y="300" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="810" dy="0"><tspan fill="#047857" font-weight="bold">dis = 0 (</tspan><tspan fill="#047857" font-weight="bold">最优</tspan><tspan fill="#047857" font-weight="bold">!)</tspan></tspan></text>
+    <rect x="102" y="338" width="118" height="32" rx="16" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.2" />
+    <text x="161" y="360" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="161" dy="0"><tspan fill="#475569" font-weight="bold">j = 2..4</tspan></tspan></text>
+    <circle cx="290" cy="354" r="20" fill="#F1F5F9" stroke="#64748B" stroke-width="2.2" />
+    <text x="290" y="360" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="290" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">0</tspan></tspan></text>
+    <circle cx="620" cy="354" r="20" fill="#F1F5F9" stroke="#64748B" stroke-width="2.2" />
+    <text x="620" y="360" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="620" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">1</tspan></tspan></text>
+    <rect x="710" y="338" width="200" height="32" rx="16" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.2" />
+    <text x="810" y="360" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="810" dy="0"><tspan fill="#475569" font-weight="bold">dis = INF</tspan></tspan></text>
+    <text x="455" y="361" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="455" dy="0"><tspan font-family="Menlo" fill="#94A3B8" font-weight="bold">...</tspan></tspan></text>
+    <rect x="102" y="398" width="118" height="32" rx="16" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="161" y="420" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="161" dy="0"><tspan fill="#BE2E6B" font-weight="bold">j = 5</tspan></tspan></text>
+    <circle cx="290" cy="414" r="20" fill="#F1F5F9" stroke="#64748B" stroke-width="2.2" />
+    <text x="290" y="420" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="290" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">0</tspan></tspan></text>
+    <circle cx="620" cy="414" r="20" fill="#FDF0F6" stroke="#E86CA0" stroke-width="2.2" />
+    <text x="620" y="420" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="620" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">1</tspan></tspan></text>
+    <rect x="710" y="398" width="200" height="32" rx="16" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="810" y="420" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="810" dy="0"><tspan fill="#BE2E6B" font-weight="bold">dis = INF (</tspan><tspan fill="#BE2E6B" font-weight="bold">陷阱</tspan><tspan fill="#BE2E6B" font-weight="bold">!)</tspan></tspan></text>
+    <rect x="944" y="244" width="242" height="152" rx="12" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.3" />
+    <rect x="944" y="252" width="5" height="136" rx="2.5" fill="#E86CA0" stroke="none" />
+    <text x="1067" y="292.715" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1067" dy="0"><tspan fill="#BE2E6B" font-weight="bold">只有</tspan><tspan fill="#BE2E6B" font-weight="bold"> 1 </tspan><tspan fill="#BE2E6B" font-weight="bold">条边！</tspan></tspan><tspan x="1067" dy="22.44" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#BE2E6B" font-weight="bold">永远走不到第</tspan><tspan fill="#BE2E6B" font-weight="bold"> 5 </tspan><tspan fill="#BE2E6B" font-weight="bold">层</tspan></tspan><tspan x="1067" dy="22.44" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#BE2E6B" font-weight="bold">输出</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#BE2E6B" font-size="16.5" font-weight="bold">dis[1][5]</tspan></tspan><tspan x="1067" dy="22.44" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#BE2E6B" font-weight="bold">将惨遭</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#BE2E6B" font-size="16.5" font-weight="bold">INF</tspan><tspan fill="#BE2E6B" font-weight="bold"> WA</tspan><tspan fill="#BE2E6B" font-weight="bold">！</tspan></tspan></text>
+  </g>
+  <g id="e12-bot-l" data-pptx-bounds="64 478 564 102">
+    <rect x="64" y="478" width="564" height="102" rx="14" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.4" />
+    <rect x="64" y="490" width="5" height="78" rx="2.5" fill="#F59E0B" stroke="none" />
+    <text x="88" y="510.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan fill="#1B3550">还有一种等价技巧：在所有</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">t</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">之间连竖直边</tspan></tspan><tspan x="88" dy="24.85" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan font-family="Menlo" fill="#2563EB" font-size="17">(t, j) </tspan><tspan fill="#2563EB" font-size="17">→</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17"> (t, j + 1)</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">权</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">0</tspan><tspan fill="#1B3550">，此时才可取</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">dis[t][k]</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+  </g>
+  <g id="e12-bot-r" data-pptx-bounds="652 478 564 102">
+    <rect x="652" y="478" width="564" height="102" rx="14" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.4" />
+    <rect x="652" y="490" width="5" height="78" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="676" y="510.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan fill="#1B3550">更简洁稳妥的做法：</tspan><tspan fill="#1B3550" font-weight="bold">直接循环</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17" font-weight="bold">j = 0..k</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">取</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17" font-weight="bold">min</tspan><tspan fill="#1B3550">！</tspan></tspan><tspan x="676" dy="24.85" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">哪怕</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">s == t</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">或边数</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">&lt; k</tspan><tspan fill="#1B3550">，答案也</tspan><tspan fill="#1B3550"> 100% </tspan><tspan fill="#1B3550">精确。</tspan></tspan></text>
+  </g>
+  <g id="e12-tip" data-pptx-bounds="64 598 1152 54">
+    <rect x="64" y="598" width="1152" height="54" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="38" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="631.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">审题必看：题目写“</tspan><tspan fill="#2563EB" font-weight="bold">最多</tspan><tspan fill="#2563EB" font-weight="bold">使用</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">k</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">次”</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">→</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">取</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">min(0..k)</tspan><tspan fill="#2563EB" font-weight="bold">；写“</tspan><tspan fill="#2563EB" font-weight="bold">恰好</tspan><tspan fill="#2563EB" font-weight="bold">使用</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">k</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">次”</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">→</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">才取</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">dis[t][k]</tspan><tspan fill="#2563EB" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

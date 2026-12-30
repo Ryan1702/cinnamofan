@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+    <marker id="marker-3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748B" />
+    </marker>
+    <marker id="marker-4" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+    <marker id="marker-5" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#F59E0B" />
+    </marker>
+    <marker id="marker-6" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8B5CF6" />
+    </marker>
+    <marker id="marker-7" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#E86CA0" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">01 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">有限状态机</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">七态</tspan><tspan fill="#1B3550" font-weight="bold"> DFA </tspan><tspan fill="#1B3550" font-weight="bold">完整状态转移图</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 34 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">07 / 51</tspan></tspan></text>
+  </g>
+  <g id="dfa-hero-bg" data-pptx-bounds="64 140 1152 444">
+    <rect x="64" y="140" width="1152" height="444" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.5" />
+    <text x="88" y="574.4" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan fill="#8FA3B8">圆内为状态名（双行居中）；箭头连至圆缘外侧。</tspan><tspan fill="#2563EB" font-size="15.5">其他</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">表示未在同节点标出的剩余字符类别。</tspan></tspan></text>
+  </g>
+  <g id="dfa-edges" data-pptx-bounds="64 140 1152 444">
+    <line x1="114" y1="356" x2="175" y2="356" fill="none" stroke="#2563EB" stroke-width="2.6" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <path fill="none" stroke="#10B981" stroke-width="2.4" marker-end="url(#marker-2)" d="M 264.0 342.8 Q 332.3 321.2 402.0 321.7" />
+    <path fill="none" stroke="#64748B" stroke-width="2.1" stroke-dasharray="5 4" marker-end="url(#marker-3)" d="M 407.9 340.0 Q 339.8 370.6 267.6 361.7" />
+    <line x1="488.72970541" y1="305.35394649" x2="635.41894435" y2="245.40269231" fill="none" stroke="#64748B" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-3)" />
+    <path fill="none" stroke="#4A90E2" stroke-width="2.3" marker-end="url(#marker-4)" d="M 635.0 216.0 Q 420 156 246.0 316.0" />
+    <path fill="none" stroke="#F59E0B" stroke-width="2.4" marker-end="url(#marker-5)" d="M 491.8 326.2 Q 657.6 342.0 822.0 335.7" />
+    <path fill="none" stroke="#8B5CF6" stroke-width="2.4" marker-end="url(#marker-6)" d="M 910.6 323.1 Q 978.0 306.0 1043.4 322.7" />
+    <path fill="none" stroke="#F59E0B" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#marker-5)" d="M 1045.4 344.9 Q 978.0 362.0 912.6 345.3" />
+    <path fill="none" stroke="#10B981" stroke-width="2.3" marker-end="url(#marker-2)" d="M 1088.0 290.0 L 1088.0 170 Q 1088.0 152 1068.0 152 L 242.0 152 Q 222.0 152 222.0 170 L 222.0 309.0" />
+    <path fill="none" stroke="#E86CA0" stroke-width="2.4" marker-end="url(#marker-7)" d="M 262.7 372.7 Q 339.5 404.1 408.7 446.1" />
+    <path fill="none" stroke="#4A90E2" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#marker-4)" d="M 405.1 460.4 Q 320.6 441.6 256.7 386.2" />
+    <line x1="448" y1="366" x2="448" y2="424" fill="none" stroke="#E86CA0" stroke-width="2.2" stroke-opacity="1" marker-end="url(#marker-7)" />
+    <path fill="none" stroke="#8B5CF6" stroke-width="2.4" marker-end="url(#marker-6)" d="M 491.1 461.0 Q 582.0 442.0 671.0 460.6" />
+    <path fill="none" stroke="#E86CA0" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#marker-7)" d="M 672.9 479.0 Q 582.0 498.0 493.0 479.4" />
+    <path fill="none" stroke="#64748B" stroke-width="2.2" stroke-dasharray="4 3" marker-end="url(#marker-3)" d="M 197.4 392.5 C 183.7 434.7 135.4 343.8 175.5 356.0" />
+    <path fill="none" stroke="#64748B" stroke-width="2.2" stroke-dasharray="4 3" marker-end="url(#marker-3)" d="M 716.8 207.3 C 746.4 178.2 746.4 277.8 719.1 249.8" />
+    <path fill="none" stroke="#F59E0B" stroke-width="2.2" stroke-dasharray="4 3" marker-end="url(#marker-5)" d="M 888.7 372.8 C 917.8 402.4 818.2 402.4 846.2 375.1" />
+    <path fill="none" stroke="#8B5CF6" stroke-width="2.2" stroke-dasharray="4 3" marker-end="url(#marker-6)" d="M 1126.8 313.3 C 1156.4 284.2 1156.4 383.8 1129.1 355.8" />
+    <path fill="none" stroke="#E86CA0" stroke-width="2.2" stroke-dasharray="4 3" marker-end="url(#marker-7)" d="M 455.6 513.3 C 471.5 542.2 386.6 514.6 414.6 502.3" />
+    <rect x="108" y="323" width="52" height="22" rx="11" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <text x="134" y="339.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="134" dy="0"><tspan fill="#2563EB" font-weight="bold">初态</tspan></tspan></text>
+    <rect x="306.65182998" y="302.71156929" width="40" height="24" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <text x="326.65182998" y="320.71156929" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="326.65182998" dy="0"><tspan fill="#047857" font-weight="bold">'/'</tspan></tspan></text>
+    <rect x="300.75904607" y="352.75017511" width="52" height="24" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+    <text x="326.75904607" y="370.75017511" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="326.75904607" dy="0"><tspan fill="#526A85" font-weight="bold">其他</tspan></tspan></text>
+    <rect x="536.07432488" y="259.3783194" width="40" height="24" rx="12" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.3" />
+    <text x="556.07432488" y="277.3783194" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="556.07432488" dy="0"><tspan fill="#475569" font-weight="bold">'/'</tspan></tspan></text>
+    <rect x="411" y="180" width="46" height="24" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <text x="434" y="198" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="434" dy="0"><tspan fill="#2563EB" font-weight="bold">'\n'</tspan></tspan></text>
+    <rect x="637.25866419" y="328.47835597" width="40" height="24" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.3" />
+    <text x="657.25866419" y="346.47835597" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="657.25866419" dy="0"><tspan fill="#B45309" font-weight="bold">'*'</tspan></tspan></text>
+    <rect x="957.51545141" y="294.44971619" width="40" height="24" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <text x="977.51545141" y="312.44971619" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="977.51545141" dy="0"><tspan fill="#6D28D9" font-weight="bold">'*'</tspan></tspan></text>
+    <rect x="952.48454859" y="351.55028381" width="52" height="24" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.3" />
+    <text x="978.48454859" y="369.55028381" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="978.48454859" dy="0"><tspan fill="#B45309" font-weight="bold">其他</tspan></tspan></text>
+    <rect x="579" y="140" width="142" height="24" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <text x="650" y="158" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="650" dy="0"><tspan fill="#047857" font-weight="bold">'/' (</tspan><tspan fill="#047857" font-weight="bold">块注释结束</tspan><tspan fill="#047857" font-weight="bold">)</tspan></tspan></text>
+    <rect x="339.60499699" y="404.72896198" width="40" height="24" rx="12" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.3" />
+    <text x="359.60499699" y="422.72896198" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="359.60499699" dy="0"><tspan fill="#BE2E6B" font-weight="bold">'"'</tspan></tspan></text>
+    <rect x="285.74290961" y="436.42810002" width="40" height="24" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <text x="305.74290961" y="454.42810002" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="305.74290961" dy="0"><tspan fill="#2563EB" font-weight="bold">'"'</tspan></tspan></text>
+    <rect x="428" y="383" width="40" height="24" rx="12" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.3" />
+    <text x="448" y="401" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="448" dy="0"><tspan fill="#BE2E6B" font-weight="bold">'"'</tspan></tspan></text>
+    <rect x="558.51057065" y="431.39790313" width="46" height="24" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <text x="581.51057065" y="449.39790313" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="581.51057065" dy="0"><tspan fill="#6D28D9" font-weight="bold">'\\'</tspan></tspan></text>
+    <rect x="556.48942935" y="486.60209687" width="52" height="24" rx="12" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.3" />
+    <text x="582.48942935" y="504.60209687" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="582.48942935" dy="0"><tspan fill="#BE2E6B" font-weight="bold">任意</tspan></tspan></text>
+    <rect x="106.03977118" y="391.26193237" width="52" height="22" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+    <text x="132.03977118" y="407.66193237" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="132.03977118" dy="0"><tspan fill="#526A85" font-weight="bold">其他</tspan></tspan></text>
+    <rect x="742" y="217" width="54" height="22" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+    <text x="769" y="233.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="769" dy="0"><tspan fill="#526A85" font-weight="bold">非</tspan><tspan fill="#526A85" font-weight="bold">\n</tspan></tspan></text>
+    <rect x="843" y="416" width="50" height="22" rx="11" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.3" />
+    <text x="868" y="432.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="868" dy="0"><tspan fill="#B45309" font-weight="bold">非</tspan><tspan fill="#B45309" font-weight="bold">*</tspan></tspan></text>
+    <rect x="1156" y="323" width="38" height="22" rx="11" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <text x="1175" y="339.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1175" dy="0"><tspan fill="#6D28D9" font-weight="bold">'*'</tspan></tspan></text>
+    <rect x="367.9052849" y="521.00054092" width="52" height="22" rx="11" fill="#FFFFFF" stroke="#F5B7D2" stroke-width="1.3" />
+    <text x="393.9052849" y="537.40054092" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="393.9052849" dy="0"><tspan fill="#BE2E6B" font-weight="bold">其他</tspan></tspan></text>
+  </g>
+  <g id="dfa-nodes" data-pptx-bounds="64 140 1152 444">
+    <circle cx="222" cy="356" r="44" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.3" />
+    <text x="222" y="362" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="222" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">NORMAL</tspan></tspan></text>
+    <circle cx="448" cy="322" r="44" fill="#ECFDF5" stroke="#10B981" stroke-width="2.3" />
+    <text x="448" y="328" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="448" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">SLASH</tspan></tspan></text>
+    <circle cx="678" cy="228" r="44" fill="#F1F5F9" stroke="#64748B" stroke-width="2.3" />
+    <text x="678" y="222.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="678" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">LINE</tspan></tspan></text>
+    <text x="678" y="244.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="678" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">CMT</tspan></tspan></text>
+    <circle cx="868" cy="334" r="44" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.3" />
+    <text x="868" y="328.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="868" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">BLOCK</tspan></tspan></text>
+    <text x="868" y="350.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="868" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">CMT</tspan></tspan></text>
+    <circle cx="1088" cy="334" r="44" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.3" />
+    <text x="1088" y="340" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1088" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">STAR</tspan></tspan></text>
+    <circle cx="448" cy="470" r="44" fill="#FDF0F6" stroke="#E86CA0" stroke-width="2.3" />
+    <text x="448" y="476" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="448" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">STR</tspan></tspan></text>
+    <circle cx="716" cy="470" r="44" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.3" />
+    <text x="716" y="476" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="716" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">ESC</tspan></tspan></text>
+  </g>
+  <g id="dfa-diag-tip" data-pptx-bounds="64 596 1152 56">
+    <rect x="64" y="596" width="1152" height="56" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="604" width="5" height="40" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="630.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">图中共</tspan><tspan fill="#2563EB" font-weight="bold"> 7 </tspan><tspan fill="#2563EB" font-weight="bold">×</tspan><tspan fill="#2563EB" font-weight="bold"> 6 = 42 </tspan><tspan fill="#2563EB" font-weight="bold">条确定转移：无论输入多长，每个字符</tspan><tspan fill="#2563EB" font-weight="bold">只查一次表、只跳一次边</tspan><tspan fill="#2563EB" font-weight="bold">。</tspan></tspan></text>
+  </g>
+</svg>

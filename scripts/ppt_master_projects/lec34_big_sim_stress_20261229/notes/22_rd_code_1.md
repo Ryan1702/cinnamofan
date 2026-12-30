@@ -1,0 +1,1 @@
+查看 rd_eval.cpp 源码第一部分：前向声明 parseExpr、全局共享串 s 与游标 pos，以及 skipSpace 辅助函数。提醒同学比较下标时写 pos < (int)s.size()，避免无符号整型与 int 混比触发编译警告。

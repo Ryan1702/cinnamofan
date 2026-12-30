@@ -1,0 +1,1 @@
+CF 706D 源码第 29–41 行：query 返回与 main 开头必写 update(0, 1)。

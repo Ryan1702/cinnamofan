@@ -1,6 +1,6 @@
 # 课程 PPT 课件
 
-全新重制的 **CinnamoFan · C++ 算法竞赛课程** 配套课件（目前已上线 **35 讲，共 1,510 页**，含先导篇 `Pre-01`–`Pre-05` 与正课 `01`–`30`），统一采用天空浅蓝白主题、统一眉注角标、macOS 零回落双字体（`Hiragino Sans GB` + `Menlo`）、Vim `=` 规范排版与通过 C++17 零警告编译验证的完整代码。
+全新重制的 **CinnamoFan · C++ 算法竞赛课程** 配套课件（目前已上线 **45 讲，共 1,939 页**，含先导篇 `Pre-01`–`Pre-05` 与正课 `01`–`40`），统一采用天空浅蓝白主题、统一眉注角标、macOS 零回落双字体（`Hiragino Sans GB` + `Menlo`）、Vim `=` 规范排版与通过 C++17 零警告编译验证的完整代码。
 
 !!! tip "浏览与下载说明"
     每讲均同时提供两种格式：点击 **在线浏览** 可直接在新标签页打开高清矢量 PDF（无需下载，支持翻页与选中复制代码）；点击 **PPTX** 可下载可编辑源文件，用于课堂放映或二次修改。
@@ -74,3 +74,18 @@
 | 第 28 讲 | 基础数论 | 50 页 | 洛谷 P3383《线性筛素数》、质因数分解、P1029《GCD 与 LCM》 | [:material-file-pdf-box: 在线浏览](28-基础数论.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](28-基础数论.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
 | 第 29 讲 | 扩欧、乘法逆元与组合计数 | 43 页 | 洛谷 P1082《同余方程》、P3811《乘法逆元》、杨辉三角与阶乘逆元 `C(n, m)` | [:material-file-pdf-box: 在线浏览](29-扩欧、乘法逆元与组合计数.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](29-扩欧、乘法逆元与组合计数.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
 | 第 30 讲 | 容斥原理与矩阵快速幂 | 43 页 | 洛谷 P1595《信封问题》、P1962《斐波那契数列》、P1939《矩阵加速》、邻接矩阵 `A^{k}` | [:material-file-pdf-box: 在线浏览](30-容斥原理与矩阵快速幂.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](30-容斥原理与矩阵快速幂.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+
+## 模块七：提高级完全体与思维破壁（第 31–40 讲）
+
+| 讲次 | 主题 | 页数 | 配套例题 / 核心实战 | 在线浏览 / 下载 |
+| :---: | :--- | :---: | :--- | :---: |
+| 第 31 讲 | 进阶贪心：反悔贪心与优先队列维护 | 42 页 | 洛谷 P2949《Work Scheduling》、CF 865D《Buy Low Sell High》、P1484《种树》 | [:material-file-pdf-box: 在线浏览](31-反悔贪心与优先队列维护.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](31-反悔贪心与优先队列维护.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 32 讲 | 搜索进阶：折半搜索、双向 BFS 与 IDA* | 50 页 | 洛谷 P4799《世界冰球锦标赛》、P1379《八数码难题》、P2324《骑士精神》 | [:material-file-pdf-box: 在线浏览](32-折半搜索、双向BFS与IDA星.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](32-折半搜索、双向BFS与IDA星.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 33 讲 | 图论建模扩展：分层图、同余最短路与差分约束 | 53 页 | 洛谷 P4568《飞行路线》、P3403《跳楼机》、P5960《差分约束》 | [:material-file-pdf-box: 在线浏览](33-分层图最短路、同余最短路与差分约束.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](33-分层图最短路、同余最短路与差分约束.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 34 讲 | 大模拟工程化、有限状态机与对拍实战 | 51 页 | C++ 注释过滤 DFA、递归下降四则求值、洛谷 P7075《儒略日》、随机对拍四件套 | [:material-file-pdf-box: 在线浏览](34-大模拟工程化、有限状态机与对拍实战.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](34-大模拟工程化、有限状态机与对拍实战.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 35 讲 | 三分法、凸函数直觉与 0-1 分数规划 | 44 页 | 洛谷 P3382《三分法》、P4377《Talent Show》、P3199《最小圈》 | [:material-file-pdf-box: 在线浏览](35-三分法、凸函数直觉与0-1分数规划.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](35-三分法、凸函数直觉与0-1分数规划.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 36 讲 | 权值线段树、动态开点与线段树二分 | 49 页 | 洛谷 P1168《中位数》、P3369《普通平衡树》、区间首个大于 `k` 二分 | [:material-file-pdf-box: 在线浏览](36-权值线段树、动态开点与线段树二分.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](36-权值线段树、动态开点与线段树二分.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 37 讲 | 扫描线与离线查询思维 | 47 页 | 洛谷 P5490《扫描线 & 矩形面积并》、P1856《矩形周长》、P2163《园丁的烦恼》 | [:material-file-pdf-box: 在线浏览](37-扫描线与离线查询思维.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](37-扫描线与离线查询思维.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 38 讲 | 换根 DP 与树上背包 | 35 页 | 洛谷 P3478《STA-Station》、P2014《选课》、P2607《骑士》（基环树） | [:material-file-pdf-box: 在线浏览](38-换根DP与树上背包.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](38-换根DP与树上背包.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 39 讲 | 0-1 Trie 与位运算综合 | 32 页 | 洛谷 P10471《最大异或对》、P4551《最长异或路径》、CF 706D《Vasiliy's Multiset》 | [:material-file-pdf-box: 在线浏览](39-0-1Trie与位运算综合.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](39-0-1Trie与位运算综合.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 40 讲 | 中国剩余定理、exCRT 与欧拉定理 | 26 页 | 洛谷 P1495《CRT》、P4777《exCRT》、P5091《扩展欧拉定理》 | [:material-file-pdf-box: 在线浏览](40-中国剩余定理与欧拉定理.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](40-中国剩余定理与欧拉定理.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |

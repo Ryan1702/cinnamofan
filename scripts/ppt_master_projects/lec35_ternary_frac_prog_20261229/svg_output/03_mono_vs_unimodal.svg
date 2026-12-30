@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.5" markerHeight="1.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#526A85" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">02 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">破局直觉</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">单调</tspan><tspan fill="#1B3550" font-weight="bold"> vs </tspan><tspan fill="#1B3550" font-weight="bold">单峰：两种截然不同的函数曲线</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 35 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">03 / 44</tspan></tspan></text>
+  </g>
+  <g id="s3-left" data-pptx-bounds="64 146 562 434">
+    <rect x="64" y="146" width="562" height="434" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="146" width="530" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="103" cy="179" r="17" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="103" y="185.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="103" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="134" y="187.4375" font-size="22.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="134" dy="0"><tspan fill="#1B3550" font-weight="bold">严格单调函数</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">→</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">二分法</tspan></tspan></text>
+    <line x1="202.8" y1="240" x2="202.8" y2="474" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="297.6" y1="240" x2="297.6" y2="474" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="392.4" y1="240" x2="392.4" y2="474" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="487.2" y1="240" x2="487.2" y2="474" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="108" y1="298.5" x2="582" y2="298.5" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="108" y1="357" x2="582" y2="357" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="108" y1="415.5" x2="582" y2="415.5" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="102" y1="474" x2="594" y2="474" fill="none" stroke="#526A85" stroke-width="1.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="108" y1="480" x2="108" y2="228" fill="none" stroke="#526A85" stroke-width="1.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <text x="116" y="220.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="116" dy="0"><tspan font-family="Menlo" fill="#526A85">f(x)</tspan></tspan></text>
+    <text x="613" y="478.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="613" dy="0"><tspan font-family="Menlo" fill="#526A85">x</tspan></tspan></text>
+    <path fill="none" stroke="#4A90E2" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M 108.0,450.6 L 113.9,449.8 L 119.8,448.7 L 125.8,447.5 L 131.7,446.2 L 137.6,444.8 L 143.6,443.3 L 149.5,441.7 L 155.4,440.1 L 161.3,438.4 L 167.2,436.7 L 173.2,434.9 L 179.1,433.1 L 185.0,431.3 L 190.9,429.4 L 196.9,427.5 L 202.8,425.6 L 208.7,423.6 L 214.7,421.6 L 220.6,419.6 L 226.5,417.5 L 232.4,415.4 L 238.4,413.3 L 244.3,411.2 L 250.2,409.0 L 256.1,406.9 L 262.1,404.7 L 268.0,402.4 L 273.9,400.2 L 279.8,397.9 L 285.8,395.7 L 291.7,393.4 L 297.6,391.1 L 303.5,388.7 L 309.4,386.4 L 315.4,384.0 L 321.3,381.6 L 327.2,379.2 L 333.1,376.8 L 339.1,374.3 L 345.0,371.9 L 350.9,369.4 L 356.9,366.9 L 362.8,364.4 L 368.7,361.9 L 374.6,359.4 L 380.5,356.9 L 386.5,354.3 L 392.4,351.7 L 398.3,349.2 L 404.2,346.6 L 410.2,344.0 L 416.1,341.3 L 422.0,338.7 L 428.0,336.1 L 433.9,333.4 L 439.8,330.7 L 445.7,328.1 L 451.6,325.4 L 457.6,322.7 L 463.5,319.9 L 469.4,317.2 L 475.4,314.5 L 481.3,311.7 L 487.2,309.0 L 493.1,306.2 L 499.0,303.4 L 505.0,300.6 L 510.9,297.8 L 516.8,295.0 L 522.8,292.2 L 528.7,289.3 L 534.6,286.5 L 540.5,283.6 L 546.5,280.8 L 552.4,277.9 L 558.3,275.0 L 564.2,272.1 L 570.1,269.2 L 576.1,266.3 L 582.0,263.4" />
+    <line x1="108" y1="352.32" x2="582" y2="352.32" fill="none" stroke="#10B981" stroke-width="1.8" stroke-dasharray="6 4" stroke-opacity="1" />
+    <rect x="113" y="314.32" width="158" height="28" rx="14" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="192" y="334.32" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="192" dy="0"><tspan fill="#047857" font-weight="bold">目标值</tspan><tspan fill="#047857" font-weight="bold"> target</tspan></tspan></text>
+    <line x1="273.9" y1="474" x2="273.9" y2="400.20459963" fill="none" stroke="#E86CA0" stroke-width="1.6" stroke-dasharray="4 4" stroke-opacity="1" />
+    <circle cx="273.9" cy="400.20459963" r="6" fill="#FFFFFF" stroke="#E86CA0" stroke-width="2.4" />
+    <rect x="189.9" y="438" width="168" height="28" rx="14" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="273.9" y="458" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="273.9" dy="0"><tspan fill="#BE2E6B" font-weight="bold">f(mid) &lt; target</tspan></tspan></text>
+    <circle cx="391.07778218" cy="352.32" r="6.5" fill="#10B981" stroke="#047857" stroke-width="2.4" />
+    <text x="345" y="525.725" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="345" dy="0"><tspan fill="#526A85">一个中点</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">mid</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">即可唯一判断答案在左还是在右：</tspan></tspan><tspan x="345" dy="24.975" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">若</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">f(mid) &lt; target</tspan><tspan fill="#526A85">，左侧全都不够大，直接砍左半！</tspan></tspan></text>
+  </g>
+  <g id="s3-right" data-pptx-bounds="654 146 562 434">
+    <rect x="654" y="146" width="562" height="434" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="670" y="146" width="530" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="693" cy="179" r="17" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="693" y="185.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="693" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">2</tspan></tspan></text>
+    <text x="724" y="187.4375" font-size="22.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="724" dy="0"><tspan fill="#1B3550" font-weight="bold">严格单峰函数</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">→</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">三分法</tspan></tspan></text>
+    <line x1="792.8" y1="240" x2="792.8" y2="474" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="887.6" y1="240" x2="887.6" y2="474" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="982.4" y1="240" x2="982.4" y2="474" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="1077.2" y1="240" x2="1077.2" y2="474" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="698" y1="298.5" x2="1172" y2="298.5" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="698" y1="357" x2="1172" y2="357" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="698" y1="415.5" x2="1172" y2="415.5" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="692" y1="474" x2="1184" y2="474" fill="none" stroke="#526A85" stroke-width="1.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="698" y1="480" x2="698" y2="228" fill="none" stroke="#526A85" stroke-width="1.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <text x="706" y="220.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="706" dy="0"><tspan font-family="Menlo" fill="#526A85">f(x)</tspan></tspan></text>
+    <text x="1203" y="478.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1203" dy="0"><tspan font-family="Menlo" fill="#526A85">x</tspan></tspan></text>
+    <path fill="none" stroke="#8B5CF6" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M 698.0,427.8 L 703.9,425.8 L 709.9,423.8 L 715.8,421.6 L 721.7,419.2 L 727.6,416.7 L 733.5,414.0 L 739.5,411.1 L 745.4,408.0 L 751.3,404.8 L 757.2,401.4 L 763.2,397.9 L 769.1,394.2 L 775.0,390.3 L 781.0,386.2 L 786.9,382.0 L 792.8,377.7 L 798.7,373.2 L 804.6,368.7 L 810.6,364.0 L 816.5,359.2 L 822.4,354.4 L 828.4,349.5 L 834.3,344.5 L 840.2,339.6 L 846.1,334.6 L 852.0,329.7 L 858.0,324.9 L 863.9,320.1 L 869.8,315.4 L 875.8,310.9 L 881.7,306.5 L 887.6,302.3 L 893.5,298.3 L 899.5,294.5 L 905.4,291.0 L 911.3,287.7 L 917.2,284.8 L 923.1,282.1 L 929.1,279.8 L 935.0,277.8 L 940.9,276.2 L 946.9,274.9 L 952.8,274.1 L 958.7,273.6 L 964.6,273.4 L 970.5,273.7 L 976.5,274.4 L 982.4,275.4 L 988.3,276.8 L 994.2,278.6 L 1000.2,280.7 L 1006.1,283.1 L 1012.0,285.9 L 1018.0,289.0 L 1023.9,292.4 L 1029.8,296.0 L 1035.7,299.9 L 1041.7,304.0 L 1047.6,308.2 L 1053.5,312.7 L 1059.4,317.3 L 1065.3,322.0 L 1071.3,326.8 L 1077.2,331.7 L 1083.1,336.6 L 1089.0,341.6 L 1095.0,346.5 L 1100.9,351.4 L 1106.8,356.3 L 1112.8,361.1 L 1118.7,365.9 L 1124.6,370.5 L 1130.5,375.0 L 1136.5,379.5 L 1142.4,383.7 L 1148.3,387.9 L 1154.2,391.8 L 1160.2,395.7 L 1166.1,399.3 L 1172.0,402.8" />
+    <line x1="963.44" y1="474" x2="963.44" y2="273.42857143" fill="none" stroke="#10B981" stroke-width="2" stroke-dasharray="5 4" stroke-opacity="1" />
+    <circle cx="963.44" cy="273.42857143" r="7" fill="#10B981" stroke="#047857" stroke-width="2.4" />
+    <rect x="889.44" y="235.42857143" width="148" height="28" rx="14" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="963.44" y="255.42857143" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="963.44" dy="0"><tspan fill="#047857" font-weight="bold">唯一极大值</tspan><tspan fill="#047857" font-weight="bold"> x*</tspan></tspan></text>
+    <text x="758" y="340.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="758" dy="0"><tspan fill="#2563EB" font-weight="bold">严格递增</tspan></tspan></text>
+    <text x="1098" y="340.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1098" dy="0"><tspan fill="#BE2E6B" font-weight="bold">严格递减</tspan></tspan></text>
+    <text x="935" y="525.725" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="935" dy="0"><tspan fill="#526A85">先严格递增、后严格递减，存在唯一极大值</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">x*</tspan><tspan fill="#526A85">。</tspan></tspan><tspan x="935" dy="24.975" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">只测一个点时，根本不知道自己站在上坡还是下坡！</tspan></tspan></text>
+  </g>
+  <g id="s3-call" data-pptx-bounds="64 600 1152 56">
+    <rect x="64" y="600" width="1152" height="56" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="608" width="5" height="40" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="635.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">核心区分：二分法找「某个值</tspan><tspan fill="#6D28D9" font-weight="bold">/</tspan><tspan fill="#6D28D9" font-weight="bold">边界」，三分法找「单峰函数的极值点」（单谷对称）。</tspan></tspan></text>
+  </g>
+</svg>

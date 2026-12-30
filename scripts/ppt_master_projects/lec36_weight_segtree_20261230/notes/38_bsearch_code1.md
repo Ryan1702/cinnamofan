@@ -1,0 +1,1 @@
+展示 seg_bsearch 源码第 1–18 行：最大值线段树 pushup 与 build，天然支持任意负数序列。

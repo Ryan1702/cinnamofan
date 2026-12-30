@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#E86CA0" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">03 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">两大坑点</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">无公元</tspan><tspan fill="#1B3550" font-weight="bold"> 0 </tspan><tspan fill="#1B3550" font-weight="bold">年与消失的</tspan><tspan fill="#1B3550" font-weight="bold"> 10 </tspan><tspan fill="#1B3550" font-weight="bold">天放大图</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 34 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">30 / 51</tspan></tspan></text>
+  </g>
+  <g id="jz-l" data-pptx-bounds="64 150 560 418">
+    <rect x="64" y="150" width="560" height="418" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="150" width="528" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="103" cy="187" r="17" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="103" y="193.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="103" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="134" y="195.0625" font-size="21.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="134" dy="0"><tspan fill="#1B3550" font-weight="bold">坑点一：历史没有公元</tspan><tspan fill="#1B3550" font-weight="bold"> 0 </tspan><tspan fill="#1B3550" font-weight="bold">年！</tspan></tspan></text>
+    <rect x="92" y="240" width="212" height="82" rx="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="198" y="276.2" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="198" dy="0"><tspan fill="#2563EB" font-weight="bold">31 12 1 BC</tspan></tspan></text>
+    <text x="198" y="303.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="198" dy="0"><tspan fill="#526A85">r = 1721423 </tspan><tspan fill="#526A85">·</tspan><tspan fill="#526A85"> y = 0</tspan></tspan></text>
+    <line x1="310" y1="281" x2="376" y2="281" fill="none" stroke="#E86CA0" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="309" y="244" width="68" height="24" rx="12" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.3" />
+    <text x="343" y="262" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="343" dy="0"><tspan fill="#BE2E6B" font-weight="bold">+1 </tspan><tspan fill="#BE2E6B" font-weight="bold">天</tspan></tspan></text>
+    <rect x="382" y="240" width="212" height="82" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="488" y="276.2" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="488" dy="0"><tspan fill="#047857" font-weight="bold">1 1 1 AD</tspan></tspan></text>
+    <text x="488" y="303.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="488" dy="0"><tspan fill="#526A85">r = 1721424 </tspan><tspan fill="#526A85">·</tspan><tspan fill="#526A85"> y = 1</tspan></tspan></text>
+    <text x="88" y="370.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.1" y="370.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="495.9"><tspan x="104.1" dy="0"><tspan fill="#1B3550" font-weight="bold">天文年映射</tspan><tspan fill="#1B3550">：设</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">1 BC </tspan><tspan fill="#2563EB" font-size="16.5">→</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5"> y = 0</tspan><tspan fill="#1B3550">，</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">2 BC </tspan><tspan fill="#2563EB" font-size="16.5">→</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5"> y = -1</tspan><tspan fill="#1B3550">，</tspan></tspan><tspan x="104.1" dy="25" data-paragraph-join-space="0"><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">4713 BC </tspan><tspan fill="#2563EB" font-size="16.5">→</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5"> y = -4712</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="88" y="425.85" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.1" y="425.85" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="495.9"><tspan x="104.1" dy="0"><tspan fill="#1B3550" font-weight="bold">闰年惊人吻合</tspan><tspan fill="#1B3550">：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">(-4712) % 4 == 0</tspan><tspan fill="#1B3550">，所以</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">4713 BC</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">恰好是</tspan><tspan fill="#1B3550"> 4</tspan></tspan><tspan x="104.1" dy="25" data-paragraph-join-space="1"><tspan fill="#1B3550">年周期第</tspan><tspan fill="#1B3550"> 0 </tspan><tspan fill="#1B3550">年（闰年）！</tspan></tspan></text>
+    <text x="88" y="481.25" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.1" y="481.25" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.1" dy="0"><tspan fill="#1B3550" font-weight="bold">输出还原</tspan><tspan fill="#1B3550">：当</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">y &lt;= 0</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">时，历史年份为</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5" font-weight="bold">1 - y</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">并附加</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">BC</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+  </g>
+  <g id="jz-r" data-pptx-bounds="656 150 560 418">
+    <rect x="656" y="150" width="560" height="418" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="672" y="150" width="528" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <circle cx="695" cy="187" r="17" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="695" y="193.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="695" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">2</tspan></tspan></text>
+    <text x="726" y="195.0625" font-size="21.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="726" dy="0"><tspan fill="#1B3550" font-weight="bold">坑点二：</tspan><tspan fill="#1B3550" font-weight="bold">1582 </tspan><tspan fill="#1B3550" font-weight="bold">年</tspan><tspan fill="#1B3550" font-weight="bold"> 10 </tspan><tspan fill="#1B3550" font-weight="bold">月跳过</tspan><tspan fill="#1B3550" font-weight="bold"> 10 </tspan><tspan fill="#1B3550" font-weight="bold">天！</tspan></tspan></text>
+    <rect x="684" y="240" width="212" height="82" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="790" y="276.2" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="790" dy="0"><tspan fill="#047857" font-weight="bold">4 10 1582</tspan></tspan></text>
+    <text x="790" y="303.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="790" dy="0"><tspan fill="#526A85">r = 2299160 </tspan><tspan fill="#526A85">·</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">儒略末</tspan></tspan></text>
+    <line x1="902" y1="281" x2="968" y2="281" fill="none" stroke="#E86CA0" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="901" y="244" width="68" height="24" rx="12" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.3" />
+    <text x="935" y="262" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="935" dy="0"><tspan fill="#BE2E6B" font-weight="bold">+1 </tspan><tspan fill="#BE2E6B" font-weight="bold">天</tspan></tspan></text>
+    <rect x="974" y="240" width="212" height="82" rx="14" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
+    <text x="1080" y="276.2" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1080" dy="0"><tspan fill="#B45309" font-weight="bold">15 10 1582</tspan></tspan></text>
+    <text x="1080" y="303.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1080" dy="0"><tspan fill="#526A85">r = 2299161 </tspan><tspan fill="#526A85">·</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">公历首</tspan></tspan></text>
+    <rect x="684" y="366" width="46" height="38" rx="9" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.6" />
+    <text x="707" y="391" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="707" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">5</tspan></tspan></text>
+    <rect x="734.5" y="366" width="46" height="38" rx="9" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.6" />
+    <text x="757.5" y="391" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="757.5" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">6</tspan></tspan></text>
+    <rect x="785" y="366" width="46" height="38" rx="9" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.6" />
+    <text x="808" y="391" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="808" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">7</tspan></tspan></text>
+    <rect x="835.5" y="366" width="46" height="38" rx="9" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.6" />
+    <text x="858.5" y="391" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="858.5" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">8</tspan></tspan></text>
+    <rect x="886" y="366" width="46" height="38" rx="9" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.6" />
+    <text x="909" y="391" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="909" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">9</tspan></tspan></text>
+    <rect x="936.5" y="366" width="46" height="38" rx="9" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.6" />
+    <text x="959.5" y="391" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="959.5" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">10</tspan></tspan></text>
+    <rect x="987" y="366" width="46" height="38" rx="9" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.6" />
+    <text x="1010" y="391" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1010" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">11</tspan></tspan></text>
+    <rect x="1037.5" y="366" width="46" height="38" rx="9" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.6" />
+    <text x="1060.5" y="391" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1060.5" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">12</tspan></tspan></text>
+    <rect x="1088" y="366" width="46" height="38" rx="9" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.6" />
+    <text x="1111" y="391" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1111" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">13</tspan></tspan></text>
+    <rect x="1138.5" y="366" width="46" height="38" rx="9" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.6" />
+    <text x="1161.5" y="391" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1161.5" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">14</tspan></tspan></text>
+    <text x="936" y="432" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="936" dy="0"><tspan fill="#BE2E6B">1582 </tspan><tspan fill="#BE2E6B">年</tspan><tspan fill="#BE2E6B"> 10 </tspan><tspan fill="#BE2E6B">月这</tspan><tspan fill="#BE2E6B"> 10 </tspan><tspan fill="#BE2E6B">天在历史上</tspan><tspan fill="#BE2E6B" font-weight="bold">不存在</tspan><tspan fill="#BE2E6B">（格里高利历改）</tspan></tspan></text>
+    <text x="680" y="466.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="680" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="696.1" y="466.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="696.1" dy="0"><tspan fill="#1B3550">因此</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#BE2E6B" font-size="16.5">2299160</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">的下一天直接跳到</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#BE2E6B" font-size="16.5" font-weight="bold">15 10 1582</tspan><tspan fill="#1B3550">，而</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#BE2E6B" font-size="16.5">r</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550" font-weight="bold">只加</tspan><tspan fill="#1B3550" font-weight="bold"> 1</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <text x="680" y="500.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="680" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="696.1" y="500.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="696.1" dy="0"><tspan fill="#1B3550">1582 </tspan><tspan fill="#1B3550">年</tspan><tspan fill="#1B3550"> 10 </tspan><tspan fill="#1B3550">月之后永远启用</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#BE2E6B" font-size="16.5">400/100/4</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">闰年规则。</tspan></tspan></text>
+  </g>
+  <g id="jz-tip" data-pptx-bounds="64 588 1152 60">
+    <rect x="64" y="588" width="1152" height="60" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="596" width="5" height="44" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="624.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">绝妙巧合：只要采用天文年</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="18" font-weight="bold">y = 1 - Y</tspan><tspan fill="#047857" font-weight="bold">（</tspan><tspan font-family="Menlo" fill="#047857" font-size="18" font-weight="bold">1 BC</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">为</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="18" font-weight="bold">0</tspan><tspan fill="#047857" font-weight="bold">），</tspan><tspan font-family="Menlo" fill="#047857" font-size="18" font-weight="bold">4713 BC</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">正好落在</tspan><tspan fill="#047857" font-weight="bold"> 4 </tspan><tspan fill="#047857" font-weight="bold">年周期起点！</tspan></tspan></text>
+  </g>
+</svg>

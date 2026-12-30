@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#F497BE" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">02 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">分层图最短路</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">样例手推</tspan><tspan fill="#1B3550" font-weight="bold"> (1/2)</tspan><tspan fill="#1B3550" font-weight="bold">：</tspan><tspan fill="#1B3550" font-weight="bold">P4568 </tspan><tspan fill="#1B3550" font-weight="bold">双层全图与最优路线</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 33 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">09 / 53</tspan></tspan></text>
+  </g>
+  <g id="s9-card" data-pptx-bounds="64 146 1152 434">
+    <rect x="64" y="146" width="1152" height="434" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="146" width="1120" height="4" rx="2" fill="#10B981" stroke="none" />
+    <text x="90" y="176.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="90" dy="0"><tspan fill="#526A85" font-weight="bold">样例：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17" font-weight="bold">n=5, m=6, k=1, s=0, t=4</tspan><tspan fill="#526A85" font-weight="bold"> | </tspan><tspan fill="#526A85" font-weight="bold">边：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17" font-weight="bold">(0,1,5) (1,2,5) (2,3,5) (3,4,5) (2,3,3) (0,2,100)</tspan></tspan></text>
+    <rect x="86" y="212" width="1094" height="134" rx="14" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <rect x="86" y="410" width="1094" height="134" rx="14" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <rect x="98" y="260" width="104" height="36" rx="18" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="150" y="284.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="150" dy="0"><tspan fill="#2563EB" font-weight="bold">第</tspan><tspan fill="#2563EB" font-weight="bold"> 0 </tspan><tspan fill="#2563EB" font-weight="bold">层</tspan></tspan></text>
+    <rect x="98" y="458" width="104" height="36" rx="18" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="150" y="482.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="150" dy="0"><tspan fill="#047857" font-weight="bold">第</tspan><tspan fill="#047857" font-weight="bold"> 1 </tspan><tspan fill="#047857" font-weight="bold">层</tspan></tspan></text>
+    <line x1="274" y1="278" x2="421" y2="278" fill="none" stroke="#94A3B8" stroke-width="2" stroke-opacity="1" />
+    <rect x="330.5" y="267" width="34" height="22" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+    <text x="347.5" y="283.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="347.5" dy="0"><tspan fill="#64748B" font-weight="bold">5</tspan></tspan></text>
+    <line x1="469" y1="278" x2="616" y2="278" fill="none" stroke="#94A3B8" stroke-width="2" stroke-opacity="1" />
+    <rect x="525.5" y="267" width="34" height="22" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+    <text x="542.5" y="283.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="542.5" dy="0"><tspan fill="#64748B" font-weight="bold">5</tspan></tspan></text>
+    <line x1="664" y1="278" x2="811" y2="278" fill="none" stroke="#94A3B8" stroke-width="2" stroke-opacity="1" />
+    <rect x="713.5" y="267" width="48" height="22" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+    <text x="737.5" y="283.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="737.5" dy="0"><tspan fill="#64748B" font-weight="bold">3/5</tspan></tspan></text>
+    <line x1="859" y1="278" x2="1006" y2="278" fill="none" stroke="#94A3B8" stroke-width="2" stroke-opacity="1" />
+    <rect x="915.5" y="267" width="34" height="22" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+    <text x="932.5" y="283.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="932.5" dy="0"><tspan fill="#64748B" font-weight="bold">5</tspan></tspan></text>
+    <path fill="none" stroke="#CBD5E1" stroke-width="1.8" d="M 273.1 284.4 Q 445.0 332.0 616.9 284.4" />
+    <rect x="422" y="297.202549" width="46" height="22" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+    <text x="445" y="313.602549" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="445" dy="0"><tspan fill="#64748B" font-weight="bold">100</tspan></tspan></text>
+    <line x1="274" y1="476" x2="421" y2="476" fill="none" stroke="#94A3B8" stroke-width="2" stroke-opacity="1" />
+    <rect x="330.5" y="465" width="34" height="22" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+    <text x="347.5" y="481.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="347.5" dy="0"><tspan fill="#64748B" font-weight="bold">5</tspan></tspan></text>
+    <line x1="469" y1="476" x2="616" y2="476" fill="none" stroke="#94A3B8" stroke-width="2" stroke-opacity="1" />
+    <rect x="525.5" y="465" width="34" height="22" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+    <text x="542.5" y="481.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="542.5" dy="0"><tspan fill="#64748B" font-weight="bold">5</tspan></tspan></text>
+    <path fill="none" stroke="#CBD5E1" stroke-width="1.8" d="M 273.1 469.6 Q 445.0 422.0 616.9 469.6" />
+    <rect x="422" y="434.797451" width="46" height="22" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+    <text x="445" y="451.197451" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="445" dy="0"><tspan fill="#64748B" font-weight="bold">100</tspan></tspan></text>
+    <line x1="266.84052581" y1="295.09961082" x2="426.75609704" y2="457.47542161" fill="none" stroke="#F497BE" stroke-width="1.7" stroke-dasharray="5 4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="461.84052581" y1="295.09961082" x2="621.75609704" y2="457.47542161" fill="none" stroke="#F497BE" stroke-width="1.7" stroke-dasharray="5 4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="656.84052581" y1="295.09961082" x2="816.75609704" y2="457.47542161" fill="none" stroke="#F497BE" stroke-width="1.7" stroke-dasharray="5 4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="851.84052581" y1="295.09961082" x2="1011.75609704" y2="457.47542161" fill="none" stroke="#F497BE" stroke-width="1.7" stroke-dasharray="5 4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="271.40000246" y1="288.86461663" x2="616.816664" y2="464.22999865" fill="none" stroke="#10B981" stroke-width="3.4" stroke-dasharray="7 4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <rect x="386.10833323" y="359.54730764" width="92" height="26" rx="13" fill="#ECFDF5" stroke="#10B981" stroke-width="1.3" />
+    <text x="432.10833323" y="378.54730764" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="432.10833323" dy="0"><tspan fill="#047857" font-weight="bold">免</tspan><tspan fill="#047857" font-weight="bold"> 100</tspan><tspan fill="#047857" font-weight="bold">→</tspan><tspan fill="#047857" font-weight="bold">0</tspan></tspan></text>
+    <line x1="664" y1="476" x2="809" y2="476" fill="none" stroke="#10B981" stroke-width="3.4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <rect x="719.5" y="464" width="34" height="24" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="1.3" />
+    <text x="736.5" y="482" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="736.5" dy="0"><tspan fill="#047857" font-weight="bold">3</tspan></tspan></text>
+    <line x1="859" y1="476" x2="1004" y2="476" fill="none" stroke="#10B981" stroke-width="3.4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <rect x="914.5" y="464" width="34" height="24" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="1.3" />
+    <text x="931.5" y="482" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="931.5" dy="0"><tspan fill="#047857" font-weight="bold">5</tspan></tspan></text>
+    <circle cx="250" cy="278" r="24" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="250" y="284" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="250" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">0,0</tspan></tspan></text>
+    <circle cx="250" cy="476" r="24" fill="#FFFFFF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="250" y="482" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="250" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">0,1</tspan></tspan></text>
+    <circle cx="445" cy="278" r="24" fill="#FFFFFF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="445" y="284" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="445" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">1,0</tspan></tspan></text>
+    <circle cx="445" cy="476" r="24" fill="#FFFFFF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="445" y="482" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="445" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">1,1</tspan></tspan></text>
+    <circle cx="640" cy="278" r="24" fill="#FFFFFF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="640" y="284" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">2,0</tspan></tspan></text>
+    <circle cx="640" cy="476" r="24" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="640" y="482" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2,1</tspan></tspan></text>
+    <circle cx="835" cy="278" r="24" fill="#FFFFFF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="835" y="284" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="835" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">3,0</tspan></tspan></text>
+    <circle cx="835" cy="476" r="24" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="835" y="482" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="835" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">3,1</tspan></tspan></text>
+    <circle cx="1030" cy="278" r="24" fill="#FFFFFF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="1030" y="284" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1030" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">4,0</tspan></tspan></text>
+    <circle cx="1030" cy="476" r="24" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="1030" y="482" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1030" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">4,1</tspan></tspan></text>
+    <text x="250" y="242.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="250" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">d=0</tspan></tspan></text>
+    <text x="250" y="522.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="250" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">d=0</tspan></tspan></text>
+    <text x="445" y="242.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="445" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">d=5</tspan></tspan></text>
+    <text x="445" y="522.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="445" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">d=0</tspan></tspan></text>
+    <text x="640" y="242.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">d=10</tspan></tspan></text>
+    <text x="640" y="522.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">d=0</tspan></tspan></text>
+    <text x="835" y="242.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="835" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">d=13</tspan></tspan></text>
+    <text x="835" y="522.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="835" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">d=3</tspan></tspan></text>
+    <text x="1030" y="242.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1030" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">d=18</tspan></tspan></text>
+    <text x="1030" y="522.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1030" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">d=8</tspan></tspan></text>
+  </g>
+  <g id="s9-tip" data-pptx-bounds="64 598 1152 54">
+    <rect x="64" y="598" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="631.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">重边</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="18" font-weight="bold">(2,3,5)</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">与</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="18" font-weight="bold">(2,3,3)</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">自动被松弛筛选出</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="18" font-weight="bold">3</tspan><tspan fill="#047857" font-weight="bold">；终点取</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="18" font-weight="bold">min(dis[4][0], dis[4][1]) = min(18, 8) =</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="18" font-weight="bold">8</tspan><tspan fill="#047857" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

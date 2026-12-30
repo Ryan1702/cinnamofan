@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">04 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">手推演练</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">kth </tspan><tspan fill="#1B3550" font-weight="bold">手推</tspan><tspan fill="#1B3550" font-weight="bold"> (1/2)</tspan><tspan fill="#1B3550" font-weight="bold">：集合</tspan><tspan fill="#1B3550" font-weight="bold"> {1, 3, 3, 4} </tspan><tspan fill="#1B3550" font-weight="bold">查第</tspan><tspan fill="#1B3550" font-weight="bold"> 3 </tspan><tspan fill="#1B3550" font-weight="bold">小</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 36 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">09 / 49</tspan></tspan></text>
+  </g>
+  <g id="s9-tree" data-pptx-bounds="64 150 720 424">
+    <rect x="64" y="150" width="720" height="424" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="88" y="168" width="224" height="32" rx="16" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="200" y="190" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="200" dy="0"><tspan fill="#2563EB" font-weight="bold">第</tspan><tspan fill="#2563EB" font-weight="bold"> 1 </tspan><tspan fill="#2563EB" font-weight="bold">步：站在根节点</tspan><tspan fill="#2563EB" font-weight="bold"> [1, 4]</tspan></tspan></text>
+    <line x1="424" y1="272" x2="259" y2="316" fill="none" stroke="#B9D7FA" stroke-width="2" stroke-opacity="1" />
+    <line x1="424" y1="272" x2="589" y2="316" fill="none" stroke="#10B981" stroke-width="3.2" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="259" y1="364" x2="176.5" y2="408" fill="none" stroke="#B9D7FA" stroke-width="2" stroke-opacity="1" />
+    <line x1="259" y1="364" x2="341.5" y2="408" fill="none" stroke="#B9D7FA" stroke-width="2" stroke-opacity="1" />
+    <line x1="589" y1="364" x2="506.5" y2="408" fill="none" stroke="#B9D7FA" stroke-width="2" stroke-opacity="1" />
+    <line x1="589" y1="364" x2="671.5" y2="408" fill="none" stroke="#B9D7FA" stroke-width="2" stroke-opacity="1" />
+    <rect x="382" y="224" width="84" height="48" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2.1" />
+    <text x="424" y="246.815" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="424" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">cnt=4</tspan></tspan></text>
+    <text x="424" y="264.96" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="424" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">[1,4]</tspan></tspan></text>
+    <rect x="217" y="316" width="84" height="48" rx="10" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.6" />
+    <text x="259" y="338.815" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="259" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">cnt=1</tspan></tspan></text>
+    <text x="259" y="356.96" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="259" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">[1,2]</tspan></tspan></text>
+    <rect x="547" y="316" width="84" height="48" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2.1" />
+    <text x="589" y="338.815" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="589" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">cnt=3</tspan></tspan></text>
+    <text x="589" y="356.96" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="589" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">[3,4]</tspan></tspan></text>
+    <rect x="134.5" y="408" width="84" height="48" rx="10" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.6" />
+    <text x="176.5" y="430.815" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="176.5" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">cnt=1</tspan></tspan></text>
+    <text x="176.5" y="448.96" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="176.5" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">v=1</tspan></tspan></text>
+    <rect x="299.5" y="408" width="84" height="48" rx="10" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.6" />
+    <text x="341.5" y="430.815" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="341.5" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">cnt=0</tspan></tspan></text>
+    <text x="341.5" y="448.96" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="341.5" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">v=2</tspan></tspan></text>
+    <rect x="464.5" y="408" width="84" height="48" rx="10" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.6" />
+    <text x="506.5" y="430.815" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="506.5" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">cnt=2</tspan></tspan></text>
+    <text x="506.5" y="448.96" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="506.5" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">v=3</tspan></tspan></text>
+    <rect x="629.5" y="408" width="84" height="48" rx="10" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.6" />
+    <text x="671.5" y="430.815" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="671.5" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">cnt=1</tspan></tspan></text>
+    <text x="671.5" y="448.96" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="671.5" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">v=4</tspan></tspan></text>
+    <rect x="218" y="280" width="152" height="28" rx="14" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="294" y="300" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="294" dy="0"><tspan fill="#BE2E6B" font-weight="bold">left=1 &lt; k=3</tspan></tspan></text>
+    <rect x="482" y="280" width="152" height="28" rx="14" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="558" y="300" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="558" dy="0"><tspan fill="#047857" font-weight="bold">k </tspan><tspan fill="#047857" font-weight="bold">←</tspan><tspan fill="#047857" font-weight="bold"> 3-1 = 2</tspan></tspan></text>
+    <text x="424" y="541.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="424" dy="0"><tspan fill="#526A85">左子树</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">[1, 2]</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">只有</tspan><tspan fill="#526A85"> 1 </tspan><tspan fill="#526A85">个数，第</tspan><tspan fill="#526A85"> 3 </tspan><tspan fill="#526A85">小不可能在左边！</tspan></tspan></text>
+  </g>
+  <g id="s9-side" data-pptx-bounds="804 150 412 424">
+    <rect x="804" y="150" width="412" height="200" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="820" y="150" width="380" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <text x="828" y="187.425" font-size="20.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="828" dy="0"><tspan fill="#2563EB" font-weight="bold">当前状态</tspan></tspan></text>
+    <text x="828" y="225.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="828" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="845.1" y="225.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="845.1" dy="0"><tspan fill="#1B3550">目标：排序后</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">[1, 3, 3, 4]</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">的第</tspan><tspan fill="#1B3550"> 3 </tspan><tspan fill="#1B3550">个</tspan></tspan></text>
+    <text x="828" y="259.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="828" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="845.1" y="259.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="845.1" dy="0"><tspan fill="#1B3550">节点</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">u = 1</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">区间</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">[1, 4]</tspan><tspan fill="#1B3550">，</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">mid = 2</tspan></tspan></text>
+    <text x="828" y="294.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="828" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="845.1" y="294.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="845.1" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">cnt[u&lt;&lt;1] = 1</tspan></tspan></text>
+    <rect x="804" y="370" width="412" height="204" rx="16" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.4" />
+    <text x="828" y="407.425" font-size="20.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="828" dy="0"><tspan fill="#047857" font-weight="bold">决策结果</tspan></tspan></text>
+    <text x="828" y="445.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="828" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="845.1" y="445.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="845.1" dy="0"><tspan fill="#1B3550">判断：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">3 &lt;= 1</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">为</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550" font-weight="bold">假</tspan></tspan></text>
+    <text x="828" y="479.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="828" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="845.1" y="479.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="845.1" dy="0"><tspan fill="#1B3550">跳过左半的</tspan><tspan fill="#1B3550"> 1 </tspan><tspan fill="#1B3550">个元素（即</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">v = 1</tspan><tspan fill="#1B3550">）</tspan></tspan></text>
+    <text x="828" y="514.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="828" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="845.1" y="514.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="845.1" dy="0"><tspan fill="#1B3550">转向右儿子</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">u = 3</tspan><tspan fill="#1B3550">，新参数</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">k = 2</tspan></tspan></text>
+  </g>
+  <g id="s9-call" data-pptx-bounds="64 596 1152 56">
+    <rect x="64" y="596" width="1152" height="56" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="604" width="5" height="40" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="631.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">直觉验证：把</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5" font-weight="bold">[1, 3, 3, 4]</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">的第</tspan><tspan fill="#2563EB" font-weight="bold"> 1 </tspan><tspan fill="#2563EB" font-weight="bold">个数划掉，剩下的</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5" font-weight="bold">[3, 3, 4]</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">中第</tspan><tspan fill="#2563EB" font-weight="bold"> 2 </tspan><tspan fill="#2563EB" font-weight="bold">小仍是原答案！</tspan></tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">03 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">实数三分</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">两种取点法对比：三等分点</tspan><tspan fill="#1B3550" font-weight="bold"> vs </tspan><tspan fill="#1B3550" font-weight="bold">中点微偏</tspan><tspan fill="#1B3550" font-weight="bold"> mid ± eps</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 35 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">08 / 44</tspan></tspan></text>
+  </g>
+  <g id="s8-left" data-pptx-bounds="64 146 562 442">
+    <rect x="64" y="146" width="562" height="442" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="146" width="530" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="103" cy="179" r="17" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="103" y="185.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="103" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">A</tspan></tspan></text>
+    <text x="134" y="187.25" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="134" dy="0"><tspan fill="#1B3550" font-weight="bold">经典三等分点（推荐稳妥）</tspan></tspan></text>
+    <rect x="86" y="212" width="518" height="152" rx="12" fill="#F3F8FF" stroke="#CCE0F7" stroke-width="1.4" />
+    <rect x="86" y="212" width="518" height="32" rx="12" fill="#E5F0FD" stroke="none" />
+    <rect x="86" y="232" width="518" height="12" fill="#E5F0FD" stroke="none" />
+    <rect x="86" y="244" width="518" height="1.2" fill="#CCE0F7" stroke="none" />
+    <circle cx="108" cy="228" r="5.2" fill="#F497BE" stroke="none" />
+    <circle cx="126" cy="228" r="5.2" fill="#FCD34D" stroke="none" />
+    <circle cx="144" cy="228" r="5.2" fill="#6EE7B7" stroke="none" />
+    <text x="588" y="233.8125" font-size="15.5" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="588" dy="0"><tspan font-family="Menlo" fill="#526A85">trisect.cpp</tspan></tspan></text>
+    <text x="104" y="272.3125" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="104" dy="0"><tspan font-family="Menlo" fill="#7C3AED">double</tspan><tspan font-family="Menlo" fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#1B3550">m1</tspan><tspan font-family="Menlo" fill="#1B3550"> = </tspan><tspan font-family="Menlo" fill="#1B3550">l</tspan><tspan font-family="Menlo" fill="#1B3550"> + (</tspan><tspan font-family="Menlo" fill="#1B3550">r</tspan><tspan font-family="Menlo" fill="#1B3550"> - </tspan><tspan font-family="Menlo" fill="#1B3550">l</tspan><tspan font-family="Menlo" fill="#1B3550">) / </tspan><tspan font-family="Menlo" fill="#BE2E6B">3.0</tspan><tspan font-family="Menlo" fill="#1B3550">;</tspan></tspan></text>
+    <text x="104" y="297.8125" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="104" dy="0"><tspan font-family="Menlo" fill="#7C3AED">double</tspan><tspan font-family="Menlo" fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#1B3550">m2</tspan><tspan font-family="Menlo" fill="#1B3550"> = </tspan><tspan font-family="Menlo" fill="#1B3550">r</tspan><tspan font-family="Menlo" fill="#1B3550"> - (</tspan><tspan font-family="Menlo" fill="#1B3550">r</tspan><tspan font-family="Menlo" fill="#1B3550"> - </tspan><tspan font-family="Menlo" fill="#1B3550">l</tspan><tspan font-family="Menlo" fill="#1B3550">) / </tspan><tspan font-family="Menlo" fill="#BE2E6B">3.0</tspan><tspan font-family="Menlo" fill="#1B3550">;</tspan></tspan></text>
+    <text x="104" y="323.3125" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="104" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">if</tspan><tspan font-family="Menlo" fill="#1B3550"> (</tspan><tspan font-family="Menlo" fill="#1B3550">f</tspan><tspan font-family="Menlo" fill="#1B3550">(</tspan><tspan font-family="Menlo" fill="#1B3550">m1</tspan><tspan font-family="Menlo" fill="#1B3550">) &lt; </tspan><tspan font-family="Menlo" fill="#1B3550">f</tspan><tspan font-family="Menlo" fill="#1B3550">(</tspan><tspan font-family="Menlo" fill="#1B3550">m2</tspan><tspan font-family="Menlo" fill="#1B3550">)) </tspan><tspan font-family="Menlo" fill="#1B3550">l</tspan><tspan font-family="Menlo" fill="#1B3550"> = </tspan><tspan font-family="Menlo" fill="#1B3550">m1</tspan><tspan font-family="Menlo" fill="#1B3550">;</tspan></tspan></text>
+    <text x="104" y="348.8125" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="104" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">else</tspan><tspan font-family="Menlo" fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#1B3550">r</tspan><tspan font-family="Menlo" fill="#1B3550"> = </tspan><tspan font-family="Menlo" fill="#1B3550">m2</tspan><tspan font-family="Menlo" fill="#1B3550">;</tspan></tspan></text>
+    <text x="86" y="397.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="86" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="103.6" y="397.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="103.6" dy="0"><tspan fill="#1B3550">单轮收敛倍率：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">2/3 ≈ 0.667</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="86" y="432.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="86" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="103.6" y="432.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="103.6" dy="0"><tspan fill="#1B3550">两点间隔始终为</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">(r-l)/3</tspan><tspan fill="#1B3550">，不易撞精度。</tspan></tspan></text>
+    <text x="86" y="468.125" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="86" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="103.6" y="468.125" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="103.6" dy="0"><tspan fill="#1B3550">迭代</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550" font-weight="bold">100 </tspan><tspan fill="#1B3550" font-weight="bold">次</tspan><tspan fill="#1B3550">后宽度仅剩</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">2.46 </tspan><tspan fill="#2563EB" font-size="18">×</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18"> 10</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" baseline-shift="super">-18</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <circle cx="103" cy="537" r="17" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="103" y="543.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="103" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">B</tspan></tspan></text>
+    <text x="134" y="544.875" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="134" dy="0"><tspan fill="#1B3550" font-weight="bold">中点微偏法（理论更快但有坑）</tspan></tspan></text>
+    <text x="134" y="572.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="134" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">m1 = mid - eps, m2 = mid + eps</tspan><tspan fill="#526A85">，单轮</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">×</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">1/2</tspan></tspan></text>
+  </g>
+  <g id="s8-right" data-pptx-bounds="654 146 562 442">
+    <rect x="654" y="146" width="562" height="442" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="670" y="146" width="530" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <text x="935" y="179.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="935" dy="0"><tspan fill="#1B3550" font-weight="bold">剩余区间比率随迭代次数</tspan><tspan fill="#1B3550" font-weight="bold"> k </tspan><tspan fill="#1B3550" font-weight="bold">的缩小曲线（</tspan><tspan fill="#1B3550" font-weight="bold">-log</tspan><tspan fill="#1B3550" font-weight="bold" baseline-shift="sub">10</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">精度位数）</tspan></tspan></text>
+    <rect x="748" y="206" width="18" height="12" rx="3" fill="#4A90E2" stroke="none" />
+    <text x="772" y="218" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="772" dy="0"><tspan fill="#2563EB" font-weight="bold">三等分</tspan><tspan fill="#2563EB" font-weight="bold"> (2/3)</tspan><tspan fill="#2563EB" font-weight="bold" baseline-shift="super">k</tspan></tspan></text>
+    <rect x="968" y="206" width="18" height="12" rx="3" fill="#8B5CF6" stroke="none" />
+    <text x="992" y="218" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="992" dy="0"><tspan fill="#6D28D9" font-weight="bold">中点微偏</tspan><tspan fill="#6D28D9" font-weight="bold"> (1/2)</tspan><tspan fill="#6D28D9" font-weight="bold" baseline-shift="super">k</tspan></tspan></text>
+    <text x="754" y="271" font-size="16" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="754" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">k = 10</tspan></tspan></text>
+    <rect x="766" y="244" width="17.6" height="18" rx="4" fill="#4A90E2" stroke="none" />
+    <text x="789.6" y="258.4" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="789.6" dy="0"><tspan font-family="Menlo" fill="#2563EB">1.73e-2</tspan></tspan></text>
+    <rect x="766" y="266" width="30.1" height="18" rx="4" fill="#8B5CF6" stroke="none" />
+    <text x="802.1" y="280.4" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="802.1" dy="0"><tspan font-family="Menlo" fill="#6D28D9">9.77e-4</tspan></tspan></text>
+    <text x="754" y="333" font-size="16" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="754" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">k = 20</tspan></tspan></text>
+    <rect x="766" y="306" width="35.2" height="18" rx="4" fill="#4A90E2" stroke="none" />
+    <text x="807.2" y="320.4" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="807.2" dy="0"><tspan font-family="Menlo" fill="#2563EB">3.01e-4</tspan></tspan></text>
+    <rect x="766" y="328" width="60.2" height="18" rx="4" fill="#8B5CF6" stroke="none" />
+    <text x="832.2" y="342.4" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="832.2" dy="0"><tspan font-family="Menlo" fill="#6D28D9">9.54e-7</tspan></tspan></text>
+    <text x="754" y="395" font-size="16" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="754" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">k = 40</tspan></tspan></text>
+    <rect x="766" y="368" width="70.4" height="18" rx="4" fill="#4A90E2" stroke="none" />
+    <text x="842.4" y="382.4" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="842.4" dy="0"><tspan font-family="Menlo" fill="#2563EB">9.04e-8</tspan></tspan></text>
+    <rect x="766" y="390" width="120.4" height="18" rx="4" fill="#8B5CF6" stroke="none" />
+    <text x="892.4" y="404.4" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="892.4" dy="0"><tspan font-family="Menlo" fill="#6D28D9">9.09e-13</tspan></tspan></text>
+    <text x="754" y="457" font-size="16" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="754" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">k = 60</tspan></tspan></text>
+    <rect x="766" y="430" width="105.7" height="18" rx="4" fill="#4A90E2" stroke="none" />
+    <text x="877.7" y="444.4" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="877.7" dy="0"><tspan font-family="Menlo" fill="#2563EB">2.72e-11</tspan></tspan></text>
+    <rect x="766" y="452" width="180.6" height="18" rx="4" fill="#8B5CF6" stroke="none" />
+    <text x="952.6" y="466.4" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="952.6" dy="0"><tspan font-family="Menlo" fill="#6D28D9">8.67e-19</tspan></tspan></text>
+    <text x="754" y="519" font-size="16" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="754" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">k = 100</tspan></tspan></text>
+    <rect x="766" y="492" width="176.1" height="18" rx="4" fill="#4A90E2" stroke="none" />
+    <text x="948.1" y="506.4" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="948.1" dy="0"><tspan font-family="Menlo" fill="#2563EB">2.46e-18</tspan></tspan></text>
+    <rect x="766" y="514" width="301" height="18" rx="4" fill="#8B5CF6" stroke="none" />
+    <text x="1073" y="528.4" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1073" dy="0"><tspan font-family="Menlo" fill="#6D28D9">7.89e-31</tspan></tspan></text>
+    <text x="935" y="567.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="935" dy="0"><tspan fill="#8FA3B8">注：双精度</tspan><tspan fill="#8FA3B8"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.5">double</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">约仅</tspan><tspan fill="#8FA3B8"> 15–17 </tspan><tspan fill="#8FA3B8">位有效数字</tspan></tspan></text>
+  </g>
+  <g id="s8-call" data-pptx-bounds="64 604 1152 54">
+    <rect x="64" y="604" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="612" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="637.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">考场结论：三等分点写</tspan><tspan fill="#047857" font-weight="bold"> 100 </tspan><tspan fill="#047857" font-weight="bold">次仅需微秒级时间，完全没必要为省</tspan><tspan fill="#047857" font-weight="bold"> 30 </tspan><tspan fill="#047857" font-weight="bold">次循环去冒</tspan><tspan fill="#047857" font-weight="bold"> mid ± eps </tspan><tspan fill="#047857" font-weight="bold">的精度风险！</tspan></tspan></text>
+  </g>
+</svg>

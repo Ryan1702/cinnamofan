@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">04 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">母题二</tspan><tspan fill="#2563EB" font-weight="bold"> CF 865D</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">为什么“见高就卖”会卖飞？差值如何接力？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="int-chain" data-pptx-bounds="64 152 1152 232">
+    <rect x="64" y="152" width="1152" height="232" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="1120" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <text x="90" y="187.425" font-size="20.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="90" dy="0"><tspan fill="#1B3550" font-weight="bold">最简反例：股价</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="20" font-weight="bold">[1, 2, 10]</tspan><tspan fill="#1B3550" font-weight="bold">（共</tspan><tspan fill="#1B3550" font-weight="bold"> 3 </tspan><tspan fill="#1B3550" font-weight="bold">天）</tspan></tspan></text>
+    <rect x="108" y="224" width="198" height="76" rx="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" id="i-d1" />
+    <text x="207" y="257.725" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="207" dy="0"><tspan fill="#2563EB" font-weight="bold">Day 1 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">价格</tspan><tspan fill="#2563EB" font-weight="bold"> 1</tspan></tspan></text>
+    <text x="207" y="283.2" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="207" dy="0"><tspan fill="#526A85">买入</tspan><tspan fill="#526A85"> 1 </tspan><tspan fill="#526A85">股</tspan></tspan></text>
+    <rect x="434" y="224" width="212" height="76" rx="14" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" id="i-d2" />
+    <text x="540" y="257.725" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="540" dy="0"><tspan fill="#B45309" font-weight="bold">Day 2 </tspan><tspan fill="#B45309" font-weight="bold">·</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan fill="#B45309" font-weight="bold">价格</tspan><tspan fill="#B45309" font-weight="bold"> 2</tspan></tspan></text>
+    <text x="540" y="283.2" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="540" dy="0"><tspan fill="#526A85">假卖出！赚</tspan><tspan fill="#526A85"> +1</tspan></tspan></text>
+    <rect x="774" y="224" width="212" height="76" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" id="i-d3" />
+    <text x="880" y="257.725" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="880" dy="0"><tspan fill="#047857" font-weight="bold">Day 3 </tspan><tspan fill="#047857" font-weight="bold">·</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">价格</tspan><tspan fill="#047857" font-weight="bold"> 10</tspan></tspan></text>
+    <text x="880" y="283.2" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="880" dy="0"><tspan fill="#526A85">反悔改卖！再赚</tspan><tspan fill="#526A85"> +8</tspan></tspan></text>
+    <g id="connector-1" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="306 262 128 0" data-pptx-start-shape-id="i-d1" data-pptx-start-site="3" data-pptx-end-shape-id="i-d2" data-pptx-end-site="1" fill="none" stroke="#4A90E2" stroke-width="2.6">
+      <path d="M 306 262 L 434 262" marker-end="url(#marker-1)" />
+    </g>
+    <g id="connector-2" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="646 262 128 0" data-pptx-start-shape-id="i-d2" data-pptx-start-site="3" data-pptx-end-shape-id="i-d3" data-pptx-end-site="1" fill="none" stroke="#10B981" stroke-width="2.6">
+      <path d="M 646 262 L 774 262" marker-end="url(#marker-2)" />
+    </g>
+    <g id="preset-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="1020 228 168 68" data-pptx-av-adj="val 24000" fill="#ECFDF5" stroke="#10B981" stroke-width="1.6">
+      <path d="M 1020 228 L 1171.68 228 L 1188 262 L 1171.68 296 L 1020 296 Z" />
+    </g>
+    <text x="1096" y="269.875" font-size="21" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1096" dy="0"><tspan fill="#047857" font-weight="bold">总赚</tspan><tspan fill="#047857" font-weight="bold"> +9</tspan></tspan></text>
+    <text x="108" y="343" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="108" dy="0"><tspan fill="#526A85">裂项相消恒等式：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="19.5" font-weight="bold">(2 - 1) + (10 - 2) = 10 - 1 = 9</tspan><tspan fill="#526A85">（中转价</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="19.5">2</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">一正一负完美抵消！）</tspan></tspan></text>
+  </g>
+  <g id="int-l" data-pptx-bounds="64 408 564 166">
+    <rect x="64" y="408" width="564" height="166" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="420" width="5" height="142" rx="2.5" fill="#E86CA0" stroke="none" />
+    <circle cx="105" cy="443" r="17" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="105" y="449.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="105" dy="0"><tspan fill="#BE2E6B" font-weight="bold">×</tspan></tspan></text>
+    <text x="136" y="450.875" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="136" dy="0"><tspan fill="#1B3550" font-weight="bold">普通贪心：见涨就落袋</tspan></tspan></text>
+    <text x="88" y="489.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="105.6" y="489.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="105.6" dy="0"><tspan fill="#1B3550">第</tspan><tspan fill="#1B3550"> 2 </tspan><tspan fill="#1B3550">天</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">2 &gt; 1</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">直接卖掉，利润锁死</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">+1</tspan></tspan></text>
+    <text x="88" y="522.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="105.6" y="522.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="105.6" dy="0"><tspan fill="#1B3550">错过第</tspan><tspan fill="#1B3550"> 3 </tspan><tspan fill="#1B3550">天的</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">10</tspan><tspan fill="#1B3550">，痛失</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">+8</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">大行情</tspan></tspan></text>
+  </g>
+  <g id="int-r" data-pptx-bounds="652 408 564 166">
+    <rect x="652" y="408" width="564" height="166" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="652" y="420" width="5" height="142" rx="2.5" fill="#10B981" stroke="none" />
+    <circle cx="693" cy="443" r="17" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="693" y="449.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="693" dy="0"><tspan fill="#047857" font-weight="bold">√</tspan></tspan></text>
+    <text x="724" y="450.875" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="724" dy="0"><tspan fill="#1B3550" font-weight="bold">反悔贪心：假卖</tspan><tspan fill="#1B3550" font-weight="bold"> + </tspan><tspan fill="#1B3550" font-weight="bold">留反悔票</tspan></tspan></text>
+    <text x="676" y="489.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="693.6" y="489.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="693.6" dy="0"><tspan fill="#1B3550">第</tspan><tspan fill="#1B3550"> 2 </tspan><tspan fill="#1B3550">天先赚</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">2 - 1 = 1</tspan><tspan fill="#1B3550">，把</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">2</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">当反悔票塞回堆</tspan></tspan></text>
+    <text x="676" y="522.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="693.6" y="522.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="693.6" dy="0"><tspan fill="#1B3550">第</tspan><tspan fill="#1B3550"> 3 </tspan><tspan fill="#1B3550">天买回</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">2</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">再卖</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">10</tspan><tspan fill="#1B3550">，相当于</tspan><tspan fill="#1B3550" font-weight="bold">从未在第</tspan><tspan fill="#1B3550" font-weight="bold"> 2 </tspan><tspan fill="#1B3550" font-weight="bold">天卖</tspan></tspan></text>
+  </g>
+  <g id="int-tip" data-pptx-bounds="64 598 1152 54">
+    <rect x="64" y="598" width="1152" height="54" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="38" rx="2.5" fill="#F59E0B" stroke="none" />
+    <text x="642" y="632.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#B45309" font-weight="bold">精髓：</tspan><tspan fill="#B45309" font-weight="bold">把“卖飞后后悔”改写成“以昨天的卖价</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#B45309" font-size="18.5" font-weight="bold">2</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan fill="#B45309" font-weight="bold">零成本接回，今天继续卖</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#B45309" font-size="18.5" font-weight="bold">10</tspan><tspan fill="#B45309" font-weight="bold">”！</tspan></tspan></text>
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 31 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">18 / 42</tspan></tspan></text>
+  </g>
+</svg>

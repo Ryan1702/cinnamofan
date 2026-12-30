@@ -53,3 +53,8 @@ a.out
 *.tmp
 *.bak
 *.orig
+
+# ===== ppt-master 中间缓存与草稿 =====
+scripts/ppt_master_projects/*/backup/
+scripts/ppt_master_projects/*/validation/
+scripts/ppt_master_projects/*/exports/

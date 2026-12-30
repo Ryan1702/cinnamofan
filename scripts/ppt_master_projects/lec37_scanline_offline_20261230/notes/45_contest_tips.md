@@ -1,0 +1,1 @@
+对比 OI、ICPC 与 Codeforces 三大赛制中扫描线与离线思维的实战应用。

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.5" markerHeight="1.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#526A85" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#BE2E6B" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">02 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">破局直觉</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">反证法证明：为什么绝不会误杀极值点</tspan><tspan fill="#1B3550" font-weight="bold"> x*</tspan><tspan fill="#1B3550" font-weight="bold">？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 35 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">07 / 44</tspan></tspan></text>
+  </g>
+  <g id="s7-left" data-pptx-bounds="64 146 590 444">
+    <rect x="64" y="146" width="590" height="444" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="146" width="558" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <rect x="86" y="164" width="290" height="32" rx="16" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="231" y="186" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="231" dy="0"><tspan fill="#BE2E6B" font-weight="bold">反设：</tspan><tspan fill="#BE2E6B" font-weight="bold">f(m1) &lt; f(m2) </tspan><tspan fill="#BE2E6B" font-weight="bold">但</tspan><tspan fill="#BE2E6B" font-weight="bold"> x* &lt; m1</tspan></tspan></text>
+    <line x1="210.4" y1="240" x2="210.4" y2="484" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="308.8" y1="240" x2="308.8" y2="484" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="407.2" y1="240" x2="407.2" y2="484" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="505.6" y1="240" x2="505.6" y2="484" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="112" y1="301" x2="604" y2="301" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="112" y1="362" x2="604" y2="362" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="112" y1="423" x2="604" y2="423" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="106" y1="484" x2="616" y2="484" fill="none" stroke="#526A85" stroke-width="1.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="112" y1="490" x2="112" y2="228" fill="none" stroke="#526A85" stroke-width="1.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <text x="120" y="220.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="120" dy="0"><tspan font-family="Menlo" fill="#526A85">f(x)</tspan></tspan></text>
+    <text x="635" y="488.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="635" dy="0"><tspan font-family="Menlo" fill="#526A85">x</tspan></tspan></text>
+    <path fill="none" stroke="#E86CA0" stroke-width="3.2" stroke-dasharray="8 4" stroke-linecap="round" stroke-linejoin="round" d="M 112.0,422.4 L 118.2,417.4 L 124.3,411.2 L 130.4,403.6 L 136.6,394.5 L 142.8,384.0 L 148.9,372.3 L 155.1,359.6 L 161.2,346.2 L 167.3,332.7 L 173.5,319.6 L 179.7,307.6 L 185.8,297.2 L 191.9,289.1 L 198.1,283.8 L 204.2,281.5 L 210.4,282.3 L 216.6,286.3 L 222.7,293.2 L 228.8,302.4 L 235.0,313.6 L 241.2,326.0 L 247.3,339.0 L 253.4,352.0 L 259.6,364.4 L 265.8,375.8 L 271.9,385.8 L 278.1,394.3 L 284.2,401.2 L 290.4,406.4 L 296.5,410.0 L 302.6,412.2 L 308.8,412.9 L 314.9,412.5 L 321.1,411.0 L 327.2,408.5 L 333.4,405.2 L 339.6,401.2 L 345.7,396.5 L 351.9,391.2 L 358.0,385.4 L 364.1,379.1 L 370.3,372.4 L 376.4,365.4 L 382.6,358.1 L 388.8,350.6 L 394.9,343.1 L 401.1,335.7 L 407.2,328.4 L 413.4,321.3 L 419.5,314.6 L 425.6,308.5 L 431.8,303.0 L 437.9,298.1 L 444.1,294.2 L 450.2,291.1 L 456.4,288.9 L 462.6,287.8 L 468.7,287.7 L 474.9,288.6 L 481.0,290.6 L 487.1,293.5 L 493.3,297.3 L 499.4,301.9 L 505.6,307.3 L 511.8,313.4 L 517.9,319.9 L 524.0,326.9 L 530.2,334.2 L 536.4,341.6 L 542.5,349.2 L 548.6,356.6 L 554.8,364.0 L 561.0,371.1 L 567.1,377.9 L 573.2,384.4 L 579.4,390.5 L 585.5,396.1 L 591.7,401.3 L 597.9,406.1 L 604.0,410.3" />
+    <line x1="205.48" y1="484" x2="205.48" y2="281.36908008" fill="none" stroke="#047857" stroke-width="1.6" stroke-dasharray="4 4" stroke-opacity="1" />
+    <line x1="289.12" y1="484" x2="289.12" y2="405.5044696" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-dasharray="4 4" stroke-opacity="1" />
+    <line x1="446.56" y1="484" x2="446.56" y2="292.8067725" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-dasharray="4 4" stroke-opacity="1" />
+    <circle cx="205.48" cy="281.36908008" r="6.5" fill="#10B981" stroke="#047857" stroke-width="2.4" />
+    <circle cx="289.12" cy="405.5044696" r="6.5" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.4" />
+    <circle cx="446.56" cy="292.8067725" r="6.5" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.4" />
+    <rect x="174.48" y="246.36908008" width="86" height="26" rx="13" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="217.48" y="265.36908008" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="217.48" dy="0"><tspan fill="#047857" font-weight="bold">假想</tspan><tspan fill="#047857" font-weight="bold"> x*</tspan></tspan></text>
+    <rect x="260.12" y="419.5044696" width="62" height="24" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="291.12" y="437.5044696" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="291.12" dy="0"><tspan fill="#2563EB" font-weight="bold">m1</tspan></tspan></text>
+    <rect x="419.56" y="258.8067725" width="62" height="24" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="450.56" y="276.8067725" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="450.56" dy="0"><tspan fill="#2563EB" font-weight="bold">m2</tspan></tspan></text>
+    <line x1="308.8" y1="412.58536585" x2="421.96" y2="329.26829268" fill="none" stroke="#BE2E6B" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <rect x="323.92" y="392.92682927" width="146" height="28" rx="14" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="396.92" y="412.92682927" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="396.92" dy="0"><tspan fill="#BE2E6B" font-weight="bold">被迫再次上升</tspan><tspan fill="#BE2E6B" font-weight="bold">!</tspan></tspan></text>
+    <text x="359" y="529.725" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="359" dy="0"><tspan fill="#BE2E6B" font-weight="bold">图中在</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">x*</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">右侧竟然又升起了第二座山峰，</tspan></tspan><tspan x="359" dy="24.975" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#BE2E6B" font-weight="bold">直接违背「严格单峰」的定义！</tspan></tspan></text>
+  </g>
+  <g id="s7-right" data-pptx-bounds="674 146 542 444">
+    <rect x="674" y="146" width="542" height="212" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="690" y="146" width="510" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="710.5" cy="176.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="710.5" y="182.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="710.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="741" y="184.75" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="741" dy="0"><tspan fill="#1B3550" font-weight="bold">严格单峰的三步反证</tspan></tspan></text>
+    <text x="696" y="221.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="696" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="714.1" y="221.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="714.1" dy="0"><tspan fill="#1B3550">已知条件：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5">f(m1) &lt; f(m2)</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">且</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5">m1 &lt; m2</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="696" y="256.95" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="696" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="714.1" y="256.95" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="714.1" dy="0"><tspan fill="#1B3550">反设峰值</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5">x* &lt; m1</tspan><tspan fill="#1B3550">，则</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5">x* &lt; m1 &lt; m2</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="696" y="292.75" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="696" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="714.1" y="292.75" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="714.1" dy="0"><tspan fill="#1B3550">单峰要求</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5">x*</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">右侧严格递减，应有</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5">f(m1) &gt; f(m2)</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <rect x="674" y="376" width="542" height="214" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="690" y="376" width="510" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="710.5" cy="406.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="710.5" y="412.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="710.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <text x="741" y="414.75" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="741" dy="0"><tspan fill="#1B3550" font-weight="bold">矛盾收束与安全边界</tspan></tspan></text>
+    <text x="696" y="451.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="696" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="714.1" y="451.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="714.1" dy="0"><tspan fill="#1B3550">结论与已知</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5">f(m1) &lt; f(m2)</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">矛盾，故</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5">x* </tspan><tspan fill="#2563EB" font-size="18.5">≥</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5"> m1</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="696" y="486.95" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="696" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="714.1" y="486.95" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="714.1" dy="0"><tspan fill="#1B3550">同理：若</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5">f(m1) </tspan><tspan fill="#2563EB" font-size="18.5">≥</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5"> f(m2)</tspan><tspan fill="#1B3550">，反设</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5">x* &gt; m2</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">亦矛盾。</tspan></tspan></text>
+    <text x="696" y="522.75" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="696" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="714.1" y="522.75" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="714.1" dy="0"><tspan fill="#1B3550">注意：若存在</tspan><tspan fill="#1B3550" font-weight="bold">水平平段</tspan><tspan fill="#1B3550">，等号成立时可能误杀！</tspan></tspan></text>
+  </g>
+  <g id="s7-call" data-pptx-bounds="64 606 1152 52">
+    <rect x="64" y="606" width="1152" height="52" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.3" />
+    <rect x="64" y="614" width="5" height="36" rx="2.5" fill="#F59E0B" stroke="none" />
+    <text x="642" y="638.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#B45309" font-weight="bold">关键前提：上述证明依赖「严格单峰」（无平段）；整数平段的处理将在第</tspan><tspan fill="#B45309" font-weight="bold"> 11–12 </tspan><tspan fill="#B45309" font-weight="bold">页专门击破！</tspan></tspan></text>
+  </g>
+</svg>

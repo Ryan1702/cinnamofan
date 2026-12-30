@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">04 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">图与树生成</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">一行</tspan><tspan fill="#1B3550" font-weight="bold"> fa = randInt(1, i - 1) </tspan><tspan fill="#1B3550" font-weight="bold">造合法树</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 34 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">44 / 51</tspan></tspan></text>
+  </g>
+  <g id="tr-l" data-pptx-bounds="64 146 620 424">
+    <rect x="64" y="146" width="620" height="424" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="86" y="164" width="290" height="32" rx="16" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="231" y="186" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="231" dy="0"><tspan fill="#2563EB" font-weight="bold">实测样例：</tspan><tspan fill="#2563EB" font-weight="bold">n = 7 </tspan><tspan fill="#2563EB" font-weight="bold">随机加权树</tspan></tspan></text>
+    <line x1="353.05973508" y1="251.65669451" x2="210.94026492" y2="344.34330549" fill="none" stroke="#4A90E2" stroke-width="2.2" stroke-opacity="1" />
+    <rect x="263" y="287" width="38" height="22" rx="11" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.3" />
+    <text x="282" y="303.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="282" dy="0"><tspan fill="#2563EB" font-weight="bold">44</tspan></tspan></text>
+    <line x1="362.81966011" y1="260.36067977" x2="325.18033989" y2="335.63932023" fill="none" stroke="#4A90E2" stroke-width="2.2" stroke-opacity="1" />
+    <rect x="325" y="287" width="38" height="22" rx="11" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.3" />
+    <text x="344" y="303.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#2563EB" font-weight="bold">34</tspan></tspan></text>
+    <line x1="385.76470588" y1="260.05882353" x2="426.23529412" y2="335.94117647" fill="none" stroke="#4A90E2" stroke-width="2.2" stroke-opacity="1" />
+    <rect x="387" y="287" width="38" height="22" rx="11" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.3" />
+    <text x="406" y="303.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="406" dy="0"><tspan fill="#2563EB" font-weight="bold">40</tspan></tspan></text>
+    <line x1="395.07305524" y1="251.45088632" x2="540.92694476" y2="344.54911368" fill="none" stroke="#4A90E2" stroke-width="2.2" stroke-opacity="1" />
+    <rect x="449" y="287" width="38" height="22" rx="11" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.3" />
+    <text x="468" y="303.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="468" dy="0"><tspan fill="#2563EB" font-weight="bold">8</tspan></tspan></text>
+    <line x1="190" y1="383" x2="190" y2="467" fill="none" stroke="#4A90E2" stroke-width="2.2" stroke-opacity="1" />
+    <rect x="171" y="414" width="38" height="22" rx="11" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.3" />
+    <text x="190" y="430.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="190" dy="0"><tspan fill="#2563EB" font-weight="bold">42</tspan></tspan></text>
+    <line x1="438" y1="383" x2="438" y2="467" fill="none" stroke="#4A90E2" stroke-width="2.2" stroke-opacity="1" />
+    <rect x="419" y="414" width="38" height="22" rx="11" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.3" />
+    <text x="438" y="430.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="438" dy="0"><tspan fill="#2563EB" font-weight="bold">3</tspan></tspan></text>
+    <circle cx="374" cy="238" r="25" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="374" y="245.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="374" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="190" cy="358" r="25" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="190" y="365.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="190" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <circle cx="314" cy="358" r="25" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="314" y="365.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="314" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">3</tspan></tspan></text>
+    <circle cx="438" cy="358" r="25" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="438" y="365.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="438" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">4</tspan></tspan></text>
+    <circle cx="562" cy="358" r="25" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="562" y="365.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="562" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">6</tspan></tspan></text>
+    <circle cx="190" cy="492" r="25" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="190" y="499.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="190" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">7</tspan></tspan></text>
+    <circle cx="438" cy="492" r="25" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="438" y="499.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="438" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">5</tspan></tspan></text>
+  </g>
+  <g id="tr-r" data-pptx-bounds="708 146 508 424">
+    <rect x="708" y="146" width="508" height="424" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="724" y="146" width="476" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="747" cy="185" r="17" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="747" y="191.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="747" dy="0"><tspan fill="#047857" font-weight="bold">√</tspan></tspan></text>
+    <text x="778" y="192.5" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="778" dy="0"><tspan fill="#1B3550" font-weight="bold">为什么</tspan><tspan fill="#1B3550" font-weight="bold"> 100% </tspan><tspan fill="#1B3550" font-weight="bold">是合法无环连通树？</tspan></tspan></text>
+    <text x="730" y="236.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="730" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="746.6" y="236.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="746.6" dy="0"><tspan fill="#1B3550" font-weight="bold">边数恰为</tspan><tspan fill="#1B3550" font-weight="bold"> n - 1</tspan><tspan fill="#1B3550">：每个点</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">i ∈ [2, n]</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">只连一条父边。</tspan></tspan></text>
+    <text x="730" y="273.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="730" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="746.6" y="273.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="445.4"><tspan x="746.6" dy="0"><tspan fill="#1B3550" font-weight="bold">天然无环</tspan><tspan fill="#1B3550">：所有父边都满足</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">fa &lt; i</tspan><tspan fill="#1B3550">，形成严格</tspan><tspan fill="#1B3550"> DAG</tspan></tspan><tspan x="746.6" dy="26" data-paragraph-join-space="1"><tspan fill="#1B3550">拓扑序，绝不可能成环！</tspan></tspan></text>
+    <text x="730" y="331.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="730" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="746.6" y="331.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="445.4"><tspan x="746.6" dy="0"><tspan fill="#1B3550" font-weight="bold">天然连通</tspan><tspan fill="#1B3550">：归纳法可证每个新点都接到已有连通块</tspan></tspan><tspan x="746.6" dy="26" data-paragraph-join-space="1"><tspan font-family="Menlo" fill="#2563EB" font-size="17">{1..i-1}</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <rect x="730" y="412" width="464" height="1.2" fill="#DFECFB" stroke="none" />
+    <text x="730" y="440.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="730" dy="0"><tspan fill="#BE2E6B" font-weight="bold">退化变种（卡树上倍增</tspan><tspan fill="#BE2E6B" font-weight="bold">/DFS </tspan><tspan fill="#BE2E6B" font-weight="bold">栈！）</tspan></tspan></text>
+    <text x="730" y="474.025" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="730" dy="0"><tspan fill="#1B3550">• </tspan><tspan fill="#1B3550" font-weight="bold">链</tspan><tspan fill="#1B3550">：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16">fa = i - 1</tspan><tspan fill="#1B3550">（最大深度</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16">n</tspan><tspan fill="#1B3550">）</tspan></tspan><tspan x="730" dy="23.43" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">• </tspan><tspan fill="#1B3550" font-weight="bold">菊花</tspan><tspan fill="#1B3550">：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16">fa = 1</tspan><tspan fill="#1B3550">（最大度数</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16">n - 1</tspan><tspan fill="#1B3550">）</tspan></tspan><tspan x="730" dy="23.43" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">• </tspan><tspan fill="#1B3550" font-weight="bold">随机打乱</tspan><tspan fill="#1B3550">：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16">shuffle</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">编号隐藏大小序！</tspan></tspan></text>
+  </g>
+  <g id="tr-tip" data-pptx-bounds="64 590 1152 58">
+    <rect x="64" y="590" width="1152" height="58" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="598" width="5" height="42" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="625.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">需要随机一般图？先造一棵</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">n - 1</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">条边的生成树保连通，再随机补加</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">m - (n - 1)</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">条边！</tspan></tspan></text>
+  </g>
+</svg>

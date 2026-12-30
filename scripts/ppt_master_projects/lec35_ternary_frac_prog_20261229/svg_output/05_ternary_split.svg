@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.5" markerHeight="1.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#526A85" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">02 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">破局直觉</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">三等分破局：用</tspan><tspan fill="#1B3550" font-weight="bold"> m1</tspan><tspan fill="#1B3550" font-weight="bold">、</tspan><tspan fill="#1B3550" font-weight="bold">m2 </tspan><tspan fill="#1B3550" font-weight="bold">每次安全砍掉</tspan><tspan fill="#1B3550" font-weight="bold"> 1/3 </tspan><tspan fill="#1B3550" font-weight="bold">区间</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 35 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">05 / 44</tspan></tspan></text>
+  </g>
+  <g id="s5-plot" data-pptx-bounds="64 146 1152 344">
+    <rect x="64" y="146" width="1152" height="344" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="146" width="1120" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <rect x="132" y="188" width="338.66666667" height="240" fill="#F5B7D2" stroke="none" fill-opacity="0.35" />
+    <rect x="470.66666667" y="188" width="677.33333333" height="240" fill="#B9D7FA" stroke="none" fill-opacity="0.25" />
+    <line x1="335.2" y1="188" x2="335.2" y2="428" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="538.4" y1="188" x2="538.4" y2="428" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="741.6" y1="188" x2="741.6" y2="428" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="944.8" y1="188" x2="944.8" y2="428" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="132" y1="248" x2="1148" y2="248" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="132" y1="308" x2="1148" y2="308" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="132" y1="368" x2="1148" y2="368" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="126" y1="428" x2="1160" y2="428" fill="none" stroke="#526A85" stroke-width="1.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="132" y1="434" x2="132" y2="176" fill="none" stroke="#526A85" stroke-width="1.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <text x="140" y="168.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="140" dy="0"><tspan font-family="Menlo" fill="#526A85">f(x)</tspan></tspan></text>
+    <text x="1179" y="432.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1179" dy="0"><tspan font-family="Menlo" fill="#526A85">x</tspan></tspan></text>
+    <path fill="none" stroke="#4A90E2" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" d="M 132.0,374.9 L 144.7,372.9 L 157.4,370.8 L 170.1,368.5 L 182.8,366.1 L 195.5,363.5 L 208.2,360.7 L 220.9,357.8 L 233.6,354.6 L 246.3,351.3 L 259.0,347.9 L 271.7,344.2 L 284.4,340.4 L 297.1,336.4 L 309.8,332.3 L 322.5,328.0 L 335.2,323.5 L 347.9,318.9 L 360.6,314.2 L 373.3,309.4 L 386.0,304.5 L 398.7,299.6 L 411.4,294.5 L 424.1,289.5 L 436.8,284.4 L 449.5,279.3 L 462.2,274.3 L 474.9,269.3 L 487.6,264.4 L 500.3,259.6 L 513.0,255.0 L 525.7,250.5 L 538.4,246.2 L 551.1,242.1 L 563.8,238.2 L 576.5,234.6 L 589.2,231.2 L 601.9,228.2 L 614.6,225.5 L 627.3,223.1 L 640.0,221.1 L 652.7,219.4 L 665.4,218.1 L 678.1,217.2 L 690.8,216.7 L 703.5,216.6 L 716.2,216.9 L 728.9,217.5 L 741.6,218.6 L 754.3,220.0 L 767.0,221.8 L 779.7,224.0 L 792.4,226.5 L 805.1,229.4 L 817.8,232.5 L 830.5,236.0 L 843.2,239.7 L 855.9,243.7 L 868.6,247.9 L 881.3,252.3 L 894.0,256.8 L 906.7,261.5 L 919.4,266.4 L 932.1,271.3 L 944.8,276.3 L 957.5,281.4 L 970.2,286.4 L 982.9,291.5 L 995.6,296.6 L 1008.3,301.6 L 1021.0,306.5 L 1033.7,311.4 L 1046.4,316.1 L 1059.1,320.8 L 1071.8,325.3 L 1084.5,329.7 L 1097.2,333.9 L 1109.9,338.0 L 1122.6,341.9 L 1135.3,345.7 L 1148.0,349.3" />
+    <line x1="470.66666667" y1="428" x2="470.66666667" y2="270.98605768" fill="none" stroke="#E86CA0" stroke-width="2.2" stroke-dasharray="5 4" stroke-opacity="1" />
+    <line x1="809.33333333" y1="428" x2="809.33333333" y2="230.3983357" fill="none" stroke="#2563EB" stroke-width="2.2" stroke-dasharray="5 4" stroke-opacity="1" />
+    <line x1="700.96" y1="428" x2="700.96" y2="216.57142857" fill="none" stroke="#10B981" stroke-width="1.8" stroke-dasharray="4 4" stroke-opacity="1" />
+    <line x1="470.66666667" y1="270.98605768" x2="809.33333333" y2="270.98605768" fill="none" stroke="#E86CA0" stroke-width="1.4" stroke-dasharray="3 3" stroke-opacity="1" />
+    <circle cx="470.66666667" cy="270.98605768" r="7.5" fill="#FFFFFF" stroke="#E86CA0" stroke-width="2.8" />
+    <circle cx="809.33333333" cy="230.3983357" r="7.5" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.8" />
+    <circle cx="700.96" cy="216.57142857" r="7.5" fill="#10B981" stroke="#047857" stroke-width="2.2" />
+    <rect x="206.64" y="193" width="186" height="30" rx="15" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="299.64" y="214" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="299.64" dy="0"><tspan fill="#BE2E6B" font-weight="bold">安全舍弃</tspan><tspan fill="#BE2E6B" font-weight="bold"> [l, m1]</tspan></tspan></text>
+    <rect x="828.8" y="193" width="232" height="30" rx="15" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="944.8" y="214" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="944.8" dy="0"><tspan fill="#2563EB" font-weight="bold">保留候选区间</tspan><tspan fill="#2563EB" font-weight="bold"> [m1, r]</tspan></tspan></text>
+    <rect x="323.66666667" y="234.98605768" width="138" height="28" rx="14" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="392.66666667" y="254.98605768" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="392.66666667" dy="0"><tspan fill="#BE2E6B" font-weight="bold">f(m1) = 2.91</tspan></tspan></text>
+    <rect x="824.33333333" y="250.3983357" width="138" height="28" rx="14" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="893.33333333" y="270.3983357" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="893.33333333" dy="0"><tspan fill="#2563EB" font-weight="bold">f(m2) = 3.86</tspan></tspan></text>
+    <rect x="624.96" y="174.57142857" width="152" height="28" rx="14" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="700.96" y="194.57142857" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="700.96" dy="0"><tspan fill="#047857" font-weight="bold">峰值</tspan><tspan fill="#047857" font-weight="bold"> x* = 0.56</tspan></tspan></text>
+    <text x="132" y="458.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="132" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">l</tspan></tspan></text>
+    <text x="470.66666667" y="457.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="140"><tspan x="470.66666667" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">m1 = l +</tspan></tspan><tspan x="470.66666667" dy="16" data-paragraph-join-space="1"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">(r-l)/3</tspan></tspan></text>
+    <text x="809.33333333" y="457.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="140"><tspan x="809.33333333" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">m2 = r -</tspan></tspan><tspan x="809.33333333" dy="16" data-paragraph-join-space="1"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">(r-l)/3</tspan></tspan></text>
+    <text x="1148" y="458.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1148" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">r</tspan></tspan></text>
+  </g>
+  <g id="s5-bot" data-pptx-bounds="64 510 1152 86">
+    <rect x="64" y="510" width="562" height="86" rx="14" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.4" />
+    <rect x="64" y="522" width="5" height="62" rx="2.5" fill="#E86CA0" stroke="none" />
+    <text x="345" y="547.7275" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="345" dy="0"><tspan fill="#1B3550">当前比较：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">f(m1) = 2.91 &lt; f(m2) = 3.86</tspan></tspan><tspan x="345" dy="24.42" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">结论：峰值必不在</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">[l, m1]</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">内</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550" font-weight="bold">执行</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">l = m1</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <rect x="654" y="510" width="562" height="86" rx="14" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.4" />
+    <rect x="654" y="522" width="5" height="62" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="935" y="547.7275" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="935" dy="0"><tspan fill="#1B3550">新区间长度</tspan><tspan fill="#1B3550"> = </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">(2/3) </tspan><tspan fill="#2563EB" font-size="18">×</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18"> (r - l)</tspan></tspan><tspan x="935" dy="24.42" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">经过</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">k</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">轮后仅剩</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">(2/3)</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold" baseline-shift="super">k</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold"> </tspan><tspan fill="#2563EB" font-size="18" font-weight="bold">×</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold"> (r - l)</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+  </g>
+  <g id="s5-call" data-pptx-bounds="64 610 1152 48">
+    <rect x="64" y="610" width="1152" height="48" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="618" width="5" height="32" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="640.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">记法口诀：求极大值时，哪一侧点函数值「更低」，就砍掉哪一侧外围</tspan><tspan fill="#047857" font-weight="bold"> 1/3</tspan><tspan fill="#047857" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

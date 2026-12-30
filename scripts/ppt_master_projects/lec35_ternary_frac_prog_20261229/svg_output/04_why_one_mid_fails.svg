@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.5" markerHeight="1.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#526A85" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">02 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">破局直觉</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">为什么只测一个中点</tspan><tspan fill="#1B3550" font-weight="bold"> mid </tspan><tspan fill="#1B3550" font-weight="bold">无法判断方向？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 35 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">04 / 44</tspan></tspan></text>
+  </g>
+  <g id="s4-left" data-pptx-bounds="64 146 562 434">
+    <rect x="64" y="146" width="562" height="434" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="146" width="530" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <rect x="86" y="164" width="200" height="34" rx="17" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="186" y="187.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="186" dy="0"><tspan fill="#BE2E6B" font-weight="bold">可能</tspan><tspan fill="#BE2E6B" font-weight="bold"> A</tspan><tspan fill="#BE2E6B" font-weight="bold">：峰值在左侧</tspan></tspan></text>
+    <line x1="202.8" y1="240" x2="202.8" y2="474" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="297.6" y1="240" x2="297.6" y2="474" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="392.4" y1="240" x2="392.4" y2="474" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="487.2" y1="240" x2="487.2" y2="474" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="108" y1="298.5" x2="582" y2="298.5" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="108" y1="357" x2="582" y2="357" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="108" y1="415.5" x2="582" y2="415.5" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="102" y1="474" x2="594" y2="474" fill="none" stroke="#526A85" stroke-width="1.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="108" y1="480" x2="108" y2="228" fill="none" stroke="#526A85" stroke-width="1.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <text x="116" y="220.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="116" dy="0"><tspan font-family="Menlo" fill="#526A85">f(x)</tspan></tspan></text>
+    <text x="613" y="478.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="613" dy="0"><tspan font-family="Menlo" fill="#526A85">x</tspan></tspan></text>
+    <path fill="none" stroke="#E86CA0" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M 108.0,355.3 L 113.9,350.4 L 119.8,345.5 L 125.8,340.6 L 131.7,335.6 L 137.6,330.7 L 143.6,325.8 L 149.5,321.0 L 155.4,316.4 L 161.3,311.8 L 167.2,307.4 L 173.2,303.1 L 179.1,299.1 L 185.0,295.2 L 190.9,291.7 L 196.9,288.4 L 202.8,285.3 L 208.7,282.6 L 214.7,280.2 L 220.6,278.2 L 226.5,276.5 L 232.4,275.2 L 238.4,274.2 L 244.3,273.6 L 250.2,273.4 L 256.1,273.6 L 262.1,274.2 L 268.0,275.2 L 273.9,276.5 L 279.8,278.2 L 285.8,280.2 L 291.7,282.6 L 297.6,285.3 L 303.5,288.4 L 309.4,291.7 L 315.4,295.2 L 321.3,299.1 L 327.2,303.1 L 333.1,307.4 L 339.1,311.8 L 345.0,316.4 L 350.9,321.0 L 356.9,325.8 L 362.8,330.7 L 368.7,335.6 L 374.6,340.6 L 380.5,345.5 L 386.5,350.4 L 392.4,355.3 L 398.3,360.2 L 404.2,364.9 L 410.2,369.6 L 416.1,374.1 L 422.0,378.6 L 428.0,382.9 L 433.9,387.1 L 439.8,391.1 L 445.7,394.9 L 451.6,398.6 L 457.6,402.1 L 463.5,405.5 L 469.4,408.7 L 475.4,411.7 L 481.3,414.5 L 487.2,417.2 L 493.1,419.7 L 499.0,422.0 L 505.0,424.2 L 510.9,426.2 L 516.8,428.1 L 522.8,429.9 L 528.7,431.5 L 534.6,432.9 L 540.5,434.3 L 546.5,435.5 L 552.4,436.7 L 558.3,437.7 L 564.2,438.6 L 570.1,439.5 L 576.1,440.2 L 582.0,440.9" />
+    <line x1="345" y1="474" x2="345" y2="316.35199324" fill="none" stroke="#2563EB" stroke-width="2" stroke-dasharray="5 4" stroke-opacity="1" />
+    <circle cx="345" cy="316.35199324" r="6.5" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5" />
+    <circle cx="250.2" cy="273.42857143" r="6.5" fill="#E86CA0" stroke="#BE2E6B" stroke-width="2.4" />
+    <rect x="204.2" y="238.42857143" width="92" height="26" rx="13" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="250.2" y="257.42857143" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="250.2" dy="0"><tspan fill="#BE2E6B" font-weight="bold">x* &lt; mid</tspan></tspan></text>
+    <rect x="355" y="295.35199324" width="128" height="26" rx="13" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="419" y="314.35199324" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="419" dy="0"><tspan fill="#2563EB" font-weight="bold">f(0.5) = 3.23</tspan></tspan></text>
+    <text x="345" y="527.725" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="345" dy="0"><tspan fill="#526A85">中点处</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">f(mid) = 3.23</tspan><tspan fill="#526A85">，此时位于</tspan><tspan fill="#526A85" font-weight="bold">下坡</tspan><tspan fill="#526A85">，</tspan></tspan><tspan x="345" dy="24.975" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">应当舍弃右区间</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">[mid, r]</tspan><tspan fill="#526A85">，往左找峰值。</tspan></tspan></text>
+  </g>
+  <g id="s4-right" data-pptx-bounds="654 146 562 434">
+    <rect x="654" y="146" width="562" height="434" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="670" y="146" width="530" height="4" rx="2" fill="#10B981" stroke="none" />
+    <rect x="676" y="164" width="200" height="34" rx="17" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="776" y="187.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="776" dy="0"><tspan fill="#047857" font-weight="bold">可能</tspan><tspan fill="#047857" font-weight="bold"> B</tspan><tspan fill="#047857" font-weight="bold">：峰值在右侧</tspan></tspan></text>
+    <line x1="792.8" y1="240" x2="792.8" y2="474" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="887.6" y1="240" x2="887.6" y2="474" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="982.4" y1="240" x2="982.4" y2="474" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="1077.2" y1="240" x2="1077.2" y2="474" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="698" y1="298.5" x2="1172" y2="298.5" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="698" y1="357" x2="1172" y2="357" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="698" y1="415.5" x2="1172" y2="415.5" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="692" y1="474" x2="1184" y2="474" fill="none" stroke="#526A85" stroke-width="1.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="698" y1="480" x2="698" y2="228" fill="none" stroke="#526A85" stroke-width="1.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <text x="706" y="220.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="706" dy="0"><tspan font-family="Menlo" fill="#526A85">f(x)</tspan></tspan></text>
+    <text x="1203" y="478.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1203" dy="0"><tspan font-family="Menlo" fill="#526A85">x</tspan></tspan></text>
+    <path fill="none" stroke="#10B981" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M 698.0,440.9 L 703.9,440.2 L 709.9,439.5 L 715.8,438.6 L 721.7,437.7 L 727.6,436.7 L 733.5,435.5 L 739.5,434.3 L 745.4,432.9 L 751.3,431.5 L 757.2,429.9 L 763.2,428.1 L 769.1,426.2 L 775.0,424.2 L 781.0,422.0 L 786.9,419.7 L 792.8,417.2 L 798.7,414.5 L 804.6,411.7 L 810.6,408.7 L 816.5,405.5 L 822.4,402.1 L 828.4,398.6 L 834.3,394.9 L 840.2,391.1 L 846.1,387.1 L 852.0,382.9 L 858.0,378.6 L 863.9,374.1 L 869.8,369.6 L 875.8,364.9 L 881.7,360.2 L 887.6,355.3 L 893.5,350.4 L 899.5,345.5 L 905.4,340.6 L 911.3,335.6 L 917.2,330.7 L 923.1,325.8 L 929.1,321.0 L 935.0,316.4 L 940.9,311.8 L 946.9,307.4 L 952.8,303.1 L 958.7,299.1 L 964.6,295.2 L 970.5,291.7 L 976.5,288.4 L 982.4,285.3 L 988.3,282.6 L 994.2,280.2 L 1000.2,278.2 L 1006.1,276.5 L 1012.0,275.2 L 1018.0,274.2 L 1023.9,273.6 L 1029.8,273.4 L 1035.7,273.6 L 1041.7,274.2 L 1047.6,275.2 L 1053.5,276.5 L 1059.4,278.2 L 1065.3,280.2 L 1071.3,282.6 L 1077.2,285.3 L 1083.1,288.4 L 1089.0,291.7 L 1095.0,295.2 L 1100.9,299.1 L 1106.8,303.1 L 1112.8,307.4 L 1118.7,311.8 L 1124.6,316.4 L 1130.5,321.0 L 1136.5,325.8 L 1142.4,330.7 L 1148.3,335.6 L 1154.2,340.6 L 1160.2,345.5 L 1166.1,350.4 L 1172.0,355.3" />
+    <line x1="935" y1="474" x2="935" y2="316.35199324" fill="none" stroke="#2563EB" stroke-width="2" stroke-dasharray="5 4" stroke-opacity="1" />
+    <circle cx="935" cy="316.35199324" r="6.5" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5" />
+    <circle cx="1029.8" cy="273.42857143" r="6.5" fill="#10B981" stroke="#047857" stroke-width="2.4" />
+    <rect x="983.8" y="238.42857143" width="92" height="26" rx="13" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="1029.8" y="257.42857143" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1029.8" dy="0"><tspan fill="#047857" font-weight="bold">x* &gt; mid</tspan></tspan></text>
+    <rect x="797" y="295.35199324" width="128" height="26" rx="13" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="861" y="314.35199324" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="861" dy="0"><tspan fill="#2563EB" font-weight="bold">f(0.5) = 3.23</tspan></tspan></text>
+    <text x="935" y="527.725" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="935" dy="0"><tspan fill="#526A85">中点处</tspan><tspan fill="#526A85" font-weight="bold">同样是</tspan><tspan fill="#526A85" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">f(mid) = 3.23</tspan><tspan fill="#526A85">，却位于</tspan><tspan fill="#526A85" font-weight="bold">上坡</tspan><tspan fill="#526A85">，</tspan></tspan><tspan x="935" dy="24.975" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">应当舍弃左区间</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">[l, mid]</tspan><tspan fill="#526A85">，往右找峰值。</tspan></tspan></text>
+  </g>
+  <g id="s4-call" data-pptx-bounds="64 600 1152 56">
+    <rect x="64" y="600" width="1152" height="56" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.3" />
+    <rect x="64" y="608" width="5" height="40" rx="2.5" fill="#F59E0B" stroke="none" />
+    <text x="642" y="635.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#B45309" font-weight="bold">破局启发：必须多测一个点！通过比较两点的相对高低，才能确定哪一侧「绝无可能」存在峰值。</tspan></tspan></text>
+  </g>
+</svg>

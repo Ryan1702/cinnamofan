@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">07 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">课后练单</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">分层课后练单：从母题巩固到进阶挑战</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="hw-tbl" data-pptx-bounds="64 154 1152 356">
+    <rect x="64" y="154" width="1152" height="46" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="154" width="1152" height="1.8" fill="#4A90E2" stroke="none" />
+    <rect x="64" y="198.4" width="1152" height="1.6" fill="#4A90E2" stroke="none" />
+    <text x="142" y="183.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="142" dy="0"><tspan fill="#2563EB" font-weight="bold">难度分层</tspan></tspan></text>
+    <text x="230" y="183.9375" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="230" dy="0"><tspan fill="#2563EB" font-weight="bold">题号与题目</tspan></tspan></text>
+    <text x="673" y="183.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="673" dy="0"><tspan fill="#2563EB" font-weight="bold">对应母题范式</tspan></tspan></text>
+    <text x="800" y="183.9375" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="800" dy="0"><tspan fill="#2563EB" font-weight="bold">核心考察点与提示</tspan></tspan></text>
+    <rect x="64" y="200" width="1152" height="62" fill="#FFFFFF" stroke="none" />
+    <rect x="64" y="261" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="142" y="237.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="142" dy="0"><tspan fill="#1B3550">基础巩固</tspan></tspan></text>
+    <text x="230" y="237.5625" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="230" dy="0"><tspan fill="#1B3550">洛谷</tspan><tspan fill="#1B3550"> P2949</tspan><tspan fill="#1B3550">《</tspan><tspan fill="#1B3550">Work Scheduling</tspan><tspan fill="#1B3550">》</tspan></tspan></text>
+    <text x="673" y="237.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="673" dy="0"><tspan fill="#1B3550">直接替换小根堆</tspan></tspan></text>
+    <text x="800" y="237.5625" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="800" dy="0"><tspan fill="#1B3550">独立默写，注意</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">ll</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">与截止时间升序</tspan></tspan></text>
+    <rect x="64" y="262" width="1152" height="62" fill="#F4F8FE" stroke="none" />
+    <rect x="64" y="323" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="142" y="299.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="142" dy="0"><tspan fill="#1B3550">基础巩固</tspan></tspan></text>
+    <text x="230" y="299.5625" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="230" dy="0"><tspan fill="#1B3550">洛谷</tspan><tspan fill="#1B3550"> P4053</tspan><tspan fill="#1B3550">《建筑抢修》</tspan></tspan></text>
+    <text x="673" y="299.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="673" dy="0"><tspan fill="#1B3550">直接替换大根堆</tspan></tspan></text>
+    <text x="800" y="299.5625" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="800" dy="0"><tspan fill="#1B3550">P2949 </tspan><tspan fill="#1B3550">对偶变形：换掉耗时最长建筑</tspan></tspan></text>
+    <rect x="64" y="324" width="1152" height="62" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="385" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="142" y="361.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="142" dy="0"><tspan fill="#2563EB" font-weight="bold">进阶强化</tspan></tspan></text>
+    <text x="230" y="361.5625" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="230" dy="0"><tspan fill="#1B3550">CF 865D</tspan><tspan fill="#1B3550">《</tspan><tspan fill="#1B3550">Buy Low Sell High</tspan><tspan fill="#1B3550">》</tspan></tspan></text>
+    <text x="673" y="361.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="673" dy="0"><tspan fill="#1B3550">假卖出差值回推</tspan></tspan></text>
+    <text x="800" y="361.5625" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="800" dy="0"><tspan fill="#1B3550">默写</tspan><tspan fill="#1B3550"> 26 </tspan><tspan fill="#1B3550">行版，解释为何压入</tspan><tspan fill="#1B3550"> 2 </tspan><tspan fill="#1B3550">次</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">p</tspan></tspan></text>
+    <rect x="64" y="386" width="1152" height="62" fill="#ECFDF5" stroke="none" />
+    <rect x="64" y="447" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="142" y="423.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="142" dy="0"><tspan fill="#047857" font-weight="bold">进阶强化</tspan></tspan></text>
+    <text x="230" y="423.5625" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="230" dy="0"><tspan fill="#1B3550">洛谷</tspan><tspan fill="#1B3550"> P1484</tspan><tspan fill="#1B3550">《种树》</tspan></tspan></text>
+    <text x="673" y="423.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="673" dy="0"><tspan fill="#1B3550">双向链表</tspan><tspan fill="#1B3550"> + </tspan><tspan fill="#1B3550">大根堆</tspan></tspan></text>
+    <text x="800" y="423.5625" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="800" dy="0"><tspan fill="#1B3550">手动调试</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="17">vis[]</tspan><tspan fill="#1B3550">、早停与</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="17">-INF</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">哨兵</tspan></tspan></text>
+    <rect x="64" y="448" width="1152" height="62" fill="#F5F3FF" stroke="none" />
+    <rect x="64" y="509" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="142" y="485.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="142" dy="0"><tspan fill="#6D28D9" font-weight="bold">拔高挑战</tspan></tspan></text>
+    <text x="230" y="485.5625" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="230" dy="0"><tspan fill="#1B3550">洛谷</tspan><tspan fill="#1B3550"> P1792 / P3620</tspan></tspan></text>
+    <text x="673" y="485.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="673" dy="0"><tspan fill="#1B3550">环状合并</tspan><tspan fill="#1B3550"> / </tspan><tspan fill="#1B3550">差分转换</tspan></tspan></text>
+    <text x="800" y="485.5625" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="800" dy="0"><tspan fill="#1B3550">环状去哨兵；相邻差值转种树最小值</tspan></tspan></text>
+  </g>
+  <g id="hw-tip" data-pptx-bounds="64 536 1152 108">
+    <rect x="64" y="536" width="1152" height="108" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="544" width="5" height="92" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="584.585" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">建议节奏：</tspan><tspan fill="#047857" font-weight="bold">先脱离题解独立写出</tspan><tspan fill="#047857" font-weight="bold"> 3 </tspan><tspan fill="#047857" font-weight="bold">道母题</tspan><tspan fill="#047857" font-weight="bold"> AC</tspan><tspan fill="#047857" font-weight="bold">，再用</tspan><tspan fill="#047857" font-weight="bold"> P4053 </tspan><tspan fill="#047857" font-weight="bold">和</tspan><tspan fill="#047857" font-weight="bold"> P1792 </tspan><tspan fill="#047857" font-weight="bold">检验是否真正融会贯通。</tspan></tspan><tspan x="642" dy="25.08" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#047857" font-weight="bold">下一讲预告：</tspan><tspan fill="#047857" font-weight="bold">第</tspan><tspan fill="#047857" font-weight="bold"> 32 </tspan><tspan fill="#047857" font-weight="bold">讲</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">·</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">贪心综合与二分答案结合</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">—</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">把“判定</tspan><tspan fill="#047857" font-weight="bold"> + </tspan><tspan fill="#047857" font-weight="bold">最优化”融为一体！</tspan></tspan></text>
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 31 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">42 / 42</tspan></tspan></text>
+  </g>
+</svg>

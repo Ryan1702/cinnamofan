@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">02 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">分层图最短路</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">为什么“选最贵边免费”的贪心会出错？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 33 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">06 / 53</tspan></tspan></text>
+  </g>
+  <g id="ce-graph" data-pptx-bounds="64 154 1152 244">
+    <rect x="64" y="154" width="1152" height="244" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="154" width="1120" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <text x="90" y="189.425" font-size="20.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="90" dy="0"><tspan fill="#1B3550" font-weight="bold">反例（</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="20" font-weight="bold">k = 1</tspan><tspan fill="#1B3550" font-weight="bold">，从</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="20" font-weight="bold">0</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">到</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="20" font-weight="bold">3</tspan><tspan fill="#1B3550" font-weight="bold">）：两条互不干扰的路线</tspan></tspan></text>
+    <line x1="215.61800853" y1="271.55954519" x2="462.41137543" y2="228.78202826" fill="none" stroke="#10B981" stroke-width="3" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="515.61800853" y1="228.44045481" x2="762.41137543" y2="271.21797174" fill="none" stroke="#10B981" stroke-width="3" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="215.49509757" y1="281.09901951" x2="462.54374108" y2="330.50874822" fill="none" stroke="#94A3B8" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <line x1="515.49509757" y1="330.90098049" x2="762.54374108" y2="281.49125178" fill="none" stroke="#94A3B8" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <circle cx="190" cy="276" r="26" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="190" y="283.5" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="190" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">0</tspan></tspan></text>
+    <circle cx="490" cy="224" r="26" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="490" y="231.5" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="490" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <circle cx="490" cy="336" r="26" fill="#F1F5F9" stroke="#64748B" stroke-width="2.2" />
+    <text x="490" y="343.5" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="490" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="790" cy="276" r="26" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="790" y="283.5" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="790" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">3</tspan></tspan></text>
+    <rect x="278" y="218" width="116" height="28" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.3" />
+    <text x="336" y="238" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="336" dy="0"><tspan fill="#047857" font-weight="bold">100 (</tspan><tspan fill="#047857" font-weight="bold">免费</tspan><tspan fill="#047857" font-weight="bold">!)</tspan></tspan></text>
+    <rect x="619" y="218" width="46" height="28" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.3" />
+    <text x="642" y="238" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">1</tspan></tspan></text>
+    <rect x="313" y="312" width="46" height="28" rx="14" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.3" />
+    <text x="336" y="332" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="336" dy="0"><tspan fill="#475569" font-weight="bold">5</tspan></tspan></text>
+    <rect x="619" y="312" width="46" height="28" rx="14" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.3" />
+    <text x="642" y="332" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#475569" font-weight="bold">5</tspan></tspan></text>
+    <rect x="868" y="206" width="320" height="72" rx="12" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.3" />
+    <rect x="868" y="214" width="5" height="56" rx="2.5" fill="#E86CA0" stroke="none" />
+    <text x="1030" y="237.2975" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1030" dy="0"><tspan fill="#BE2E6B" font-weight="bold">错误贪心（先求最短路）</tspan></tspan><tspan x="1030" dy="21.78" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan font-family="Menlo" fill="#BE2E6B" font-size="16" font-weight="bold">0</tspan><tspan fill="#BE2E6B" font-size="16" font-weight="bold">→</tspan><tspan font-family="Menlo" fill="#BE2E6B" font-size="16" font-weight="bold">1</tspan><tspan fill="#BE2E6B" font-size="16" font-weight="bold">→</tspan><tspan font-family="Menlo" fill="#BE2E6B" font-size="16" font-weight="bold">3</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">总价</tspan><tspan fill="#BE2E6B" font-weight="bold"> 10</tspan><tspan fill="#BE2E6B" font-weight="bold">，减</tspan><tspan fill="#BE2E6B" font-weight="bold"> 5 = </tspan><tspan fill="#BE2E6B" font-weight="bold">5</tspan></tspan></text>
+    <rect x="868" y="294" width="320" height="72" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="868" y="302" width="5" height="56" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="1030" y="325.2975" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1030" dy="0"><tspan fill="#047857" font-weight="bold">真正最优（免掉最重边）</tspan></tspan><tspan x="1030" dy="21.78" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan font-family="Menlo" fill="#047857" font-size="16" font-weight="bold">0</tspan><tspan fill="#047857" font-size="16" font-weight="bold">→</tspan><tspan font-family="Menlo" fill="#047857" font-size="16" font-weight="bold">2</tspan><tspan fill="#047857" font-size="16" font-weight="bold">→</tspan><tspan font-family="Menlo" fill="#047857" font-size="16" font-weight="bold">3</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">免</tspan><tspan fill="#047857" font-weight="bold"> 100 </tspan><tspan fill="#047857" font-weight="bold">留</tspan><tspan fill="#047857" font-weight="bold"> 1 = </tspan><tspan fill="#047857" font-weight="bold">1</tspan></tspan></text>
+  </g>
+  <g id="ce-bot-l" data-pptx-bounds="64 422 564 146">
+    <rect x="64" y="422" width="564" height="146" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="434" width="5" height="122" rx="2.5" fill="#E86CA0" stroke="none" />
+    <circle cx="104" cy="454" r="16" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="104" y="460.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104" dy="0"><tspan fill="#BE2E6B" font-weight="bold">×</tspan></tspan></text>
+    <text x="134" y="461.875" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="134" dy="0"><tspan fill="#1B3550" font-weight="bold">为什么“先算最短路再免边”必错？</tspan></tspan></text>
+    <text x="88" y="503.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan fill="#526A85">含高价边</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">100</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">的路径，在不使用特权时被直接剪掉；</tspan></tspan><tspan x="88" dy="25.2" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">但免费券恰好能把这颗“炸弹边”归零，逆转局势。</tspan></tspan></text>
+  </g>
+  <g id="ce-bot-r" data-pptx-bounds="652 422 564 146">
+    <rect x="652" y="422" width="564" height="146" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="652" y="434" width="5" height="122" rx="2.5" fill="#4A90E2" stroke="none" />
+    <circle cx="692" cy="454" r="16" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="692" y="460.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="692" dy="0"><tspan fill="#2563EB" font-weight="bold">√</tspan></tspan></text>
+    <text x="722" y="461.875" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="722" dy="0"><tspan fill="#1B3550" font-weight="bold">正确思路：同时保留“用了几次”</tspan></tspan></text>
+    <text x="676" y="503.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan fill="#526A85">不能只比</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">dis[u]</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">谁小，必须同时记录已用次数</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">j</tspan><tspan fill="#526A85">：</tspan></tspan><tspan x="676" dy="25.2" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">(0, 0) </tspan><tspan fill="#2563EB" font-size="17.5" font-weight="bold">→</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold"> (2, 1)</tspan><tspan fill="#526A85" font-weight="bold"> </tspan><tspan fill="#526A85" font-weight="bold">代价为</tspan><tspan fill="#526A85" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">0</tspan><tspan fill="#526A85">，不会被</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">(1, 0)</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">掩盖！</tspan></tspan></text>
+  </g>
+  <g id="ce-tip" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="628.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">这就是分层图的诞生原因：把“免了哪条边”升级为“</tspan><tspan fill="#2563EB" font-weight="bold">当前处于第</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5" font-weight="bold">j</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">层平行世界</tspan><tspan fill="#2563EB" font-weight="bold">”。</tspan></tspan></text>
+  </g>
+</svg>

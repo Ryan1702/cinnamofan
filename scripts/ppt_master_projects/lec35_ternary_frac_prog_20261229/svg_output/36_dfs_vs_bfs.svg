@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">09 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">母题三</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">速度分水岭：为什么</tspan><tspan fill="#1B3550" font-weight="bold"> DFS </tspan><tspan fill="#1B3550" font-weight="bold">版</tspan><tspan fill="#1B3550" font-weight="bold"> SPFA </tspan><tspan fill="#1B3550" font-weight="bold">比</tspan><tspan fill="#1B3550" font-weight="bold"> BFS </tspan><tspan fill="#1B3550" font-weight="bold">快</tspan><tspan fill="#1B3550" font-weight="bold"> 10 </tspan><tspan fill="#1B3550" font-weight="bold">倍？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 35 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">36 / 44</tspan></tspan></text>
+  </g>
+  <g id="s36-left" data-pptx-bounds="64 148 562 438">
+    <rect x="64" y="148" width="562" height="438" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="148" width="530" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <rect x="86" y="166" width="296" height="32" rx="16" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="234" y="188.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="234" dy="0"><tspan fill="#BE2E6B" font-weight="bold">BFS </tspan><tspan fill="#BE2E6B" font-weight="bold">版</tspan><tspan fill="#BE2E6B" font-weight="bold"> SPFA</tspan><tspan fill="#BE2E6B" font-weight="bold">（易超时</tspan><tspan fill="#BE2E6B" font-weight="bold"> TLE</tspan><tspan fill="#BE2E6B" font-weight="bold">）</tspan></tspan></text>
+    <text x="345" y="232.875" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="345" dy="0"><tspan fill="#526A85">宽搜队列横向扩散，等到某个点</tspan><tspan fill="#526A85" font-weight="bold">入队</tspan><tspan fill="#526A85" font-weight="bold"> </tspan><tspan fill="#526A85" font-weight="bold">≥</tspan><tspan fill="#526A85" font-weight="bold"> n </tspan><tspan fill="#526A85" font-weight="bold">次</tspan><tspan fill="#526A85">才报警：</tspan></tspan></text>
+    <rect x="110" y="268" width="62" height="48" rx="9" fill="#F1F5F9" stroke="#64748B" stroke-width="1.6" />
+    <text x="141" y="298.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="141" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">1</tspan></tspan></text>
+    <rect x="178" y="268" width="62" height="48" rx="9" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.6" />
+    <text x="209" y="298.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="209" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">2</tspan></tspan></text>
+    <rect x="246" y="268" width="62" height="48" rx="9" fill="#F1F5F9" stroke="#64748B" stroke-width="1.6" />
+    <text x="277" y="298.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="277" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">3</tspan></tspan></text>
+    <rect x="314" y="268" width="62" height="48" rx="9" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.6" />
+    <text x="345" y="298.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="345" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">4</tspan></tspan></text>
+    <rect x="382" y="268" width="62" height="48" rx="9" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.6" />
+    <text x="413" y="298.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="413" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">2</tspan></tspan></text>
+    <rect x="450" y="268" width="62" height="48" rx="9" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.6" />
+    <text x="481" y="298.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="481" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">4</tspan></tspan></text>
+    <rect x="518" y="268" width="62" height="48" rx="9" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.6" />
+    <text x="549" y="298.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="549" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">1</tspan></tspan></text>
+    <text x="345" y="344.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="345" dy="0"><tspan fill="#BE2E6B" font-weight="bold">cnt[v] </tspan><tspan fill="#BE2E6B" font-weight="bold">要硬生生累加到</tspan><tspan fill="#BE2E6B" font-weight="bold"> n = 3000 </tspan><tspan fill="#BE2E6B" font-weight="bold">才肯停！</tspan></tspan></text>
+    <text x="86" y="397.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="86" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="103.1" y="397.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="103.1" dy="0"><tspan fill="#1B3550">负环上可能绕上几千圈才触发</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">cnt[v] &gt;= n</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="86" y="431.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="86" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="103.1" y="431.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="103.1" dy="0"><tspan fill="#1B3550">本讲要跑</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550" font-weight="bold">70 </tspan><tspan fill="#1B3550" font-weight="bold">轮二分</tspan><tspan fill="#1B3550">，每轮慢</tspan><tspan fill="#1B3550"> 10 </tspan><tspan fill="#1B3550">倍直接超时。</tspan></tspan></text>
+    <text x="86" y="466.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="86" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="103.1" y="466.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="103.1" dy="0"><tspan fill="#1B3550">适合求最短路；</tspan><tspan fill="#1B3550" font-weight="bold">不适合</tspan><tspan fill="#1B3550">高频反复判负环。</tspan></tspan></text>
+  </g>
+  <g id="s36-right" data-pptx-bounds="654 148 562 438">
+    <rect x="654" y="148" width="562" height="438" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="670" y="148" width="530" height="4" rx="2" fill="#10B981" stroke="none" />
+    <rect x="676" y="166" width="296" height="32" rx="16" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="824" y="188.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="824" dy="0"><tspan fill="#047857" font-weight="bold">DFS </tspan><tspan fill="#047857" font-weight="bold">版</tspan><tspan fill="#047857" font-weight="bold"> SPFA</tspan><tspan fill="#047857" font-weight="bold">（</tspan><tspan fill="#047857" font-weight="bold">P3199 </tspan><tspan fill="#047857" font-weight="bold">首选）</tspan></tspan></text>
+    <text x="935" y="232.875" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="935" dy="0"><tspan fill="#526A85">深搜沿松弛链一头扎进负环，</tspan><tspan fill="#526A85" font-weight="bold">撞见栈中点立刻返回</tspan><tspan fill="#526A85">：</tspan></tspan></text>
+    <circle cx="720" cy="292" r="24" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="720" y="298.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="720" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">1</tspan></tspan></text>
+    <line x1="747" y1="292" x2="816" y2="292" fill="none" stroke="#10B981" stroke-width="2.6" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <circle cx="844" cy="292" r="24" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="844" y="298.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="844" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <line x1="871" y1="292" x2="940" y2="292" fill="none" stroke="#10B981" stroke-width="2.6" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <circle cx="968" cy="292" r="24" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="968" y="298.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="968" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">4</tspan></tspan></text>
+    <line x1="995" y1="292" x2="1064" y2="292" fill="none" stroke="#10B981" stroke-width="2.6" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <circle cx="1092" cy="292" r="24" fill="#FDF0F6" stroke="#E86CA0" stroke-width="2.2" />
+    <text x="1092" y="298.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1092" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">1!</tspan></tspan></text>
+    <text x="935" y="344.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="935" dy="0"><tspan fill="#047857" font-weight="bold">仅松弛</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">3 </tspan><tspan fill="#047857" font-weight="bold">条边</tspan><tspan fill="#047857" font-weight="bold">，发现</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5" font-weight="bold">vis[1] == true</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">当场秒报！</tspan></tspan></text>
+    <text x="676" y="397.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="693.1" y="397.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="693.1" dy="0"><tspan fill="#1B3550">利用递归栈标记</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">vis[u]</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">实时检测环路。</tspan></tspan></text>
+    <text x="676" y="431.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="693.1" y="431.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="693.1" dy="0"><tspan fill="#1B3550">实际运行中对有负环的</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">mid</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">几乎</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550" font-weight="bold">O(n) </tspan><tspan fill="#1B3550" font-weight="bold">秒停</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="676" y="466.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="693.1" y="466.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="693.1" dy="0"><tspan fill="#1B3550">配合</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550" font-weight="bold">70 </tspan><tspan fill="#1B3550" font-weight="bold">次二分</tspan><tspan fill="#1B3550">在</tspan><tspan fill="#1B3550"> P3199 </tspan><tspan fill="#1B3550">上轻松百毫秒通过！</tspan></tspan></text>
+  </g>
+  <g id="s36-call" data-pptx-bounds="64 604 1152 54">
+    <rect x="64" y="604" width="1152" height="54" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.3" />
+    <rect x="64" y="612" width="5" height="38" rx="2.5" fill="#F59E0B" stroke="none" />
+    <text x="642" y="637.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#B45309" font-weight="bold">客观提醒：</tspan><tspan fill="#B45309" font-weight="bold">DFS </tspan><tspan fill="#B45309" font-weight="bold">版最坏理论复杂度仍是指数级（可被特殊卡法构造），但用于判正负环实战远胜</tspan><tspan fill="#B45309" font-weight="bold"> BFS </tspan><tspan fill="#B45309" font-weight="bold">版！</tspan></tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">03 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">同余最短路</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">残差图建图规则：把加减凑数变成最短路松弛</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 33 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">22 / 53</tspan></tspan></text>
+  </g>
+  <g id="rg-def" data-pptx-bounds="64 152 1152 150">
+    <rect x="64" y="152" width="1152" height="150" rx="16" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.4" />
+    <rect x="64" y="164" width="5" height="126" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <circle cx="112" cy="192" r="22" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="112" y="198" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="112" dy="0"><tspan fill="#6D28D9" font-weight="bold">定义</tspan></tspan></text>
+    <text x="148" y="200.4375" font-size="22.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="148" dy="0"><tspan fill="#1B3550" font-weight="bold">状态</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="22" font-weight="bold">dis[r]</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">的严格数学含义</tspan></tspan></text>
+    <text x="90" y="240.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="90" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-size="18.5" font-weight="bold">dis[r]</tspan><tspan fill="#1B3550"> = </tspan><tspan fill="#1B3550">仅使用</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5" font-weight="bold">+y</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">和</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5" font-weight="bold">+z</tspan><tspan fill="#1B3550">（等价于</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5">+x, +y, +z</tspan><tspan fill="#1B3550">）能凑出的、满足</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5" font-weight="bold">d mod x = r</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">的</tspan><tspan fill="#1B3550" font-weight="bold">最小非负偏移量</tspan><tspan fill="#1B3550">。</tspan></tspan><tspan x="90" dy="27.74" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">初始时在</tspan><tspan fill="#1B3550"> 1 </tspan><tspan fill="#1B3550">楼（偏移量</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5">0</tspan><tspan fill="#1B3550">），故</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5" font-weight="bold">dis[0] = 0</tspan><tspan fill="#1B3550">，其余</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5">dis[r] = INF</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+  </g>
+  <g id="rg-step-0" data-pptx-bounds="64 330 368 232">
+    <rect x="64" y="330" width="368" height="232" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="330" width="336" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="104" cy="370" r="18" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="104" y="376.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="136" y="378.0625" font-size="21.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="136" dy="0"><tspan fill="#1B3550" font-weight="bold">建立</tspan><tspan fill="#1B3550" font-weight="bold"> x </tspan><tspan fill="#1B3550" font-weight="bold">个顶点</tspan></tspan></text>
+    <text x="86" y="433.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="86" dy="0"><tspan fill="#526A85">编号为</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">0, 1, ..., x - 1</tspan></tspan><tspan x="86" dy="28.675" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">代表除以</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">x</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">的所有余数</tspan></tspan></text>
+    <g id="preset-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="434 434 20 24" fill="#4A90E2" stroke="none">
+      <path d="M 434 440 L 444 440 L 444 434 L 454 446 L 444 458 L 444 452 L 434 452 Z" />
+    </g>
+  </g>
+  <g id="rg-step-1" data-pptx-bounds="456 330 368 232">
+    <rect x="456" y="330" width="368" height="232" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="472" y="330" width="336" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="496" cy="370" r="18" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="496" y="376.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="496" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">2</tspan></tspan></text>
+    <text x="528" y="378.0625" font-size="21.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="528" dy="0"><tspan fill="#1B3550" font-weight="bold">每个点连</tspan><tspan fill="#1B3550" font-weight="bold"> 2 </tspan><tspan fill="#1B3550" font-weight="bold">条有向边</tspan></tspan></text>
+    <text x="478" y="433.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="478" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-size="18">u </tspan><tspan fill="#2563EB" font-size="18">→</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18"> (u + y) % x</tspan><tspan fill="#526A85">，边权</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">y</tspan></tspan><tspan x="478" dy="28.675" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan font-family="Menlo" fill="#2563EB" font-size="18">u </tspan><tspan fill="#2563EB" font-size="18">→</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18"> (u + z) % x</tspan><tspan fill="#526A85">，边权</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">z</tspan></tspan></text>
+    <g id="preset-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="826 434 20 24" fill="#4A90E2" stroke="none">
+      <path d="M 826 440 L 836 440 L 836 434 L 846 446 L 836 458 L 836 452 L 826 452 Z" />
+    </g>
+  </g>
+  <g id="rg-step-2" data-pptx-bounds="848 330 368 232">
+    <rect x="848" y="330" width="368" height="232" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="864" y="330" width="336" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="888" cy="370" r="18" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="888" y="376.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="888" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">3</tspan></tspan></text>
+    <text x="920" y="378.0625" font-size="21.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="920" dy="0"><tspan fill="#1B3550" font-weight="bold">从源点</tspan><tspan fill="#1B3550" font-weight="bold"> 0 </tspan><tspan fill="#1B3550" font-weight="bold">跑</tspan><tspan fill="#1B3550" font-weight="bold"> Dijkstra</tspan></tspan></text>
+    <text x="870" y="433.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="870" dy="0"><tspan fill="#526A85">边权</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">y, z &gt; 0</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">全非负</tspan></tspan><tspan x="870" dy="28.675" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">完美满足贪心松弛条件！</tspan></tspan></text>
+  </g>
+  <g id="rg-tip" data-pptx-bounds="64 592 1152 56">
+    <rect x="64" y="592" width="1152" height="56" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="600" width="5" height="40" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="626.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">思考题：为什么不需要在图里连</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">+x</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">的边？因为</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">+x</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">不改变余数</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">r</tspan><tspan fill="#2563EB" font-weight="bold">，而且权值</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">&gt; 0</tspan><tspan fill="#2563EB" font-weight="bold">，对最小</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">dis[r]</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">毫无贡献！</tspan></tspan></text>
+  </g>
+</svg>

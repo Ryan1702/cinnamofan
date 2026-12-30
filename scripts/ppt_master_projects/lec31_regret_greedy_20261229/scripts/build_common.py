@@ -1,0 +1,153 @@
+"""Shared constants and verified C++17 source listings for Lecture 31."""
+
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+PROJECTS_ROOT = Path(__file__).resolve().parents[2]
+PROJ = Path(__file__).resolve().parents[1]
+if str(PROJECTS_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECTS_ROOT))
+
+import cinnamo_svg as C  # noqa: E402
+
+OUT = PROJ / "svg_output"
+TOTAL = 42
+FOOTER_LABEL = "CinnamoFan · C++ 算法竞赛课程 · 第 31 讲"
+
+# Verified C++17 source: 洛谷 P2949《Work Scheduling》(40 lines, 0 warnings)
+P2949_CODE = [
+    "#include <bits/stdc++.h>",
+    "#define Maxn 100000",
+    "using namespace std;",
+    "typedef long long ll;",
+    "struct node",
+    "{",
+    "    ll d, p;",
+    "} a[Maxn + 5];",
+    "bool cmp(node x, node y)",
+    "{",
+    "    return x.d < y.d;",
+    "}",
+    "int main()",
+    "{",
+    "    ios::sync_with_stdio(false);",
+    "    cin.tie(0);",
+    "    int n;",
+    "    cin >> n;",
+    "    for (int i = 1; i <= n; i++)",
+    "        cin >> a[i].d >> a[i].p;",
+    "    sort(a + 1, a + n + 1, cmp);",
+    "    priority_queue<ll, vector<ll>, greater<ll>> q;",
+    "    ll ans = 0;",
+    "    for (int i = 1; i <= n; i++)",
+    "    {",
+    "        if ((ll)q.size() < a[i].d)",
+    "        {",
+    "            q.push(a[i].p);",
+    "            ans += a[i].p;",
+    "        }",
+    "        else if (!q.empty() && a[i].p > q.top())",
+    "        {",
+    "            ans += a[i].p - q.top();",
+    "            q.pop();",
+    "            q.push(a[i].p);",
+    "        }",
+    "    }",
+    "    cout << ans << '\\n';",
+    "    return 0;",
+    "}",
+]
+
+# Verified C++17 source: CF 865D《Buy Low Sell High》(26 lines, 0 warnings)
+CF865D_CODE = [
+    "#include <bits/stdc++.h>",
+    "using namespace std;",
+    "typedef long long ll;",
+    "int main()",
+    "{",
+    "    ios::sync_with_stdio(false);",
+    "    cin.tie(0);",
+    "    int n;",
+    "    cin >> n;",
+    "    priority_queue<ll, vector<ll>, greater<ll>> q;",
+    "    ll ans = 0;",
+    "    for (int i = 1; i <= n; i++)",
+    "    {",
+    "        ll p;",
+    "        cin >> p;",
+    "        if (!q.empty() && p > q.top())",
+    "        {",
+    "            ans += p - q.top();",
+    "            q.pop();",
+    "            q.push(p);",
+    "        }",
+    "        q.push(p);",
+    "    }",
+    "    cout << ans << '\\n';",
+    "    return 0;",
+    "}",
+]
+
+# Verified C++17 source: 洛谷 P1484《种树》(58 lines, 0 warnings)
+P1484_CODE = [
+    "#include <bits/stdc++.h>",
+    "#define Maxn 500000",
+    "#define INF 1000000000000000LL",
+    "using namespace std;",
+    "typedef long long ll;",
+    "struct node",
+    "{",
+    "    ll val;",
+    "    int id;",
+    "    bool operator < (const node &b) const",
+    "    {",
+    "        return val < b.val;",
+    "    }",
+    "};",
+    "ll a[Maxn + 5];",
+    "int pre[Maxn + 5], nex[Maxn + 5];",
+    "bool vis[Maxn + 5];",
+    "int main()",
+    "{",
+    "    ios::sync_with_stdio(false);",
+    "    cin.tie(0);",
+    "    int n, k;",
+    "    cin >> n >> k;",
+    "    priority_queue<node> q;",
+    "    for (int i = 1; i <= n; i++)",
+    "    {",
+    "        cin >> a[i];",
+    "        pre[i] = i - 1;",
+    "        nex[i] = i + 1;",
+    "        q.push({a[i], i});",
+    "    }",
+    "    a[0] = -INF;",
+    "    a[n + 1] = -INF;",
+    "    pre[0] = 0;",
+    "    nex[n + 1] = n + 1;",
+    "    ll ans = 0;",
+    "    for (int cnt = 1; cnt <= k; cnt++)",
+    "    {",
+    "        while (!q.empty() && vis[q.top().id])",
+    "            q.pop();",
+    "        if (q.empty() || q.top().val <= 0)",
+    "            break;",
+    "        node cur = q.top();",
+    "        q.pop();",
+    "        int x = cur.id;",
+    "        ans += cur.val;",
+    "        int L = pre[x], R = nex[x];",
+    "        a[x] = a[L] + a[R] - a[x];",
+    "        vis[L] = vis[R] = true;",
+    "        pre[x] = pre[L];",
+    "        nex[x] = nex[R];",
+    "        nex[pre[x]] = x;",
+    "        pre[nex[x]] = x;",
+    "        q.push({a[x], x});",
+    "    }",
+    "    cout << ans << '\\n';",
+    "    return 0;",
+    "}",
+]

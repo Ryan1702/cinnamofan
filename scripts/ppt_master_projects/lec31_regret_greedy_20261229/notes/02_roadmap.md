@@ -1,0 +1,1 @@
+介绍本讲四步学习路线：先建立直觉与两大范式，再依次拆解洛谷 P2949《Work Scheduling》、CF 865D《Buy Low Sell High》、洛谷 P1484《种树》三道经典母题。

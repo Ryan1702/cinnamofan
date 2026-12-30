@@ -1,0 +1,1 @@
+这张流程图展示了对拍四件套的自动化闭环：gen.cpp 生成输入 in.txt，分别喂给暴力 brute.cpp 和正解 sol.cpp，再用 diff -bB 比对 ans.txt 与 out.txt。绿灯自动进入下一轮，红灯立刻冻结现场打印反例并 exit 1。

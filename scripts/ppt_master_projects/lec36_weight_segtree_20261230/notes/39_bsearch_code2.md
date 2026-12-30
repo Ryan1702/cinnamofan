@@ -1,0 +1,1 @@
+展示 seg_bsearch 源码第 19–36 行：单点修改 update 与回溯 pushup，并说明兼容区间修改只需补 pushdown。

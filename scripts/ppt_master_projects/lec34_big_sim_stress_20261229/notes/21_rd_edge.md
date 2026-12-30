@@ -1,0 +1,1 @@
+总结递归下降最关键的三个边界：第一，一元负号写在 parseFactor 开头递归调用自身，自动通吃 --5 和 -(3+4)；第二，加减乘除用 while 循环而非右递归，保证左结合性；第三，到处调 skipSpace 并对 isdigit 强转 unsigned char。

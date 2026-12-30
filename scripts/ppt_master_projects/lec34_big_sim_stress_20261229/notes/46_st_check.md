@@ -1,0 +1,1 @@
+左边是 macOS 与 Linux 通用的 check.sh 脚本（使用 diff -bB 避开 macOS BSD diff 不支持 -Z 的坑）。右边是我们故意给 sol.cpp 埋下「漏加负数」bug 后的真实运行截图，仅 0.02 秒就在第 2 组数据当场捕获预期 41、实际 49 的最小反例！

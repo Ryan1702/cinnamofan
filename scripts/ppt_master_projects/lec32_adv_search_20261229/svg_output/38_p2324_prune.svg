@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+    <marker id="marker-3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#E86CA0" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">05 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">母题三</tspan><tspan fill="#2563EB" font-weight="bold"> P2324</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">两大提速剪枝：估价截断</tspan><tspan fill="#1B3550" font-weight="bold"> + </tspan><tspan fill="#1B3550" font-weight="bold">禁止立刻回头跳</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="pr-top" data-pptx-bounds="64 156 1152 240">
+    <rect x="64" y="156" width="1152" height="240" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="156" width="1120" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <text x="640" y="195" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#1B3550" font-weight="bold">在</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="19.5" font-weight="bold">dfs(step, x, y, px, py)</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">中连续设三道关卡：</tspan></tspan></text>
+    <rect x="92" y="232" width="240" height="96" rx="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="212" y="272.5375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="212" dy="0"><tspan fill="#2563EB" font-weight="bold">进入当前状态</tspan></tspan></text>
+    <text x="212" y="305.2" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="212" dy="0"><tspan fill="#526A85">已跳</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.5">step</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">步，计算</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.5">h</tspan></tspan></text>
+    <rect x="390" y="232" width="230" height="96" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="505" y="272.5375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="505" dy="0"><tspan fill="#047857" font-weight="bold">关卡</tspan><tspan fill="#047857" font-weight="bold"> 1 </tspan><tspan fill="#047857" font-weight="bold">·</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">命中目标</tspan></tspan></text>
+    <text x="505" y="305.2" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="505" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-size="15.5">if (h == 0)</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">标记</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.5">ok</tspan></tspan></text>
+    <rect x="678" y="232" width="250" height="96" rx="14" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="803" y="272.5375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="803" dy="0"><tspan fill="#BE2E6B" font-weight="bold">关卡</tspan><tspan fill="#BE2E6B" font-weight="bold"> 2 </tspan><tspan fill="#BE2E6B" font-weight="bold">·</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">估价截断</tspan></tspan></text>
+    <text x="803" y="305.2" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="803" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-size="15.5">step + h &gt; lim</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">秒剪</tspan><tspan fill="#526A85">!</tspan></tspan></text>
+    <rect x="986" y="232" width="200" height="96" rx="14" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
+    <text x="1086" y="272.5375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1086" dy="0"><tspan fill="#B45309" font-weight="bold">关卡</tspan><tspan fill="#B45309" font-weight="bold"> 3 </tspan><tspan fill="#B45309" font-weight="bold">·</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan fill="#B45309" font-weight="bold">禁回头</tspan></tspan></text>
+    <text x="1086" y="305.2" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1086" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-size="15.5">(nx,ny) != (px,py)</tspan></tspan></text>
+    <line x1="332" y1="280" x2="388" y2="280" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="620" y1="280" x2="676" y2="280" fill="none" stroke="#10B981" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <line x1="928" y1="280" x2="984" y2="280" fill="none" stroke="#E86CA0" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-3)" />
+    <text x="640" y="369.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#526A85">注意顺序：</tspan><tspan fill="#526A85" font-weight="bold">先判</tspan><tspan fill="#526A85" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">h == 0</tspan><tspan fill="#526A85" font-weight="bold"> </tspan><tspan fill="#526A85" font-weight="bold">再判</tspan><tspan fill="#526A85" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">step + h &gt; lim</tspan><tspan fill="#526A85">（其实</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">step &lt;= lim</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">时二者等价，先判更直观）。</tspan></tspan></text>
+  </g>
+  <g id="pr-l" data-pptx-bounds="64 420 564 224">
+    <rect x="64" y="420" width="564" height="224" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="432" width="5" height="200" rx="2.5" fill="#E86CA0" stroke="none" />
+    <circle cx="105" cy="457" r="17" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="105" y="463.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="105" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">1</tspan></tspan></text>
+    <text x="136" y="464.875" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="136" dy="0"><tspan fill="#1B3550" font-weight="bold">回溯现场别忘了“二次交换”</tspan></tspan></text>
+    <text x="88" y="506.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="506.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-size="17">swap(a[x][y], a[nx][ny]);</tspan></tspan></text>
+    <text x="88" y="540.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="540.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-size="17">dfs(step + 1, nx, ny, x, y);</tspan></tspan></text>
+    <text x="88" y="574.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="574.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-size="17">swap(a[x][y], a[nx][ny]);</tspan><tspan fill="#1B3550">（务必还原！）</tspan></tspan></text>
+  </g>
+  <g id="pr-r" data-pptx-bounds="652 420 564 224">
+    <rect x="652" y="420" width="564" height="224" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="652" y="432" width="5" height="200" rx="2.5" fill="#F59E0B" stroke="none" />
+    <circle cx="693" cy="457" r="17" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
+    <text x="693" y="463.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="693" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">2</tspan></tspan></text>
+    <text x="724" y="464.875" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="724" dy="0"><tspan fill="#1B3550" font-weight="bold">禁回头步把分支因子从</tspan><tspan fill="#1B3550" font-weight="bold"> 8 </tspan><tspan fill="#1B3550" font-weight="bold">降到</tspan><tspan fill="#1B3550" font-weight="bold"> 7</tspan></tspan></text>
+    <text x="676" y="506.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#F59E0B" font-weight="bold">•</tspan></tspan></text>
+    <text x="692.6" y="506.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="692.6" dy="0"><tspan fill="#1B3550">刚从</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">(px, py)</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">跳过来，立刻跳回去纯属浪费</tspan><tspan fill="#1B3550"> 2 </tspan><tspan fill="#1B3550">步。</tspan></tspan></text>
+    <text x="676" y="540.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#F59E0B" font-weight="bold">•</tspan></tspan></text>
+    <text x="692.6" y="540.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="692.6" dy="0"><tspan fill="#1B3550">在深度</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">15</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">时，</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">7</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17" baseline-shift="super">15</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">比</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">8</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17" baseline-shift="super">15</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">小整整</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550" font-weight="bold">7.4 </tspan><tspan fill="#1B3550" font-weight="bold">倍</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <text x="676" y="574.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#F59E0B" font-weight="bold">•</tspan></tspan></text>
+    <text x="692.6" y="574.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="692.6" dy="0"><tspan fill="#1B3550">还能在找到</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">ok = true</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">后</tspan><tspan fill="#1B3550" font-weight="bold">立刻</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17" font-weight="bold">return</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">止损。</tspan></tspan></text>
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 32 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">38 / 50</tspan></tspan></text>
+  </g>
+</svg>

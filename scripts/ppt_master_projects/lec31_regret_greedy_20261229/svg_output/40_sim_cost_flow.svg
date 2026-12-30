@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+    <marker id="marker-3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#F59E0B" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">06 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">进阶衔接</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">进阶视野：反悔贪心</tspan><tspan fill="#1B3550" font-weight="bold"> = </tspan><tspan fill="#1B3550" font-weight="bold">模拟费用流的特例</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="mcmf-viz" data-pptx-bounds="64 152 1152 248">
+    <rect x="64" y="152" width="1152" height="248" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="1120" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <text x="90" y="186.575" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="90" dy="0"><tspan fill="#1B3550" font-weight="bold">网络流里最小费用最大流每次找最短增广路，通过</tspan><tspan fill="#1B3550" font-weight="bold">反向负权残量边</tspan><tspan fill="#1B3550" font-weight="bold">实现退流反悔：</tspan></tspan></text>
+    <rect x="92" y="232" width="286" height="86" rx="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" id="m1" />
+    <text x="235" y="269.0375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="235" dy="0"><tspan fill="#2563EB" font-weight="bold">直接替换堆（</tspan><tspan fill="#2563EB" font-weight="bold">P2949</tspan><tspan fill="#2563EB" font-weight="bold">）</tspan></tspan></text>
+    <text x="235" y="298.2" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="235" dy="0"><tspan fill="#526A85">退掉最便宜旧任务</tspan></tspan></text>
+    <rect x="92" y="326" width="286" height="56" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" id="m2" />
+    <text x="235" y="360.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="235" dy="0"><tspan fill="#047857" font-weight="bold">假卖出</tspan><tspan fill="#047857" font-weight="bold"> / </tspan><tspan fill="#047857" font-weight="bold">链表合并</tspan></tspan></text>
+    <rect x="466" y="254" width="320" height="96" rx="14" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" id="m-mid" />
+    <text x="626" y="294.9125" font-size="19.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="626" dy="0"><tspan fill="#6D28D9" font-weight="bold">本质统一：反向残量边</tspan></tspan></text>
+    <text x="626" y="327.3875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="626" dy="0"><tspan fill="#526A85">负代价票退流</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">·</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">堆加速找最值</tspan></tspan></text>
+    <rect x="874" y="254" width="308" height="96" rx="14" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" id="m-end" />
+    <text x="1028" y="294.9125" font-size="19.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1028" dy="0"><tspan fill="#B45309" font-weight="bold">模拟费用流（</tspan><tspan fill="#B45309" font-weight="bold">NOI </tspan><tspan fill="#B45309" font-weight="bold">级）</tspan></tspan></text>
+    <text x="1028" y="327.3875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1028" dy="0"><tspan fill="#526A85">简单图上的</tspan><tspan fill="#526A85"> O(n log n) </tspan><tspan fill="#526A85">费用流</tspan></tspan></text>
+    <g id="connector-1" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="bentConnector3" data-pptx-frame="378 275 88 27" data-pptx-start-shape-id="m1" data-pptx-start-site="3" data-pptx-end-shape-id="m-mid" data-pptx-end-site="1" fill="none" stroke="#4A90E2" stroke-width="2.4">
+      <path d="M 378 275 L 422 275 L 422 302 L 466 302" marker-end="url(#marker-1)" />
+    </g>
+    <g id="connector-2" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="bentConnector3" data-pptx-frame="378 302 88 52" data-pptx-start-shape-id="m2" data-pptx-start-site="3" data-pptx-end-shape-id="m-mid" data-pptx-end-site="1" fill="none" stroke="#10B981" stroke-width="2.4" transform="matrix(1 0 0 -1 0 656)">
+      <path d="M 378 302 L 422 302 L 422 354 L 466 354" marker-end="url(#marker-2)" />
+    </g>
+    <g id="connector-3" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="786 302 88 0" data-pptx-start-shape-id="m-mid" data-pptx-start-site="3" data-pptx-end-shape-id="m-end" data-pptx-end-site="1" fill="none" stroke="#F59E0B" stroke-width="2.6">
+      <path d="M 786 302 L 874 302" marker-end="url(#marker-3)" />
+    </g>
+  </g>
+  <g id="mcmf-n1" data-pptx-bounds="64 424 368 152">
+    <rect x="64" y="424" width="368" height="152" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="436" width="5" height="128" rx="2.5" fill="#4A90E2" stroke="none" />
+    <circle cx="97" cy="455" r="15" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="97" y="461.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="97" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="126" y="461.9375" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="126" dy="0"><tspan fill="#1B3550" font-weight="bold">洛谷</tspan><tspan fill="#1B3550" font-weight="bold"> P4053</tspan><tspan fill="#1B3550" font-weight="bold">《建筑抢修》</tspan></tspan></text>
+    <text x="82" y="502.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="332"><tspan x="82" dy="0"><tspan fill="#526A85">P2949 </tspan><tspan fill="#526A85">对偶题：尽量修更多建筑，</tspan></tspan><tspan x="82" dy="23.12" data-paragraph-join-space="0"><tspan fill="#526A85">改用</tspan><tspan fill="#526A85" font-weight="bold">大根堆</tspan><tspan fill="#526A85">退掉耗时最长的旧建筑。</tspan></tspan></text>
+  </g>
+  <g id="mcmf-n2" data-pptx-bounds="456 424 368 152">
+    <rect x="456" y="424" width="368" height="152" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="456" y="436" width="5" height="128" rx="2.5" fill="#10B981" stroke="none" />
+    <circle cx="489" cy="455" r="15" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="489" y="461.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="489" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <text x="518" y="461.9375" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="518" dy="0"><tspan fill="#1B3550" font-weight="bold">洛谷</tspan><tspan fill="#1B3550" font-weight="bold"> P3620</tspan><tspan fill="#1B3550" font-weight="bold">《数据备份》</tspan></tspan></text>
+    <text x="474" y="502.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="332"><tspan x="474" dy="0"><tspan fill="#526A85">选</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">k</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">对相邻办公楼连线使总长最小，</tspan></tspan><tspan x="474" dy="23.12" data-paragraph-join-space="0"><tspan fill="#526A85">差分数组转化后就是</tspan><tspan fill="#526A85" font-weight="bold">最小和版</tspan><tspan fill="#526A85" font-weight="bold"> P1484</tspan><tspan fill="#526A85">！</tspan></tspan></text>
+  </g>
+  <g id="mcmf-n3" data-pptx-bounds="848 424 368 152">
+    <rect x="848" y="424" width="368" height="152" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="848" y="436" width="5" height="128" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <circle cx="881" cy="455" r="15" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="881" y="461.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="881" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">3</tspan></tspan></text>
+    <text x="910" y="461.9375" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="910" dy="0"><tspan fill="#1B3550" font-weight="bold">CF 730I</tspan><tspan fill="#1B3550" font-weight="bold">《双组分配》</tspan></tspan></text>
+    <text x="866" y="502.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="332"><tspan x="866" dy="0"><tspan fill="#526A85">编程组</tspan><tspan fill="#526A85"> + </tspan><tspan fill="#526A85">体育组双集合分配，</tspan></tspan><tspan x="866" dy="23.12" data-paragraph-join-space="0"><tspan fill="#526A85">维护</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85" font-weight="bold">3 </tspan><tspan fill="#526A85" font-weight="bold">个堆</tspan><tspan fill="#526A85">协同反悔跨组调整。</tspan></tspan></text>
+  </g>
+  <g id="mcmf-tip" data-pptx-bounds="64 598 1152 54">
+    <rect x="64" y="598" width="1152" height="54" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="38" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="631.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">长线收获：今天打下的反悔直觉，正是未来省选</tspan><tspan fill="#6D28D9" font-weight="bold">/NOI </tspan><tspan fill="#6D28D9" font-weight="bold">模拟费用流（如《老鼠进洞》《雪地》）</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">的敲门砖！</tspan></tspan></text>
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 31 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">40 / 42</tspan></tspan></text>
+  </g>
+</svg>

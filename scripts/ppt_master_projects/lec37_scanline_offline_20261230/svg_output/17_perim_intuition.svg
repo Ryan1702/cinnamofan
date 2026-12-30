@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">06 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">矩形周长并</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">周长拆解直觉：所有竖边长度</tspan><tspan fill="#1B3550" font-weight="bold"> + </tspan><tspan fill="#1B3550" font-weight="bold">所有横边长度</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 37 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">17 / 47</tspan></tspan></text>
+  </g>
+  <g id="s17-l" data-pptx-bounds="64 152 560 422">
+    <rect x="64" y="152" width="560" height="422" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="528" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <rect x="88" y="172" width="236" height="32" rx="16" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="206" y="194" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="206" dy="0"><tspan fill="#2563EB" font-weight="bold">同一遍扫线，同时算两种边</tspan></tspan></text>
+    <rect x="136" y="328" width="224" height="126" fill="#EBF4FF" stroke="none" />
+    <rect x="248" y="250" width="224" height="126" fill="#EBF4FF" stroke="none" />
+    <line x1="136" y1="328" x2="136" y2="454" fill="none" stroke="#2563EB" stroke-width="4.5" stroke-opacity="1" />
+    <line x1="248" y1="250" x2="248" y2="328" fill="none" stroke="#2563EB" stroke-width="4.5" stroke-opacity="1" />
+    <line x1="360" y1="376" x2="360" y2="454" fill="none" stroke="#2563EB" stroke-width="4.5" stroke-opacity="1" />
+    <line x1="472" y1="250" x2="472" y2="376" fill="none" stroke="#2563EB" stroke-width="4.5" stroke-opacity="1" />
+    <line x1="136" y1="328" x2="248" y2="328" fill="none" stroke="#E86CA0" stroke-width="4.5" stroke-opacity="1" />
+    <line x1="248" y1="250" x2="472" y2="250" fill="none" stroke="#E86CA0" stroke-width="4.5" stroke-opacity="1" />
+    <line x1="136" y1="454" x2="360" y2="454" fill="none" stroke="#E86CA0" stroke-width="4.5" stroke-opacity="1" />
+    <line x1="360" y1="376" x2="472" y2="376" fill="none" stroke="#E86CA0" stroke-width="4.5" stroke-opacity="1" />
+    <rect x="214" y="479" width="180" height="30" rx="15" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="304" y="500" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="304" dy="0"><tspan fill="#2563EB" font-weight="bold">竖边</tspan><tspan fill="#2563EB" font-weight="bold"> = </tspan><tspan fill="#2563EB" font-weight="bold">蓝色总长</tspan></tspan></text>
+    <rect x="214" y="213" width="180" height="30" rx="15" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="304" y="234" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="304" dy="0"><tspan fill="#BE2E6B" font-weight="bold">横边</tspan><tspan fill="#BE2E6B" font-weight="bold"> = </tspan><tspan fill="#BE2E6B" font-weight="bold">粉色总长</tspan></tspan></text>
+  </g>
+  <g id="s17-r" data-pptx-bounds="656 152 560 422">
+    <rect x="656" y="152" width="560" height="200" rx="16" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.4" />
+    <rect x="656" y="164" width="5" height="176" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="684" y="189" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="684" dy="0"><tspan fill="#2563EB" font-weight="bold">① </tspan><tspan fill="#2563EB" font-weight="bold">竖边贡献（长度变化量）</tspan></tspan></text>
+    <text x="684" y="227.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="504"><tspan x="684" dy="0"><tspan fill="#1B3550">每次扫过一条竖边后，覆盖总长</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">len[1]</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">发生多少净变化，</tspan></tspan><tspan x="684" dy="25.2" data-paragraph-join-space="0"><tspan fill="#1B3550">就多了多长的</tspan><tspan fill="#1B3550" font-weight="bold">竖直外轮廓</tspan><tspan fill="#1B3550">：</tspan></tspan><tspan x="684" dy="25.2" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">ans += |len[1] - lastLen|</tspan></tspan></text>
+    <rect x="656" y="372" width="560" height="202" rx="16" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.4" />
+    <rect x="656" y="384" width="5" height="178" rx="2.5" fill="#E86CA0" stroke="none" />
+    <text x="684" y="409" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="684" dy="0"><tspan fill="#BE2E6B" font-weight="bold">② </tspan><tspan fill="#BE2E6B" font-weight="bold">横边贡献（成对水平边）</tspan></tspan></text>
+    <text x="684" y="447.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="504"><tspan x="684" dy="0"><tspan fill="#1B3550">在间隙</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">dx = x</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" baseline-shift="sub">i+1</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5"> - x</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" baseline-shift="sub">i</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">内，直尺上有</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">seg[1]</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">段互不相连</tspan></tspan><tspan x="684" dy="25.2" data-paragraph-join-space="0"><tspan fill="#1B3550">的连续覆盖区间，每段上下各</tspan><tspan fill="#1B3550"> 1 </tspan><tspan fill="#1B3550">条横边：</tspan></tspan><tspan x="684" dy="25.2" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">ans += 2 </tspan><tspan fill="#2563EB" font-size="17.5" font-weight="bold">×</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold"> seg[1] </tspan><tspan fill="#2563EB" font-size="17.5" font-weight="bold">×</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold"> dx</tspan></tspan></text>
+  </g>
+  <g id="s17-call" data-pptx-bounds="64 598 1152 56">
+    <rect x="64" y="598" width="1152" height="56" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="40" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="633.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">核心难题：横边数量</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#6D28D9" font-size="18.5" font-weight="bold">seg[1]</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">无法只靠</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#6D28D9" font-size="18.5" font-weight="bold">len[1]</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">推出来，必须学会「区间合并」技巧！</tspan></tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.5" markerHeight="1.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#526A85" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">09 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">图解拆解</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">四象限容斥：把任意矩形拆成</tspan><tspan fill="#1B3550" font-weight="bold"> 4 </tspan><tspan fill="#1B3550" font-weight="bold">个前缀查询</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 37 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">34 / 47</tspan></tspan></text>
+  </g>
+  <g id="s34-diag" data-pptx-bounds="64 150 620 426">
+    <rect x="64" y="150" width="620" height="426" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="88" y="168" width="250" height="32" rx="16" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="213" y="190" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="213" dy="0"><tspan fill="#2563EB" font-weight="bold">目标矩形：</tspan><tspan fill="#2563EB" font-weight="bold">[a, c] </tspan><tspan fill="#2563EB" font-weight="bold">×</tspan><tspan fill="#2563EB" font-weight="bold"> [b, d]</tspan></tspan></text>
+    <line x1="136" y1="496" x2="626" y2="496" fill="none" stroke="#526A85" stroke-width="2" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="136" y1="496" x2="136" y2="216" fill="none" stroke="#526A85" stroke-width="2" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="136" y="266" width="176" height="114" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.4" />
+    <rect x="312" y="380" width="230" height="116" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.4" />
+    <rect x="136" y="380" width="176" height="116" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.4" />
+    <rect x="312" y="266" width="230" height="114" fill="#ECFDF5" stroke="#10B981" stroke-width="2.6" />
+    <text x="427" y="318.05" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="427" dy="0"><tspan fill="#047857" font-weight="bold">目标区</tspan></tspan><tspan x="427" dy="23.4" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#047857" font-weight="bold">+1 (c, d)</tspan></tspan></text>
+    <text x="224" y="318.4625" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="224" dy="0"><tspan fill="#BE2E6B" font-weight="bold">多减上左</tspan></tspan><tspan x="224" dy="21.45" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#BE2E6B" font-weight="bold">-1 (a-1, d)</tspan></tspan></text>
+    <text x="427" y="433.4625" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="427" dy="0"><tspan fill="#BE2E6B" font-weight="bold">多减右下</tspan></tspan><tspan x="427" dy="21.45" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#BE2E6B" font-weight="bold">-1 (c, b-1)</tspan></tspan></text>
+    <text x="224" y="433.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="224" dy="0"><tspan fill="#B45309" font-weight="bold">补回左下</tspan></tspan><tspan x="224" dy="20.8" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#B45309" font-weight="bold">+1 (a-1, b-1)</tspan></tspan></text>
+    <text x="312" y="517.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="312" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">a-1</tspan></tspan></text>
+    <text x="542" y="517.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="542" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">c</tspan></tspan></text>
+    <text x="128" y="383.6" font-size="16" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="128" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">b-1</tspan></tspan></text>
+    <text x="128" y="269.6" font-size="16" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="128" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">d</tspan></tspan></text>
+  </g>
+  <g id="s34-r" data-pptx-bounds="704 150 512 426">
+    <rect x="704" y="150" width="512" height="426" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="720" y="150" width="480" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="740.5" cy="180.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="740.5" y="186.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="740.5" dy="0"><tspan fill="#047857" font-weight="bold">∑</tspan></tspan></text>
+    <text x="771" y="188.75" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="771" dy="0"><tspan fill="#1B3550" font-weight="bold">公式与事件拆解</tspan></tspan></text>
+    <rect x="728" y="215" width="464" height="96" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.4" />
+    <text x="960" y="257.45" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="960" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">ans = F(c, d) - F(a-1, d)</tspan></tspan><tspan x="960" dy="24.975" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan font-family="Menlo" fill="#047857" font-weight="bold">- F(c, b-1) + F(a-1, b-1)</tspan></tspan></text>
+    <text x="728" y="348.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="728" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="745.1" y="348.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="745.1" dy="0"><tspan fill="#1B3550">定义</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">F(X, Y)</tspan><tspan fill="#1B3550"> = </tspan><tspan fill="#1B3550">横</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#2563EB" font-size="17.5">≤</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5"> X</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">且纵</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#2563EB" font-size="17.5">≤</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5"> Y</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">的点数</tspan></tspan></text>
+    <text x="728" y="384.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="728" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="745.1" y="384.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="446.9"><tspan x="745.1" dy="0"><tspan fill="#1B3550">每条询问生成</tspan><tspan fill="#1B3550"> 4 </tspan><tspan fill="#1B3550">个事件：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">{x, y, type=1, id,</tspan></tspan><tspan x="745.1" dy="24.5" data-paragraph-join-space="1"><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">sgn}</tspan></tspan></text>
+    <text x="728" y="442.9" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="728" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="745.1" y="442.9" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="745.1" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">sgn</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">分别为</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">+1, -1, -1, +1</tspan></tspan></text>
+    <text x="728" y="479.4" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="728" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="745.1" y="479.4" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="446.9"><tspan x="745.1" dy="0"><tspan fill="#1B3550">即使</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">a = 0</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">使</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">a - 1 = -1</tspan><tspan fill="#1B3550">，也不越界——</tspan><tspan fill="#1B3550">BIT </tspan><tspan fill="#1B3550">查询</tspan></tspan><tspan x="745.1" dy="24.5" data-paragraph-join-space="0"><tspan fill="#1B3550">自然返</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">0</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+  </g>
+  <g id="s34-call" data-pptx-bounds="64 598 1152 56">
+    <rect x="64" y="598" width="1152" height="56" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="40" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="632.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">小技巧：离散化</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">y</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">时，只需要把点的</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">y</tspan><tspan fill="#2563EB" font-weight="bold">、询问的</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">d</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">和</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">b - 1</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">放进</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">raw[]</tspan><tspan fill="#2563EB" font-weight="bold">，省一半排序时间！</tspan></tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">08 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">手推演练</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">P2607 </tspan><tspan fill="#1B3550" font-weight="bold">样例手推：</tspan><tspan fill="#1B3550" font-weight="bold">3 </tspan><tspan fill="#1B3550" font-weight="bold">节点环</tspan><tspan fill="#1B3550" font-weight="bold"> w=[10, 20, 30]</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 38 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">25 / 35</tspan></tspan></text>
+  </g>
+  <g id="s25-diag" data-pptx-bounds="64 152 560 422">
+    <rect x="64" y="152" width="560" height="422" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="88" y="172" width="240" height="32" rx="16" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="208" y="194" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="208" dy="0"><tspan fill="#047857" font-weight="bold">断开环边</tspan><tspan fill="#047857" font-weight="bold"> (1, 3) </tspan><tspan fill="#047857" font-weight="bold">变普通链</tspan></tspan></text>
+    <line x1="228.84719011" y1="303.97378327" x2="315.15280989" y2="256.02621673" fill="none" stroke="#4A90E2" stroke-width="2.8" stroke-opacity="1" />
+    <line x1="372.84719011" y1="256.02621673" x2="459.15280989" y2="303.97378327" fill="none" stroke="#4A90E2" stroke-width="2.8" stroke-opacity="1" />
+    <line x1="233" y1="320" x2="455" y2="320" fill="none" stroke="#E86CA0" stroke-width="2.8" stroke-dasharray="6 4" stroke-opacity="1" />
+    <circle cx="200" cy="320" r="32" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="200" y="326" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="200" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1(10)</tspan></tspan></text>
+    <circle cx="344" cy="240" r="32" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="344" y="246" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">2(20)</tspan></tspan></text>
+    <circle cx="488" cy="320" r="32" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="488" y="326" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="488" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">3(30)</tspan></tspan></text>
+    <rect x="266" y="334" width="156" height="28" rx="14" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="344" y="354" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#BE2E6B" font-weight="bold">banEdge (1, 3)</tspan></tspan></text>
+    <text x="344" y="449.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#526A85">屏蔽</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">(1, 3)</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">后只剩链</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">1 </tspan><tspan fill="#2563EB" font-size="17.5">—</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5"> 2 </tspan><tspan fill="#2563EB" font-size="17.5">—</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5"> 3</tspan><tspan fill="#526A85">，</tspan></tspan><tspan x="344" dy="25.2" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">可放心跑标准「没有上司的舞会」树形独立集！</tspan></tspan></text>
+  </g>
+  <g id="s25-tbl" data-pptx-bounds="656 152 560 422">
+    <rect x="656" y="152" width="560" height="422" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="672" y="152" width="528" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="692.5" cy="182.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="692.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="692.5" dy="0"><tspan fill="#047857" font-weight="bold">√</tspan></tspan></text>
+    <text x="723" y="190.75" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="723" dy="0"><tspan fill="#1B3550" font-weight="bold">两次独立集</tspan><tspan fill="#1B3550" font-weight="bold"> DP </tspan><tspan fill="#1B3550" font-weight="bold">状态表</tspan></tspan></text>
+    <rect x="678" y="217" width="516" height="48" fill="#EBF4FF" stroke="none" />
+    <rect x="678" y="217" width="516" height="1.8" fill="#4A90E2" stroke="none" />
+    <rect x="678" y="263.4" width="516" height="1.6" fill="#4A90E2" stroke="none" />
+    <text x="746.61702128" y="247.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="746.61702128" dy="0"><tspan fill="#2563EB" font-weight="bold">执行轮次</tspan></tspan></text>
+    <text x="879.73404255" y="247.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="879.73404255" dy="0"><tspan fill="#2563EB" font-weight="bold">节点</tspan><tspan fill="#2563EB" font-weight="bold"> 3</tspan></tspan></text>
+    <text x="1003.24468085" y="247.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1003.24468085" dy="0"><tspan fill="#2563EB" font-weight="bold">节点</tspan><tspan fill="#2563EB" font-weight="bold"> 2</tspan></tspan></text>
+    <text x="1128.12765957" y="247.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1128.12765957" dy="0"><tspan fill="#2563EB" font-weight="bold">节点</tspan><tspan fill="#2563EB" font-weight="bold"> 1 (</tspan><tspan fill="#2563EB" font-weight="bold">根</tspan><tspan fill="#2563EB" font-weight="bold">)</tspan></tspan></text>
+    <rect x="678" y="265" width="516" height="92" fill="#ECFDF5" stroke="none" />
+    <rect x="678" y="356" width="516" height="1" fill="#DFECFB" stroke="none" />
+    <text x="746.61702128" y="309" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="125.23404255"><tspan x="746.61702128" dy="0"><tspan fill="#047857" font-weight="bold">轮</tspan><tspan fill="#047857" font-weight="bold"> 1</tspan><tspan fill="#047857" font-weight="bold">：根</tspan><tspan fill="#047857" font-weight="bold">=1</tspan></tspan><tspan x="746.61702128" dy="16" data-paragraph-join-space="1"><tspan fill="#047857" font-weight="bold">(ban)</tspan></tspan></text>
+    <text x="879.73404255" y="317" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="879.73404255" dy="0"><tspan fill="#1B3550">[0]=0, [1]=30</tspan></tspan></text>
+    <text x="1003.24468085" y="309" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="106.0212766"><tspan x="1003.24468085" dy="0"><tspan fill="#1B3550">[0]=30,</tspan></tspan><tspan x="1003.24468085" dy="16" data-paragraph-join-space="1"><tspan fill="#1B3550">[1]=20</tspan></tspan></text>
+    <text x="1128.12765957" y="317" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1128.12765957" dy="0"><tspan fill="#1B3550">dp[1][0]=30 </tspan><tspan fill="#1B3550">√</tspan></tspan></text>
+    <rect x="678" y="357" width="516" height="92" fill="#EBF4FF" stroke="none" />
+    <rect x="678" y="448" width="516" height="1" fill="#DFECFB" stroke="none" />
+    <text x="746.61702128" y="401" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="125.23404255"><tspan x="746.61702128" dy="0"><tspan fill="#2563EB" font-weight="bold">轮</tspan><tspan fill="#2563EB" font-weight="bold"> 2</tspan><tspan fill="#2563EB" font-weight="bold">：根</tspan><tspan fill="#2563EB" font-weight="bold">=3</tspan></tspan><tspan x="746.61702128" dy="16" data-paragraph-join-space="1"><tspan fill="#2563EB" font-weight="bold">(ban)</tspan></tspan></text>
+    <text x="879.73404255" y="409" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="879.73404255" dy="0"><tspan fill="#1B3550">dp[3][0]=20 </tspan><tspan fill="#1B3550">√</tspan></tspan></text>
+    <text x="1003.24468085" y="401" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="106.0212766"><tspan x="1003.24468085" dy="0"><tspan fill="#1B3550">[0]=10,</tspan></tspan><tspan x="1003.24468085" dy="16" data-paragraph-join-space="1"><tspan fill="#1B3550">[1]=20</tspan></tspan></text>
+    <text x="1128.12765957" y="409" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1128.12765957" dy="0"><tspan fill="#1B3550">[0]=0, [1]=10</tspan></tspan></text>
+    <rect x="678" y="462" width="516" height="86" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.4" />
+    <text x="936" y="502.6875" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="484"><tspan x="936" dy="0"><tspan fill="#047857" font-weight="bold">最终答案：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">max(dp[1][0], dp[3][0]) = max(30,</tspan></tspan><tspan x="936" dy="18.5" data-paragraph-join-space="1"><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">20) = 30</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">√！</tspan></tspan></text>
+  </g>
+  <g id="s25-call" data-pptx-bounds="64 598 1152 56">
+    <rect x="64" y="598" width="1152" height="56" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="40" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="632.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">注意细节：两次</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">dfs</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">共用同一个</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">dp[][]</tspan><tspan fill="#2563EB" font-weight="bold">，但每次</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">dfs</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">开头会重置</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">dp[u][0]=0, dp[u][1]=w[u]</tspan><tspan fill="#2563EB" font-weight="bold">，无需</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">memset</tspan><tspan fill="#2563EB" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

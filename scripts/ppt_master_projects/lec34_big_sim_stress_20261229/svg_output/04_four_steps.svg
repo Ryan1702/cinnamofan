@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">00 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">工程方法</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">大模拟工程化拆解四步法</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 34 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">04 / 51</tspan></tspan></text>
+  </g>
+  <g id="four-steps-flow" data-pptx-bounds="64 166 1152 146">
+    <line x1="326" y1="239" x2="358" y2="239" fill="none" stroke="#4A90E2" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="624" y1="239" x2="656" y2="239" fill="none" stroke="#4A90E2" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="922" y1="239" x2="954" y2="239" fill="none" stroke="#4A90E2" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="64" y="166" width="258" height="146" rx="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="193" y="224.975" font-size="21" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="193" dy="0"><tspan fill="#2563EB" font-weight="bold">01 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">定数据契约</tspan></tspan></text>
+    <text x="193" y="274.2" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="193" dy="0"><tspan fill="#526A85">struct / enum / </tspan><tspan fill="#526A85">状态定义</tspan></tspan></text>
+    <rect x="362" y="166" width="258" height="146" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="491" y="224.975" font-size="21" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="491" dy="0"><tspan fill="#047857" font-weight="bold">02 </tspan><tspan fill="#047857" font-weight="bold">·</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">拆纯函数模块</tspan></tspan></text>
+    <text x="491" y="274.2" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="491" dy="0"><tspan fill="#526A85">每函数</tspan><tspan fill="#526A85"> 10-25 </tspan><tspan fill="#526A85">行</tspan></tspan></text>
+    <rect x="660" y="166" width="258" height="146" rx="14" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
+    <text x="789" y="224.975" font-size="21" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="789" dy="0"><tspan fill="#B45309" font-weight="bold">03 </tspan><tspan fill="#B45309" font-weight="bold">·</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan fill="#B45309" font-weight="bold">最小单元测试</tspan></tspan></text>
+    <text x="789" y="274.2" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="789" dy="0"><tspan fill="#526A85">锚点与边界先跑通</tspan></tspan></text>
+    <rect x="958" y="166" width="258" height="146" rx="14" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="1087" y="224.975" font-size="21" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1087" dy="0"><tspan fill="#6D28D9" font-weight="bold">04 </tspan><tspan fill="#6D28D9" font-weight="bold">·</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">主流程集成</tspan></tspan></text>
+    <text x="1087" y="274.2" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1087" dy="0"><tspan fill="#526A85">读入</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">→</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">调度</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">→</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">对拍</tspan></tspan></text>
+  </g>
+  <g id="four-steps-detail" data-pptx-bounds="64 342 1152 224">
+    <rect x="64" y="342" width="258" height="224" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="342" width="226" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <rect x="82" y="360" width="92" height="32" rx="16" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="128" y="382" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="128" dy="0"><tspan fill="#2563EB" font-weight="bold">第</tspan><tspan fill="#2563EB" font-weight="bold"> 01 </tspan><tspan fill="#2563EB" font-weight="bold">步</tspan></tspan></text>
+    <text x="82" y="422.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="222"><tspan x="82" dy="0"><tspan fill="#1B3550">先写清楚输入输出范围、</tspan></tspan><tspan x="82" dy="25.2" data-paragraph-join-space="0"><tspan fill="#1B3550">单位、下标</tspan><tspan fill="#1B3550"> 0/1 </tspan><tspan fill="#1B3550">起点与合</tspan></tspan><tspan x="82" dy="25.2" data-paragraph-join-space="0"><tspan fill="#1B3550">法状态全集。</tspan></tspan></text>
+    <rect x="362" y="342" width="258" height="224" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="378" y="342" width="226" height="4" rx="2" fill="#10B981" stroke="none" />
+    <rect x="380" y="360" width="92" height="32" rx="16" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="426" y="382" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="426" dy="0"><tspan fill="#047857" font-weight="bold">第</tspan><tspan fill="#047857" font-weight="bold"> 02 </tspan><tspan fill="#047857" font-weight="bold">步</tspan></tspan></text>
+    <text x="380" y="422.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="222"><tspan x="380" dy="0"><tspan fill="#1B3550">无副作用小函数各司其</tspan></tspan><tspan x="380" dy="25.2" data-paragraph-join-space="0"><tspan fill="#1B3550">职：分类、判定、打表、</tspan></tspan><tspan x="380" dy="25.2" data-paragraph-join-space="0"><tspan fill="#1B3550">解析、打印分离。</tspan></tspan></text>
+    <rect x="660" y="342" width="258" height="224" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="676" y="342" width="226" height="4" rx="2" fill="#F59E0B" stroke="none" />
+    <rect x="678" y="360" width="92" height="32" rx="16" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.2" />
+    <text x="724" y="382" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="724" dy="0"><tspan fill="#B45309" font-weight="bold">第</tspan><tspan fill="#B45309" font-weight="bold"> 03 </tspan><tspan fill="#B45309" font-weight="bold">步</tspan></tspan></text>
+    <text x="678" y="422.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="222"><tspan x="678" dy="0"><tspan fill="#1B3550">主流程未写完前，先拿</tspan><tspan fill="#1B3550"> 3-5</tspan></tspan><tspan x="678" dy="25.2" data-paragraph-join-space="1"><tspan fill="#1B3550">组极限样例单测关键函数</tspan></tspan><tspan x="678" dy="25.2" data-paragraph-join-space="0"><tspan fill="#1B3550">返回值。</tspan></tspan></text>
+    <rect x="958" y="342" width="258" height="224" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="974" y="342" width="226" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <rect x="976" y="360" width="92" height="32" rx="16" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="1022" y="382" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1022" dy="0"><tspan fill="#6D28D9" font-weight="bold">第</tspan><tspan fill="#6D28D9" font-weight="bold"> 04 </tspan><tspan fill="#6D28D9" font-weight="bold">步</tspan></tspan></text>
+    <text x="976" y="422.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="222"><tspan x="976" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-size="17">main()</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">只做调度，接上暴</tspan></tspan><tspan x="976" dy="25.2" data-paragraph-join-space="0"><tspan fill="#1B3550">力对拍抓漏网之鱼，</tspan></tspan><tspan x="976" dy="25.2" data-paragraph-join-space="0"><tspan fill="#1B3550">最后查</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">freopen</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+  </g>
+  <g id="four-steps-map" data-pptx-bounds="64 586 1152 64">
+    <rect x="64" y="586" width="1152" height="64" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="594" width="5" height="48" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="624.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">本讲贯穿实践：先定</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">State</tspan><tspan fill="#2563EB" font-weight="bold"> / </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">BNF</tspan><tspan fill="#2563EB" font-weight="bold"> / </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">1461</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">周期契约</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">→</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">再写独立函数</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">→</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">每模块实测验证</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">→</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">最后接上对拍脚本。</tspan></tspan></text>
+  </g>
+</svg>

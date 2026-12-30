@@ -1,0 +1,1 @@
+C++ 注释过滤机只需要 7 个互斥状态：NORMAL 普通代码态、SLASH 见斜杠待定态、LINE_CMT 单行注释态、BLOCK_CMT 块注释态、STAR 块内见星待定态、STR 字符串字面量态以及 ESC 转义字符态。重点强调 STAR 和 ESC 这两个专门化解边界坑点的中间态。

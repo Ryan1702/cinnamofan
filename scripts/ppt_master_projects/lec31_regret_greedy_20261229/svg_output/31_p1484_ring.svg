@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">05 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">母题三</tspan><tspan fill="#2563EB" font-weight="bold"> P1484</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">变形对比：链状</tspan><tspan fill="#1B3550" font-weight="bold"> P1484 vs </tspan><tspan fill="#1B3550" font-weight="bold">环状</tspan><tspan fill="#1B3550" font-weight="bold"> P1792</tspan><tspan fill="#1B3550" font-weight="bold">《种树》</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="ring-l" data-pptx-bounds="64 152 564 422">
+    <rect x="64" y="152" width="564" height="422" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="532" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="106" cy="192" r="18" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="106" y="198.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="106" dy="0"><tspan fill="#2563EB" font-weight="bold">链</tspan></tspan></text>
+    <text x="138" y="200.0625" font-size="21.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="138" dy="0"><tspan fill="#1B3550" font-weight="bold">链状版：洛谷</tspan><tspan fill="#1B3550" font-weight="bold"> P1484</tspan><tspan fill="#1B3550" font-weight="bold">《种树》</tspan></tspan></text>
+    <line x1="150" y1="286" x2="204" y2="286" fill="none" stroke="#64748B" stroke-width="2" stroke-opacity="1" />
+    <line x1="260" y1="286" x2="318" y2="286" fill="none" stroke="#64748B" stroke-width="2" stroke-opacity="1" />
+    <line x1="374" y1="286" x2="432" y2="286" fill="none" stroke="#64748B" stroke-width="2" stroke-opacity="1" />
+    <line x1="488" y1="286" x2="542" y2="286" fill="none" stroke="#64748B" stroke-width="2" stroke-opacity="1" />
+    <circle cx="122" cy="286" r="26" fill="#FDF0F6" stroke="#E86CA0" stroke-width="2.2" />
+    <text x="122" y="291.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="122" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">0</tspan></tspan></text>
+    <circle cx="232" cy="286" r="26" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="232" y="291.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="232" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="346" cy="286" r="26" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="346" y="291.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="346" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">2</tspan></tspan></text>
+    <circle cx="460" cy="286" r="26" fill="#F1F5F9" stroke="#64748B" stroke-width="2.2" />
+    <text x="460" y="291.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="460" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">...</tspan></tspan></text>
+    <circle cx="570" cy="286" r="26" fill="#FDF0F6" stroke="#E86CA0" stroke-width="2.2" />
+    <text x="570" y="291.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="570" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">n+1</tspan></tspan></text>
+    <text x="88" y="363.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="105.1" y="363.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="105.1" dy="0"><tspan fill="#1B3550">头尾不是邻居，需要</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">a[0] = a[n + 1] = -INF</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">哨兵</tspan></tspan></text>
+    <text x="88" y="399.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="105.1" y="399.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="105.1" dy="0"><tspan fill="#1B3550">题目问“</tspan><tspan fill="#1B3550" font-weight="bold">最多</tspan><tspan fill="#1B3550">选</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">k</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">棵”，遇</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">val </tspan><tspan fill="#2563EB" font-size="17.5">≤</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5"> 0</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">立刻</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">break</tspan></tspan></text>
+    <text x="88" y="436.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="105.1" y="436.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="105.1" dy="0"><tspan fill="#1B3550">最大可选数量</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">ceil(n / 2)</tspan><tspan fill="#1B3550">，无需特判无解</tspan></tspan></text>
+  </g>
+  <g id="ring-r" data-pptx-bounds="652 152 564 422">
+    <rect x="652" y="152" width="564" height="422" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="668" y="152" width="532" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="694" cy="192" r="18" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="694" y="198.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="694" dy="0"><tspan fill="#6D28D9" font-weight="bold">环</tspan></tspan></text>
+    <text x="726" y="200.0625" font-size="21.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="726" dy="0"><tspan fill="#1B3550" font-weight="bold">环状版：洛谷</tspan><tspan fill="#1B3550" font-weight="bold"> P1792</tspan><tspan fill="#1B3550" font-weight="bold">《种树》</tspan></tspan></text>
+    <line x1="934" y1="242" x2="973.83716857" y2="265" fill="none" stroke="#8B5CF6" stroke-width="2.2" stroke-opacity="1" />
+    <line x1="973.83716857" y1="265" x2="973.83716857" y2="311" fill="none" stroke="#8B5CF6" stroke-width="2.2" stroke-opacity="1" />
+    <line x1="973.83716857" y1="311" x2="934" y2="334" fill="none" stroke="#8B5CF6" stroke-width="2.2" stroke-opacity="1" />
+    <line x1="934" y1="334" x2="894.16283143" y2="311" fill="none" stroke="#8B5CF6" stroke-width="2.2" stroke-opacity="1" />
+    <line x1="894.16283143" y1="311" x2="894.16283143" y2="265" fill="none" stroke="#8B5CF6" stroke-width="2.2" stroke-opacity="1" />
+    <line x1="894.16283143" y1="265" x2="934" y2="242" fill="none" stroke="#8B5CF6" stroke-width="2.2" stroke-opacity="1" />
+    <circle cx="934" cy="242" r="18" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="934" y="247.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="973.83716857" cy="265" r="18" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="973.83716857" y="270.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="973.83716857" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">2</tspan></tspan></text>
+    <circle cx="973.83716857" cy="311" r="18" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="973.83716857" y="316.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="973.83716857" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">3</tspan></tspan></text>
+    <circle cx="934" cy="334" r="18" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="934" y="339.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">4</tspan></tspan></text>
+    <circle cx="894.16283143" cy="311" r="18" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="894.16283143" y="316.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="894.16283143" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">5</tspan></tspan></text>
+    <circle cx="894.16283143" cy="265" r="18" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="894.16283143" y="270.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="894.16283143" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">n</tspan></tspan></text>
+    <text x="676" y="391.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="693.1" y="391.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="693.1" dy="0"><tspan fill="#1B3550">只需改</tspan><tspan fill="#1B3550"> 2 </tspan><tspan fill="#1B3550">行：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">pre[1] = n; nex[n] = 1;</tspan><tspan fill="#1B3550">（免哨兵！）</tspan></tspan></text>
+    <text x="676" y="425.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="693.1" y="425.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="693.1" dy="0"><tspan fill="#1B3550">题目要求“</tspan><tspan fill="#1B3550" font-weight="bold">恰好</tspan><tspan fill="#1B3550">种</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">k</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">棵”，去掉</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">val </tspan><tspan fill="#2563EB" font-size="17.5">≤</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5"> 0</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">早停</tspan></tspan></text>
+    <text x="676" y="460.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="693.1" y="460.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="693.1" dy="0"><tspan fill="#1B3550">开头加特判：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">if (k &gt; n / 2)</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">输出</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">Error!</tspan></tspan></text>
+  </g>
+  <g id="ring-tip" data-pptx-bounds="64 598 1152 54">
+    <rect x="64" y="598" width="1152" height="54" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="38" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="632.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">一题通两题：掌握</tspan><tspan fill="#6D28D9" font-weight="bold"> P1484 </tspan><tspan fill="#6D28D9" font-weight="bold">的链表合并后，</tspan><tspan fill="#6D28D9" font-weight="bold">环状</tspan><tspan fill="#6D28D9" font-weight="bold"> P1792 </tspan><tspan fill="#6D28D9" font-weight="bold">只需改动</tspan><tspan fill="#6D28D9" font-weight="bold"> 3 </tspan><tspan fill="#6D28D9" font-weight="bold">行就能轻松拿下！</tspan></tspan></text>
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 31 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">31 / 42</tspan></tspan></text>
+  </g>
+</svg>

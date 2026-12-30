@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">04 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> A* </tspan><tspan fill="#2563EB" font-weight="bold">与</tspan><tspan fill="#2563EB" font-weight="bold"> IDA*</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">从</tspan><tspan fill="#1B3550" font-weight="bold"> A* </tspan><tspan fill="#1B3550" font-weight="bold">进化到</tspan><tspan fill="#1B3550" font-weight="bold"> IDA*</tspan><tspan fill="#1B3550" font-weight="bold">：扔掉爆内存的大堆</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="ai-l" data-pptx-bounds="64 156 564 412">
+    <rect x="64" y="156" width="564" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="168" width="5" height="388" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <circle cx="106" cy="194" r="18" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="106" y="200.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="106" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">A</tspan></tspan></text>
+    <text x="138" y="202.25" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="138" dy="0"><tspan fill="#1B3550" font-weight="bold">A*</tspan><tspan fill="#1B3550" font-weight="bold">（优先队列</tspan><tspan fill="#1B3550" font-weight="bold"> + </tspan><tspan fill="#1B3550" font-weight="bold">判重表）</tspan></tspan></text>
+    <text x="88" y="251.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="105.6" y="251.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="105.6" dy="0"><tspan fill="#1B3550">核心容器：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">priority_queue</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">小根堆</tspan><tspan fill="#1B3550"> + </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">unordered_map</tspan></tspan></text>
+    <text x="88" y="292.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="105.6" y="292.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="105.6" dy="0"><tspan fill="#1B3550">每次弹出</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">f(x) = g(x) + h(x)</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">最小的状态扩展。</tspan></tspan></text>
+    <text x="88" y="334.125" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="105.6" y="334.125" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="105.6" dy="0"><tspan fill="#1B3550" font-weight="bold">优点</tspan><tspan fill="#1B3550">：避免重复搜同一状态，图环多时很稳。</tspan></tspan></text>
+    <text x="88" y="375.325" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="105.6" y="375.325" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="105.6" dy="0"><tspan fill="#1B3550" font-weight="bold">致命短板</tspan><tspan fill="#1B3550">：状态暴增时堆和哈希表瞬间</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550" font-weight="bold">MLE</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <rect x="88" y="502" width="430" height="38" rx="19" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="303" y="527" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="303" dy="0"><tspan fill="#6D28D9" font-weight="bold">典型题：</tspan><tspan fill="#6D28D9" font-weight="bold">P1379 </tspan><tspan fill="#6D28D9" font-weight="bold">八数码、</tspan><tspan fill="#6D28D9" font-weight="bold">P2901 k </tspan><tspan fill="#6D28D9" font-weight="bold">短路</tspan></tspan></text>
+  </g>
+  <g id="ai-r" data-pptx-bounds="652 156 564 412">
+    <rect x="652" y="156" width="564" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="652" y="168" width="5" height="388" rx="2.5" fill="#10B981" stroke="none" />
+    <circle cx="694" cy="194" r="18" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="694" y="200.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="694" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">I</tspan></tspan></text>
+    <text x="726" y="202.25" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="726" dy="0"><tspan fill="#1B3550" font-weight="bold">IDA*</tspan><tspan fill="#1B3550" font-weight="bold">（</tspan><tspan fill="#1B3550" font-weight="bold">IDDFS + </tspan><tspan fill="#1B3550" font-weight="bold">乐观估价剪枝）</tspan></tspan></text>
+    <text x="676" y="251.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="693.6" y="251.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="693.6" dy="0"><tspan fill="#1B3550">核心容器：</tspan><tspan fill="#1B3550" font-weight="bold">不需要堆、不需要哈希表</tspan><tspan fill="#1B3550">，只用递归栈！</tspan></tspan></text>
+    <text x="676" y="292.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="693.6" y="292.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="693.6" dy="0"><tspan fill="#1B3550">外层递增上限</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">lim</tspan><tspan fill="#1B3550">，内层只要</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">step + h &gt; lim</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">就剪。</tspan></tspan></text>
+    <text x="676" y="334.125" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="693.6" y="334.125" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="693.6" dy="0"><tspan fill="#1B3550" font-weight="bold">优点</tspan><tspan fill="#1B3550">：空间仅</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">O(d)</tspan><tspan fill="#1B3550">，代码通常比</tspan><tspan fill="#1B3550"> A* </tspan><tspan fill="#1B3550">短一半。</tspan></tspan></text>
+    <text x="676" y="375.325" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="693.6" y="375.325" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="693.6" dy="0"><tspan fill="#1B3550" font-weight="bold">适用前提</tspan><tspan fill="#1B3550">：答案深度较浅（如</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">&lt;= 15~25</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">步）。</tspan></tspan></text>
+    <rect x="676" y="502" width="430" height="38" rx="19" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="891" y="527" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="891" dy="0"><tspan fill="#047857" font-weight="bold">典型题：</tspan><tspan fill="#047857" font-weight="bold">P2324 </tspan><tspan fill="#047857" font-weight="bold">骑士精神、</tspan><tspan fill="#047857" font-weight="bold">P2534 </tspan><tspan fill="#047857" font-weight="bold">铁盘</tspan></tspan></text>
+  </g>
+  <g id="ai-co" data-pptx-bounds="64 594 1152 56">
+    <rect x="64" y="594" width="1152" height="56" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="40" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="629.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">考场黄金口诀：状态装得下堆用</tspan><tspan fill="#2563EB" font-weight="bold"> A*</tspan><tspan fill="#2563EB" font-weight="bold">（或双向</tspan><tspan fill="#2563EB" font-weight="bold"> BFS</tspan><tspan fill="#2563EB" font-weight="bold">）；状态爆内存、步数不算深用</tspan><tspan fill="#2563EB" font-weight="bold"> IDA*</tspan><tspan fill="#2563EB" font-weight="bold">！</tspan></tspan></text>
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 32 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">33 / 50</tspan></tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">04 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">排坑手册</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">十大考场排坑表</tspan><tspan fill="#1B3550" font-weight="bold"> (1/2)</tspan><tspan fill="#1B3550" font-weight="bold">：</tspan><tspan fill="#1B3550" font-weight="bold">I/O </tspan><tspan fill="#1B3550" font-weight="bold">与数据类</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 34 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">48 / 51</tspan></tspan></text>
+  </g>
+  <g id="dbg1" data-pptx-bounds="64 148 1152 416">
+    <rect x="64" y="148" width="1152" height="416" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="84" y="166" width="1112" height="50" fill="#EBF4FF" stroke="none" />
+    <rect x="84" y="166" width="1112" height="1.8" fill="#4A90E2" stroke="none" />
+    <rect x="84" y="214.4" width="1112" height="1.6" fill="#4A90E2" stroke="none" />
+    <text x="116" y="197.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="116" dy="0"><tspan fill="#2563EB" font-weight="bold">#</tspan></tspan></text>
+    <text x="158" y="197.9375" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="158" dy="0"><tspan fill="#2563EB" font-weight="bold">高频致命错误</tspan></tspan></text>
+    <text x="494" y="197.9375" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="494" dy="0"><tspan fill="#2563EB" font-weight="bold">典型翻车现象</tspan></tspan></text>
+    <text x="830" y="197.9375" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="830" dy="0"><tspan fill="#2563EB" font-weight="bold">一招根治方案</tspan></tspan></text>
+    <rect x="84" y="216" width="1112" height="66" fill="#FFFFFF" stroke="none" />
+    <rect x="84" y="281" width="1112" height="1" fill="#DFECFB" stroke="none" />
+    <text x="116" y="255.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="116" dy="0"><tspan fill="#1B3550">1</tspan></tspan></text>
+    <text x="158" y="255.375" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="158" dy="0"><tspan fill="#1B3550">解绑同步后混用</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">cin</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">与</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">scanf</tspan></tspan></text>
+    <text x="494" y="255.375" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="494" dy="0"><tspan fill="#1B3550">输出乱序或读不到数</tspan></tspan></text>
+    <text x="830" y="255.375" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="830" dy="0"><tspan fill="#1B3550">全文统一只用一套</tspan><tspan fill="#1B3550"> I/O</tspan></tspan></text>
+    <rect x="84" y="282" width="1112" height="66" fill="#FFFBEB" stroke="none" />
+    <rect x="84" y="347" width="1112" height="1" fill="#DFECFB" stroke="none" />
+    <text x="116" y="321.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="116" dy="0"><tspan fill="#B45309" font-weight="bold">2</tspan></tspan></text>
+    <text x="158" y="321.375" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="158" dy="0"><tspan fill="#1B3550">用</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#B45309" font-size="16.5">endl</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">刷</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#B45309" font-size="16.5">10</tspan><tspan font-family="Menlo" fill="#B45309" font-size="16.5" baseline-shift="super">5</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">行输出</tspan></tspan></text>
+    <text x="494" y="321.375" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="494" dy="0"><tspan fill="#1B3550">算法对却莫名</tspan><tspan fill="#1B3550"> TLE</tspan></tspan></text>
+    <text x="830" y="321.375" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="830" dy="0"><tspan fill="#1B3550">换行一律改用</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#B45309" font-size="16.5">'\n'</tspan></tspan></text>
+    <rect x="84" y="348" width="1112" height="66" fill="#FDF0F6" stroke="none" />
+    <rect x="84" y="413" width="1112" height="1" fill="#DFECFB" stroke="none" />
+    <text x="116" y="387.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="116" dy="0"><tspan fill="#BE2E6B" font-weight="bold">3</tspan></tspan></text>
+    <text x="158" y="387.375" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="158" dy="0"><tspan fill="#1B3550">中继</tspan><tspan fill="#1B3550">/</tspan><tspan fill="#1B3550">乘积漏开</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#BE2E6B" font-size="16.5">long long</tspan></tspan></text>
+    <text x="494" y="387.375" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="494" dy="0"><tspan fill="#1B3550">小样例全对，大数据变负数</tspan></tspan></text>
+    <text x="830" y="387.375" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="830" dy="0"><tspan fill="#1B3550">先估最大值，</tspan><tspan font-family="Menlo" fill="#BE2E6B" font-size="16.5">10</tspan><tspan font-family="Menlo" fill="#BE2E6B" font-size="16.5" baseline-shift="super">9</tspan><tspan fill="#BE2E6B" font-size="16.5">×</tspan><tspan font-family="Menlo" fill="#BE2E6B" font-size="16.5">10</tspan><tspan font-family="Menlo" fill="#BE2E6B" font-size="16.5" baseline-shift="super">9</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">必用</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#BE2E6B" font-size="16.5">ll</tspan></tspan></text>
+    <rect x="84" y="414" width="1112" height="66" fill="#EBF4FF" stroke="none" />
+    <rect x="84" y="479" width="1112" height="1" fill="#DFECFB" stroke="none" />
+    <text x="116" y="453.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="116" dy="0"><tspan fill="#2563EB" font-weight="bold">4</tspan></tspan></text>
+    <text x="158" y="453.375" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="158" dy="0"><tspan fill="#1B3550">多测反复</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">memset</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">大数组</tspan></tspan></text>
+    <text x="494" y="453.375" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="494" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">T = 10</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5" baseline-shift="super">5</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">直接超时</tspan></tspan></text>
+    <text x="830" y="453.375" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="830" dy="0"><tspan fill="#1B3550">只循环清空</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">0..tot</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">或</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">1..n</tspan></tspan></text>
+    <rect x="84" y="480" width="1112" height="66" fill="#ECFDF5" stroke="none" />
+    <rect x="84" y="545" width="1112" height="1" fill="#DFECFB" stroke="none" />
+    <text x="116" y="519.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="116" dy="0"><tspan fill="#047857" font-weight="bold">5</tspan></tspan></text>
+    <text x="158" y="519.375" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="158" dy="0"><tspan fill="#1B3550">读字符</tspan><tspan fill="#1B3550">/</tspan><tspan fill="#1B3550">整行时吃进残留</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="16.5">'\n'</tspan></tspan></text>
+    <text x="494" y="519.375" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="494" dy="0"><tspan fill="#1B3550">第一组字符串读成空串</tspan></tspan></text>
+    <text x="830" y="519.375" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="830" dy="0"><tspan font-family="Menlo" fill="#047857" font-size="16.5">cin.get(c)</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">或</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="16.5">cin &gt;&gt; ws</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">清理</tspan></tspan></text>
+  </g>
+  <g id="dbg1-tip" data-pptx-bounds="64 586 1152 62">
+    <rect x="64" y="586" width="1152" height="62" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="594" width="5" height="46" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="623.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">排坑口诀（上）：</tspan><tspan fill="#2563EB" font-weight="bold">一套</tspan><tspan fill="#2563EB" font-weight="bold"> I/O </tspan><tspan fill="#2563EB" font-weight="bold">管到底，换行全用</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">'\n'</tspan><tspan fill="#2563EB" font-weight="bold">，乘积先估</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">ll</tspan><tspan fill="#2563EB" font-weight="bold">，多测只清用量！</tspan></tspan></text>
+  </g>
+</svg>

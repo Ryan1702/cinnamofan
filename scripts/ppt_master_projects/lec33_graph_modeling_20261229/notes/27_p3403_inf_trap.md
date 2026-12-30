@@ -1,0 +1,1 @@
+第二个高能陷阱：0x3f3f3f3f3f3f3f3f 大约只有 4.55e18，居然比最大 h = 9.22e18 还小！必须改用 unsigned long long 搭配循环赋初值 ~0ULL。

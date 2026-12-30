@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="cover" font-family="Hiragino Sans GB">
+  <defs>
+    <clipPath id="clip-1" clipPathUnits="userSpaceOnUse">
+      <circle cx="114" cy="130" r="46" />
+    </clipPath>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="cover-bg-decor" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720" stroke="none">
+    <circle cx="1140" cy="110" r="260" fill="#E8F2FF" />
+    <circle cx="1080" cy="620" r="220" fill="#FCEFF6" />
+    <circle cx="60" cy="660" r="160" fill="#EFF6FF" />
+  </g>
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 6" stroke="none">
+    <rect x="0" y="0" width="960" height="6" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="6" fill="#F497BE" />
+  </g>
+  <g id="cover-left" data-pptx-bounds="68 84 640 586">
+    <image href="../images/logo_circle.png" x="68" y="84" width="92" height="92" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-1)" />
+    <rect x="178" y="111" width="276" height="38" rx="19" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="316" y="136.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="316" dy="0"><tspan fill="#2563EB" font-weight="bold">CinnamoFan </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">第</tspan><tspan fill="#2563EB" font-weight="bold"> 39 </tspan><tspan fill="#2563EB" font-weight="bold">讲</tspan></tspan></text>
+    <text x="72" y="252.8" font-size="48" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="72" dy="0"><tspan fill="#1B3550" font-weight="bold">0-1 Trie</tspan><tspan fill="#1B3550" font-weight="bold">（异或最值树）</tspan></tspan></text>
+    <text x="72" y="312.32" font-size="48" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="72" dy="0"><tspan fill="#1B3550" font-weight="bold">与位运算综合</tspan></tspan></text>
+    <text x="72" y="354.04" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="72" dy="0"><tspan font-family="Menlo" fill="#2563EB">0-1 Trie &amp; Bitwise XOR Optimization</tspan></tspan></text>
+    <rect x="72" y="379.04" width="120" height="6" rx="3" fill="#4A90E2" stroke="none" />
+    <text x="72" y="422.89" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="72" dy="0"><tspan fill="#526A85">从字符字典树走向二进制</tspan><tspan fill="#526A85"> 0/1 </tspan><tspan fill="#526A85">分支，高位贪心「见</tspan><tspan fill="#526A85"> 0 </tspan><tspan fill="#526A85">走</tspan><tspan fill="#526A85"> 1</tspan><tspan fill="#526A85">」：</tspan></tspan><tspan x="72" dy="29.82" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">最大异或对、树上最长异或路径、带删除多重集一次通关。</tspan></tspan></text>
+    <rect x="72" y="548" width="124" height="42" rx="21" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="134" y="575.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="134" dy="0"><tspan fill="#2563EB" font-weight="bold">高位贪心</tspan></tspan></text>
+    <rect x="210" y="548" width="124" height="42" rx="21" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="272" y="575.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="272" dy="0"><tspan fill="#6D28D9" font-weight="bold">树上异或</tspan></tspan></text>
+    <rect x="348" y="548" width="124" height="42" rx="21" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="410" y="575.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="410" dy="0"><tspan fill="#047857" font-weight="bold">动态删除</tspan></tspan></text>
+    <text x="72" y="661.1875" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="72" dy="0"><tspan fill="#8FA3B8">C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">作者：</tspan><tspan fill="#8FA3B8">Wu Youfan (Ryan1702)</tspan></tspan></text>
+  </g>
+  <g id="cover-preview" data-pptx-bounds="736 128 480 474">
+    <rect x="736" y="128" width="480" height="474" rx="22" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.6" />
+    <rect x="752" y="128" width="448" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <rect x="764" y="154" width="180" height="32" rx="16" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="854" y="176" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="854" dy="0"><tspan fill="#2563EB" font-weight="bold">核心结构预览</tspan></tspan></text>
+    <rect x="764" y="198" width="424" height="306" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.2" />
+    <line x1="924.2710491" y1="233.00789664" x2="830.3703642" y2="283.56980389" fill="none" stroke="#10B981" stroke-width="3.2" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="859" y="248" width="34" height="22" rx="11" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="876" y="264.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="876" dy="0"><tspan fill="#047857" font-weight="bold">0</tspan></tspan></text>
+    <line x1="957.7289509" y1="233.00789664" x2="1054.2710491" y2="284.99210336" fill="none" stroke="#93C5FD" stroke-width="2.2" stroke-opacity="1" />
+    <rect x="989" y="248" width="34" height="22" rx="11" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.2" />
+    <text x="1006" y="264.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1006" dy="0"><tspan fill="#1B3550" font-weight="bold">1</tspan></tspan></text>
+    <line x1="820.42663983" y1="310.4966197" x2="840.08494336" y2="344.89865087" fill="none" stroke="#10B981" stroke-width="3.2" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="814" y="318" width="34" height="22" rx="11" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="831" y="334.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="831" dy="0"><tspan fill="#047857" font-weight="bold">1</tspan></tspan></text>
+    <line x1="1056.7010428" y1="306.51158755" x2="1005.2989572" y2="351.48841245" fill="none" stroke="#93C5FD" stroke-width="2.2" stroke-opacity="1" />
+    <rect x="1014" y="318" width="34" height="22" rx="11" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.2" />
+    <text x="1031" y="334.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1031" dy="0"><tspan fill="#1B3550" font-weight="bold">0</tspan></tspan></text>
+    <line x1="1084.43502884" y1="307.43502884" x2="1127.56497116" y2="350.56497116" fill="none" stroke="#93C5FD" stroke-width="2.2" stroke-opacity="1" />
+    <rect x="1089" y="318" width="34" height="22" rx="11" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.2" />
+    <text x="1106" y="334.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1106" dy="0"><tspan fill="#1B3550" font-weight="bold">1</tspan></tspan></text>
+    <line x1="851" y1="383" x2="851" y2="412" fill="none" stroke="#10B981" stroke-width="3.2" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="834" y="388" width="34" height="22" rx="11" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="851" y="404.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="851" dy="0"><tspan fill="#047857" font-weight="bold">1</tspan></tspan></text>
+    <line x1="991" y1="383" x2="991" y2="415" fill="none" stroke="#93C5FD" stroke-width="2.2" stroke-opacity="1" />
+    <rect x="974" y="388" width="34" height="22" rx="11" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.2" />
+    <text x="991" y="404.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="991" dy="0"><tspan fill="#1B3550" font-weight="bold">1</tspan></tspan></text>
+    <line x1="1141" y1="383" x2="1141" y2="415" fill="none" stroke="#93C5FD" stroke-width="2.2" stroke-opacity="1" />
+    <rect x="1124" y="388" width="34" height="22" rx="11" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.2" />
+    <text x="1141" y="404.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1141" dy="0"><tspan fill="#1B3550" font-weight="bold">0</tspan></tspan></text>
+    <circle cx="941" cy="224" r="18" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="941" y="230" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="941" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">rt</tspan></tspan></text>
+    <circle cx="811" cy="294" r="18" fill="#FFFFFF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="811" y="300" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="811" dy="0"><tspan fill="#1B3550" font-weight="bold">·</tspan></tspan></text>
+    <circle cx="1071" cy="294" r="18" fill="#FFFFFF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="1071" y="300" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1071" dy="0"><tspan fill="#1B3550" font-weight="bold">·</tspan></tspan></text>
+    <circle cx="851" cy="364" r="18" fill="#FFFFFF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="851" y="370" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="851" dy="0"><tspan fill="#1B3550" font-weight="bold">·</tspan></tspan></text>
+    <circle cx="991" cy="364" r="18" fill="#FFFFFF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="991" y="370" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="991" dy="0"><tspan fill="#1B3550" font-weight="bold">·</tspan></tspan></text>
+    <circle cx="1141" cy="364" r="18" fill="#FFFFFF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="1141" y="370" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1141" dy="0"><tspan fill="#1B3550" font-weight="bold">·</tspan></tspan></text>
+    <circle cx="851" cy="434" r="18" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="851" y="440" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="851" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">3</tspan></tspan></text>
+    <circle cx="991" cy="434" r="18" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="991" y="440" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="991" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">5</tspan></tspan></text>
+    <circle cx="1141" cy="434" r="18" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="1141" y="440" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1141" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">6</tspan></tspan></text>
+    <rect x="846" y="467" width="260" height="28" rx="14" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="976" y="487" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="976" dy="0"><tspan fill="#047857" font-weight="bold">5(101) ^ 3(011) = 6(110)</tspan></tspan></text>
+    <rect x="764" y="524" width="134" height="38" rx="19" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="831" y="549" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="831" dy="0"><tspan fill="#2563EB" font-weight="bold">P10471 </tspan><tspan fill="#2563EB" font-weight="bold">对</tspan></tspan></text>
+    <rect x="909" y="524" width="134" height="38" rx="19" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="976" y="549" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="976" dy="0"><tspan fill="#6D28D9" font-weight="bold">P4551 </tspan><tspan fill="#6D28D9" font-weight="bold">树</tspan></tspan></text>
+    <rect x="1054" y="524" width="134" height="38" rx="19" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="1121" y="549" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1121" dy="0"><tspan fill="#047857" font-weight="bold">CF 706D</tspan></tspan></text>
+    <text x="976" y="581.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="976" dy="0"><tspan fill="#8FA3B8">3 </tspan><tspan fill="#8FA3B8">份完整</tspan><tspan fill="#8FA3B8"> C++17 </tspan><tspan fill="#8FA3B8">源码均已通过</tspan><tspan fill="#8FA3B8"> g++-15 </tspan><tspan fill="#8FA3B8">零警告编译</tspan></tspan></text>
+  </g>
+</svg>

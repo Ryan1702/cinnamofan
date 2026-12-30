@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">04 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">差分约束系统</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">算法选型：为什么不能用</tspan><tspan fill="#1B3550" font-weight="bold"> Dijkstra</tspan><tspan fill="#1B3550" font-weight="bold">？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 33 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">42 / 53</tspan></tspan></text>
+  </g>
+  <g id="alg-tbl" data-pptx-bounds="64 152 1152 326">
+    <rect x="64" y="152" width="1152" height="48" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="152" width="1152" height="1.8" fill="#4A90E2" stroke="none" />
+    <rect x="64" y="198.4" width="1152" height="1.6" fill="#4A90E2" stroke="none" />
+    <text x="188" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="188" dy="0"><tspan fill="#2563EB" font-weight="bold">算法</tspan></tspan></text>
+    <text x="396" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="396" dy="0"><tspan fill="#2563EB" font-weight="bold">支持负权边？</tspan></tspan></text>
+    <text x="558" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="558" dy="0"><tspan fill="#2563EB" font-weight="bold">能判负环？</tspan></tspan></text>
+    <text x="764" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="764" dy="0"><tspan fill="#2563EB" font-weight="bold">时间复杂度</tspan></tspan></text>
+    <text x="1054" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1054" dy="0"><tspan fill="#2563EB" font-weight="bold">差分约束定位</tspan></tspan></text>
+    <rect x="64" y="200" width="1152" height="69.5" fill="#FDF0F6" stroke="none" />
+    <rect x="64" y="268.5" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="188" y="241.3125" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="188" dy="0"><tspan fill="#BE2E6B" font-weight="bold">Dijkstra</tspan></tspan></text>
+    <text x="396" y="241.3125" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="396" dy="0"><tspan fill="#1B3550">×</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">不支持</tspan></tspan></text>
+    <text x="558" y="241.3125" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="558" dy="0"><tspan fill="#1B3550">×</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">不能</tspan></tspan></text>
+    <text x="764" y="241.3125" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="764" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-size="17">O((n+m) log n)</tspan></tspan></text>
+    <text x="1054" y="241.3125" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1054" dy="0"><tspan fill="#1B3550">直接</tspan><tspan fill="#1B3550"> WA</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <rect x="64" y="269.5" width="1152" height="69.5" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="338" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="188" y="310.8125" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="188" dy="0"><tspan fill="#2563EB" font-weight="bold">Bellman-Ford</tspan></tspan></text>
+    <text x="396" y="310.8125" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="396" dy="0"><tspan fill="#1B3550">√</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">支持</tspan></tspan></text>
+    <text x="558" y="310.8125" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="558" dy="0"><tspan fill="#1B3550">√</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">支持</tspan></tspan></text>
+    <text x="764" y="310.8125" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="764" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-size="17">O(nm)</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">稳定</tspan></tspan></text>
+    <text x="1054" y="310.8125" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1054" dy="0"><tspan fill="#1B3550">稳妥保底，代码极短</tspan></tspan></text>
+    <rect x="64" y="339" width="1152" height="69.5" fill="#ECFDF5" stroke="none" />
+    <rect x="64" y="407.5" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="188" y="380.3125" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="188" dy="0"><tspan fill="#047857" font-weight="bold">SPFA</tspan><tspan fill="#047857" font-weight="bold">（队列优化）</tspan></tspan></text>
+    <text x="396" y="380.3125" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="396" dy="0"><tspan fill="#1B3550">√</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">支持</tspan></tspan></text>
+    <text x="558" y="380.3125" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="558" dy="0"><tspan fill="#1B3550">√</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">支持</tspan></tspan></text>
+    <text x="764" y="380.3125" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="764" dy="0"><tspan fill="#1B3550">均摊快，最坏</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="17">O(nm)</tspan></tspan></text>
+    <text x="1054" y="380.3125" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1054" dy="0"><tspan fill="#1B3550">模板主力首选</tspan></tspan></text>
+    <rect x="64" y="408.5" width="1152" height="69.5" fill="#F1F5F9" stroke="none" />
+    <rect x="64" y="477" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="188" y="449.8125" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="188" dy="0"><tspan fill="#475569" font-weight="bold">Johnson </tspan><tspan fill="#475569" font-weight="bold">全源（拓展）</tspan></tspan></text>
+    <text x="396" y="449.8125" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="396" dy="0"><tspan fill="#1B3550">√</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">无负环时</tspan></tspan></text>
+    <text x="558" y="449.8125" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="558" dy="0"><tspan fill="#1B3550">√</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">预处理</tspan></tspan></text>
+    <text x="764" y="449.8125" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="764" dy="0"><tspan font-family="Menlo" fill="#475569" font-size="17">O(nm log n)</tspan></tspan></text>
+    <text x="1054" y="449.8125" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1054" dy="0"><tspan fill="#1B3550">无负环全源场景</tspan></tspan></text>
+  </g>
+  <g id="alg-tip" data-pptx-bounds="64 508 1152 128">
+    <rect x="64" y="508" width="1152" height="128" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.3" />
+    <rect x="64" y="516" width="5" height="112" rx="2.5" fill="#F59E0B" stroke="none" />
+    <text x="642" y="554.5175" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#B45309" font-weight="bold">考场防卡提示：如果题面专门出菊花图</tspan><tspan fill="#B45309" font-weight="bold"> / </tspan><tspan fill="#B45309" font-weight="bold">网格图卡</tspan><tspan fill="#B45309" font-weight="bold"> SPFA</tspan><tspan fill="#B45309" font-weight="bold">，</tspan></tspan><tspan x="642" dy="24.42" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#B45309" font-weight="bold">1</tspan><tspan fill="#B45309" font-weight="bold">）改用</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#B45309" font-size="18" font-weight="bold">cnt[v]</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan fill="#B45309" font-weight="bold">记录最短路边数</tspan><tspan fill="#B45309" font-weight="bold">（比记录入队次数略稳）或</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#B45309" font-size="18" font-weight="bold">SLF</tspan><tspan fill="#B45309" font-weight="bold"> / </tspan><tspan fill="#B45309" font-weight="bold">栈优化</tspan><tspan fill="#B45309" font-weight="bold">（用</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#B45309" font-size="18" font-weight="bold">stack</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan fill="#B45309" font-weight="bold">代替</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#B45309" font-size="18" font-weight="bold">queue</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan fill="#B45309" font-weight="bold">判负环往往快数十倍！）；</tspan></tspan><tspan x="642" dy="24.42" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#B45309" font-weight="bold">2</tspan><tspan fill="#B45309" font-weight="bold">）无明显卡常时，标准</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#B45309" font-size="18" font-weight="bold">queue</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan fill="#B45309" font-weight="bold">版</tspan><tspan fill="#B45309" font-weight="bold"> SPFA </tspan><tspan fill="#B45309" font-weight="bold">足够稳过</tspan><tspan fill="#B45309" font-weight="bold"> P5960</tspan><tspan fill="#B45309" font-weight="bold">。</tspan></tspan></text>
+  </g>
+</svg>

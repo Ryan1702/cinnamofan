@@ -1,0 +1,1 @@
+十大考场排坑表后半部分（逻辑与提交类）：全局数组留 +5 缓冲；避开 find/next/y1/hash 等 std 撞名；交卷前搜索清理调试输出；核对 freopen 文件名；本地永远挂载 -Wall -Wextra -Werror 拦截漏写 return。

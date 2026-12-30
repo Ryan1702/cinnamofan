@@ -1,0 +1,1 @@
+总结 OI、ICPC 与 Codeforces / AtCoder 三大赛制中权值树、动态开点与线段树二分的差异化实战要点。

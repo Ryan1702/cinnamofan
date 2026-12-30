@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8FA3B8" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">03 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">周期分块图</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">儒略历到格里高利历：时间轴全景图</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 34 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">29 / 51</tspan></tspan></text>
+  </g>
+  <g id="jtl-bg" data-pptx-bounds="64 144 1152 428">
+    <rect x="64" y="144" width="1152" height="428" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <text x="88" y="176.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan fill="#526A85">整条时间轴被精确切分成</tspan><tspan fill="#526A85" font-weight="bold">两大历法区</tspan><tspan fill="#526A85">与</tspan><tspan fill="#526A85" font-weight="bold">一道断层</tspan><tspan fill="#526A85">（横轴按教学可读比例绘制）</tspan></tspan></text>
+    <line x1="92" y1="350" x2="1188" y2="350" fill="none" stroke="#8FA3B8" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="108" y="250" width="290" height="82" rx="12" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2" />
+    <text x="253" y="275.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="253" dy="0"><tspan fill="#2563EB" font-weight="bold">公元前（儒略历）</tspan></tspan></text>
+    <text x="253" y="305.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="253" dy="0"><tspan fill="#1B3550">4713 BC </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> 1 BC</tspan><tspan fill="#1B3550">（</tspan><tspan fill="#1B3550">4713 </tspan><tspan fill="#1B3550">年）</tspan></tspan></text>
+    <rect x="410" y="250" width="286" height="82" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="2" />
+    <text x="553" y="275.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="553" dy="0"><tspan fill="#047857" font-weight="bold">公元后（儒略历）</tspan></tspan></text>
+    <text x="553" y="305.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="553" dy="0"><tspan fill="#1B3550">1 AD </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> 1582-10-04</tspan></tspan></text>
+    <rect x="708" y="232" width="92" height="114" rx="10" fill="#FDF0F6" stroke="#E86CA0" stroke-width="2" stroke-dasharray="5 3" />
+    <text x="754" y="262.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="754" dy="0"><tspan fill="#BE2E6B" font-weight="bold">消失的</tspan></tspan><tspan x="754" dy="20.625" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#BE2E6B" font-weight="bold">10 </tspan><tspan fill="#BE2E6B" font-weight="bold">天</tspan></tspan></text>
+    <text x="754" y="317.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="754" dy="0"><tspan font-family="Menlo" fill="#BE2E6B">10/5..14</tspan></tspan></text>
+    <rect x="812" y="250" width="356" height="82" rx="12" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2" />
+    <text x="990" y="275.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="990" dy="0"><tspan fill="#B45309" font-weight="bold">格里高利历（现行公历）</tspan></tspan></text>
+    <text x="990" y="305.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="990" dy="0"><tspan fill="#1B3550">1582-10-15 </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> 2000 </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> ...</tspan></tspan></text>
+    <line x1="160" y1="334" x2="160" y2="368" fill="none" stroke="#4A90E2" stroke-width="2.2" stroke-opacity="1" />
+    <circle cx="160" cy="350" r="8" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="160" y="392" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="160" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">4713-01-01 BC</tspan></tspan></text>
+    <rect x="108" y="401" width="104" height="26" rx="13" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <text x="160" y="420" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="160" dy="0"><tspan fill="#2563EB" font-weight="bold">r = 0</tspan></tspan></text>
+    <line x1="414" y1="334" x2="414" y2="368" fill="none" stroke="#10B981" stroke-width="2.2" stroke-opacity="1" />
+    <circle cx="414" cy="350" r="8" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="414" y="392" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="414" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">1-01-01 AD</tspan></tspan></text>
+    <rect x="362" y="401" width="104" height="26" rx="13" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <text x="414" y="420" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="414" dy="0"><tspan fill="#047857" font-weight="bold">1721424</tspan></tspan></text>
+    <line x1="690" y1="334" x2="690" y2="368" fill="none" stroke="#E86CA0" stroke-width="2.2" stroke-opacity="1" />
+    <circle cx="690" cy="350" r="8" fill="#FDF0F6" stroke="#E86CA0" stroke-width="2.2" />
+    <text x="690" y="392" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="690" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">1582-10-04</tspan></tspan></text>
+    <rect x="638" y="401" width="104" height="26" rx="13" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.3" />
+    <text x="690" y="420" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="690" dy="0"><tspan fill="#BE2E6B" font-weight="bold">2299160</tspan></tspan></text>
+    <line x1="826" y1="334" x2="826" y2="368" fill="none" stroke="#F59E0B" stroke-width="2.2" stroke-opacity="1" />
+    <circle cx="826" cy="350" r="8" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="826" y="392" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="826" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">1582-10-15</tspan></tspan></text>
+    <rect x="774" y="401" width="104" height="26" rx="13" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.3" />
+    <text x="826" y="420" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="826" dy="0"><tspan fill="#B45309" font-weight="bold">2299161</tspan></tspan></text>
+    <line x1="1096" y1="334" x2="1096" y2="368" fill="none" stroke="#8B5CF6" stroke-width="2.2" stroke-opacity="1" />
+    <circle cx="1096" cy="350" r="8" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="1096" y="392" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1096" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">2000-01-01</tspan></tspan></text>
+    <rect x="1044" y="401" width="104" height="26" rx="13" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <text x="1096" y="420" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1096" dy="0"><tspan fill="#6D28D9" font-weight="bold">2451545</tspan></tspan></text>
+    <rect x="108" y="466" width="588" height="78" rx="12" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.4" />
+    <text x="402" y="490.875" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="402" dy="0"><tspan fill="#2563EB" font-weight="bold">儒略历周期：</tspan><tspan fill="#2563EB" font-weight="bold">4 </tspan><tspan fill="#2563EB" font-weight="bold">年</tspan><tspan fill="#2563EB" font-weight="bold"> = 4 </tspan><tspan fill="#2563EB" font-weight="bold">×</tspan><tspan fill="#2563EB" font-weight="bold"> 365 + 1 = </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17" font-weight="bold">1461</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">天</tspan></tspan></text>
+    <text x="402" y="521.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="402" dy="0"><tspan fill="#526A85">规则：每</tspan><tspan fill="#526A85"> 4 </tspan><tspan fill="#526A85">年必闰（天文年</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.5">y % 4 == 0</tspan><tspan fill="#526A85">），</tspan><tspan fill="#526A85">1700/1800 </tspan><tspan fill="#526A85">前均适用</tspan></tspan></text>
+    <rect x="812" y="466" width="356" height="78" rx="12" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.4" />
+    <text x="990" y="490.875" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="990" dy="0"><tspan fill="#B45309" font-weight="bold">格里高利：</tspan><tspan fill="#B45309" font-weight="bold">400 </tspan><tspan fill="#B45309" font-weight="bold">年</tspan><tspan fill="#B45309" font-weight="bold"> = </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17" font-weight="bold">146097</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan fill="#B45309" font-weight="bold">天</tspan></tspan></text>
+    <text x="990" y="521.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="990" dy="0"><tspan fill="#526A85">整百年不闰，四百年闰（</tspan><tspan fill="#526A85">+97 </tspan><tspan fill="#526A85">闰日）</tspan></tspan></text>
+  </g>
+  <g id="jtl-tip" data-pptx-bounds="64 590 1152 58">
+    <rect x="64" y="590" width="1152" height="58" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="598" width="5" height="42" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="625.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">牢记这个分界：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">r &lt;= 2299160</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">走儒略历</tspan><tspan fill="#2563EB" font-weight="bold"> 4 </tspan><tspan fill="#2563EB" font-weight="bold">年表；</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">r &gt;= 2299161</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">走格里高利历</tspan><tspan fill="#2563EB" font-weight="bold"> 400 </tspan><tspan fill="#2563EB" font-weight="bold">年表！</tspan></tspan></text>
+  </g>
+</svg>

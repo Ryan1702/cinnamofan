@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">01 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">学习地图</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">本讲三大核心武器与三大配套母题</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 36 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">02 / 49</tspan></tspan></text>
+  </g>
+  <g id="s2-cards" data-pptx-bounds="64 146 1152 224">
+    <rect x="64" y="146" width="372" height="224" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="146" width="340" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="104" cy="182" r="20" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.4" />
+    <use data-icon="tabler-outline/binary-tree" x="92" y="170" size="24" fill="#2563EB" stroke-width="2" />
+    <text x="136" y="190.25" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="136" dy="0"><tspan fill="#1B3550" font-weight="bold">主线一</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">·</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">权值线段树</tspan></tspan></text>
+    <text x="84" y="233.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="84" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="101.6" y="233.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="101.6" dy="0"><tspan fill="#1B3550">下标换成</tspan><tspan fill="#1B3550" font-weight="bold">数值</tspan><tspan fill="#1B3550">，节点存</tspan><tspan fill="#1B3550" font-weight="bold">频次</tspan></tspan></text>
+    <text x="84" y="268.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="84" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="101.6" y="268.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="101.6" dy="0"><tspan fill="#1B3550">区间求和</tspan><tspan fill="#1B3550"> = </tspan><tspan fill="#1B3550">值域</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">[L, R]</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">内个数</tspan></tspan></text>
+    <text x="84" y="304.125" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="84" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="101.6" y="304.125" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="101.6" dy="0"><tspan fill="#1B3550">离散化衔接第</tspan><tspan fill="#1B3550"> 05 </tspan><tspan fill="#1B3550">讲</tspan></tspan></text>
+    <rect x="454" y="146" width="372" height="224" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="470" y="146" width="340" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="494" cy="182" r="20" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.4" />
+    <use data-icon="tabler-outline/layers-linked" x="482" y="170" size="24" fill="#6D28D9" stroke-width="2" />
+    <text x="526" y="190.25" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="526" dy="0"><tspan fill="#1B3550" font-weight="bold">主线二</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">·</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">动态开点</tspan></tspan></text>
+    <text x="474" y="233.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="474" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="491.6" y="233.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="491.6" dy="0"><tspan fill="#1B3550">值域达</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">10</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" baseline-shift="super">9</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">时绝不开</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">4V</tspan></tspan></text>
+    <text x="474" y="268.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="474" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="491.6" y="268.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="491.6" dy="0"><tspan fill="#1B3550">节点池</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">ls / rs / tot</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">按需生长</tspan></tspan></text>
+    <text x="474" y="304.125" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="474" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="491.6" y="304.125" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="491.6" dy="0"><tspan fill="#1B3550">偏移量</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">OFF</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">避开负数死循环</tspan></tspan></text>
+    <rect x="844" y="146" width="372" height="224" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="860" y="146" width="340" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="884" cy="182" r="20" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.4" />
+    <use data-icon="tabler-outline/bolt" x="872" y="170" size="24" fill="#047857" stroke-width="2" />
+    <text x="916" y="190.25" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="916" dy="0"><tspan fill="#1B3550" font-weight="bold">主线三</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">·</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">线段树二分</tspan></tspan></text>
+    <text x="864" y="233.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="864" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="881.6" y="233.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="881.6" dy="0"><tspan fill="#1B3550">把外层二分融进递归左右判断</tspan></tspan></text>
+    <text x="864" y="268.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="864" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="881.6" y="268.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="881.6" dy="0"><tspan fill="#1B3550">复杂度</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">O(log</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" baseline-shift="super">2</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18"> n)</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">O(log n)</tspan></tspan></text>
+    <text x="864" y="304.125" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="864" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="881.6" y="304.125" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="881.6" dy="0"><tspan fill="#1B3550">单次定位最左满足</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">&gt;= x</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">位置</tspan></tspan></text>
+  </g>
+  <g id="s2-table" data-pptx-bounds="64 390 1152 198">
+    <rect x="64" y="390" width="1152" height="48" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="390" width="1152" height="1.8" fill="#4A90E2" stroke="none" />
+    <rect x="64" y="436.4" width="1152" height="1.6" fill="#4A90E2" stroke="none" />
+    <text x="74" y="420.9375" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="74" dy="0"><tspan fill="#2563EB" font-weight="bold">配套母题</tspan></tspan></text>
+    <text x="519.04" y="420.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="519.04" dy="0"><tspan fill="#2563EB" font-weight="bold">核心数据结构</tspan></tspan></text>
+    <text x="673.04" y="420.9375" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="673.04" dy="0"><tspan fill="#2563EB" font-weight="bold">关键技巧与边界</tspan></tspan></text>
+    <text x="1126.72" y="420.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1126.72" dy="0"><tspan fill="#2563EB" font-weight="bold">复杂度</tspan></tspan></text>
+    <rect x="64" y="438" width="1152" height="50" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="487" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="74" y="469.75" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="74" dy="0"><tspan fill="#2563EB" font-weight="bold">洛谷</tspan><tspan fill="#2563EB" font-weight="bold"> P1168</tspan><tspan fill="#2563EB" font-weight="bold">《中位数》</tspan></tspan></text>
+    <text x="519.04" y="469.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="519.04" dy="0"><tspan fill="#1B3550">离散化</tspan><tspan fill="#1B3550"> + </tspan><tspan fill="#1B3550">权值线段树</tspan></tspan></text>
+    <text x="673.04" y="469.75" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="673.04" dy="0"><tspan fill="#1B3550">奇数前缀第</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">(i+1)/2</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">小</tspan></tspan></text>
+    <text x="1126.72" y="469.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1126.72" dy="0"><tspan fill="#1B3550">O(n log n)</tspan></tspan></text>
+    <rect x="64" y="488" width="1152" height="50" fill="#F5F3FF" stroke="none" />
+    <rect x="64" y="537" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="74" y="519.75" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="74" dy="0"><tspan fill="#6D28D9" font-weight="bold">洛谷</tspan><tspan fill="#6D28D9" font-weight="bold"> P3369</tspan><tspan fill="#6D28D9" font-weight="bold">《普通平衡树》</tspan></tspan></text>
+    <text x="519.04" y="519.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="519.04" dy="0"><tspan fill="#1B3550">动态开点权值线段树</tspan></tspan></text>
+    <text x="673.04" y="519.75" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="673.04" dy="0"><tspan fill="#1B3550">OFF = 10000001</tspan><tspan fill="#1B3550">，</tspan><tspan fill="#1B3550">6 </tspan><tspan fill="#1B3550">操作全覆盖</tspan></tspan></text>
+    <text x="1126.72" y="519.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1126.72" dy="0"><tspan fill="#1B3550">O(q log V)</tspan></tspan></text>
+    <rect x="64" y="538" width="1152" height="50" fill="#ECFDF5" stroke="none" />
+    <rect x="64" y="587" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="74" y="569.75" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="74" dy="0"><tspan fill="#047857" font-weight="bold">区间首个</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">≥</tspan><tspan fill="#047857" font-weight="bold"> x </tspan><tspan fill="#047857" font-weight="bold">下标查询</tspan></tspan></text>
+    <text x="519.04" y="569.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="519.04" dy="0"><tspan fill="#1B3550">最大值线段树上二分</tspan></tspan></text>
+    <text x="673.04" y="569.75" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="673.04" dy="0"><tspan fill="#1B3550">mx[u] &lt; x </tspan><tspan fill="#1B3550">剪枝</tspan><tspan fill="#1B3550"> + </tspan><tspan fill="#1B3550">优先左子树</tspan></tspan></text>
+    <text x="1126.72" y="569.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1126.72" dy="0"><tspan fill="#1B3550">O(q log n)</tspan></tspan></text>
+  </g>
+  <g id="s2-call" data-pptx-bounds="64 604 1152 54">
+    <rect x="64" y="604" width="1152" height="54" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="612" width="5" height="38" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="638.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">学习目标：不用手写平衡树，仅凭线段树三大变形即可拿下</tspan><tspan fill="#2563EB" font-weight="bold"> 90% </tspan><tspan fill="#2563EB" font-weight="bold">名次</tspan><tspan fill="#2563EB" font-weight="bold"> / </tspan><tspan fill="#2563EB" font-weight="bold">阈值查询题。</tspan></tspan></text>
+  </g>
+</svg>

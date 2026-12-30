@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.5" markerHeight="1.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#526A85" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">02 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">破局直觉</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">扫描线直尺模型：把面积并切成一个个矩形条</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 37 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">05 / 47</tspan></tspan></text>
+  </g>
+  <g id="s5-plane" data-pptx-bounds="64 150 668 424">
+    <rect x="64" y="150" width="668" height="424" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="88" y="168" width="270" height="32" rx="16" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="223" y="190" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="223" dy="0"><tspan fill="#2563EB" font-weight="bold">相邻竖边之间就是一个实心矩形条</tspan></tspan></text>
+    <line x1="216.28571429" y1="224" x2="216.28571429" y2="524" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="346.76190476" y1="224" x2="346.76190476" y2="524" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="477.23809524" y1="224" x2="477.23809524" y2="524" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="607.71428571" y1="224" x2="607.71428571" y2="524" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="138" y1="482.13953488" x2="686" y2="482.13953488" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="138" y1="412.37209302" x2="686" y2="412.37209302" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="138" y1="342.60465116" x2="686" y2="342.60465116" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="138" y1="265.86046512" x2="686" y2="265.86046512" fill="none" stroke="#EBF2FA" stroke-width="1" stroke-opacity="1" />
+    <line x1="138" y1="524" x2="694" y2="524" fill="none" stroke="#526A85" stroke-width="1.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="138" y1="524" x2="138" y2="216" fill="none" stroke="#526A85" stroke-width="1.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="346.76190476" y="265.86046512" width="130.47619048" height="216.27906977" fill="#A7F3D0" stroke="none" fill-opacity="0.55" />
+    <rect x="216.28571429" y="342.60465116" width="260.95238095" height="139.53488372" fill="#4A90E2" stroke="#2563EB" stroke-width="2" fill-opacity="0.18" />
+    <rect x="346.76190476" y="265.86046512" width="260.95238095" height="146.51162791" fill="#8B5CF6" stroke="#6D28D9" stroke-width="2" fill-opacity="0.18" />
+    <line x1="346.76190476" y1="222" x2="346.76190476" y2="524" fill="none" stroke="#E86CA0" stroke-width="2.8" stroke-dasharray="6 4" stroke-opacity="1" />
+    <line x1="346.76190476" y1="482.13953488" x2="346.76190476" y2="265.86046512" fill="none" stroke="#10B981" stroke-width="6" stroke-opacity="1" />
+    <text x="216.28571429" y="543.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="216.28571429" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">100</tspan></tspan></text>
+    <text x="346.76190476" y="543.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="346.76190476" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">150</tspan></tspan></text>
+    <text x="477.23809524" y="543.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="477.23809524" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">200</tspan></tspan></text>
+    <text x="607.71428571" y="543.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="607.71428571" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">250</tspan></tspan></text>
+    <text x="132" y="485.73953488" font-size="16" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="132" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">100</tspan></tspan></text>
+    <text x="132" y="415.97209302" font-size="16" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="132" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">150</tspan></tspan></text>
+    <text x="132" y="346.20465116" font-size="16" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="132" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">200</tspan></tspan></text>
+    <text x="132" y="269.46046512" font-size="16" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="132" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">255</tspan></tspan></text>
+    <rect x="236" y="420" width="84" height="28" rx="14" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="278" y="440" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="278" dy="0"><tspan fill="#2563EB" font-weight="bold">条</tspan><tspan fill="#2563EB" font-weight="bold"> 1</tspan></tspan></text>
+    <rect x="370" y="370" width="84" height="28" rx="14" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="412" y="390" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="412" dy="0"><tspan fill="#047857" font-weight="bold">条</tspan><tspan fill="#047857" font-weight="bold"> 2</tspan></tspan></text>
+    <rect x="500" y="292" width="84" height="28" rx="14" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="542" y="312" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="542" dy="0"><tspan fill="#6D28D9" font-weight="bold">条</tspan><tspan fill="#6D28D9" font-weight="bold"> 3</tspan></tspan></text>
+  </g>
+  <g id="s5-r" data-pptx-bounds="752 150 464 424">
+    <rect x="752" y="150" width="464" height="210" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="768" y="150" width="432" height="4" rx="2" fill="#10B981" stroke="none" />
+    <text x="776" y="187.425" font-size="20.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="776" dy="0"><tspan fill="#047857" font-weight="bold">面积累加公式</tspan></tspan></text>
+    <rect x="776" y="212" width="416" height="62" rx="10" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.4" />
+    <text x="984" y="250.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="984" dy="0"><tspan fill="#047857" font-weight="bold">ans += len[1] </tspan><tspan fill="#047857" font-weight="bold">×</tspan><tspan fill="#047857" font-weight="bold"> (x</tspan><tspan fill="#047857" font-weight="bold" baseline-shift="sub">i+1</tspan><tspan fill="#047857" font-weight="bold"> - x</tspan><tspan fill="#047857" font-weight="bold" baseline-shift="sub">i</tspan><tspan fill="#047857" font-weight="bold">)</tspan></tspan></text>
+    <text x="776" y="304.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="416"><tspan x="776" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-size="17">len[1]</tspan><tspan fill="#526A85"> = </tspan><tspan fill="#526A85">当前直尺上</tspan><tspan fill="#526A85" font-weight="bold">至少被</tspan><tspan fill="#526A85" font-weight="bold"> 1 </tspan><tspan fill="#526A85" font-weight="bold">个矩形覆盖</tspan><tspan fill="#526A85">的</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">y</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">区</tspan></tspan><tspan x="776" dy="24.15" data-paragraph-join-space="0"><tspan fill="#526A85">间总长度（自动去重！）。</tspan></tspan></text>
+    <rect x="752" y="378" width="464" height="196" rx="16" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.4" />
+    <text x="776" y="415" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="776" dy="0"><tspan fill="#2563EB" font-weight="bold">为什么只需扫到</tspan><tspan fill="#2563EB" font-weight="bold"> i &lt; ec</tspan><tspan fill="#2563EB" font-weight="bold">？</tspan></tspan></text>
+    <text x="776" y="452.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="776" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="792.6" y="452.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="792.6" dy="0"><tspan fill="#1B3550">共</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">2n</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">条边，相邻间隙只有</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">2n - 1</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">条</tspan></tspan></text>
+    <text x="776" y="484.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="776" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="792.6" y="484.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="792.6" dy="0"><tspan fill="#1B3550">最后一条边右边没有任何矩形（</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">len = 0</tspan><tspan fill="#1B3550">）</tspan></tspan></text>
+    <text x="776" y="516.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="776" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="792.6" y="516.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="792.6" dy="0"><tspan fill="#1B3550">避免</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">e[i + 1]</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">越界读取脏数据</tspan></tspan></text>
+  </g>
+  <g id="s5-call" data-pptx-bounds="64 596 1152 56">
+    <rect x="64" y="596" width="1152" height="56" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="604" width="5" height="40" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="630.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">直觉验证：不管</tspan><tspan fill="#2563EB" font-weight="bold"> 10 </tspan><tspan fill="#2563EB" font-weight="bold">个矩形怎么重叠，直尺只关心每个</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">y</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">小段有没有被覆盖（</tspan><tspan fill="#2563EB" font-weight="bold">cnt &gt; 0</tspan><tspan fill="#2563EB" font-weight="bold">），重叠部分绝不重算！</tspan></tspan></text>
+  </g>
+</svg>

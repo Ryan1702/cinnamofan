@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">01 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">学习地图</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">树形</tspan><tspan fill="#1B3550" font-weight="bold"> DP </tspan><tspan fill="#1B3550" font-weight="bold">进阶三大板块与三大母题</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 38 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">02 / 35</tspan></tspan></text>
+  </g>
+  <g id="s2-cards" data-pptx-bounds="64 148 1152 220">
+    <rect x="64" y="148" width="372" height="220" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="148" width="340" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="104" cy="186" r="20" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.4" />
+    <use data-icon="tabler-outline/arrows-diff" x="92" y="174" size="24" fill="#2563EB" stroke-width="2" />
+    <text x="136" y="194.0625" font-size="21.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="136" dy="0"><tspan fill="#1B3550" font-weight="bold">主线一</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">·</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">换根</tspan><tspan fill="#1B3550" font-weight="bold"> DP</tspan></tspan></text>
+    <text x="84" y="237.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="84" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="101.6" y="237.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="101.6" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-size="18">dfs1</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">自底向上算子树与根</tspan></tspan></text>
+    <text x="84" y="272.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="84" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="101.6" y="272.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="101.6" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-size="18">dfs2</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">自顶向下差量换根</tspan></tspan></text>
+    <text x="84" y="308.125" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="84" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="101.6" y="308.125" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="101.6" dy="0"><tspan fill="#1B3550">复杂度</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">O(n</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" baseline-shift="super">2</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">)</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">O(n)</tspan></tspan></text>
+    <rect x="454" y="148" width="372" height="220" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="470" y="148" width="340" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="494" cy="186" r="20" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.4" />
+    <use data-icon="tabler-outline/layers-linked" x="482" y="174" size="24" fill="#6D28D9" stroke-width="2" />
+    <text x="526" y="194.0625" font-size="21.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="526" dy="0"><tspan fill="#1B3550" font-weight="bold">主线二</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">·</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">树上背包</tspan></tspan></text>
+    <text x="474" y="237.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="474" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="491.6" y="237.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="491.6" dy="0"><tspan fill="#1B3550">虚拟根</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">0</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">把森林合成一棵树</tspan></tspan></text>
+    <text x="474" y="272.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="474" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="491.6" y="272.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="491.6" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-size="18">tmp[]</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">防止同层覆盖污染</tspan></tspan></text>
+    <text x="474" y="308.125" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="474" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="491.6" y="308.125" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="491.6" dy="0"><tspan fill="#1B3550">严格卡死上下界真</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">O(n m)</tspan></tspan></text>
+    <rect x="844" y="148" width="372" height="220" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="860" y="148" width="340" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="884" cy="186" r="20" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.4" />
+    <use data-icon="tabler-outline/refresh" x="872" y="174" size="24" fill="#047857" stroke-width="2" />
+    <text x="916" y="194.0625" font-size="21.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="916" dy="0"><tspan fill="#1B3550" font-weight="bold">主线三</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">·</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">基环树</tspan><tspan fill="#1B3550" font-weight="bold"> DP</tspan></tspan></text>
+    <text x="864" y="237.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="864" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="881.6" y="237.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="881.6" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-size="18">n</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">点</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">n</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">边</tspan><tspan fill="#1B3550"> = </tspan><tspan fill="#1B3550">树</tspan><tspan fill="#1B3550"> + 1 </tspan><tspan fill="#1B3550">条环边</tspan></tspan></text>
+    <text x="864" y="272.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="864" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="881.6" y="272.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="881.6" dy="0"><tspan fill="#1B3550">断开环边</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">(rt1, rt2)</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">做两次</tspan><tspan fill="#1B3550"> DP</tspan></tspan></text>
+    <text x="864" y="308.125" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="864" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="881.6" y="308.125" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="881.6" dy="0"><tspan fill="#1B3550">成对边号</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">e ^ 1</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">完美防二元环</tspan></tspan></text>
+  </g>
+  <g id="s2-tbl" data-pptx-bounds="64 388 1152 198">
+    <rect x="64" y="388" width="1152" height="48" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="388" width="1152" height="1.8" fill="#4A90E2" stroke="none" />
+    <rect x="64" y="434.4" width="1152" height="1.6" fill="#4A90E2" stroke="none" />
+    <text x="74" y="418.9375" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="74" dy="0"><tspan fill="#2563EB" font-weight="bold">配套母题</tspan></tspan></text>
+    <text x="527.68" y="418.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="527.68" dy="0"><tspan fill="#2563EB" font-weight="bold">核心模型</tspan></tspan></text>
+    <text x="673.04" y="418.9375" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="673.04" dy="0"><tspan fill="#2563EB" font-weight="bold">最关键避坑点</tspan></tspan></text>
+    <text x="1132.48" y="418.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1132.48" dy="0"><tspan fill="#2563EB" font-weight="bold">时间复杂度</tspan></tspan></text>
+    <rect x="64" y="436" width="1152" height="50" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="485" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="74" y="467.75" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="74" dy="0"><tspan fill="#2563EB" font-weight="bold">洛谷</tspan><tspan fill="#2563EB" font-weight="bold"> P3478</tspan><tspan fill="#2563EB" font-weight="bold">《</tspan><tspan fill="#2563EB" font-weight="bold">STA-Station</tspan><tspan fill="#2563EB" font-weight="bold">》</tspan></tspan></text>
+    <text x="527.68" y="467.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="527.68" dy="0"><tspan fill="#1B3550">换根</tspan><tspan fill="#1B3550"> DP </tspan><tspan fill="#1B3550">二次扫描</tspan></tspan></text>
+    <text x="673.04" y="467.75" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="673.04" dy="0"><tspan fill="#1B3550">f[] </tspan><tspan fill="#1B3550">与</tspan><tspan fill="#1B3550"> 2 * siz[v] </tspan><tspan fill="#1B3550">必开</tspan><tspan fill="#1B3550"> long long</tspan></tspan></text>
+    <text x="1132.48" y="467.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1132.48" dy="0"><tspan fill="#1B3550">O(n)</tspan></tspan></text>
+    <rect x="64" y="486" width="1152" height="50" fill="#F5F3FF" stroke="none" />
+    <rect x="64" y="535" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="74" y="517.75" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="74" dy="0"><tspan fill="#6D28D9" font-weight="bold">洛谷</tspan><tspan fill="#6D28D9" font-weight="bold"> P2014</tspan><tspan fill="#6D28D9" font-weight="bold">《选课》</tspan></tspan></text>
+    <text x="527.68" y="517.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="527.68" dy="0"><tspan fill="#1B3550">树上依赖背包</tspan></tspan></text>
+    <text x="673.04" y="517.75" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="673.04" dy="0"><tspan fill="#1B3550">虚根</tspan><tspan fill="#1B3550"> 0 </tspan><tspan fill="#1B3550">容量</tspan><tspan fill="#1B3550"> m+1</tspan><tspan fill="#1B3550">，配</tspan><tspan fill="#1B3550"> tmp[] </tspan><tspan fill="#1B3550">备份</tspan></tspan></text>
+    <text x="1132.48" y="517.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1132.48" dy="0"><tspan fill="#1B3550">O(n m)</tspan></tspan></text>
+    <rect x="64" y="536" width="1152" height="50" fill="#ECFDF5" stroke="none" />
+    <rect x="64" y="585" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="74" y="567.75" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="74" dy="0"><tspan fill="#047857" font-weight="bold">洛谷</tspan><tspan fill="#047857" font-weight="bold"> P2607</tspan><tspan fill="#047857" font-weight="bold">《骑士》</tspan></tspan></text>
+    <text x="527.68" y="567.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="527.68" dy="0"><tspan fill="#1B3550">基环树森林最大独立集</tspan></tspan></text>
+    <text x="673.04" y="567.75" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="673.04" dy="0"><tspan fill="#1B3550">边从</tspan><tspan fill="#1B3550"> 2 </tspan><tspan fill="#1B3550">编号用</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="17.5">e ^ 1</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">避二元环</tspan></tspan></text>
+    <text x="1132.48" y="567.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1132.48" dy="0"><tspan fill="#1B3550">O(n)</tspan></tspan></text>
+  </g>
+  <g id="s2-call" data-pptx-bounds="64 602 1152 54">
+    <rect x="64" y="602" width="1152" height="54" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="610" width="5" height="38" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="636.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">前置衔接：在第</tspan><tspan fill="#2563EB" font-weight="bold"> 26 </tspan><tspan fill="#2563EB" font-weight="bold">讲「基础树形</tspan><tspan fill="#2563EB" font-weight="bold"> DP</tspan><tspan fill="#2563EB" font-weight="bold">」上，本讲补齐无根换根、树背包复杂度与单环树三大硬核场景！</tspan></tspan></text>
+  </g>
+</svg>
