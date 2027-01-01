@@ -20,31 +20,31 @@
     <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 50 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
     <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">15 / 40</tspan></tspan></text>
   </g>
-  <g id="s15-s0" data-pptx-bounds="64 168 368 316">
-    <rect x="64" y="168" width="368" height="316" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
-    <rect x="80" y="168" width="336" height="4" rx="2" fill="#4A90E2" stroke="none" />
-    <circle cx="100.5" cy="198.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
-    <text x="100.5" y="204.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
-    <text x="131" y="206.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">找原子对象</tspan></tspan></text>
-    <text x="86" y="262.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="324"><tspan x="86" dy="0"><tspan fill="#1B3550">把复杂的“全局答案”拆成独立小砖</tspan></tspan><tspan x="86" dy="26.64" data-paragraph-join-space="0"><tspan fill="#1B3550">头：元素</tspan><tspan fill="#1B3550"> / </tspan><tspan fill="#1B3550">数对</tspan><tspan fill="#1B3550"> / </tspan><tspan fill="#1B3550">树边</tspan><tspan fill="#1B3550"> / </tspan><tspan fill="#1B3550">二进制位。</tspan></tspan></text>
-    <line x1="434" y1="326" x2="454" y2="326" fill="none" stroke="#4A90E2" stroke-width="2.6" stroke-opacity="1" marker-end="url(#marker-1)" />
+  <g id="s15-s0" data-pptx-bounds="64 212 368 224">
+    <rect x="64" y="212" width="368" height="224" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="212" width="336" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="242.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="248.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="250.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">找原子对象</tspan></tspan></text>
+    <text x="86" y="302.47" font-size="18.2" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="324"><tspan x="86" dy="0"><tspan fill="#1B3550">把复杂的“全局答案”拆成独立小砖</tspan></tspan><tspan x="86" dy="26.572" data-paragraph-join-space="0"><tspan fill="#1B3550">头：元素</tspan><tspan fill="#1B3550"> / </tspan><tspan fill="#1B3550">数对</tspan><tspan fill="#1B3550"> / </tspan><tspan fill="#1B3550">树边</tspan><tspan fill="#1B3550"> / </tspan><tspan fill="#1B3550">二进制位。</tspan></tspan></text>
+    <line x1="434" y1="324" x2="454" y2="324" fill="none" stroke="#4A90E2" stroke-width="2.6" stroke-opacity="1" marker-end="url(#marker-1)" />
   </g>
-  <g id="s15-s1" data-pptx-bounds="456 168 368 316">
-    <rect x="456" y="168" width="368" height="316" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
-    <rect x="472" y="168" width="336" height="4" rx="2" fill="#10B981" stroke="none" />
-    <circle cx="492.5" cy="198.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
-    <text x="492.5" y="204.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="492.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
-    <text x="523" y="206.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="523" dy="0"><tspan fill="#1B3550" font-weight="bold">写计数规则</tspan></tspan></text>
-    <text x="478" y="262.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="324"><tspan x="478" dy="0"><tspan fill="#1B3550">问自己：“满足什么条件时，</tspan></tspan><tspan x="478" dy="26.64" data-paragraph-join-space="0"><tspan fill="#1B3550">这个原子恰好贡献</tspan><tspan fill="#1B3550"> 1 </tspan><tspan fill="#1B3550">次？”务必检查</tspan></tspan><tspan x="478" dy="26.64" data-paragraph-join-space="0"><tspan fill="#1B3550">重复值去重！</tspan></tspan></text>
-    <line x1="826" y1="326" x2="846" y2="326" fill="none" stroke="#4A90E2" stroke-width="2.6" stroke-opacity="1" marker-end="url(#marker-1)" />
+  <g id="s15-s1" data-pptx-bounds="456 212 368 224">
+    <rect x="456" y="212" width="368" height="224" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="472" y="212" width="336" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="492.5" cy="242.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="492.5" y="248.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="492.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <text x="523" y="250.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="523" dy="0"><tspan fill="#1B3550" font-weight="bold">写计数规则</tspan></tspan></text>
+    <text x="478" y="302.47" font-size="18.2" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="324"><tspan x="478" dy="0"><tspan fill="#1B3550">问自己：“满足什么条件时，</tspan></tspan><tspan x="478" dy="26.572" data-paragraph-join-space="0"><tspan fill="#1B3550">这个原子恰好贡献</tspan><tspan fill="#1B3550"> 1 </tspan><tspan fill="#1B3550">次？”务必检查</tspan></tspan><tspan x="478" dy="26.572" data-paragraph-join-space="0"><tspan fill="#1B3550">重复值去重！</tspan></tspan></text>
+    <line x1="826" y1="324" x2="846" y2="324" fill="none" stroke="#4A90E2" stroke-width="2.6" stroke-opacity="1" marker-end="url(#marker-1)" />
   </g>
-  <g id="s15-s2" data-pptx-bounds="848 168 368 316">
-    <rect x="848" y="168" width="368" height="316" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
-    <rect x="864" y="168" width="336" height="4" rx="2" fill="#F59E0B" stroke="none" />
-    <circle cx="884.5" cy="198.5" r="16.5" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
-    <text x="884.5" y="204.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="884.5" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">3</tspan></tspan></text>
-    <text x="915" y="206.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="915" dy="0"><tspan fill="#1B3550" font-weight="bold">防溢出求和</tspan></tspan></text>
-    <text x="870" y="262.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="324"><tspan x="870" dy="0"><tspan fill="#1B3550">用乘法原理算出</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">count(e)</tspan><tspan fill="#1B3550">，强转</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">1LL</tspan></tspan><tspan x="870" dy="26.64" data-paragraph-join-space="1"><tspan fill="#1B3550">后乘权值累加，必要时取模。</tspan></tspan></text>
+  <g id="s15-s2" data-pptx-bounds="848 212 368 224">
+    <rect x="848" y="212" width="368" height="224" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="864" y="212" width="336" height="4" rx="2" fill="#F59E0B" stroke="none" />
+    <circle cx="884.5" cy="242.5" r="16.5" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
+    <text x="884.5" y="248.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="884.5" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">3</tspan></tspan></text>
+    <text x="915" y="250.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="915" dy="0"><tspan fill="#1B3550" font-weight="bold">防溢出求和</tspan></tspan></text>
+    <text x="870" y="302.47" font-size="18.2" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="324"><tspan x="870" dy="0"><tspan fill="#1B3550">用乘法原理算出</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.7">count(e)</tspan><tspan fill="#1B3550">，强转</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.7">1LL</tspan></tspan><tspan x="870" dy="26.572" data-paragraph-join-space="1"><tspan fill="#1B3550">后乘权值累加，必要时取模。</tspan></tspan></text>
   </g>
   <g id="s15-mid" data-pptx-bounds="64 504 1152 72">
     <rect x="64" y="504" width="1152" height="72" rx="14" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.4" />

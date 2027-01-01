@@ -49,8 +49,8 @@ def slide_32_overest_counter():
         C.add_card_in(g, 652, 514, 564, 136, tone="mint", radius=14, accent_left="#10B981")
         C.add_badge_title_row_in(g, 676, 530, 516, "√", "为什么宁可估小，绝不估大？", tone="mint", r=16, title_size=20.0)
         C.add_rich_text_in(g, 676, 574, 512, "估小（如少算 1 步）只会多搜一点分支；**只要高估哪怕 1 步，正确性立刻崩塌！**", size=17.5, color=C.TEXT, leading=1.38)
-    C.add_footer(s, 32, TOTAL, FOOTER_LABEL)
-    s.save(OUT / "32_overest_counter.svg", force=True)
+    C.add_footer(s, 33, TOTAL, FOOTER_LABEL)
+    s.save(OUT / "33_overest_counter.svg", force=True)
 
 
 def slide_33_astar_to_idastar():
@@ -77,8 +77,8 @@ def slide_33_astar_to_idastar():
         ], size=18.5, space_after=16.0, bullet_color="#10B981")
         C.add_chip_in(g, 676, 502, 430, 38, "典型题：P2324 骑士精神、P2534 铁盘", tone="mint", size=16.0)
     C.add_callout(s, "ai-co", 64, 594, 1152, 56, "考场黄金口诀：状态装得下堆用 A*（或双向 BFS）；状态爆内存、步数不算深用 IDA*！", tone="sky", size=19.0)
-    C.add_footer(s, 33, TOTAL, FOOTER_LABEL)
-    s.save(OUT / "33_astar_to_idastar.svg", force=True)
+    C.add_footer(s, 34, TOTAL, FOOTER_LABEL)
+    s.save(OUT / "34_astar_to_idastar.svg", force=True)
 
 
 def slide_34_p2324_prob():
@@ -96,11 +96,11 @@ def slide_34_p2324_prob():
             "棋盘固定 `5 × 5`，12 黑骑 (`'1'`)、12 白骑 (`'0'`)、1 空格 (`'*'`)。",
             "每次选一个骑士按**“日”字跳入空格**（等价于空格按“日”字跳到骑士处交换）。",
             "询问最少需要多少步到达目标格局；若超过 **15 步** 则输出 **`-1`**。",
-            "最多 `T <= 10` 组数据；纯 BFS 状态量 `C(25,12) × 13 ≈ 6.7 × 10^{7}` 易 MLE/TLE！",
+            "最多 `T <= 10` 组数据；纯 BFS 状态量 `C(25,12) × 13` 约 `6.7 × 10^{7}` 易 MLE/TLE！",
         ], size=18.5, space_after=16.0)
     C.add_callout(s, "p2324-co", 64, 592, 1152, 58, "核心突破口：题目明确给出深度上限 **`lim <= 15`** + 完美乐观估价 → 为 IDA* 量身定做！", tone="sky", size=19.0)
-    C.add_footer(s, 34, TOTAL, FOOTER_LABEL)
-    s.save(OUT / "34_p2324_prob.svg", force=True)
+    C.add_footer(s, 35, TOTAL, FOOTER_LABEL)
+    s.save(OUT / "35_p2324_prob.svg", force=True)
 
 
 def slide_35_p2324_knight():
@@ -137,11 +137,11 @@ def slide_35_p2324_knight():
             C.add_arrow_in(g, ccx + ux * 20.0, ccy + uy * 20.0, tcx - ux * 26.0, tcy - uy * 26.0, color=C.PRIMARY, width=2.6)
         # Foreground center star and target coordinate labels
         g.text(ccx, ccy - 18, 36, spans=C._split_cjk_spans("*", size=30, color="#B45309", bold=True, latin_font=C.F_CODE), size=30, leading=1.0, valign="middle", box_h=36, align="center")
-        for dr, dc in dirs:
+        for idx, (dr, dc) in enumerate(dirs, 1):
             tcx = bx0 + (2 + dc) * (cell + gap) + cell / 2.0
             tcy = by0 + (2 + dr) * (cell + gap) + cell / 2.0
-            g.circle(tcx, tcy, 25, fill="#FFFFFF", stroke=C.PRIMARY, stroke_width=1.8)
-            g.text(tcx, tcy - 20, 50, spans=C._split_cjk_spans(f"{dr},{dc}", size=14.0, color=C.PRIMARY_DARK, bold=True, latin_font=C.F_CODE), size=14.0, leading=1.0, valign="middle", box_h=40, align="center")
+            g.circle(tcx, tcy, 22, fill="#FFFFFF", stroke=C.PRIMARY, stroke_width=1.8)
+            g.text(tcx, tcy - 18, 44, spans=C._split_cjk_spans(str(idx), size=18.0, color=C.PRIMARY_DARK, bold=True, latin_font=C.F_CODE), size=18.0, leading=1.0, valign="middle", box_h=36, align="center")
         g.text(344, 616, 480, spans=C.parse_spans("8 条向量欧氏长度完全相等：`sqrt(1^{2} + 2^{2}) = sqrt(5)` 格", size=16.5, color=C.TEXT_SUB), size=16.5, leading=1.0, align="center")
 
     with s.group("kn-tbl", bounds=C.Rect(648, 154, 568, 316)) as g:
@@ -159,8 +159,8 @@ def slide_35_p2324_knight():
         C.add_card_in(g, 648, 492, 568, 154, tone="amber", radius=14, accent_left="#F59E0B")
         C.add_badge_title_row_in(g, 672, 510, 520, "!", "为什么让“空格跳”比“找骑士跳”好写？", tone="amber", r=17, title_size=20.5)
         C.add_rich_text_in(g, 672, 558, 520, "全盘只有 **1 个空格**，枚举它周围的 8 个落点最多只有 8 种转移；而枚举 24 个骑士却还要反过来判断是否落在空格！", size=17.5, color=C.TEXT, leading=1.4)
-    C.add_footer(s, 35, TOTAL, FOOTER_LABEL)
-    s.save(OUT / "35_p2324_knight.svg", force=True)
+    C.add_footer(s, 36, TOTAL, FOOTER_LABEL)
+    s.save(OUT / "36_p2324_knight.svg", force=True)
 
 
 def slide_36_p2324_heur():
@@ -192,8 +192,8 @@ def slide_36_p2324_heur():
             "估价 **`h = 5`**，最优 `h* = 7` → `5 <= 7`！",
         ], size=17.5, space_after=8.0, bullet_color="#10B981")
     C.add_callout(s, "hs-co", 64, 592, 1152, 58, "核心判断：`a[i][j] != '*'` **绝不能漏写**！下一页我们用反例证明漏写的严重后果。", tone="amber", size=19.0)
-    C.add_footer(s, 36, TOTAL, FOOTER_LABEL)
-    s.save(OUT / "36_p2324_heur.svg", force=True)
+    C.add_footer(s, 37, TOTAL, FOOTER_LABEL)
+    s.save(OUT / "37_p2324_heur.svg", force=True)
 
 
 def slide_37_p2324_heur_proof():
@@ -216,8 +216,8 @@ def slide_37_p2324_heur_proof():
         ], size=17.5, space_after=14.0, bullet_color="#10B981")
 
     C.add_callout(s, "hp-co", 64, 592, 1152, 58, "对比常见写法：`diffAll - 1` 在 `*` 已在正中时会比本写法**白白少估 1**；直接排除 `*` 既严谨又更紧！", tone="sky", size=18.5)
-    C.add_footer(s, 37, TOTAL, FOOTER_LABEL)
-    s.save(OUT / "37_p2324_heur_proof.svg", force=True)
+    C.add_footer(s, 38, TOTAL, FOOTER_LABEL)
+    s.save(OUT / "38_p2324_heur_proof.svg", force=True)
 
 
 def slide_38_p2324_prune():
@@ -251,16 +251,16 @@ def slide_38_p2324_prune():
             "在深度 `15` 时，`7^{15}` 比 `8^{15}` 小整整 **7.4 倍**！",
             "还能在找到 `ok = true` 后**立刻 `return`** 止损。",
         ], size=17.5, space_after=10.0, bullet_color="#F59E0B")
-    C.add_footer(s, 38, TOTAL, FOOTER_LABEL)
-    s.save(OUT / "38_p2324_prune.svg", force=True)
+    C.add_footer(s, 39, TOTAL, FOOTER_LABEL)
+    s.save(OUT / "39_p2324_prune.svg", force=True)
 
 
 def slide_39_p2324_code1():
     code_slide_split(
-        "39_p2324_code1.svg", 39,
+        "40_p2324_code1.svg", 40,
         "05 · 母题三 P2324",
         "P2324 完整 C++17 源码（1/6）：目标盘与方向数组",
-        P2324_CODE[0:15],
+        P2324_CODE[0:14],
         code_title="p2324_part1.cpp",
         start_ln=1, hl_lines=[3, 6, 11, 12],
         top_title="棋盘与目标态存储",
@@ -282,12 +282,12 @@ def slide_39_p2324_code1():
 
 def slide_40_p2324_code2():
     code_slide_split(
-        "40_p2324_code2.svg", 40,
+        "41_p2324_code2.svg", 41,
         "05 · 母题三 P2324",
         "P2324 完整 C++17 源码（2/6）：乐观估价函数 `cal()`",
-        P2324_CODE[15:30],
+        P2324_CODE[14:27],
         code_title="p2324_part2.cpp",
-        start_ln=16, hl_lines=[22, 23, 28, 30],
+        start_ln=15, hl_lines=[15, 22, 23],
         top_title="估价逻辑核心",
         top_bullets=[
             "双层 `0..4` 循环扫描全部 25 格",
@@ -307,12 +307,12 @@ def slide_40_p2324_code2():
 
 def slide_41_p2324_code3():
     code_slide_split(
-        "41_p2324_code3.svg", 41,
+        "42_p2324_code3.svg", 42,
         "05 · 母题三 P2324",
         "P2324 完整 C++17 源码（3/6）：估价剪枝与方向枚举",
-        P2324_CODE[30:45],
+        P2324_CODE[27:43],
         code_title="p2324_part3.cpp",
-        start_ln=31, hl_lines=[32, 33, 38, 44],
+        start_ln=28, hl_lines=[32, 33, 38],
         top_title="剪枝双关卡",
         top_bullets=[
             "第 33 行：`h == 0` 意味所有棋子归位",
@@ -332,12 +332,12 @@ def slide_41_p2324_code3():
 
 def slide_42_p2324_code4():
     code_slide_split(
-        "42_p2324_code4.svg", 42,
+        "43_p2324_code4.svg", 43,
         "05 · 母题三 P2324",
         "P2324 完整 C++17 源码（4/6）：回溯交换与快速返回",
-        P2324_CODE[45:60],
+        P2324_CODE[43:59],
         code_title="p2324_part4.cpp",
-        start_ln=46, hl_lines=[46, 48, 49, 50, 51],
+        start_ln=44, hl_lines=[46, 48, 49, 50, 51],
         top_title="回溯三件套",
         top_bullets=[
             "第 46 行：跳过上一步刚来的 `(px, py)`",
@@ -357,12 +357,12 @@ def slide_42_p2324_code4():
 
 def slide_43_p2324_code5():
     code_slide_split(
-        "43_p2324_code5.svg", 43,
+        "44_p2324_code5.svg", 44,
         "05 · 母题三 P2324",
         "P2324 完整 C++17 源码（5/6）：读入与定位空格",
-        P2324_CODE[60:75],
+        P2324_CODE[59:75],
         code_title="p2324_part5.cpp",
-        start_ln=61, hl_lines=[63, 66, 69, 71, 72],
+        start_ln=60, hl_lines=[63, 66, 69, 71, 72],
         top_title="读入技巧",
         top_bullets=[
             "`cin >> a[i]` 自动跳过换行与空格",
@@ -382,7 +382,7 @@ def slide_43_p2324_code5():
 
 def slide_44_p2324_code6():
     code_slide_split(
-        "44_p2324_code6.svg", 44,
+        "45_p2324_code6.svg", 45,
         "05 · 母题三 P2324",
         "P2324 完整 C++17 源码（6/6）：`lim = 0..15` 迭代加深",
         P2324_CODE[75:90],
@@ -422,8 +422,8 @@ def slide_45_p2324_design_h():
             C.add_rich_text_in(g, cx + 22, 248, cw - 44, body, size=18.5, color=C.TEXT_SUB, leading=1.48)
             C.add_chip_in(g, cx + 24, 486, cw - 48, 38, ex, tone=tone, size=16.5)
     C.add_callout(s, "dh-co", 64, 582, 1152, 68, "写完 `h(x)` 必做两问自检：**① 单步最多能把 `h` 减小多少？② `h == 0` 是否等价于到达终点？**\n这两条一旦验证通过，可采纳性就稳如泰山！", tone="amber", size=18.5)
-    C.add_footer(s, 45, TOTAL, FOOTER_LABEL)
-    s.save(OUT / "45_p2324_design_h.svg", force=True)
+    C.add_footer(s, 46, TOTAL, FOOTER_LABEL)
+    s.save(OUT / "46_p2324_design_h.svg", force=True)
 
 
 def slide_46_compare_table():
@@ -447,8 +447,8 @@ def slide_46_compare_table():
             head_h=46.0,
         )
     C.add_callout(s, "cmp-co", 64, 548, 1152, 96, "四大技术不是竞争关系，而是**互补工具箱**：\n**拆分合并**看折半，**两端对称**看双向，**有下界又装得下**用 A*，**有下界但怕 MLE** 用 IDA*！", tone="sky", size=19.5)
-    C.add_footer(s, 46, TOTAL, FOOTER_LABEL)
-    s.save(OUT / "46_compare_table.svg", force=True)
+    C.add_footer(s, 47, TOTAL, FOOTER_LABEL)
+    s.save(OUT / "47_compare_table.svg", force=True)
 
 
 def slide_47_decision_tree():
@@ -459,16 +459,16 @@ def slide_47_decision_tree():
         # Level 1 -> L2: avoid text overlap
         C.add_flow_node_in(g, 430, 178, 420, 64, "拿到搜索题：暴力已确认 TLE/MLE", subtitle="先问第 1 题：能否对半独立拆分？", tone="sky", title_size=18.0, sub_size=16.0)
         C.add_arrow_in(g, 520, 242, 232, 304, color=C.PRIMARY, width=2.4)
-        C.add_chip_in(g, 300, 250, 96, 28, "能!", tone="sky", size=16.0)
+        C.add_chip_in(g, 252, 238, 96, 28, "能!", tone="sky", size=16.0)
         C.add_flow_node_in(g, 92, 306, 280, 76, "折半搜索 MitM", subtitle="`n <= 40` → `2 × 2^{n/2}`", tone="sky", title_size=19.0, sub_size=16.0)
 
         C.add_arrow_in(g, 760, 242, 820, 304, color="#8B5CF6", width=2.4)
-        C.add_chip_in(g, 804, 250, 108, 28, "不能", tone="slate", size=16.0)
+        C.add_chip_in(g, 814, 244, 108, 28, "不能", tone="slate", size=16.0)
         C.add_flow_node_in(g, 610, 306, 420, 72, "起点与终点都已知、且可逆？", subtitle="边权均为 1（求最少步数）", tone="violet", title_size=18.0, sub_size=16.0)
 
         # Branches L2 -> L3
         C.add_arrow_in(g, 700, 378, 520, 444, color="#8B5CF6", width=2.4)
-        C.add_chip_in(g, 536, 392, 76, 28, "是", tone="violet", size=16.0)
+        C.add_chip_in(g, 504, 378, 76, 28, "是", tone="violet", size=16.0)
         C.add_flow_node_in(g, 360, 446, 290, 76, "双向 BFS", subtitle="小队优先 + 整层扩展", tone="violet", title_size=19.0, sub_size=16.0)
 
         C.add_arrow_in(g, 930, 378, 950, 444, color="#10B981", width=2.4)
@@ -486,8 +486,8 @@ def slide_47_decision_tree():
 
         # Mini reminder on bottom-left
         C.add_callout_in(g, 92, 446, 236, 168, "写前 3 秒检查：\n\n1. `ll` 防溢出\n2. 判重与清零\n3. 边界 `st == ed`", tone="sky", size=16.5, align="start")
-    C.add_footer(s, 47, TOTAL, FOOTER_LABEL)
-    s.save(OUT / "47_decision_tree.svg", force=True)
+    C.add_footer(s, 48, TOTAL, FOOTER_LABEL)
+    s.save(OUT / "48_decision_tree.svg", force=True)
 
 
 def slide_48_pitfalls_1():
@@ -513,8 +513,8 @@ def slide_48_pitfalls_1():
             C.add_pitfall_row_in(g, 64, ry, 1152, 200, num, title, cols, badge_tone=btone)
         ry += 224.0
     C.add_callout(s, "pf1-co", 64, 606, 1152, 46, "提交前 5 秒必查：折半看 **`sort` 与 `ll`**，双向 BFS 看 **`qa.size() <= qb.size()` 与整层 `sz`**！", tone="sky", size=18.0)
-    C.add_footer(s, 48, TOTAL, FOOTER_LABEL)
-    s.save(OUT / "48_pitfalls_1.svg", force=True)
+    C.add_footer(s, 49, TOTAL, FOOTER_LABEL)
+    s.save(OUT / "49_pitfalls_1.svg", force=True)
 
 
 def slide_49_pitfalls_2():
@@ -540,8 +540,8 @@ def slide_49_pitfalls_2():
             C.add_pitfall_row_in(g, 64, ry, 1152, 200, num, title, cols, badge_tone=btone)
         ry += 224.0
     C.add_callout(s, "pf2-co", 64, 606, 1152, 46, "写出 `h(x)` 后必问两句：① 单步最多把 `h` 减多少？② `h == 0` 是否等价于到达终点？", tone="mint", size=18.0)
-    C.add_footer(s, 49, TOTAL, FOOTER_LABEL)
-    s.save(OUT / "49_pitfalls_2.svg", force=True)
+    C.add_footer(s, 50, TOTAL, FOOTER_LABEL)
+    s.save(OUT / "50_pitfalls_2.svg", force=True)
 
 
 def slide_50_summary():
@@ -578,8 +578,8 @@ def slide_50_summary():
         )
 
     C.add_callout(s, "sum-co", 64, 598, 1152, 54, "下一站预告：学会“减指数”后，我们将进入更系统的高级数据结构与优化世界 — **课后先把 3 道母题独立 AC！**", tone="mint", size=18.5)
-    C.add_footer(s, 50, TOTAL, FOOTER_LABEL)
-    s.save(OUT / "50_summary.svg", force=True)
+    C.add_footer(s, 51, TOTAL, FOOTER_LABEL)
+    s.save(OUT / "51_summary.svg", force=True)
 
 
 def build_part3():

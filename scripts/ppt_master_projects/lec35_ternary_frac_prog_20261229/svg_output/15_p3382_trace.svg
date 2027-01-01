@@ -82,8 +82,8 @@
     <rect x="64" y="434" width="1152" height="158" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
     <rect x="64" y="446" width="5" height="134" rx="2.5" fill="#4A90E2" stroke="none" />
     <line x1="542.81187097" y1="456" x2="542.81187097" y2="558" fill="none" stroke="#10B981" stroke-width="2.2" stroke-dasharray="5 4" stroke-opacity="1" />
-    <rect x="466.81187097" y="431" width="152" height="26" rx="13" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
-    <text x="542.81187097" y="450" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="542.81187097" dy="0"><tspan fill="#047857" font-weight="bold">x* = -0.41421</tspan></tspan></text>
+    <rect x="466.81187097" y="443" width="152" height="26" rx="13" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="542.81187097" y="462" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="542.81187097" dy="0"><tspan fill="#047857" font-weight="bold">x* = -0.41421</tspan></tspan></text>
     <text x="172" y="475.6" font-size="16" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="172" dy="0"><tspan fill="#526A85">初始</tspan></tspan></text>
     <rect x="181.17677419" y="466" width="927.85548387" height="11" rx="4" fill="#CBD5E1" stroke="none" />
     <text x="172" y="494.6" font-size="16" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="172" dy="0"><tspan fill="#526A85">第</tspan><tspan fill="#526A85"> 1 </tspan><tspan fill="#526A85">轮后</tspan></tspan></text>

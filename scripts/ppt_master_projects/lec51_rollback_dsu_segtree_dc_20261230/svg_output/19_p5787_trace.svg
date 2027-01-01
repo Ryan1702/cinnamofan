@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">04 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">样例手推</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">P5787 </tspan><tspan fill="#1B3550" font-weight="bold">小样例完整演练（</tspan><tspan fill="#1B3550" font-weight="bold">3 </tspan><tspan fill="#1B3550" font-weight="bold">点三角形何时变非二分图？）</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 51 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">19 / 45</tspan></tspan></text>
+  </g>
+  <g id="s17-l" data-pptx-bounds="64 156 540 412">
+    <rect x="64" y="156" width="540" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="156" width="508" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <text x="334" y="188.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="334" dy="0"><tspan fill="#6D28D9" font-weight="bold">时刻</tspan><tspan fill="#6D28D9" font-weight="bold"> 2</tspan><tspan fill="#6D28D9" font-weight="bold">：三条边</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16" font-weight="bold">(1,2)(2,3)(1,3)</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">同时存活</tspan></tspan></text>
+    <line x1="316.75862069" y1="278.10344828" x2="231.24137931" y2="367.89655172" fill="none" stroke="#4A90E2" stroke-width="3.4" stroke-opacity="1" />
+    <line x1="239" y1="386" x2="429" y2="386" fill="none" stroke="#4A90E2" stroke-width="3.4" stroke-opacity="1" />
+    <line x1="351.24137931" y1="278.10344828" x2="436.75862069" y2="367.89655172" fill="none" stroke="#E86CA0" stroke-width="3.8" stroke-dasharray="6 4" stroke-opacity="1" />
+    <circle cx="334" cy="260" r="22" fill="#FDF0F6" stroke="#E86CA0" stroke-width="2.2" />
+    <text x="334" y="266.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="334" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="214" cy="386" r="22" fill="#FDF0F6" stroke="#E86CA0" stroke-width="2.2" />
+    <text x="214" y="392.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="214" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">2</tspan></tspan></text>
+    <circle cx="454" cy="386" r="22" fill="#FDF0F6" stroke="#E86CA0" stroke-width="2.2" />
+    <text x="454" y="392.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="454" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">3</tspan></tspan></text>
+    <rect x="218" y="430" width="232" height="28" rx="14" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="334" y="449.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="334" dy="0"><tspan fill="#BE2E6B" font-weight="bold">形成奇环</tspan><tspan fill="#BE2E6B" font-weight="bold"> (</tspan><tspan fill="#BE2E6B" font-weight="bold">长</tspan><tspan fill="#BE2E6B" font-weight="bold">=3) </tspan><tspan fill="#BE2E6B" font-weight="bold">→</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">输出</tspan><tspan fill="#BE2E6B" font-weight="bold"> No!</tspan></tspan></text>
+    <text x="334" y="505.26" font-size="15.6" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="334" dy="0"><tspan fill="#047857" font-weight="bold">时刻</tspan><tspan fill="#047857" font-weight="bold"> 1 </tspan><tspan fill="#047857" font-weight="bold">与时刻</tspan><tspan fill="#047857" font-weight="bold"> 3 </tspan><tspan fill="#047857" font-weight="bold">均只存在</tspan><tspan fill="#047857" font-weight="bold"> 2 </tspan><tspan fill="#047857" font-weight="bold">条边（链）→</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">输出</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.1" font-weight="bold">Yes</tspan><tspan fill="#047857" font-weight="bold">！</tspan></tspan></text>
+  </g>
+  <g id="s17-r" data-pptx-bounds="628 156 588 412">
+    <rect x="628" y="156" width="588" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="644" y="156" width="556" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="664.5" cy="186.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="664.5" y="192.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="664.5" dy="0"><tspan fill="#2563EB" font-weight="bold">表</tspan></tspan></text>
+    <text x="695" y="194.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="695" dy="0"><tspan fill="#1B3550" font-weight="bold">三时刻存活区间与</tspan><tspan fill="#1B3550" font-weight="bold"> DFS </tspan><tspan fill="#1B3550" font-weight="bold">轨迹</tspan></tspan></text>
+    <rect x="650" y="227" width="544" height="48" fill="#EBF4FF" stroke="none" />
+    <rect x="650" y="227" width="544" height="1.8" fill="#4A90E2" stroke="none" />
+    <rect x="650" y="273.4" width="544" height="1.6" fill="#4A90E2" stroke="none" />
+    <text x="704" y="257.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="704" dy="0"><tspan fill="#2563EB" font-weight="bold">边</tspan></tspan></text>
+    <text x="822" y="257.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="822" dy="0"><tspan fill="#2563EB" font-weight="bold">输入</tspan><tspan fill="#2563EB" font-weight="bold"> [l, r)</tspan></tspan></text>
+    <text x="950" y="257.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="950" dy="0"><tspan fill="#2563EB" font-weight="bold">转</tspan><tspan fill="#2563EB" font-weight="bold"> [l+1, r]</tspan></tspan></text>
+    <text x="1104" y="257.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1104" dy="0"><tspan fill="#2563EB" font-weight="bold">是否构成奇环</tspan></tspan></text>
+    <rect x="650" y="275" width="544" height="67.33333333" fill="#ECFDF5" stroke="none" />
+    <rect x="650" y="341.33333333" width="544" height="1" fill="#DFECFB" stroke="none" />
+    <text x="704" y="314.74166667" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="704" dy="0"><tspan fill="#047857" font-weight="bold">(1, 2)</tspan></tspan></text>
+    <text x="822" y="314.74166667" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="822" dy="0"><tspan fill="#1B3550">[0, 2)</tspan></tspan></text>
+    <text x="950" y="314.74166667" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="950" dy="0"><tspan fill="#1B3550">[1, 2]</tspan></tspan></text>
+    <text x="1104" y="314.74166667" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1104" dy="0"><tspan fill="#1B3550">时刻</tspan><tspan fill="#1B3550"> 1: </tspan><tspan fill="#1B3550">链</tspan><tspan fill="#1B3550"> (Yes)</tspan></tspan></text>
+    <rect x="650" y="342.33333333" width="544" height="67.33333333" fill="#FDF0F6" stroke="none" />
+    <rect x="650" y="408.66666667" width="544" height="1" fill="#DFECFB" stroke="none" />
+    <text x="704" y="382.075" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="704" dy="0"><tspan fill="#BE2E6B" font-weight="bold">(2, 3)</tspan></tspan></text>
+    <text x="822" y="382.075" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="822" dy="0"><tspan fill="#1B3550">[0, 3)</tspan></tspan></text>
+    <text x="950" y="382.075" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="950" dy="0"><tspan fill="#1B3550">[1, 3]</tspan></tspan></text>
+    <text x="1104" y="382.075" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1104" dy="0"><tspan fill="#1B3550">时刻</tspan><tspan fill="#1B3550"> 2: </tspan><tspan fill="#1B3550">三角形</tspan><tspan fill="#1B3550"> (No)</tspan></tspan></text>
+    <rect x="650" y="409.66666667" width="544" height="67.33333333" fill="#ECFDF5" stroke="none" />
+    <rect x="650" y="476" width="544" height="1" fill="#DFECFB" stroke="none" />
+    <text x="704" y="449.40833333" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="704" dy="0"><tspan fill="#047857" font-weight="bold">(1, 3)</tspan></tspan></text>
+    <text x="822" y="449.40833333" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="822" dy="0"><tspan fill="#1B3550">[1, 2)</tspan></tspan></text>
+    <text x="950" y="449.40833333" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="950" dy="0"><tspan fill="#1B3550">[2, 2]</tspan></tspan></text>
+    <text x="1104" y="449.40833333" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1104" dy="0"><tspan fill="#1B3550">时刻</tspan><tspan fill="#1B3550"> 3: </tspan><tspan fill="#1B3550">链</tspan><tspan fill="#1B3550"> (Yes)</tspan></tspan></text>
+    <text x="922" y="501.26" font-size="15.6" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="922" dy="0"><tspan fill="#2563EB" font-weight="bold">输出结果：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.1" font-weight="bold">Yes</tspan><tspan fill="#2563EB" font-weight="bold"> / </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.1" font-weight="bold">No</tspan><tspan fill="#2563EB" font-weight="bold"> / </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.1" font-weight="bold">Yes</tspan><tspan fill="#2563EB" font-weight="bold">（时刻</tspan><tspan fill="#2563EB" font-weight="bold"> 2 </tspan><tspan fill="#2563EB" font-weight="bold">撤销边</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.1" font-weight="bold">(1,3)</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">后恢复！）</tspan></tspan></text>
+  </g>
+  <g id="s17-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#F59E0B" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#B45309" font-weight="bold">特别注意</tspan><tspan fill="#B45309" font-weight="bold"> P5787 </tspan><tspan fill="#B45309" font-weight="bold">题意：</tspan><tspan fill="#B45309" font-weight="bold">存在时间为</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#B45309" font-size="17.5" font-weight="bold">[l, r)</tspan><tspan fill="#B45309" font-weight="bold">，挂线段树时一定要传</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#B45309" font-size="17.5" font-weight="bold">l + 1, r</tspan><tspan fill="#B45309" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

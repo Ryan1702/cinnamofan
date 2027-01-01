@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+    <marker id="marker-3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8B5CF6" />
+    </marker>
+    <marker id="marker-4" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748B" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">07 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">方法选型</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">树上统计与维护：一图看懂「什么时候用哪个神器？」</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 55 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">38 / 46</tspan></tspan></text>
+  </g>
+  <g id="s36-flow" data-pptx-bounds="64 152 1152 180">
+    <rect x="64" y="152" width="1152" height="180" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="1120" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <rect x="84" y="210" width="206" height="66" rx="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="187" y="239.4" font-size="16.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="187" dy="0"><tspan fill="#2563EB" font-weight="bold">带修改吗？</tspan></tspan></text>
+    <text x="187" y="261.6375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="187" dy="0"><tspan fill="#526A85">边改边查</tspan><tspan fill="#526A85">=</tspan><tspan fill="#526A85">在线</tspan></tspan></text>
+    <line x1="294" y1="224" x2="386" y2="198" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <text x="341" y="192.75" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="341" dy="0"><tspan fill="#2563EB" font-weight="bold">是</tspan></tspan></text>
+    <rect x="392" y="166" width="220" height="60" rx="14" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
+    <text x="502" y="192.73" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="502" dy="0"><tspan fill="#B45309" font-weight="bold">查路径</tspan><tspan fill="#B45309" font-weight="bold"> or </tspan><tspan fill="#B45309" font-weight="bold">子树？</tspan></tspan></text>
+    <text x="502" y="212.63" font-size="14.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="502" dy="0"><tspan fill="#526A85">在线动态维护</tspan></tspan></text>
+    <line x1="616" y1="194" x2="686" y2="194" fill="none" stroke="#4A90E2" stroke-width="2.2" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="689" y="172" width="238" height="44" rx="22" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="808" y="200" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="808" dy="0"><tspan fill="#2563EB" font-weight="bold">要路径</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">→</tspan><tspan fill="#2563EB" font-weight="bold"> HLD </tspan><tspan fill="#2563EB" font-weight="bold">树剖</tspan></tspan></text>
+    <line x1="931" y1="194" x2="968" y2="194" fill="none" stroke="#10B981" stroke-width="2.2" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <rect x="972" y="172" width="220" height="44" rx="22" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="1082" y="200" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1082" dy="0"><tspan fill="#047857" font-weight="bold">纯子树</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">→</tspan><tspan fill="#047857" font-weight="bold"> DFS</tspan><tspan fill="#047857" font-weight="bold">序</tspan></tspan></text>
+    <line x1="294" y1="260" x2="386" y2="286" fill="none" stroke="#8B5CF6" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-3)" />
+    <text x="335" y="296.75" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="335" dy="0"><tspan fill="#6D28D9" font-weight="bold">否</tspan></tspan></text>
+    <rect x="392" y="254" width="220" height="60" rx="14" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="502" y="280.73" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="502" dy="0"><tspan fill="#6D28D9" font-weight="bold">离线统计什么？</tspan></tspan></text>
+    <text x="502" y="300.63" font-size="14.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="502" dy="0"><tspan fill="#526A85">一次算完答案</tspan></tspan></text>
+    <line x1="616" y1="284" x2="686" y2="284" fill="none" stroke="#8B5CF6" stroke-width="2.2" stroke-opacity="1" marker-end="url(#marker-3)" />
+    <rect x="689" y="262" width="238" height="44" rx="22" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="808" y="289.925" font-size="15.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="808" dy="0"><tspan fill="#6D28D9" font-weight="bold">众数</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">→</tspan><tspan fill="#6D28D9" font-weight="bold"> DSU on Tree</tspan></tspan></text>
+    <line x1="931" y1="284" x2="968" y2="284" fill="none" stroke="#64748B" stroke-width="2.2" stroke-opacity="1" marker-end="url(#marker-4)" />
+    <rect x="972" y="262" width="220" height="44" rx="22" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.2" />
+    <text x="1082" y="289.925" font-size="15.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1082" dy="0"><tspan fill="#475569" font-weight="bold">批量加</tspan><tspan fill="#475569" font-weight="bold"> </tspan><tspan fill="#475569" font-weight="bold">→</tspan><tspan fill="#475569" font-weight="bold"> </tspan><tspan fill="#475569" font-weight="bold">树上差分</tspan></tspan></text>
+  </g>
+  <g id="s36-t" data-pptx-bounds="64 348 1152 226">
+    <rect x="64" y="348" width="1152" height="38" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="348" width="1152" height="1.8" fill="#4A90E2" stroke="none" />
+    <rect x="64" y="384.4" width="1152" height="1.6" fill="#4A90E2" stroke="none" />
+    <text x="189" y="373.3" font-size="16.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="189" dy="0"><tspan fill="#2563EB" font-weight="bold">神器</tspan></tspan></text>
+    <text x="374" y="373.3" font-size="16.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="374" dy="0"><tspan fill="#2563EB" font-weight="bold">在线</tspan><tspan fill="#2563EB" font-weight="bold">/</tspan><tspan fill="#2563EB" font-weight="bold">离线</tspan></tspan></text>
+    <text x="569" y="373.3" font-size="16.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="569" dy="0"><tspan fill="#2563EB" font-weight="bold">支持操作</tspan></tspan></text>
+    <text x="790" y="373.3" font-size="16.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="790" dy="0"><tspan fill="#2563EB" font-weight="bold">时间复杂度</tspan></tspan></text>
+    <text x="1046" y="373.3" font-size="16.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1046" dy="0"><tspan fill="#2563EB" font-weight="bold">代码量与首选场景</tspan></tspan></text>
+    <rect x="64" y="386" width="1152" height="37.6" fill="#F1F5F9" stroke="none" />
+    <rect x="64" y="422.6" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="189" y="410.875" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="189" dy="0"><tspan fill="#475569" font-weight="bold">树上差分</tspan><tspan fill="#475569" font-weight="bold"> (</tspan><tspan fill="#475569" font-weight="bold">第</tspan><tspan fill="#475569" font-weight="bold"> 44 </tspan><tspan fill="#475569" font-weight="bold">讲</tspan><tspan fill="#475569" font-weight="bold">)</tspan></tspan></text>
+    <text x="374" y="410.875" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="374" dy="0"><tspan fill="#1B3550">离线</tspan></tspan></text>
+    <text x="569" y="410.875" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="569" dy="0"><tspan fill="#1B3550">静态批量路径</tspan><tspan fill="#1B3550">/</tspan><tspan fill="#1B3550">子树加</tspan></tspan></text>
+    <text x="790" y="410.875" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="790" dy="0"><tspan fill="#1B3550">O(n + m)</tspan></tspan></text>
+    <text x="1046" y="410.875" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1046" dy="0"><tspan fill="#1B3550">极短</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">·</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">只在最后查</tspan><tspan fill="#1B3550"> 1 </tspan><tspan fill="#1B3550">次</tspan></tspan></text>
+    <rect x="64" y="423.6" width="1152" height="37.6" fill="#ECFDF5" stroke="none" />
+    <rect x="64" y="460.2" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="189" y="448.475" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="189" dy="0"><tspan fill="#047857" font-weight="bold">DFS </tspan><tspan fill="#047857" font-weight="bold">序</tspan><tspan fill="#047857" font-weight="bold"> + BIT/</tspan><tspan fill="#047857" font-weight="bold">线段树</tspan></tspan></text>
+    <text x="374" y="448.475" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="374" dy="0"><tspan fill="#1B3550">在线</tspan></tspan></text>
+    <text x="569" y="448.475" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="569" dy="0"><tspan fill="#1B3550">单点</tspan><tspan fill="#1B3550">/</tspan><tspan fill="#1B3550">子树修查</tspan></tspan></text>
+    <text x="790" y="448.475" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="790" dy="0"><tspan fill="#1B3550">O(log n)</tspan></tspan></text>
+    <text x="1046" y="448.475" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1046" dy="0"><tspan fill="#1B3550">短</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">·</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">不含路径操作</tspan></tspan></text>
+    <rect x="64" y="461.2" width="1152" height="37.6" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="497.8" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="189" y="486.075" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="189" dy="0"><tspan fill="#2563EB" font-weight="bold">重链剖分</tspan><tspan fill="#2563EB" font-weight="bold"> HLD (</tspan><tspan fill="#2563EB" font-weight="bold">本讲</tspan><tspan fill="#2563EB" font-weight="bold">)</tspan></tspan></text>
+    <text x="374" y="486.075" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="374" dy="0"><tspan fill="#1B3550">在线</tspan></tspan></text>
+    <text x="569" y="486.075" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="569" dy="0"><tspan fill="#1B3550">路径</tspan><tspan fill="#1B3550"> + </tspan><tspan fill="#1B3550">子树双修双查</tspan></tspan></text>
+    <text x="790" y="486.075" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="790" dy="0"><tspan fill="#1B3550">O(log</tspan><tspan fill="#1B3550" baseline-shift="super">2</tspan><tspan fill="#1B3550"> n)</tspan></tspan></text>
+    <text x="1046" y="486.075" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1046" dy="0"><tspan fill="#1B3550">中</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">·</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">通用主力王者</tspan></tspan></text>
+    <rect x="64" y="498.8" width="1152" height="37.6" fill="#F5F3FF" stroke="none" />
+    <rect x="64" y="535.4" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="189" y="523.675" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="189" dy="0"><tspan fill="#6D28D9" font-weight="bold">DSU on Tree (</tspan><tspan fill="#6D28D9" font-weight="bold">本讲</tspan><tspan fill="#6D28D9" font-weight="bold">)</tspan></tspan></text>
+    <text x="374" y="523.675" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="374" dy="0"><tspan fill="#1B3550">离线</tspan></tspan></text>
+    <text x="569" y="523.675" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="569" dy="0"><tspan fill="#1B3550">无修改子树信息统计</tspan></tspan></text>
+    <text x="790" y="523.675" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="790" dy="0"><tspan fill="#1B3550">O(n log n)</tspan></tspan></text>
+    <text x="1046" y="523.675" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1046" dy="0"><tspan fill="#1B3550">极短</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">·</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">众数</tspan><tspan fill="#1B3550">/</tspan><tspan fill="#1B3550">颜色种类</tspan></tspan></text>
+    <rect x="64" y="536.4" width="1152" height="37.6" fill="#FFFBEB" stroke="none" />
+    <rect x="64" y="573" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="189" y="561.275" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="189" dy="0"><tspan fill="#B45309" font-weight="bold">点分治</tspan><tspan fill="#B45309" font-weight="bold"> (</tspan><tspan fill="#B45309" font-weight="bold">第</tspan><tspan fill="#B45309" font-weight="bold"> 58 </tspan><tspan fill="#B45309" font-weight="bold">讲</tspan><tspan fill="#B45309" font-weight="bold">)</tspan></tspan></text>
+    <text x="374" y="561.275" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="374" dy="0"><tspan fill="#1B3550">离线</tspan></tspan></text>
+    <text x="569" y="561.275" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="569" dy="0"><tspan fill="#1B3550">无修改路径距离统计</tspan></tspan></text>
+    <text x="790" y="561.275" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="790" dy="0"><tspan fill="#1B3550">O(n log n)</tspan></tspan></text>
+    <text x="1046" y="561.275" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1046" dy="0"><tspan fill="#1B3550">较长</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">·</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">路径长等于</tspan><tspan fill="#1B3550"> k</tspan></tspan></text>
+  </g>
+  <g id="s36-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">选型口诀：</tspan><tspan fill="#2563EB" font-weight="bold">纯子树找</tspan><tspan fill="#2563EB" font-weight="bold"> DFS </tspan><tspan fill="#2563EB" font-weight="bold">序；要路径找</tspan><tspan fill="#2563EB" font-weight="bold"> HLD</tspan><tspan fill="#2563EB" font-weight="bold">；离线众数找</tspan><tspan fill="#2563EB" font-weight="bold"> DSU on Tree</tspan><tspan fill="#2563EB" font-weight="bold">；静态批量找树上差分！</tspan></tspan></text>
+  </g>
+</svg>

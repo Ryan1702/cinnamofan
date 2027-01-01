@@ -61,7 +61,7 @@ def build_part2() -> None:
                 dash = None if vals[k] >= dmin else "4,4"
                 M.rim_line(g, xs[k] + 34, ty + 26, 0, xs[k + 1] - 34, ty + 26, 0, color=col, width=2.4, dash=dash)
                 if vals[k] >= dmin:
-                    M.pill_in(g, (xs[k] + xs[k + 1]) / 2.0, ty + 4, "+4", w=38, h=20, tone="white", border=col, text_color=tn["text"], size=16)
+                    M.pill_in(g, (xs[k] + xs[k + 1]) / 2.0, ty - 2, "+4", w=42, h=26, tone="white", border=col, text_color=tn["text"], size=16)
             for k, v in enumerate(vals):
                 reach = v >= dmin
                 is_first = v == dmin
@@ -104,7 +104,7 @@ def build_part2() -> None:
     s = M.base_content(22, "03 · 同余最短路", "残差图建图规则：把加减凑数变成最短路松弛")
     with s.group("rg-def", bounds=C.Rect(64, 152, 1152, 150)) as g:
         C.add_card_in(g, 64, 152, 1152, 150, tone="violet", radius=16, accent_left="#8B5CF6")
-        C.add_badge_title_row_in(g, 90, 170, 1080, "定义", "状态 `dis[r]` 的严格数学含义", tone="violet", r=22, num_size=16, title_size=22.5)
+        C.add_badge_title_row_in(g, 90, 170, 1080, "定", "状态 `dis[r]` 的严格数学含义", tone="violet", r=22, num_size=16, title_size=22.5)
         C.add_rich_text_in(
             g, 90, 224, 1090,
             "**`dis[r]`** = 仅使用 **`+y` 和 `+z`**（等价于 `+x, +y, +z`）能凑出的、满足 **`d mod x = r`** 的**最小非负偏移量**。\n初始时在 1 楼（偏移量 `0`），故 **`dis[0] = 0`**，其余 `dis[r] = INF`。",
@@ -146,12 +146,12 @@ def build_part2() -> None:
         for u in range(4):
             v = (u + 1) % 4
             lx, ly = M.rim_line(g, pos[u][0], pos[u][1], nr, pos[v][0], pos[v][1], nr, color="#8B5CF6", width=2.5, curve=34)
-            M.pill_in(g, lx, ly, "+9", w=42, h=22, tone="violet", border="#8B5CF6", text_color="#6D28D9", size=16)
+            M.pill_in(g, lx, ly, "+9", w=44, h=26, tone="violet", border="#8B5CF6", text_color="#6D28D9", size=16)
         # Counter-clockwise (+7, sky): 0 -> 3 -> 2 -> 1 -> 0 (outer curve: curve=+88)
         for u in range(4):
             v = (u + 3) % 4
             lx, ly = M.rim_line(g, pos[u][0], pos[u][1], nr, pos[v][0], pos[v][1], nr, color="#2563EB", width=2.7, curve=88)
-            M.pill_in(g, lx, ly, "+7", w=42, h=22, tone="sky", border="#2563EB", text_color="#2563EB", size=16)
+            M.pill_in(g, lx, ly, "+7", w=44, h=26, tone="sky", border="#2563EB", text_color="#2563EB", size=16)
         # Nodes (0 is source, highlight)
         d_vals = {0: "dis=0", 1: "dis=9", 2: "dis=14", 3: "dis=7"}
         n_tones = {0: "mint", 1: "violet", 2: "amber", 3: "sky"}
@@ -223,7 +223,7 @@ def build_part2() -> None:
         # Downward shift arrows (-1)
         for ax in (309, 573, 1013):
             M.rim_line(g, ax, 272, 0, ax, 326, 0, color="#F59E0B", width=2.4)
-            M.pill_in(g, ax + 26, 299, "-1", w=38, h=22, tone="amber", border="#F59E0B", text_color="#B45309", size=16)
+            M.pill_in(g, ax + 26, 299, "-1", w=42, h=26, tone="amber", border="#F59E0B", text_color="#B45309", size=16)
         # Bottom axis: offset 0..14
         C.add_chip_in(g, 92, 336, 148, 38, "相对偏移", tone="amber", size=16.5)
         offs = ["0", "1", "...", "7", "8", "9", "...", "13", "14"]
@@ -317,7 +317,7 @@ def build_part2() -> None:
     # ------------------------------------------------------------------ 28-32 P3403 Code (5 slides, verbatim 76 lines)
     M.code_walk_slide(
         28, "p3403_code_1", "03 · P3403 代码实现", "P3403 源码 (1/5)：ull 类型与残差图结构",
-        M.P3403_CODE[0:18], 1, "p3403.cpp", [2, 4, 8, 13, 16],
+        M.P3403_CODE[0:10], 1, "p3403.cpp", [2, 4, 8],
         "1", "violet", "关键类型设计",
         [
             "L2：`Maxn = 100000` 覆盖最大步长",
@@ -335,7 +335,7 @@ def build_part2() -> None:
     )
     M.code_walk_slide(
         29, "p3403_code_2", "03 · P3403 代码实现", "P3403 源码 (2/5)：初始化与起点入队",
-        M.P3403_CODE[18:33], 19, "p3403.cpp", [20, 25, 27, 31, 32],
+        M.P3403_CODE[10:22], 11, "p3403.cpp", [16, 20, 22],
         "1", "violet", "安全初始化逻辑",
         [
             "L25–L29：只初始化 `0..x-1`，省时又安全",
@@ -353,7 +353,7 @@ def build_part2() -> None:
     )
     M.code_walk_slide(
         30, "p3403_code_3", "03 · P3403 代码实现", "P3403 源码 (3/5)：Dijkstra 松弛核心",
-        M.P3403_CODE[33:51], 34, "p3403.cpp", [35, 37, 42, 44, 46, 47],
+        M.P3403_CODE[22:38], 23, "p3403.cpp", [27, 31, 32, 35, 37],
         "1", "violet", "标准松弛模板",
         [
             "L37–L39：已访问余数跳过（惰性删除）",
@@ -371,7 +371,7 @@ def build_part2() -> None:
     )
     M.code_walk_slide(
         31, "p3403_code_4", "03 · P3403 代码实现", "P3403 源码 (4/5)：最小模数、h-- 与建边",
-        M.P3403_CODE[51:66], 52, "p3403.cpp", [57, 59, 61, 64, 65],
+        M.P3403_CODE[38:51], 39, "p3403.cpp", [42, 44, 46, 47],
         "1", "violet", "主函数前半段要点",
         [
             "L57–L60：两次 `swap` 确保 **`x` 是最小值**",
@@ -387,24 +387,24 @@ def build_part2() -> None:
         "注意：先 `swap` 找出最小 `x`，**再**建边 `0..x-1`！顺序反了就会用错模数！",
         "amber", size_px=17.5, line_h_px=27.0,
     )
-    M.code_walk_slide(
-        32, "p3403_code_5", "03 · P3403 代码实现", "P3403 源码 (5/5)：枚举余数统计与验收",
-        M.P3403_CODE[66:76], 67, "p3403.cpp", [67, 69, 71, 72],
-        "1", "mint", "计数公式逐行对应",
-        [
-            "L69：枚举所有余数 `r = 0..x-1`",
-            "L71：**`if (dis[r] <= h)`** 跳过不可达余数",
-            "L72：累加 **`(h - dis[r]) / x + 1`**",
-        ],
-        "√", "sky", "实测验收结果",
-        [
-            "样例 `15 / 4 7 9` → `9`（与暴力 DP 一致）",
-            "边界 `h=1` → `1`；`h=2^{63}-1, 1 1 1` 通过",
-            "5 组随机暴力 DP 对拍 100% 匹配，0 警告",
-        ],
-        "注意 `if (dis[r] <= h)` 绝不能删：否则 `h - dis[r]` 在无符号 `ull` 下会**下溢成天文数字**！",
-        "pink", size_px=17.5, line_h_px=30.0,
+    s = M.base_content(32, "03 · P3403 代码实现", "P3403 源码 (5/5)：枚举余数统计与验收")
+    C.add_code_box(
+        s, "p3403-c5-l", 64, 148, 564, M.P3403_CODE[51:64],
+        title="p3403.cpp (L52-L64)", hl_lines=[57, 59, 61, 64],
+        size_px=16.5, line_h_px=22.0, head_h=30.0, pad_y=8.0, start_ln=52,
     )
+    C.add_code_box(
+        s, "p3403-c5-r", 652, 148, 564, M.P3403_CODE[64:76],
+        title="p3403.cpp (L65-L76)", hl_lines=[67, 69, 71, 72],
+        size_px=16.5, line_h_px=22.0, head_h=30.0, pad_y=8.0, start_ln=65,
+    )
+    with s.group("p3403-c5-notes", bounds=C.Rect(64, 466, 1152, 118)) as g:
+        C.add_card_in(g, 64, 466, 564, 118, tone="mint", radius=14, accent_left="#10B981")
+        C.add_rich_text_in(g, 88, 480, 516, "L61 `h--;` 将 `1..h` 转为偏移量 `0..h-1`；\nL69–L72 对每个可达余数累加 **`(h - dis[r]) / x + 1`**。", size=17.5, color=C.TEXT, leading=1.42)
+        C.add_card_in(g, 652, 466, 564, 118, tone="sky", radius=14, accent_left=C.PRIMARY)
+        C.add_rich_text_in(g, 676, 480, 516, "实测验收：样例 `15 / 4 7 9` → `9`；\n5 组随机暴力 DP 对拍 100% 匹配，0 警告 0 错误。", size=17.5, color=C.TEXT, leading=1.42)
+    C.add_callout(s, "p3403-c5-tip", 64, 598, 1152, 54, "注意 `if (dis[r] <= h)` 绝不能删：否则 `h - dis[r]` 在无符号 `ull` 下会**下溢成天文数字**！", tone="pink", size=18.5)
+    M.save_slide(s, 32, "p3403_code_5")
 
     # ------------------------------------------------------------------ 33 Congruence Extensions
     s = M.base_content(33, "03 · 同余最短路", "举一反三：同余最短路常见拓展题型")

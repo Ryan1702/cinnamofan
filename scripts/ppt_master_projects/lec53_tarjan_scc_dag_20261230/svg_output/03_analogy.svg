@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">02 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">直观类比</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">强连通分量</tspan><tspan fill="#1B3550" font-weight="bold"> = </tspan><tspan fill="#1B3550" font-weight="bold">单行道城市群里的「闭环片区」</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 53 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">03 / 40</tspan></tspan></text>
+  </g>
+  <g id="s3-l" data-pptx-bounds="64 156 560 412">
+    <rect x="64" y="156" width="560" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="156" width="528" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="186.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="192.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan fill="#2563EB" font-weight="bold">图</tspan></tspan></text>
+    <text x="131" y="194.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">环内任意两点都能互达（双向通行）</tspan></tspan></text>
+    <line x1="227" y1="290" x2="455.4" y2="290" fill="none" stroke="#4A90E2" stroke-width="3.6" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="467.95876289" y1="308.09278351" x2="368.19793814" y2="398.15463918" fill="none" stroke="#4A90E2" stroke-width="3.6" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="323.95876289" y1="401.90721649" x2="224.19793814" y2="311.84536082" fill="none" stroke="#4A90E2" stroke-width="3.6" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <circle cx="200" cy="290" r="24" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="200" y="296.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="200" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="488" cy="290" r="24" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="488" y="296.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="488" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">2</tspan></tspan></text>
+    <circle cx="344" cy="420" r="24" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="344" y="426.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">3</tspan></tspan></text>
+    <rect x="134" y="473" width="420" height="38" rx="19" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="344" y="497.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#2563EB" font-weight="bold">在</tspan><tspan fill="#2563EB" font-weight="bold"> 1, 2, 3 </tspan><tspan fill="#2563EB" font-weight="bold">里随便选起点终点，都能兜圈到达！</tspan></tspan></text>
+  </g>
+  <g id="s3-r" data-pptx-bounds="652 156 564 412">
+    <rect x="652" y="156" width="564" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="668" y="156" width="532" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="688.5" cy="186.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="688.5" y="192.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.5" dy="0"><tspan fill="#047857" font-weight="bold">意</tspan></tspan></text>
+    <text x="719" y="194.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="719" dy="0"><tspan fill="#1B3550" font-weight="bold">为什么竞赛题最爱先「缩点」？</tspan></tspan></text>
+    <text x="676" y="243.28" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="692" y="243.28" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="500"><tspan x="692" dy="0"><tspan fill="#1B3550" font-weight="bold">痛点</tspan><tspan fill="#1B3550">：原图有环时，直接跑</tspan><tspan fill="#1B3550"> DP </tspan><tspan fill="#1B3550">会陷入</tspan><tspan fill="#1B3550" font-weight="bold">无限绕圈</tspan><tspan fill="#1B3550">，</tspan></tspan><tspan x="692" dy="22.8" data-paragraph-join-space="0"><tspan fill="#1B3550">没有合法转移顺序！</tspan></tspan></text>
+    <text x="676" y="302.24" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="692" y="302.24" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="500"><tspan x="692" dy="0"><tspan fill="#1B3550" font-weight="bold">破局</tspan><tspan fill="#1B3550">：同一个强连通分量（</tspan><tspan fill="#1B3550">SCC</tspan><tspan fill="#1B3550">）内的点</tspan><tspan fill="#1B3550" font-weight="bold">能重复互达</tspan><tspan fill="#1B3550">——求最</tspan></tspan><tspan x="692" dy="22.8" data-paragraph-join-space="0"><tspan fill="#1B3550">长路</tspan><tspan fill="#1B3550">/</tspan><tspan fill="#1B3550">可达性时可以直接合并成一个超级点！</tspan></tspan></text>
+    <text x="676" y="361.2" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="692" y="361.2" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="500"><tspan x="692" dy="0"><tspan fill="#1B3550" font-weight="bold">奇迹</tspan><tspan fill="#1B3550">：把每个</tspan><tspan fill="#1B3550"> SCC </tspan><tspan fill="#1B3550">缩成一个点后，</tspan><tspan fill="#1B3550" font-weight="bold">新图一定是</tspan><tspan fill="#1B3550" font-weight="bold"> DAG</tspan><tspan fill="#1B3550" font-weight="bold">（有向</tspan></tspan><tspan x="692" dy="22.8" data-paragraph-join-space="0"><tspan fill="#1B3550" font-weight="bold">无环图）！</tspan></tspan></text>
+    <rect x="712" y="473" width="444" height="38" rx="19" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="934" y="497.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan fill="#047857" font-weight="bold">核心公式：有向图</tspan><tspan fill="#047857" font-weight="bold"> --</tspan><tspan fill="#047857" font-weight="bold">缩点</tspan><tspan fill="#047857" font-weight="bold">--&gt; DAG + </tspan><tspan fill="#047857" font-weight="bold">拓扑</tspan><tspan fill="#047857" font-weight="bold"> DP</tspan></tspan></text>
+  </g>
+  <g id="s3-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">牢记：</tspan><tspan fill="#2563EB" font-weight="bold">强连通分量（</tspan><tspan fill="#2563EB" font-weight="bold">SCC</tspan><tspan fill="#2563EB" font-weight="bold">）是极大互达子图</tspan><tspan fill="#2563EB" font-weight="bold">；不同</tspan><tspan fill="#2563EB" font-weight="bold"> SCC </tspan><tspan fill="#2563EB" font-weight="bold">之间绝对不会再形成大环！</tspan></tspan></text>
+  </g>
+</svg>

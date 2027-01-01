@@ -53,14 +53,14 @@ def slide_01_cover() -> None:
     C.add_rich_text_in(pv, 1094, 346, 64, "r", size=16.0, color=C.TEXT_MUTED, latin_font=C.F_CODE, align="end", leading=1.0)
     C.add_rich_text_in(pv, 928, 204, 158, "f(m1) < f(m2)", size=16.0, color=C.PRIMARY_DARK, bold=True, latin_font=C.F_CODE, align="center", leading=1.0)
     # Bottom formula box
-    C.add_card_in(pv, 764, 392, 424, 96, tone="mint", radius=14, border_w=1.3)
-    C.add_rich_text_in(pv, 782, 408, 388, "0-1 分数规划等价移项 (b_{i} > 0)", size=16.0, color="#047857", bold=True, align="center", leading=1.0)
-    C.add_rich_text_in(pv, 782, 438, 388, "∑a_{i} / ∑b_{i} ≥ mid  →  ∑(a_{i} - mid × b_{i}) ≥ 0", size=17.5, color=C.TEXT, bold=True, align="center", leading=1.0)
+    C.add_card_in(pv, 764, 386, 424, 108, tone="mint", radius=14, border_w=1.3)
+    C.add_rich_text_in(pv, 782, 394, 388, "0-1 分数规划等价移项 (b_{i} > 0)", size=16.0, color="#047857", bold=True, align="center", leading=1.0)
     # 3 problem pills
     for i, (lbl, tn) in enumerate([("P3382 三分", "sky"), ("P4377 背包", "violet"), ("P3199 负环", "pink")]):
         C.add_chip_in(pv, 764 + i * 145, 512, 134, 38, lbl, tone=tn, size=16.0)
     C.add_rich_text_in(pv, 764, 560, 424, "3 份完整 C++17 源码已通过 g++-15 零警告编译验证", size=16.0, color=C.TEXT_MUTED, align="center", leading=1.0)
     pv.__exit__(None, None, None)
+    C.add_formula(s, "s1-fp-f", r"\frac{\sum a_i}{\sum b_i} \ge \mathrm{mid} \iff \sum (a_i - \mathrm{mid} \cdot b_i) \ge 0", 772, 422, 408, 66, size=14.5, color="#047857")
     M.save_slide(s, 1, "cover")
 
 
@@ -96,7 +96,7 @@ def slide_02_map() -> None:
             aligns=["start", "center", "start", "center"],
             row_tones=["sky", "violet", "pink"],
         )
-    C.add_callout(s, "s2-call", 64, 604, 1152, 54, "学习目标：看到「单峰极值」立刻想到三分，看到「∑a_{i} / ∑b_{i} 最值」立刻想到移项二分。", tone="sky", size=19.0)
+    C.add_callout(s, "s2-call", 64, 604, 1152, 54, "学习目标：看到「单峰极值」立刻想到三分，看到「比值最值」立刻想到移项二分。", tone="sky", size=19.0)
     M.save_slide(s, 2, "map")
 
 
@@ -285,7 +285,7 @@ def slide_07_proof() -> None:
         M.pill_tag(g, pb.sx(0.68) + 4, pb.sy(fn_bad(0.68)) - 22, 62, 24, "m2", tone="sky", size=16.0)
         # Arrow highlighting forbidden rise
         C.add_arrow_in(g, pb.sx(0.40), pb.sy(1.70), pb.sx(0.63), pb.sy(3.10), color="#BE2E6B", width=2.8)
-        M.pill_tag(g, pb.sx(0.51) + 34, pb.sy(2.40) + 36, 146, 28, "被迫再次上升!", tone="pink", size=16.0)
+        M.pill_tag(g, pb.sx(0.51) + 64, pb.sy(2.40) + 52, 146, 28, "被迫再次上升!", tone="pink", size=16.0)
         C.add_rich_text_in(g, 86, 514, 546, "图中在 `x*` 右侧竟然又升起了第二座山峰，\n直接违背「严格单峰」的定义！", size=18.5, color="#BE2E6B", bold=True, align="center", leading=1.35)
     with s.group("s7-right", bounds=Rect(674, 146, 542, 444)) as g:
         by = M.card_with_badge(g, 674, 146, 542, 212, "1", "严格单峰的三步反证", tone="sky", accent_top=C.PRIMARY)
@@ -319,13 +319,13 @@ def slide_08_two_split_methods() -> None:
         C.add_badge_title_row_in(g, 86, 162, 518, "A", "经典三等分点（推荐稳妥）", tone="sky", r=17, title_size=22.0)
         C.add_code_box_in(
             g, 86, 212, 518,
-            ["double m1 = l + (r - l) / 3.0;", "double m2 = r - (r - l) / 3.0;", "if (f(m1) < f(m2)) l = m1;", "else r = m2;"],
-            title="trisect.cpp", size_px=17.5, line_h_px=25.5, head_h=32.0, pad_y=9.0, show_ln=False,
+            ["double m1 = l + (r - l) / 3.0;", "double m2 = r - (r - l) / 3.0;", "if (f(m1) < f(m2))", "    l = m1;", "else", "    r = m2;"],
+            title="trisect.cpp", size_px=16.5, line_h_px=20.0, head_h=28.0, pad_y=7.0, show_ln=False,
         )
         C.add_bullets_in(
             g, 86, 382, 518,
             [
-                "单轮收敛倍率：`2/3 ≈ 0.667`。",
+                "单轮收敛倍率：`2/3` 约 `0.667`。",
                 "两点间隔始终为 `(r-l)/3`，不易撞精度。",
                 "迭代 **100 次**后宽度仅剩 `2.46 × 10^{-18}`。",
             ],
@@ -387,9 +387,9 @@ def slide_09_double_precision_trap() -> None:
         C.add_card_in(g, 64, 398, 562, 194, tone="white", radius=16, accent_left="#E86CA0")
         by1 = M.card_with_badge(g, 64, 398, 562, 194, "×", "mid ± eps 常见翻车量级", tone="pink", accent_left="#E86CA0", title_size=21.0)
         C.add_bullets_in(g, 88, by1, 514, [
-            "`|x| = 10^{6}`：相邻浮点数间隔 `ulp ≈ 1.2 × 10^{-10}`。",
-            "`|x| = 10^{7}`：相邻浮点数间隔 `ulp ≈ 1.9 × 10^{-9}`。",
-            "`|x| = 10^{9}`：相邻浮点数间隔 `ulp ≈ 1.2 × 10^{-7}`。",
+            "`|x| = 10^{6}`：相邻浮点数间隔 `ulp` 约 `1.2 × 10^{-10}`。",
+            "`|x| = 10^{7}`：相邻浮点数间隔 `ulp` 约 `1.9 × 10^{-9}`。",
+            "`|x| = 10^{9}`：相邻浮点数间隔 `ulp` 约 `1.2 × 10^{-7}`。",
         ], size=18.0, bullet_color="#E86CA0", space_after=8)
         C.add_card_in(g, 654, 398, 562, 194, tone="white", radius=16, accent_left="#10B981")
         by2 = M.card_with_badge(g, 654, 398, 562, 194, "√", "三等分点为何天然安全", tone="mint", accent_left="#10B981", title_size=21.0)
@@ -446,7 +446,7 @@ def slide_11_int_plateau_trap() -> None:
     s = M.make_slide(11, "04 · 整数三分", "整数三分致命反例：连续平台 f(m1) == f(m2)")
     with s.group("s11-left", bounds=Rect(64, 146, 562, 356)) as g:
         C.add_card_in(g, 64, 146, 562, 356, tone="white", radius=16, accent_top="#E86CA0")
-        C.add_chip_in(g, 86, 162, 276, 30, "例 1：[2, 2, 2, 3, 2, 2] 平台居中", tone="pink", size=16.0)
+        C.add_chip_in(g, 86, 162, 312, 30, "例 1：[2, 2, 2, 3, 2, 2] 平台居中", tone="pink", size=16.0)
         vals1 = [2, 2, 2, 3, 2, 2]
         bx0, by_base, bw, gap = 104.0, 412.0, 62.0, 22.0
         g.line(88, by_base, 600, by_base, stroke=C.TEXT_SUB, stroke_width=1.6)
@@ -466,7 +466,7 @@ def slide_11_int_plateau_trap() -> None:
         C.add_rich_text_in(g, 86, 444, 518, "`f(1) == f(4) == 2`！平台内盲目写 `r = m1` 或 `l = m2`，\n都会**当场砍掉真正峰值 `i = 3`**！", size=17.5, color="#BE2E6B", bold=True, align="center", leading=1.30)
     with s.group("s11-right", bounds=Rect(654, 146, 562, 356)) as g:
         C.add_card_in(g, 654, 146, 562, 356, tone="white", radius=16, accent_top="#F59E0B")
-        C.add_chip_in(g, 676, 162, 276, 30, "例 2：[2, 2, 2, 2, 2, 3] 平台偏右", tone="amber", size=16.0)
+        C.add_chip_in(g, 676, 162, 312, 30, "例 2：[2, 2, 2, 2, 2, 3] 平台偏右", tone="amber", size=16.0)
         vals2 = [2, 2, 2, 2, 2, 3]
         bx0, by_base, bw, gap = 694.0, 412.0, 62.0, 22.0
         g.line(678, by_base, 1190, by_base, stroke=C.TEXT_SUB, stroke_width=1.6)
@@ -529,7 +529,7 @@ def slide_13_p3382_problem() -> None:
         C.add_code_box_in(
             g, 86, by2, 446,
             ["3 -0.9981 0.5", "1 -3 -3 1", "// 输出: -0.41421"],
-            title="sample.txt", hl_lines=[3], size_px=17.5, line_h_px=27.0, show_ln=False,
+            title="sample.txt", hl_lines=[], size_px=17.5, line_h_px=27.0, show_ln=False,
         )
     with s.group("s13-right", bounds=Rect(574, 148, 642, 440)) as g:
         C.add_card_in(g, 574, 148, 642, 440, tone="white", radius=16, accent_top="#8B5CF6")
@@ -546,7 +546,7 @@ def slide_13_p3382_problem() -> None:
         M.pill_tag(g, pb.sx(px_star) + 4, pb.sy(py_star) - 26, 266, 28, "极大值 (-0.41421, 1.65685)", tone="mint", size=16.0)
         M.pill_tag(g, pb.sx(-0.9981) + 74, pb.sy(0.0114) + 28, 134, 26, "l = -0.9981", tone="pink", size=16.0)
         M.pill_tag(g, pb.sx(0.5) - 48, pb.sy(-1.125) - 24, 92, 26, "r = 0.5", tone="pink", size=16.0)
-        C.add_rich_text_in(g, 598, 526, 594, "求导验证：`f'(x) = 3x^{2} - 6x - 3 = 0` → `x* = 1 - √2 ≈ -0.41421`", size=17.5, color=C.TEXT_SUB, align="center", leading=1.0)
+        C.add_rich_text_in(g, 598, 526, 594, "求导验证：`f'(x) = 3x^{2} - 6x - 3 = 0` → `x* = 1 - √2` 约 `-0.41421`", size=17.5, color=C.TEXT_SUB, align="center", leading=1.0)
     C.add_callout(s, "s13-call", 64, 606, 1152, 52, "注意输出格式：题目要求输出的是极大值点的横坐标 `x*`，不是最大函数值 `f(x*)`！", tone="amber", size=18.5)
     M.save_slide(s, 13, "p3382_problem")
 
@@ -607,7 +607,7 @@ def slide_15_p3382_trace() -> None:
         # True peak vertical line
         px_true = mapx(-0.41421)
         g.line(px_true, 456, px_true, 558, stroke="#10B981", stroke_width=2.2, dash="5,4")
-        M.pill_tag(g, px_true, 444, 152, 26, "x* = -0.41421", tone="mint", size=16.0)
+        M.pill_tag(g, px_true, 456, 152, 26, "x* = -0.41421", tone="mint", size=16.0)
         intervals = [
             ("初始", -0.9981, 0.5000, "#CBD5E1"),
             ("第 1 轮后", -0.9981, 0.0006, "#93C5FD"),
@@ -652,8 +652,12 @@ def slide_17_p3382_code2() -> None:
     s = M.make_slide(17, "05 · 母题一", "P3382 完整源码（2/2）：100 次三分与输出")
     with s.group("s17-code", bounds=Rect(64, 148, 690, 506)) as g:
         C.add_code_box_in(
-            g, 64, 148, 690, M.P3382_CODE[12:],
-            title="p3382.cpp (2/2)", hl_lines=[21, 23, 24, 25, 26, 28], size_px=17.5, line_h_px=22.8, head_h=32.0, pad_y=8.0, start_ln=13,
+            g, 64, 148, 690, M.P3382_CODE[12:20],
+            title="p3382.cpp (2/2 · 读入)", hl_lines=[18, 20], size_px=16.5, line_h_px=20.2, head_h=26.0, pad_y=6.0, start_ln=13,
+        )
+        C.add_code_box_in(
+            g, 64, 376, 690, M.P3382_CODE[20:32],
+            title="p3382.cpp (2/2 · 循环)", hl_lines=[21, 23, 24, 25, 26, 28], size_px=16.5, line_h_px=19.8, head_h=26.0, pad_y=6.0, start_ln=21,
         )
     with s.group("s17-side", bounds=Rect(774, 148, 442, 502)) as g:
         by1 = M.card_with_badge(g, 774, 148, 442, 242, "1", "核心逻辑解析", tone="sky", accent_top=C.PRIMARY, title_size=21.5)

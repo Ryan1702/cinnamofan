@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#E86CA0" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">02 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">致命反例</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">同权环反例：如果不统一比较</tspan><tspan fill="#1B3550" font-weight="bold"> (w, edgeId)</tspan><tspan fill="#1B3550" font-weight="bold">，会选出环！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 52 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">06 / 42</tspan></tspan></text>
+  </g>
+  <g id="s6-l" data-pptx-bounds="64 156 560 412">
+    <rect x="64" y="156" width="560" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="156" width="528" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <circle cx="100.5" cy="186.5" r="16.5" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="100.5" y="192.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan fill="#BE2E6B" font-weight="bold">×</tspan></tspan></text>
+    <text x="131" y="194.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">错法：等权边随便挑</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">→</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">三角形选成环！</tspan></tspan></text>
+    <line x1="327.15947419" y1="277.09961082" x2="234.76998184" y2="370.91047998" fill="none" stroke="#E86CA0" stroke-width="3.6" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="238" y1="392" x2="444.4" y2="392" fill="none" stroke="#E86CA0" stroke-width="3.6" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="457.15947419" y1="374.90038918" x2="364.76998184" y2="281.08952002" fill="none" stroke="#E86CA0" stroke-width="3.6" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <circle cx="344" cy="260" r="21" fill="#FDF0F6" stroke="#E86CA0" stroke-width="2.2" />
+    <text x="344" y="266.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="214" cy="392" r="21" fill="#FDF0F6" stroke="#E86CA0" stroke-width="2.2" />
+    <text x="214" y="398.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="214" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">2</tspan></tspan></text>
+    <circle cx="474" cy="392" r="21" fill="#FDF0F6" stroke="#E86CA0" stroke-width="2.2" />
+    <text x="474" y="398.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="474" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">3</tspan></tspan></text>
+    <text x="344" y="465.43" font-size="15.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#BE2E6B" font-weight="bold">三条边权值全是</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.3" font-weight="bold">5</tspan><tspan fill="#BE2E6B" font-weight="bold">：</tspan><tspan fill="#BE2E6B" font-weight="bold">1 </tspan><tspan fill="#BE2E6B" font-weight="bold">选</tspan><tspan fill="#BE2E6B" font-weight="bold"> 2</tspan><tspan fill="#BE2E6B" font-weight="bold">、</tspan><tspan fill="#BE2E6B" font-weight="bold">2 </tspan><tspan fill="#BE2E6B" font-weight="bold">选</tspan><tspan fill="#BE2E6B" font-weight="bold"> 3</tspan><tspan fill="#BE2E6B" font-weight="bold">、</tspan><tspan fill="#BE2E6B" font-weight="bold">3 </tspan><tspan fill="#BE2E6B" font-weight="bold">选</tspan><tspan fill="#BE2E6B" font-weight="bold"> 1 </tspan><tspan fill="#BE2E6B" font-weight="bold">→</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">形成环！</tspan></tspan><tspan x="344" dy="21.804" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#BE2E6B" font-weight="bold">如果没判</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.3" font-weight="bold">find(u) != find(v)</tspan><tspan fill="#BE2E6B" font-weight="bold">，总权值多算一条</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.3" font-weight="bold">5</tspan><tspan fill="#BE2E6B" font-weight="bold">！</tspan></tspan></text>
+  </g>
+  <g id="s6-r" data-pptx-bounds="652 156 564 412">
+    <rect x="652" y="156" width="564" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="668" y="156" width="532" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="688.5" cy="186.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="688.5" y="192.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.5" dy="0"><tspan fill="#047857" font-weight="bold">√</tspan></tspan></text>
+    <text x="719" y="194.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="719" dy="0"><tspan fill="#1B3550" font-weight="bold">正法：严格全序</tspan><tspan fill="#1B3550" font-weight="bold"> (w, id) + </tspan><tspan fill="#1B3550" font-weight="bold">合并判重</tspan></tspan></text>
+    <text x="676" y="243.28" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="692" y="243.28" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="500"><tspan x="692" dy="0"><tspan fill="#1B3550">比较两条候选边时，用二元组</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3" font-weight="bold">(w, id)</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">打破平局（所有块用同</tspan></tspan><tspan x="692" dy="22.8" data-paragraph-join-space="0"><tspan fill="#1B3550">一把尺子，绝对不会形成等权环！）。</tspan></tspan></text>
+    <text x="676" y="304.24" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="692" y="304.24" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="500"><tspan x="692" dy="0"><tspan fill="#1B3550">同时在合并阶段</tspan><tspan fill="#1B3550" font-weight="bold">必加保险</tspan><tspan fill="#1B3550">：先判</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">if (find(u) != find(v))</tspan><tspan fill="#1B3550">，</tspan></tspan><tspan x="692" dy="22.8" data-paragraph-join-space="0"><tspan fill="#1B3550">再分别执行</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">merge(u, v)</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">与</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">ans += w</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <rect x="712" y="468" width="444" height="40" rx="20" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="934" y="493.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan fill="#047857" font-weight="bold">双重保险：全序</tspan><tspan fill="#047857" font-weight="bold"> (w, id) + </tspan><tspan fill="#047857" font-weight="bold">并查集判重</tspan><tspan fill="#047857" font-weight="bold"> = </tspan><tspan fill="#047857" font-weight="bold">零</tspan><tspan fill="#047857" font-weight="bold"> bug</tspan><tspan fill="#047857" font-weight="bold">！</tspan></tspan></text>
+  </g>
+  <g id="s6-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#F59E0B" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#B45309" font-weight="bold">牢记：</tspan><tspan fill="#B45309" font-weight="bold">Boruvka </tspan><tspan fill="#B45309" font-weight="bold">遇到相同边权时，二元组比较</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#B45309" font-size="17.5" font-weight="bold">(w, id)</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan fill="#B45309" font-weight="bold">是铁律！</tspan></tspan></text>
+  </g>
+</svg>

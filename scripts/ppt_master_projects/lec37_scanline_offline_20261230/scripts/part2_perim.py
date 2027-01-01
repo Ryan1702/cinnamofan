@@ -16,8 +16,8 @@ def slide_17_perim_intuition() -> None:
         # Union of [0,0,4,3] and [2,2,6,5]
         ox, oy = 136, 250
         # Fill union softly
-        g.rect(ox, oy + 78, 224, 126, fill="#EBF4FF", stroke="none")
-        g.rect(ox + 112, oy, 224, 126, fill="#EBF4FF", stroke="none")
+        g.rect(ox, oy + 78, 224, 126, fill="#EBF4FF", stroke="none", fill_opacity=0.65)
+        g.rect(ox + 112, oy, 224, 126, fill="#EBF4FF", stroke="none", fill_opacity=0.65)
         # Vertical outer edges (blue)
         for x1, y1, x2, y2 in [(ox, oy + 78, ox, oy + 204), (ox + 112, oy, ox + 112, oy + 78), (ox + 224, oy + 126, ox + 224, oy + 204), (ox + 336, oy, ox + 336, oy + 126)]:
             g.line(x1, y1, x2, y2, stroke="#2563EB", stroke_width=4.5)
@@ -159,7 +159,7 @@ def slide_22_deltas() -> None:
     with s.group("s22-r", bounds=Rect(862, 154, 354, 422)) as g:
         C.add_card_in(g, 862, 154, 354, 200, tone="sky", radius=16, accent_left=C.PRIMARY)
         C.add_rich_text_in(g, 886, 174, 308, "为何必须 `i <= ec`？", size=19.5, bold=True, color=C.PRIMARY_DARK, leading=1.0)
-        C.add_rich_text_in(g, 886, 214, 308, "周长最后一条边本身是**最右竖边**，必须处理 `|0 - lastLen|` 把它算进去！", size=17.5, color=C.TEXT, leading=1.38)
+        C.add_rich_text_in(g, 886, 214, 308, "周长最后一条边本身是**最右竖边**，必须处理 `|0 - lastLen|` 把它算进去！\n（漏掉最后一条边会导致右边界整条消失）", size=17.0, color=C.TEXT, leading=1.35)
         C.add_card_in(g, 862, 374, 354, 202, tone="violet", radius=16, accent_left="#8B5CF6")
         C.add_rich_text_in(g, 886, 394, 308, "为何还要 `if (i < ec)`？", size=19.5, bold=True, color="#6D28D9", leading=1.0)
         C.add_rich_text_in(g, 886, 434, 308, "计算横边需要读下一条边 `e[i + 1]`，最后一条边之后无间隙，跳过防越界！", size=17.5, color=C.TEXT, leading=1.38)
@@ -185,8 +185,8 @@ def slide_23_p1856_stmt() -> None:
         g.rect(760, 240, 352, 170, rx=4, fill="#ECFDF5", stroke="#10B981", stroke_width=2.6)
         g.rect(864, 290, 144, 70, rx=2, fill="#FFFFFF", stroke="#E86CA0", stroke_width=2.6)
         g.line(936, 224, 936, 426, stroke="#2563EB", stroke_width=2.4, dash="5,4")
-        M.pill_tag(g, 936, 265, 112, 26, "段 1 上下", tone="sky", size=16.0)
-        M.pill_tag(g, 936, 385, 112, 26, "段 2 上下", tone="pink", size=16.0)
+        M.pill_tag(g, 1006, 265, 112, 26, "段 1 上下", tone="sky", size=15.0)
+        M.pill_tag(g, 1006, 385, 112, 26, "段 2 上下", tone="pink", size=15.0)
         C.add_rich_text_in(g, 680, 446, 512, "直尺切过空洞时，中间断成 `seg = 2` 段：\n`2 × 2 × dx` 恰好同时加上**外框上下边 + 空洞上下边**！", size=18.0, bold=True, color="#047857", align="center", leading=1.4)
     C.add_callout(s, "s23-call", 64, 598, 1152, 56, "离散化完全不在乎坐标正负——负坐标直接扔进 `raw[]` 排序去重即可，无需偏移量！", tone="mint", size=19.0)
     M.save_slide(s, 23, "p1856_stmt")
@@ -219,15 +219,18 @@ def slide_24_pushup_cmp() -> None:
                 "if (cnt[u] > 0)",
                 "{",
                 "    len[u] = raw[r + 1] - raw[l];",
-                "    seg[u] = 1; lc[u] = rc[u] = true;",
+                "    seg[u] = 1;",
+                "    lc[u] = rc[u] = true;",
                 "}",
                 "else if (l == r)",
-                "    len[u] = seg[u] = 0, lc[u] = rc[u] = 0;",
-                "else // 合并 seg / lc / rc",
+                "{",
+                "    len[u] = seg[u] = 0;",
+                "    lc[u] = rc[u] = false;",
+                "}",
             ],
-            title="perim.cpp", hl_lines=[4, 7, 8], size_px=17.0, line_h_px=26.0,
+            title="perim.cpp", hl_lines=[4, 5, 9, 10], size_px=15.5, line_h_px=19.5, head_h=30, pad_y=6,
         )
-        C.add_rich_text_in(g, 680, 492, 512, "多记 `seg / lc / rc` 三件套，逻辑框架完全相同！", size=18.0, color="#6D28D9", bold=True, align="center", leading=1.0)
+        C.add_rich_text_in(g, 680, 520, 512, "多记 `seg / lc / rc` 三件套，逻辑框架完全相同！", size=18.0, color="#6D28D9", bold=True, align="center", leading=1.0)
     C.add_callout(s, "s24-call", 64, 598, 1152, 56, "迁移提示：把 `cnt > 0` 换成任意「区间状态」，这就是所有线段树合并题的统一骨架！", tone="violet", size=19.0)
     M.save_slide(s, 24, "pushup_cmp")
 
@@ -241,7 +244,7 @@ def _p1856_code_slide(page: int, part: str, title: str, start: int, end: int, hl
     sz = 16.0 if wide else 17.5
     C.add_code_box(
         s, f"s{page}-code", 64, 150, cw, M.P1856_CODE[start - 1:end],
-        title=f"P1856_perim.cpp (L{start}-{end})", hl_lines=hl, size_px=sz, line_h_px=24.5, head_h=34, pad_y=10, start_ln=start,
+        title=f"P1856_perim.cpp (L{start}-{end})", hl_lines=hl, size_px=sz, line_h_px=22.5, head_h=34, pad_y=10, start_ln=start,
     )
     with s.group(f"s{page}-r", bounds=Rect(rx, 150, rw, 434)) as g:
         C.add_card_in(g, rx, 150, rw, 224, tone="white", radius=16, accent_top=C.TONES[tone]["strong"])
@@ -291,6 +294,8 @@ def slide_32_bridge_points() -> None:
             "数据结构：**无 pushdown 线段树**",
             "代表题：P5490 面积并、P1856 周长并",
         ], size=19.0, bullet_color="#8B5CF6", space_after=16)
+        C.add_card_in(g, 88, 452, 512, 92, tone="violet", radius=12)
+        C.add_rich_text_in(g, 108, 452, 472, "适用信号：问覆盖面积、外轮廓周长、区间重叠次数", size=17.5, bold=True, color="#6D28D9", align="center", valign="middle", box_h=92, leading=1.3)
     with s.group("s32-r", bounds=Rect(656, 152, 560, 422)) as g:
         C.add_card_in(g, 656, 152, 560, 422, tone="white", radius=16, accent_top="#10B981")
         C.add_chip_in(g, 680, 172, 224, 32, "下半场：离线二维数点", tone="mint", size=16.0)
@@ -300,6 +305,8 @@ def slide_32_bridge_points() -> None:
             "数据结构：仅需超短 **树状数组 (BIT)**！",
             "代表题：洛谷 P2163《园丁的烦恼》",
         ], size=19.0, bullet_color="#10B981", space_after=16)
+        C.add_card_in(g, 680, 452, 512, 92, tone="mint", radius=12)
+        C.add_rich_text_in(g, 700, 452, 472, "适用信号：静态二维点集 + 离线矩形内计数/求和", size=17.5, bold=True, color="#047857", align="center", valign="middle", box_h=92, leading=1.3)
     C.add_callout(s, "s32-call", 64, 598, 1152, 56, "竞赛真相：二维数点是 CF / 省选出现频率**最高**的扫描线形态，几乎一半的数据结构题最终都归约到这里！", tone="mint", size=18.5)
     M.save_slide(s, 32, "bridge_points")
 
@@ -314,38 +321,38 @@ def build_part2() -> None:
     slide_23_p1856_stmt()
     slide_24_pushup_cmp()
     _p1856_code_slide(
-        25, "1/6", "P1856 源码：结构体与四字段数组", 1, 15, [2, 9, 10, 14, 15],
+        25, "1/6", "P1856 源码：结构体与四字段数组", 4, 17, [7, 10, 11, 15, 16],
         "数组与排序", ["`Maxn = 10000` 容 `2×5000` 边", "`seg[]` 存段数，`lc/rc` 存端点", "第 16 行：**`a.tag > b.tag`**"],
         "为何这行排序生死攸关？", "一旦两个矩形在 `x = k` 贴边，必须先 `+1` 再 `-1`，保证中间连接不断裂。",
         "对比 P5490：多开了 `seg / lc / rc` 三个小数组，仅几十 KB。", "violet",
     )
     _p1856_code_slide(
-        26, "2/6", "P1856 源码：pushup 满覆盖与叶子归零", 16, 30, [19, 21, 22, 23, 27],
+        26, "2/6", "P1856 源码：pushup 满覆盖与叶子归零", 18, 30, [22, 23, 24, 28, 29],
         "前两个分支", ["`cnt[u] > 0`：`seg = 1`, `lc = rc = true`", "`l == r`：全部置 `0 / false`", "叶子处绝不访问子下标"],
         "满覆盖直觉", "整段被矩形盖住后，不管里面曾断成几段，此刻视觉上都是**唯一连续的 1 大段**。",
         "不要漏写 `lc[u] = rc[u] = true;`！漏一个就会导致父节点算错合并。", "sky",
     )
     _p1856_code_slide(
-        27, "3/6", "P1856 源码：pushup 左右合并核心", 31, 45, [32, 33, 34, 35, 36],
+        27, "3/6", "P1856 源码：pushup 左右合并核心", 31, 39, [33, 34, 35, 36, 37],
         "区间合并 4 行", ["`len` 直接相加", "`seg` 相加，接壤减 `1`", "`lc` 继承左，`rc` 继承右"],
         "常见手误", "写错成 `lc[ls] && rc[rs]`！记住要看**接缝处**——左儿子的右端 `rc[ls]` 和右儿子的左端 `lc[rs]`！",
         "写完默念「左的右、右的左」，永不写反！", "mint",
     )
     _p1856_code_slide(
-        28, "4/6", "P1856 源码：update 与主函数读入", 46, 60, [48, 50, 56, 57],
+        28, "4/6", "P1856 源码：update 与主函数读入", 40, 54, [44, 45, 50, 52, 53],
         "update() 完全同源", ["直接复用 P5490 逻辑", "改完 `cnt[u]` 调 `pushup`", "无需任何 `pushdown`"],
         "空间核对", "`n < 5000` → `ec ≤ 10000`，`Maxn << 2 = 40000`，总内存不到 1 MB。",
         "若 `n` 更大（如 `10^{5}`），只需改大 `Maxn` 并把 `len/raw` 改为 `ll`。", "violet",
     )
     _p1856_code_slide(
-        29, "5/6", "P1856 源码：排序与离散化预处理", 61, 74, [66, 69, 70, 71],
+        29, "5/6", "P1856 源码：排序与离散化预处理", 55, 69, [65, 66, 67, 68],
         "预处理步骤", ["每条矩形生成 `+1 / -1` 事件", "只对 `y` 坐标排序去重", "对所有竖边执行 `sort(..., cmp)`"],
         "为什么不用离散化 x？", "因为 `x` 坐标只用来按顺序做减法 `e[i+1].x - e[i].x`，根本不进线段树下标！",
         "记住扫描线黄金分工：`x` 负责排序推进，`y` 负责离散化建树。", "sky",
     )
     _p1856_code_slide(
-        30, "6/6", "P1856 源码：周长累加与实测验收", 75, 88, [75, 81, 82, 83, 84],
-        "最后 14 行核对", ["循环 `i <= ec` 包含最右竖边", "竖边：`abs(len[1] - lastLen)`", "横边：`2LL * seg[1] * dx`"],
+        30, "6/6", "P1856 源码：周长累加与实测验收", 75, 88, [75, 80, 81, 82, 84],
+        "核心循环 14 行", ["循环 `i <= ec` 包含最右竖边", "竖边：`abs(len[1] - lastLen)`", "横边：`2LL * seg[1] * dx`"],
         "实测验收结果", "7 矩形官方样例 → **`228`** √\n贴边矩形 → **`12`** √\n`g++-15 -Wall -Werror` 零警告！",
         "全 88 行零 bug 模板，下章开启高频利器「离线二维数点」！", "mint",
     )

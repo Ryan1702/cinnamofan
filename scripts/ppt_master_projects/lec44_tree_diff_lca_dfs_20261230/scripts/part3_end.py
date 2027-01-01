@@ -8,26 +8,28 @@ from svg_slide import Rect
 
 
 def slide_27_combos() -> None:
-    s = M.make_slide(27, "06 · 进阶组合", "把三个工具拼在一起：省选常见神仙组合技！")
+    s = M.make_slide(32, "06 · 进阶组合", "把三个工具拼在一起：省选常见神仙组合技！")
     with s.group("s27-cards", bounds=Rect(64, 152, 1152, 422)) as g:
         specs = [
-            ("组合 1 · 树上差分 + DFS 序", "sky", "动态路径加 + 单点查值", "把 `d[u]+=x, d[v]+=x, d[w]-=x, d[fa[w]]-=x` 直接写进 **BIT 的 `dfn[]` 位置**！单点查值 = 子树区间和 `[dfn[u], out[u]]`！"),
-            ("组合 2 · 欧拉出入序（括号序）", "violet", "单点改 + 根到点求和", "进点 `+a[u]`、出点 `-a[u]`！`1 → u` 路径和即前缀和（子树内正负抵消）！"),
-            ("组合 3 · 树上差分 + 线段树合并", "mint", "多颜色路径统计", "每条路径在 4 端点各打 `±1` 颜色标记，DFS 回溯合并（详见第 70 讲）！"),
+            ("组合 1 · 树上差分 + DFS 序", "sky", "动态路径加 + 单点查值", "把 `d[u]+=x, d[v]+=x, d[w]-=x, d[fa[w]]-=x` 直接写进 **BIT 的 `dfn[]` 位置**！单点查值 = 子树区间和 `[dfn[u], out[u]]`！", "适用：在线路径加 + 单点查"),
+            ("组合 2 · 欧拉出入序（括号序）", "violet", "单点改 + 根到点求和", "进点 `+a[u]`、出点 `-a[u]`！`1 → u` 路径和即前缀和（子树内正负抵消）！", "适用：单点改 + 根路径求和"),
+            ("组合 3 · 树上差分 + 线段树合并", "mint", "多颜色路径统计", "每条路径在 4 端点各打 `±1` 颜色标记，DFS 回溯合并（详见第 70 讲）！", "适用：路径颜色出现次数最多"),
         ]
         cw = (1152 - 36) / 3.0
-        for i, (tt, tn, sub, desc) in enumerate(specs):
+        for i, (tt, tn, sub, desc, foot) in enumerate(specs):
             x = 64 + i * (cw + 18)
             C.add_card_in(g, x, 152, cw, 422, tone="white", radius=16, accent_top=C.TONES[tn]["strong"])
             C.add_chip_in(g, x + 20, 178, 286, 30, tt, tone=tn, size=16.0)
             C.add_rich_text_in(g, x + 20, 226, cw - 40, sub, size=18.5, bold=True, color=C.TONES[tn]["text"], leading=1.2)
-            C.add_rich_text_in(g, x + 20, 282, cw - 40, desc, size=18.0, color=C.TEXT, leading=1.45)
+            C.add_rich_text_in(g, x + 20, 276, cw - 40, desc, size=18.0, color=C.TEXT, leading=1.42)
+            C.add_card_in(g, x + 20, 466, cw - 40, 82, tone=tn, radius=12)
+            C.add_rich_text_in(g, x + 30, 466, cw - 60, foot, size=16.5, bold=True, color=C.TONES[tn]["text"], align="center", valign="middle", box_h=82, leading=1.25)
     C.add_callout(s, "s27-call", 64, 598, 1152, 56, "举一反三：学透第 44 讲后，NOIP/省选一半以上「静态/子树树上维护题」都免写重链剖分！", tone="violet", size=18.5)
-    M.save_slide(s, 27, "combos")
+    M.save_slide(s, 32, "combos")
 
 
 def slide_28_pitfalls1() -> None:
-    s = M.make_slide(28, "07 · 结构化避坑 (1/2)", "四大高频翻车现场：点/边差分混用与还原顺序")
+    s = M.make_slide(33, "07 · 结构化避坑 (1/2)", "四大高频翻车现场：点/边差分混用与还原顺序")
     with s.group("s28-p1", bounds=Rect(64, 152, 1152, 206)) as g:
         C.add_pitfall_row_in(
             g, 64, 152, 1152, 206, "1", "点差分漏写 d[fa[lca]]-- 或与边差分混淆",
@@ -49,11 +51,11 @@ def slide_28_pitfalls1() -> None:
             ],
         )
     C.add_callout(s, "s28-call", 64, 598, 1152, 56, "自检神法：只给一条单链路径 `(u, v)` 打完标记后，手算每个点的值，确保恰好路径全 `1` 其余全 `0`！", tone="pink", size=18.5)
-    M.save_slide(s, 28, "pitfalls1")
+    M.save_slide(s, 33, "pitfalls1")
 
 
 def slide_29_pitfalls2() -> None:
-    s = M.make_slide(29, "07 · 结构化避坑 (2/2)", "四大高频翻车现场：Tarjan 颜色与 DFS 序下标")
+    s = M.make_slide(34, "07 · 结构化避坑 (2/2)", "四大高频翻车现场：Tarjan 颜色与 DFS 序下标")
     with s.group("s29-p3", bounds=Rect(64, 152, 1152, 206)) as g:
         C.add_pitfall_row_in(
             g, 64, 152, 1152, 206, "3", "Tarjan 漏判 u == v 或按秩乱合并并查集",
@@ -75,11 +77,11 @@ def slide_29_pitfalls2() -> None:
             ],
         )
     C.add_callout(s, "s29-call", 64, 598, 1152, 56, "记住：如果 DFS 序在 `n = 5` 的链上能过、在非链树上 WA，99% 是漏套了 **`dfn[u]`**！", tone="amber", size=19.0)
-    M.save_slide(s, 29, "pitfalls2")
+    M.save_slide(s, 34, "pitfalls2")
 
 
 def slide_30_summary_tbl() -> None:
-    s = M.make_slide(30, "08 · 复杂度速查", "第 44 讲三大武器时间与空间账本")
+    s = M.make_slide(35, "08 · 复杂度速查", "第 44 讲三大武器时间与空间账本")
     with s.group("s30-tbl", bounds=Rect(64, 152, 1152, 316)) as g:
         C.add_table_in(
             g, 64, 152, 1152, 316,
@@ -97,13 +99,13 @@ def slide_30_summary_tbl() -> None:
         )
     with s.group("s30-tip", bounds=Rect(64, 488, 1152, 86)) as g:
         C.add_card_in(g, 64, 488, 1152, 86, tone="mint", radius=14, accent_left="#10B981")
-        C.add_rich_text_in(g, 90, 488, 1100, "注意防爆栈：在 `n = 5 × 10^{5}` 的极端链状树上，本机测试可能需要 `-Wl,-stack_size` 或写迭代 DFS！", size=18.5, color=C.TEXT, valign="middle", box_h=86, leading=1.0)
+        C.add_rich_text_in(g, 90, 488, 1100, "注意防爆栈：在 `n = 5 × 10^{5}` 的极端链状树上，本机测试可能需要 `ulimit -s unlimited` 或写迭代 DFS！", size=18.5, color=C.TEXT, valign="middle", box_h=86, leading=1.0)
     C.add_callout(s, "s30-call", 64, 598, 1152, 56, "顺手提醒：洛谷等 OJ 评测机默认已扩栈至内存上限，通常无需手动写非递归 DFS。", tone="mint", size=18.5)
-    M.save_slide(s, 30, "summary_tbl")
+    M.save_slide(s, 35, "summary_tbl")
 
 
 def slide_31_contest() -> None:
-    s = M.make_slide(31, "09 · 赛制实战", "OI / ICPC / CF 三大舞台树上维护策略")
+    s = M.make_slide(37, "09 · 赛制实战", "OI / ICPC / CF 三大舞台树上维护策略")
     with s.group("s31-cols", bounds=Rect(64, 152, 1152, 422)) as g:
         specs = [
             ("tabler-outline/trophy", "OI（NOIP / 省选）", "sky", [
@@ -129,11 +131,11 @@ def slide_31_contest() -> None:
             by = M.icon_card_header(g, x + 20, 174, cw - 40, ic, tt, tone=tn, title_size=19.5)
             C.add_bullets_in(g, x + 20, by + 16, cw - 40, items, size=18.0, bullet_color=C.TONES[tn]["strong"], space_after=16)
     C.add_callout(s, "s31-call", 64, 596, 1152, 56, "CF 上分直觉：凡是题目出现「子树」两字，第一时间在草稿纸上写下 **`[dfn[u], out[u]]`**！", tone="sky", size=18.5)
-    M.save_slide(s, 31, "contest")
+    M.save_slide(s, 37, "contest")
 
 
 def slide_32_hw() -> None:
-    s = M.make_slide(32, "10 · 通关清单", "学完必须掌握 · 课后分层刷题路线")
+    s = M.make_slide(38, "10 · 通关清单", "学完必须掌握 · 课后分层刷题路线")
     with s.group("s32-l", bounds=Rect(64, 152, 520, 422)) as g:
         by = M.card_with_badge(g, 64, 152, 520, 422, "√", "通关自检清单", tone="mint", accent_top="#10B981")
         C.add_bullets_in(g, 88, by + 10, 472, [
@@ -142,6 +144,8 @@ def slide_32_hw() -> None:
             "能解释 Tarjan 三色标记与 `p[v] = u` 时机",
             "熟练用 `[dfn[u], out[u]]` + BIT 维护子树",
         ], size=18.5, bullet_color="#10B981", space_after=16)
+        C.add_card_in(g, 88, 446, 472, 102, tone="mint", radius=12)
+        C.add_rich_text_in(g, 108, 446, 432, "建议节奏：4 道题按顺序手敲一遍，\n全部一次过样例再进入第 45 讲！", size=17.5, bold=True, color="#047857", align="center", valign="middle", box_h=102, leading=1.4)
     with s.group("s32-r", bounds=Rect(604, 152, 612, 422)) as g:
         C.add_card_in(g, 604, 152, 612, 422, tone="white", radius=16, accent_top=C.PRIMARY)
         C.add_badge_title_row_in(g, 628, 166, 564, "练", "课后分层刷题路线", tone="sky", r=17, title_size=21.5)
@@ -161,11 +165,11 @@ def slide_32_hw() -> None:
             row_tones=["mint", "sky", "violet", "amber"],
         )
     C.add_callout(s, "s32-call", 64, 598, 1152, 56, "小彩蛋：P3258《松鼠的新家》相邻两段共用衔接点，打完差分后记得给每个中转点额外 **`-1`**！", tone="violet", size=18.0)
-    M.save_slide(s, 32, "hw")
+    M.save_slide(s, 38, "hw")
 
 
 def slide_33_hld_bridge() -> None:
-    s = M.make_slide(33, "11 · 树上路线图", "从 DFS 序迈向省选：树上区间技术演进")
+    s = M.make_slide(39, "11 · 树上路线图", "从 DFS 序迈向省选：树上区间技术演进")
     with s.group("s33-flow", bounds=Rect(64, 198, 1152, 160)) as g:
         C.add_card_in(g, 64, 198, 1152, 160, tone="white", radius=16)
         steps = [
@@ -184,11 +188,11 @@ def slide_33_hld_bridge() -> None:
         C.add_card_in(g, 64, 404, 1152, 160, tone="sky", radius=16, accent_left=C.PRIMARY)
         C.add_rich_text_in(g, 92, 434, 1096, "为什么第 53 讲「重链剖分」这么强？\n其实它只是**把 DFS 序的访问顺序稍微改了一下** —— 每次**优先钻进最大的儿子（重儿子）**，于是不仅子树连续，**任意一条路径也能拆成 `O(log n)` 段连续区间！**", size=19.0, color=C.TEXT, leading=1.45)
     C.add_callout(s, "s33-call", 64, 598, 1152, 56, "今天把 DFS 序写到肌肉记忆，第 53 讲学重链剖分就会觉得如丝般顺滑！", tone="mint", size=19.0)
-    M.save_slide(s, 33, "hld_bridge")
+    M.save_slide(s, 39, "hld_bridge")
 
 
 def slide_34_next() -> None:
-    s = M.make_slide(34, "12 · 承上启下", "第 44 讲完美收官 · 下一站：笛卡尔树与 O(1) LCA")
+    s = M.make_slide(40, "12 · 承上启下", "第 44 讲完美收官 · 下一站：笛卡尔树与 O(1) LCA")
     with s.group("s34-top", bounds=Rect(64, 152, 1152, 260)) as g:
         C.add_card_in(g, 64, 152, 1152, 260, tone="white", radius=16, accent_top="#8B5CF6")
         C.add_rich_text_in(g, 92, 178, 1096, "本讲三大核心金句回顾", size=22.0, bold=True, color="#6D28D9", leading=1.0)
@@ -204,7 +208,7 @@ def slide_34_next() -> None:
         C.add_arrow_in(g, 824, 502, 874, 502, color="#8B5CF6", width=2.8)
         C.add_flow_node_in(g, 884, 456, 332, 92, "第 45 讲（下一站）", subtitle="笛卡尔树与欧拉序 O(1) LCA", tone="violet")
     C.add_callout(s, "s34-call", 64, 596, 1152, 56, "CinnamoFan · C++ 算法竞赛课程 —— Stage 4 第 14 讲圆满通关！", tone="violet", size=19.0)
-    M.save_slide(s, 34, "next")
+    M.save_slide(s, 40, "next")
 
 
 def build_part3() -> None:

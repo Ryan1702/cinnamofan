@@ -14,24 +14,26 @@ def slide_34_p3199_problem() -> None:
         C.add_bullets_in(g, 86, by1, 506, [
             "给定有向图 `n ≤ 3000` 点、`m ≤ 10000` 边。",
             "边权 `w_{i}` 为实数，**可以是负数或小数**，`|w_{i}| ≤ 10^{7}`。",
-            "求一个简单环，使平均边权 `(∑w_{i}) / k` 最小。",
+            "求一个简单环，使平均边权 `sum(w_{i}) / k` 最小。",
             "输出保留 **8 位小数**（题目保证至少存在一个环）。",
         ], size=18.0, space_after=8)
         by2 = M.card_with_badge(g, 64, 390, 550, 198, "样", "官方样例 1（双环竞争）", tone="mint", accent_top="#10B981", title_size=21.5)
         C.add_code_box_in(
             g, 86, by2, 506,
             ["4 5", "1 2 5  |  2 3 5  |  3 1 5  // 均权 5.00", "2 4 3  |  4 1 3             // 均权 3.67", "// 输出: 3.66666667"],
-            title="sample1.txt", hl_lines=[3, 4], size_px=16.5, line_h_px=24.0, head_h=30.0, pad_y=7.0, show_ln=False,
+            title="sample1.txt", hl_lines=[], size_px=16.5, line_h_px=24.0, head_h=30.0, pad_y=7.0, show_ln=False,
         )
     with s.group("s34-right", bounds=Rect(634, 148, 582, 440)) as g:
         C.add_card_in(g, 634, 148, 582, 440, tone="white", radius=16, accent_top="#E86CA0")
         C.add_chip_in(g, 658, 166, 250, 32, "为什么能直接套分数规划？", tone="pink", size=16.5)
-        C.add_flow_node_in(g, 668, 222, 514, 70, "(∑ w_{i}) / k  ≤  mid", subtitle="分母是环长 k（边数），天然满足 k ≥ 1 > 0！", tone="slate", title_size=20.0, sub_size=16.0)
-        C.add_arrow_in(g, 925, 294, 925, 324, color="#E86CA0", width=2.6)
-        C.add_flow_node_in(g, 668, 326, 514, 70, "∑ (w_{i} - mid)  ≤  0", subtitle="把图上每条边权统一减去 mid", tone="violet", title_size=20.0, sub_size=16.0)
+        C.add_card_in(g, 668, 222, 514, 72, tone="slate", radius=12, accent_left="#64748B")
+        C.add_arrow_in(g, 925, 296, 925, 322, color="#E86CA0", width=2.6)
+        C.add_card_in(g, 668, 324, 514, 72, tone="violet", radius=12, accent_left="#8B5CF6")
         C.add_arrow_in(g, 925, 398, 925, 428, color="#10B981", width=2.6)
         C.add_flow_node_in(g, 668, 430, 514, 78, "新图存在负环？", subtitle="有负环 → 说明最小平均权 < mid → r = mid", tone="mint", title_size=20.0, sub_size=16.0)
         C.add_rich_text_in(g, 658, 528, 534, "注：因求**最小值**，二分方向与 P4377 **相反**！", size=17.5, color="#BE2E6B", bold=True, align="center", leading=1.0)
+    C.add_formula(s, "s34-f1", r"\frac{1}{k} \sum w_i \le \mathrm{mid}", 686, 226, 478, 64, size=18.0, color=C.TEXT)
+    C.add_formula(s, "s34-f2", r"\sum (w_i - \mathrm{mid}) \le 0", 686, 328, 478, 64, size=19.0, color="#6D28D9")
     C.add_callout(s, "s34-call", 64, 606, 1152, 52, "拍案叫绝：把「边权减 mid」之后，求最小平均权环居然瞬间等价为「经典判负环」问题！", tone="sky", size=18.5)
     M.save_slide(s, 34, "p3199_problem")
 
@@ -143,8 +145,12 @@ def slide_38_p3199_code1() -> None:
     s = M.make_slide(38, "09 · 母题三", "P3199 完整源码（1/2）：前向星存图与 DFS 判负环")
     with s.group("s38-code", bounds=Rect(64, 148, 548, 498)) as g:
         C.add_code_box_in(
-            g, 64, 148, 548, M.P3199_CODE[20:37],
-            title="p3199.cpp · dfs()", hl_lines=[23, 27, 28, 31, 35], size_px=16.5, line_h_px=25.6, head_h=32.0, pad_y=8.0, start_ln=21,
+            g, 64, 148, 548, M.P3199_CODE[20:27],
+            title="p3199.cpp · dfs() 上", hl_lines=[23, 27], size_px=16.5, line_h_px=21.5, head_h=26.0, pad_y=6.0, start_ln=21,
+        )
+        C.add_code_box_in(
+            g, 64, 370, 548, M.P3199_CODE[27:37],
+            title="p3199.cpp · dfs() 下", hl_lines=[28, 31, 35], size_px=16.5, line_h_px=21.5, head_h=26.0, pad_y=6.0, start_ln=28,
         )
     with s.group("s38-side", bounds=Rect(630, 148, 586, 498)) as g:
         C.add_code_box_in(
@@ -162,13 +168,17 @@ def slide_38_p3199_code1() -> None:
 
 def slide_39_p3199_code2() -> None:
     s = M.make_slide(39, "09 · 母题三", "P3199 完整源码（2/2）：check() 与固定 70 次二分")
-    with s.group("s39-code", bounds=Rect(64, 144, 690, 520)) as g:
+    with s.group("s39-code", bounds=Rect(64, 144, 690, 526)) as g:
         # Lines 38..66 (29 lines) won't fit nicely at 17.5px! Split smartly: show main() lines 50..76 (27 lines)? Still tight!
         # Put main() lines 50..75 with 19 lines? Actually P3199_CODE has 76 lines!
         # Let's show check() (lines 38..49, 12 lines) in right-top or side-by-side!
         C.add_code_box_in(
-            g, 64, 144, 690, M.P3199_CODE[49:],
-            title="p3199.cpp · main()", hl_lines=[63, 64, 66, 68, 69, 74], size_px=16.0, line_h_px=17.8, head_h=26.0, pad_y=5.0, start_ln=50,
+            g, 64, 144, 690, M.P3199_CODE[49:65],
+            title="p3199.cpp · main() 上", hl_lines=[63, 64], size_px=16.0, line_h_px=16.0, head_h=24.0, pad_y=6.0, start_ln=50,
+        )
+        C.add_code_box_in(
+            g, 64, 444, 690, M.P3199_CODE[65:],
+            title="p3199.cpp · main() 下", hl_lines=[66, 68, 69, 74], size_px=16.0, line_h_px=16.0, head_h=24.0, pad_y=6.0, start_ln=66,
         )
     with s.group("s39-side", bounds=Rect(774, 148, 442, 504)) as g:
         C.add_code_box_in(
@@ -210,7 +220,7 @@ def slide_40_p3199_trace() -> None:
         )
     with s.group("s40-bot", bounds=Rect(64, 452, 1152, 136)) as g:
         C.add_card_in(g, 64, 452, 562, 136, tone="pink", radius=14, accent_left="#E86CA0")
-        C.add_rich_text_in(g, 88, 466, 514, "**为什么不能写 `while (r - l > 1e-10)`？**\n在 `10^{7}` 处 `double` 的 `ulp ≈ 1.9 × 10^{-9} > 10^{-10}`，\n实测当场死循环！改用固定 **70 次**，大权边界秒过！", size=17.5, color="#BE2E6B", code_color="#BE2E6B", bold=True, align="center", valign="middle", box_h=108, leading=1.34)
+        C.add_rich_text_in(g, 88, 466, 514, "**为什么不能写 `while (r - l > 1e-10)`？**\n在 `10^{7}` 处 `double` 的 `ulp` 约 `1.9 × 10^{-9} > 10^{-10}`，\n实测当场死循环！改用固定 **70 次**，大权边界秒过！", size=17.5, color="#BE2E6B", code_color="#BE2E6B", bold=True, align="center", valign="middle", box_h=108, leading=1.34)
         C.add_card_in(g, 654, 452, 562, 136, tone="sky", radius=14, accent_left=C.PRIMARY)
         C.add_rich_text_in(g, 678, 466, 514, "**初始区间收紧小技巧**\n任意环的平均权必在 `[min w_{i}, max w_{i}]` 之间！直接用读入的最小/最大边权当 `l, r`，无需硬编码 `1e7`。", size=17.5, color=C.TEXT, align="center", valign="middle", box_h=108, leading=1.34)
     C.add_callout(s, "s40-call", 64, 606, 1152, 52, "复杂度：`O(70 × T_{check})`；对于 `n ≤ 3000, m ≤ 10000` 的常见图，DFS 判负环通常远低于 1 秒！", tone="mint", size=18.5)
@@ -234,7 +244,7 @@ def slide_41_selection_table() -> None:
             header_size=18.0, cell_size=17.0,
             row_tones=["sky", "amber", None, "violet", "pink"],
         )
-    C.add_callout(s, "s41-call", 64, 598, 1152, 58, "考场三秒识别：先问「求极值还是判可行？」→ 极值且单峰选**三分**；含分式 `∑a / ∑b` 选**分数规划移项 + 二分**！", tone="sky", size=19.0)
+    C.add_callout(s, "s41-call", 64, 598, 1152, 58, "考场三秒识别：先问「求极值还是判可行？」→ 极值且单峰选**三分**；含分式 `sum(a) / sum(b)` 选**分数规划移项 + 二分**！", tone="sky", size=19.0)
     M.save_slide(s, 41, "selection_table")
 
 
@@ -261,7 +271,7 @@ def slide_42_pitfalls() -> None:
     s = M.make_slide(42, "10 · 选型与避坑", "四大高频致命坑点排查卡（4 栏结构化避坑）")
     rows = [
         ("1", "while (r - l > eps) 在大坐标/高精度下死循环", "pink", [
-            ("触发原因", "double 仅 15–17 位有效数字\n10^{7} 处 ulp ≈ 1.9 × 10^{-9}", "slate"),
+            ("触发原因", "double 仅 15–17 位有效数字\n10^{7} 处 ulp 约 1.9 × 10^{-9}", "slate"),
             ("错误写法", "while (r - l > 1e-10)\n{ ... }", "pink"),
             ("正确写法", "for (int i = 1; i <= 100; i++)\n// 三分 100 次 / 二分 70 次", "mint"),
             ("自检口诀", "实数二分三分\n一律固定次数!", "amber"),
@@ -274,8 +284,8 @@ def slide_42_pitfalls() -> None:
         ]),
         ("3", "0-1 分数规划漏验分母 b_{i} > 0", "violet", [
             ("触发原因", "分母 ≤ 0 时同乘移项\n不等号翻转或除零出错", "slate"),
-            ("错误写法", "直接默认 ∑a/∑b ≥ mid\n等价于 ∑(a-mid·b) ≥ 0", "pink"),
-            ("正确写法", "先证 ∑b_{i} > 0（如 k≥1）\n再写判定函数 g(mid)", "mint"),
+            ("错误写法", "直接默认 sum(a)/sum(b) ≥ mid\n等价于 sum(a-mid·b) ≥ 0", "pink"),
+            ("正确写法", "先证 sum(b) > 0（如 k≥1）\n再写判定函数 g(mid)", "mint"),
             ("自检口诀", "移项先看分母\n严格为正才变号!", "amber"),
         ]),
         ("4", "P4377 忘封顶或 P3199 用 BFS SPFA 超时", "sky", [
@@ -307,11 +317,11 @@ def slide_43_summary() -> None:
             ("tabler-outline/trending-up", "凸函数速判法则", "violet", [
                 "碗形为凸（弦在上），拱形为凹（弦在下）。",
                 "正系数相加、取 `max`、仿射复合保凸。",
-                "`∑|x - a_{i}|` → 中位数，`∑(x-a_{i})^{2}` → 平均数。",
+                "`|x - a_{i}|` 之和 → 中位数，`(x-a_{i})^{2}` 之和 → 平均数。",
                 "为 Stage 6 斜率优化与 WQS 二分打地基。",
             ]),
             ("tabler-outline/scale", "0-1 分数规划三步曲", "mint", [
-                "前提：分母 `∑b_{i} > 0` 严格为正！",
+                "前提：分母 `sum(b) > 0` 严格为正！",
                 "变形：移项造新权 `c_{i} = a_{i} - mid·b_{i}`。",
                 "整数化乘常数（如 `1000`）彻底免浮点。",
                 "结合贪心 / 封顶背包 / DFS 负环判定。",

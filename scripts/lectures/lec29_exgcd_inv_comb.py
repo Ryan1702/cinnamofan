@@ -16,6 +16,7 @@ sys.path.insert(0, os.path.join(ROOT, "scripts"))
 from pptx.enum.text import MSO_ANCHOR, PP_ALIGN
 from ppt_kit import theme as T
 from ppt_kit.components import (
+    add_formula,
     add_array_strip,
     add_arrow,
     add_badge_title_row,
@@ -769,14 +770,14 @@ def slide_13_p1082_intro(prs):
     add_badge_title_row(s, 90, 172, 1080, "题", "题意描述（NOIP 2012 提高组 D2T1）", tone="sky", r=18, num_size=16.5, title_size=22.5)
     add_text(
         s, 90, 218, 1080, 52,
-        "求关于 `x` 的同余方程 **`a · x ≡ 1 (mod b)`** 的**最小正整数解**（保证 `2 ≤ a, b ≤ 2 × 10^{9}` 且一定有解）。",
+        "求关于 `x` 的同余方程 **`a · x mod b = 1`** 的**最小正整数解**（保证 `2 ≤ a, b ≤ 2 × 10^{9}` 且一定有解）。",
         size=20, color=T.TEXT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.2,
     )
 
     # 翻译流程图
     add_card(s, 64, 308, 1152, 166, tone="violet", radius=16, accent_left=T.TONES["violet"]["strong"])
     add_text(s, 92, 326, 1096, 30, "一步翻译等价转化（同余的本质就是“差一个整数倍 `b`”）", size=21, color=T.TONES["violet"]["text"], bold=True, line_spacing=1.0)
-    add_flow_node(s, 96, 372, 300, 82, "a · x ≡ 1 (mod b)", "a·x 与 1 同余", tone="sky", title_size=20, sub_size=16)
+    add_flow_node(s, 96, 372, 300, 82, "a · x mod b = 1", "a·x 与 1 同余", tone="sky", title_size=20, sub_size=16)
     add_arrow(s, 404, 413, 456, 413, color=T.TONES["violet"]["strong"], width_px=2.6)
     add_flow_node(s, 462, 372, 340, 82, "a · x - 1 = k · b", "存在整数 k 整除差值", tone="violet", title_size=20, sub_size=16)
     add_arrow(s, 808, 413, 860, 413, color=T.TONES["mint"]["strong"], width_px=2.6)
@@ -784,7 +785,7 @@ def slide_13_p1082_intro(prs):
 
     add_card(s, 64, 496, 564, 150, tone="white", radius=16, accent_left=T.TONES["mint"]["strong"])
     add_text(s, 92, 514, 508, 30, "样例验算：`a = 3, b = 10`", size=20.5, color=T.TONES["mint"]["text"], bold=True, line_spacing=1.0)
-    add_text(s, 92, 554, 508, 72, "`exgcd(3, 10)` 得 `x = -3`，\n`(x % 10 + 10) % 10 =` **`7`**（`3 × 7 = 21 ≡ 1` √）", size=18.5, color=T.TEXT, line_spacing=1.35)
+    add_text(s, 92, 554, 508, 72, "`exgcd(3, 10)` 得 `x = -3`，\n`(x % 10 + 10) % 10 =` **`7`**（`3 × 7 = 21 mod 10 = 1` √）", size=18.5, color=T.TEXT, line_spacing=1.35)
 
     add_card(s, 652, 496, 564, 150, tone="white", radius=16, accent_left=T.TONES["amber"]["strong"])
     add_text(s, 680, 514, 508, 30, "为什么最小非负解一定是正整数？", size=20.5, color=T.TONES["amber"]["text"], bold=True, line_spacing=1.0)
@@ -815,7 +816,7 @@ def slide_14_p1082_code(prs):
 
 def slide_15_p1082_main(prs):
     s = add_blank_slide(prs)
-    add_header(s, "02 · 实战例题 · 洛谷 P1082", "P1082 主函数与 `a · x ≡ 1 (mod b)` 的深层意义", kicker_size=18, title_size=38)
+    add_header(s, "02 · 实战例题 · 洛谷 P1082", "P1082 主函数与 `a · x mod b = 1` 的深层意义", kicker_size=18, title_size=38)
 
     box_h = add_code_box(
         s, 64, 152, 650, P1082_CODE[15:],
@@ -825,7 +826,7 @@ def slide_15_p1082_main(prs):
     add_callout(
         s, 64, 152 + box_h + 24, 650, 148,
         "其实你在不知不觉中，已经解出了 **「`a` 在模 `b` 意义下的乘法逆元」**！\n"
-        "把方程 `a · x ≡ 1 (mod b)` 中的 `x` 记作 **`a^{-1}`**，\n"
+        "把方程 `a · x mod b = 1` 中的 `x` 记作 **`a^{-1}`**，\n"
         "下一个模块我们就全面攻克「模意义下的除法」！",
         tone="violet", size=19.5, align=PP_ALIGN.LEFT,
     )
@@ -870,8 +871,8 @@ def slide_16_inv_why(prs):
     add_card(s, 652, 154, 564, 250, tone="white", radius=16, accent_top=T.TONES["mint"]["strong"])
     add_badge_title_row(s, 678, 178, 510, "√", "乘法逆元：把除法变回合法乘法！", tone="mint", r=18, num_size=17, title_size=22)
     add_bullets(s, 678, 236, 510, 150, [
-        "模 `7` 下 `2 × 4 = 8 ≡ 1`，所以 `4` 就是 `2` 的倒数。",
-        "改写除法：`10 / 2 ≡ 10 × 4 (mod 7)`。",
+        "模 `7` 下 `2 × 4 = 8 mod 7 = 1`，所以 `4` 就是 `2` 的倒数。",
+        "改写除法：`10 / 2` 同余 `10 × 4 (mod 7)`。",
         "先模再乘：`(3 × 4) % 7 = 12 % 7 =` **`5`**！√",
     ], size=19.5, bullet_color=T.TONES["mint"]["strong"], space_after=14)
 
@@ -879,7 +880,7 @@ def slide_16_inv_why(prs):
     add_text(s, 96, 452, 1088, 34, "一句话把概念打透：逆元就是模意义下的「倒数」", size=22.5, color=T.PRIMARY_DARK, bold=True, line_spacing=1.0)
     add_text(
         s, 96, 496, 1088, 52,
-        "实数里 `10 ÷ 2 = 10 × 0.5`；模 `m` 的整数世界里没有小数 `0.5`，但可以用满足 **`2 × x ≡ 1 (mod m)`** 的整数 **`x`** 完美替代！",
+        "实数里 `10 ÷ 2 = 10 × 0.5`；模 `m` 的整数世界里没有小数 `0.5`，但可以用满足 **`2 × x mod m = 1`** 的整数 **`x`** 完美替代！",
         size=19.5, color=T.TEXT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.25,
     )
 
@@ -894,7 +895,7 @@ def slide_17_inv_def(prs):
     add_card(s, 64, 152, 1152, 152, tone="white", radius=16, accent_left=T.PRIMARY)
     add_badge_title_row(s, 90, 174, 1080, "1", "严格定义与存在定理", tone="sky", r=18, num_size=16.5, title_size=22.5)
     add_bullets(s, 90, 224, 1080, 72, [
-        "若整数 `x` 满足 **`a · x ≡ 1 (mod m)`**，则称 `x` 为 `a` 在模 `m` 意义下的乘法逆元，记作 `a^{-1}`。",
+        "若整数 `x` 满足 **`a · x mod m = 1`**，则称 `x` 为 `a` 在模 `m` 意义下的乘法逆元，记作 `a^{-1}`。",
         "由裴蜀定理，`a · x + m · y = 1` 有解 **当且仅当 `gcd(a, m) == 1`**（`a` 与 `m` 互质）！",
     ], size=19.5, space_after=8)
 
@@ -950,9 +951,11 @@ def slide_19_fermat_theory(prs):
 
     add_card(s, 64, 152, 1152, 168, tone="white", radius=16, accent_left=T.PRIMARY)
     add_badge_title_row(s, 90, 174, 1080, "1", "费马小定理两步变身逆元公式", tone="sky", r=18, num_size=16.5, title_size=22.5)
-    add_flow_node(s, 96, 228, 320, 72, "a^{p - 1} ≡ 1 (mod p)", "p 为质数且 p 不整除 a", tone="sky", title_size=20.5, sub_size=16)
+    add_rect(s, 96, 228, 320, 72, fill=T.TONES["sky"]["fill"], border=T.TONES["sky"]["strong"], border_w=1.8, radius=12)
+    add_formula(s, 102, 232, 308, 64, r"a^{p-1} \equiv 1 \pmod p", size=20.0, color=T.TONES["sky"]["text"], preview_text="a^(p-1) = 1 (mod p)")
     add_arrow(s, 424, 264, 476, 264, color=T.PRIMARY, width_px=2.6)
-    add_flow_node(s, 482, 228, 340, 72, "a · a^{p - 2} ≡ 1 (mod p)", "拆出一个 a 放在左边", tone="violet", title_size=20.5, sub_size=16)
+    add_rect(s, 482, 228, 340, 72, fill=T.TONES["violet"]["fill"], border=T.TONES["violet"]["strong"], border_w=1.8, radius=12)
+    add_formula(s, 488, 232, 328, 64, r"a \cdot a^{p-2} \equiv 1 \pmod p", size=20.0, color=T.TONES["violet"]["text"], preview_text="a * a^(p-2) = 1 (mod p)")
     add_arrow(s, 830, 264, 882, 264, color=T.TONES["mint"]["strong"], width_px=2.6)
     add_flow_node(s, 888, 228, 296, 72, "inv(a) = a^{p - 2} % p", "直接套快速幂 qpow!", tone="mint", title_size=20.5, sub_size=16)
 
@@ -961,7 +964,7 @@ def slide_19_fermat_theory(prs):
     add_bullets(s, 90, 422, 510, 126, [
         "`a^{p - 2} = 3^{5} = 243`。",
         "`243 % 7 = 5`（因为 `7 × 34 = 238`）。",
-        "回验：`3 × 5 = 15 ≡ 1 (mod 7)`！√",
+        "回验：`3 × 5 = 15 mod 7 = 1`！√",
     ], size=19.5, bullet_color=T.TONES["mint"]["strong"], space_after=12)
 
     add_card(s, 652, 344, 564, 220, tone="white", radius=16, accent_top=T.TONES["pink"]["strong"])
@@ -988,7 +991,7 @@ def slide_20_fermat_code_1(prs):
             "第 10 行：`b & 1` 判断当前二进制位。",
         ], "sky"),
         ("2", "复杂度分析", [
-            "对于 `p = 10^{9} + 7`，`p - 2 ≈ 10^{9}`。",
+            "对于 `p = 10^{9} + 7`，`p - 2` 约 `10^{9}`。",
             "循环最多执行 **30 次**。",
             "千万级查询下可用第 25 页线性递推优化。",
         ], "mint"),
@@ -1033,7 +1036,7 @@ def slide_22_exgcd_inv_why(prs):
     add_bullets(s, 90, 422, 510, 126, [
         "`exgcd(3, 10)` 得 `d = 1, x = -3, y = 1`。",
         "`d == 1` → 逆元存在！",
-        "`(-3 % 10 + 10) % 10 =` **`7`**（`3×7 ≡ 1` √）。",
+        "`(-3 % 10 + 10) % 10 =` **`7`**（`3×7%10=1` √）。",
     ], size=19.5, bullet_color=T.TONES["mint"]["strong"], space_after=12)
 
     add_card(s, 652, 344, 564, 220, tone="white", radius=16, accent_top=T.TONES["pink"]["strong"])
@@ -1081,7 +1084,7 @@ def slide_24_exgcd_inv_code_2(prs):
         ], "amber"),
         ("2", "自测样例核对", [
             "`(3, 10)` → `7` √；`(4, 10)` → `-1` √。",
-            "`(7, 26)` → `15`（`7 × 15 = 105 ≡ 1` √）。",
+            "`(7, 26)` → `15`（`7 × 15 = 105 mod 26 = 1` √）。",
             "复杂度同样为 **`O(log m)`**。",
         ], "mint"),
         code_w=716, size_px=18.2, line_h_px=29.0,
@@ -1094,21 +1097,21 @@ def slide_25_p3811_derive(prs):
 
     add_card(s, 64, 152, 1152, 110, tone="pink", radius=14, accent_left=T.TONES["pink"]["strong"])
     add_text(s, 96, 170, 1088, 30, "题目压力：洛谷 P3811《【模板】模意义下的乘法逆元》", size=21, color=T.TONES["pink"]["text"], bold=True, line_spacing=1.0)
-    add_text(s, 96, 208, 1088, 38, "`n ≤ 3 × 10^{6}`，质数 `p`；若逐个跑费马快速幂需 `n log p ≈ 9 × 10^{7}`，极易 **TLE**！", size=19.5, color=T.TEXT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+    add_text(s, 96, 208, 1088, 38, "`n ≤ 3 × 10^{6}`，质数 `p`；若逐个跑费马快速幂需 `n log p` 约 `9 × 10^{7}`，极易 **TLE**！", size=19.5, color=T.TEXT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
 
     steps = [
-        ("1", "带余除法", "设  p = k · i + r    (k = p / i,  r = p % i,  1 ≤ r < i)", "slate"),
-        ("2", "两边模 p", "k · i + r ≡ 0  (mod p)    →    k · i ≡ -r  (mod p)", "sky"),
-        ("3", "同乘两逆元", "两边同乘 inv[i] · inv[r]：  k · inv[r] ≡ -inv[i]  (mod p)", "violet"),
-        ("4", "加 p 转正", "inv[i]  =  (p - p / i) × inv[p % i]  %  p    (边界 inv[1] = 1)", "mint"),
+        ("1", "带余除法", r"p = k \cdot i + r \quad (k = \lfloor p/i \rfloor,\ r = p \bmod i,\ 1 \le r < i)", "p = k*i + r  (1 <= r < i)", "slate"),
+        ("2", "两边模 p", r"k \cdot i + r \equiv 0 \pmod p \implies k \cdot i \equiv -r \pmod p", "k*i + r = 0  =>  k*i = -r (mod p)", "sky"),
+        ("3", "同乘两逆元", r"k \cdot \mathrm{inv}[r] \equiv -\mathrm{inv}[i] \pmod p", "k * inv[r] = -inv[i] (mod p)", "violet"),
+        ("4", "加 p 转正", r"\mathrm{inv}[i] = (p - \lfloor p/i \rfloor) \cdot \mathrm{inv}[p \bmod i] \bmod p \quad (\mathrm{inv}[1] = 1)", "inv[i] = (p - p/i) * inv[p%i] % p", "mint"),
     ]
     y = 282
-    for num, lbl, eq, tone in steps:
+    for num, lbl, tex, fb, tone in steps:
         tn = T.TONES[tone]
-        add_card(s, 64, y, 1152, 62, tone="white", radius=12, accent_left=tn["strong"])
-        add_badge_title_row(s, 88, y + 13, 186, num, lbl, tone=tone, r=16, num_size=15.5 if False else 16, title_size=20)
-        add_rect(s, 286, y + 10, 906, 42, fill=tn["fill"], border=tn["border"], border_w=1.2, radius=8)
-        add_text(s, 298, y + 10, 882, 42, eq, size=19, color=tn["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE, line_spacing=1.0)
+        add_card(s, 64, y, 1152, 66, tone="white", radius=12, accent_left=tn["strong"])
+        add_badge_title_row(s, 88, y + 15, 186, num, lbl, tone=tone, r=16, num_size=16, title_size=20)
+        add_rect(s, 286, y + 7, 906, 52, fill=tn["fill"], border=tn["border"], border_w=1.2, radius=8)
+        add_formula(s, 296, y + 8, 886, 50, tex, size=18.5, color=tn["text"], preview_text=fb)
         y += 74
 
     add_callout(s, 64, 588, 1152, 62, "核心神奇之处：因为 **`p % i < i`**，算 `inv[i]` 时 **`inv[p % i]` 早就算好了**，直接查表 `O(1)`！", tone="mint", size=19.5)
@@ -1136,7 +1139,7 @@ def slide_26_p3811_trace_diagram(prs):
         tn = T.TONES[tone]
         add_rect(s, cx, box_y, cw, bh, fill=tn["fill"], border=tn["strong"], border_w=2.0, radius=10)
         add_text(s, cx, box_y, cw, bh, f"inv[{i}]={v}", size=19, color=tn["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE, line_spacing=1.0)
-        add_text(s, cx, box_y + bh + 6, cw, 24, f"{i}×{v}={i*v}≡1" if i > 1 else "初始边界", size=16, color=T.TEXT_MUTED, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+        add_text(s, cx, box_y + bh + 6, cw, 24, f"{i}×{v}={i*v}%7=1" if i > 1 else "初始边界", size=16, color=T.TEXT_MUTED, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
 
     # 清晰分层正交折线/箭头：先画全部连线，再画白底胶囊（严格 Z 序，绝不压字！）
     y_l1 = 266
@@ -1185,7 +1188,7 @@ def slide_27_p3811_code_1(prs):
         ("1", "为什么要开全局 `ll` 数组？", [
             "`n` 高达 **`3 × 10^{6}`**，放 `main` 栈内会爆栈 RE！",
             "`(p - p / i) * inv[p % i]` 乘积达 `p^{2}`。",
-            "若 `p ≈ 10^{9}`，必须用 `ll` 防溢出！",
+            "若 `p` 约 `10^{9}`，必须用 `ll` 防溢出！",
         ], "pink"),
         ("2", "为什么 `p - p / i` 不用担心负数？", [
             "因为 `i ≥ 2`，所以 `p / i < p` 恒成立。",
@@ -1334,7 +1337,7 @@ def slide_31_pascal_code_1(prs):
             "`1 % mod` 完美防住所有极端边界。",
         ], "amber"),
         ("2", "数组空间估算", [
-            "`2005^{2} × 8B ≈ 32 MB`（全局安全）。",
+            "`2005^{2} × 8B` 约 `32 MB`（全局安全）。",
             "若到 `n = 5000`，改 `int` 省一半内存。",
             "每次加法 `< 2 * mod`，绝不爆 `ll`。",
         ], "sky"),
@@ -1435,7 +1438,7 @@ def slide_34_fac_inv_proof(prs):
     add_text(s, 96, 442, 1088, 32, "为什么 `MOD = 10^{9} + 7` 下两数相乘安全？", size=21.5, color=T.PRIMARY_DARK, bold=True, line_spacing=1.0)
     add_text(
         s, 96, 482, 1088, 66,
-        "`(10^{9} + 6) × (10^{9} + 6) ≈ 10^{18}` < **`LLONG_MAX ≈ 9.22 × 10^{18}`**！\n"
+        "`(10^{9} + 6) × (10^{9} + 6)` 约 `10^{18}` < **`LLONG_MAX` 约 `9.22 × 10^{18}`**！\n"
         "因此「**每乘一个数立刻 `% MOD`**」就能让中间结果始终稳稳落在 `long long` 安全区内。",
         size=19.5, color=T.TEXT, line_spacing=1.36,
     )

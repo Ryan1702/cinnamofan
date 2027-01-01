@@ -1046,7 +1046,7 @@ def slide_20_p1135_intro(prs):
     add_card(s, 656, 152, 560, 404, tone="sky", radius=16, accent_top=T.TONES["mint"]["strong"])
     add_text(s, 684, 178, 504, 34, "BFS 建模三问（套用一切状态题）", size=23, color=T.TONES["mint"]["text"], bold=True)
     items = [
-        ("1", "状态是什么？", "当前所在的楼层编号 **`u ∈ [1, n]`**。", "sky"),
+        ("1", "状态是什么？", "当前所在的楼层编号 **`u` 在 `[1, n]`**。", "sky"),
         ("2", "合法转移？", "`u + k[u]` 和 `u - k[u]`（需在 `1..n` 内）。", "violet"),
         ("3", "判重与答案？", "一维数组 **`dis[Maxn + 5]`**，首达 `b` 即停！", "mint"),
     ]
@@ -1188,7 +1188,7 @@ def slide_25_multi_intro(prs):
     add_text(s, 92, 176, 504, 34, "朴素写法：每个源点各跑一次", size=23, color=T.TONES["pink"]["text"], bold=True)
     add_bullets(s, 92, 222, 504, 140, [
         "有 `S` 个火源就跑 `S` 遍 BFS。",
-        "最坏 `S ≈ nm`，复杂度 **`O(n^{2} m^{2})`**！",
+        "最坏 `S` 约 `nm`，复杂度 **`O(n^{2} m^{2})`**！",
         "`n = m = 500` 直接超时爆掉！",
     ], size=20, bullet_color=T.TONES["pink"]["strong"], space_after=10)
 

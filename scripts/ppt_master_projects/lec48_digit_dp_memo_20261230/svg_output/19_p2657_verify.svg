@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">04 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">母题二：</tspan><tspan fill="#2563EB" font-weight="bold">P2657</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">手算验证区间</tspan><tspan fill="#1B3550" font-weight="bold"> [25, 50]</tspan><tspan fill="#1B3550" font-weight="bold">：逐十位统计核对</tspan><tspan fill="#1B3550" font-weight="bold"> = 20</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 48 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">19 / 40</tspan></tspan></text>
+  </g>
+  <g id="s16-tbl" data-pptx-bounds="64 152 1152 260">
+    <rect x="64" y="152" width="1152" height="260" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="1120" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <text x="90" y="191" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="90" dy="0"><tspan fill="#2563EB" font-weight="bold">把</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="19.5" font-weight="bold">[25, 50]</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">按十位拆成</tspan><tspan fill="#2563EB" font-weight="bold"> 4 </tspan><tspan fill="#2563EB" font-weight="bold">组，肉眼即可逐一验证：</tspan></tspan></text>
+    <rect x="90" y="214" width="1100" height="38" fill="#EBF4FF" stroke="none" />
+    <rect x="90" y="214" width="1100" height="1.8" fill="#4A90E2" stroke="none" />
+    <rect x="90" y="250.4" width="1100" height="1.6" fill="#4A90E2" stroke="none" />
+    <text x="170" y="239.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="170" dy="0"><tspan fill="#2563EB" font-weight="bold">十位区间</tspan></tspan></text>
+    <text x="256" y="239.375" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="256" dy="0"><tspan fill="#2563EB" font-weight="bold">合法</tspan><tspan fill="#2563EB" font-weight="bold"> windy </tspan><tspan fill="#2563EB" font-weight="bold">数列表</tspan></tspan></text>
+    <text x="890" y="239.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="890" dy="0"><tspan fill="#2563EB" font-weight="bold">被剔除的非法数</tspan></tspan></text>
+    <text x="1115" y="239.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1115" dy="0"><tspan fill="#2563EB" font-weight="bold">个数</tspan></tspan></text>
+    <rect x="90" y="252" width="1100" height="35.5" fill="#FFFFFF" stroke="none" />
+    <rect x="90" y="286.5" width="1100" height="1" fill="#DFECFB" stroke="none" />
+    <text x="170" y="275.9375" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="170" dy="0"><tspan fill="#1B3550" font-weight="bold">25..29</tspan></tspan></text>
+    <text x="256" y="275.9375" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="256" dy="0"><tspan fill="#1B3550">25, 26, 27, 28, 29</tspan></tspan></text>
+    <text x="890" y="275.9375" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="890" dy="0"><tspan fill="#1B3550">（无）</tspan></tspan></text>
+    <text x="1115" y="275.9375" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1115" dy="0"><tspan fill="#1B3550">5</tspan></tspan></text>
+    <rect x="90" y="287.5" width="1100" height="35.5" fill="#EBF4FF" stroke="none" />
+    <rect x="90" y="322" width="1100" height="1" fill="#DFECFB" stroke="none" />
+    <text x="170" y="311.4375" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="170" dy="0"><tspan fill="#2563EB" font-weight="bold">30..39</tspan></tspan></text>
+    <text x="256" y="311.4375" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="256" dy="0"><tspan fill="#1B3550">30, 31, 35, 36, 37, 38, 39</tspan></tspan></text>
+    <text x="890" y="311.4375" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="890" dy="0"><tspan fill="#1B3550">32, 33, 34</tspan></tspan></text>
+    <text x="1115" y="311.4375" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1115" dy="0"><tspan fill="#1B3550">7</tspan></tspan></text>
+    <rect x="90" y="323" width="1100" height="35.5" fill="#EBF4FF" stroke="none" />
+    <rect x="90" y="357.5" width="1100" height="1" fill="#DFECFB" stroke="none" />
+    <text x="170" y="346.9375" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="170" dy="0"><tspan fill="#2563EB" font-weight="bold">40..49</tspan></tspan></text>
+    <text x="256" y="346.9375" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="256" dy="0"><tspan fill="#1B3550">40, 41, 42, 46, 47, 48, 49</tspan></tspan></text>
+    <text x="890" y="346.9375" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="890" dy="0"><tspan fill="#1B3550">43, 44, 45</tspan></tspan></text>
+    <text x="1115" y="346.9375" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1115" dy="0"><tspan fill="#1B3550">7</tspan></tspan></text>
+    <rect x="90" y="358.5" width="1100" height="35.5" fill="#ECFDF5" stroke="none" />
+    <rect x="90" y="393" width="1100" height="1" fill="#DFECFB" stroke="none" />
+    <text x="170" y="382.4375" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="170" dy="0"><tspan fill="#047857" font-weight="bold">50..50</tspan></tspan></text>
+    <text x="256" y="382.4375" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="256" dy="0"><tspan fill="#1B3550">50</tspan></tspan></text>
+    <text x="890" y="382.4375" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="890" dy="0"><tspan fill="#1B3550">（无）</tspan></tspan></text>
+    <text x="1115" y="382.4375" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1115" dy="0"><tspan fill="#1B3550">1</tspan></tspan></text>
+  </g>
+  <g id="s16-sum" data-pptx-bounds="64 434 1152 142">
+    <rect x="64" y="434" width="1152" height="142" rx="16" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.4" />
+    <rect x="64" y="446" width="5" height="118" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="92" y="475.85" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan fill="#047857" font-weight="bold">合计验证：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="20.5" font-weight="bold">5 + 7 + 7 + 1 = 20</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">——</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">与我们的</tspan><tspan fill="#047857" font-weight="bold"> C++17 </tspan><tspan fill="#047857" font-weight="bold">程序及</tspan><tspan fill="#047857" font-weight="bold"> Python </tspan><tspan fill="#047857" font-weight="bold">暴力完全一致！</tspan></tspan></text>
+    <text x="92" y="519.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan fill="#1B3550">额外实测：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">[1, 10]</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">9</tspan><tspan fill="#1B3550">（</tspan><tspan fill="#1B3550">1..9 </tspan><tspan fill="#1B3550">全合法，</tspan><tspan fill="#1B3550">10 </tspan><tspan fill="#1B3550">差</tspan><tspan fill="#1B3550"> 1 </tspan><tspan fill="#1B3550">非法）；</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">[1, 2000000000]</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">127322182</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+  </g>
+  <g id="s16-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="629.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">考场习惯：数位</tspan><tspan fill="#2563EB" font-weight="bold"> DP </tspan><tspan fill="#2563EB" font-weight="bold">提交前，一定写一个</tspan><tspan fill="#2563EB" font-weight="bold"> 5 </tspan><tspan fill="#2563EB" font-weight="bold">行暴力</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">for (x = L; x &lt;= R; x++)</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">对拍小区间！</tspan></tspan></text>
+  </g>
+</svg>

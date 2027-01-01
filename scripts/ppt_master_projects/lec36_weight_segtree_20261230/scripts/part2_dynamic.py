@@ -15,12 +15,12 @@ def slide_17_huge_domain() -> None:
         # Bar 1: Static 4V
         C.add_rich_text_in(g, 90, 228, 220, "静态满树 4V", size=18.5, bold=True, color="#BE2E6B", valign="middle", box_h=46, leading=1.0)
         g.rect(326, 228, 700, 46, rx=10, fill="#FDF0F6", stroke="#E86CA0", stroke_width=1.8)
-        C.add_rich_text_in(g, 346, 228, 660, "80,000,000 节点 ≈ 320 MB（V=10^{9} 时需 16 GB！）", size=17.5, color="#BE2E6B", bold=True, valign="middle", box_h=46, leading=1.0)
+        C.add_rich_text_in(g, 346, 228, 660, "80,000,000 节点约 320 MB（V=10^{9} 时需 16 GB！）", size=17.5, color="#BE2E6B", bold=True, valign="middle", box_h=46, leading=1.0)
         # Bar 2: Dynamic q log V
         C.add_rich_text_in(g, 90, 304, 220, "动态开点 q log V", size=18.5, bold=True, color="#047857", valign="middle", box_h=46, leading=1.0)
         g.rect(326, 304, 62, 46, rx=10, fill="#ECFDF5", stroke="#10B981", stroke_width=2.0)
-        C.add_rich_text_in(g, 404, 304, 680, "≈ 2,500,000 节点（ls + rs + cnt ≈ 30 MB，缩减 97%+！）", size=17.5, color="#047857", bold=True, valign="middle", box_h=46, leading=1.0)
-        C.add_rich_text_in(g, 90, 368, 1080, "本质原因：每次单点插入只走从根到叶子的 **1 条链**，长度为 `⌈log_{2} V⌉ ≈ 25`，其余千万节点全是空的 0！", size=18.0, color=C.TEXT_SUB, leading=1.0)
+        C.add_rich_text_in(g, 404, 304, 680, "约 2,500,000 节点（ls + rs + cnt 约 30 MB，缩减 97%+！）", size=17.5, color="#047857", bold=True, valign="middle", box_h=46, leading=1.0)
+        C.add_rich_text_in(g, 90, 368, 1080, "本质原因：每次单点插入只走从根到叶子的 **1 条链**，长度为 `ceil(log_{2} V)` 约 `25`，其余千万节点全是空的 0！", size=18.0, color=C.TEXT_SUB, leading=1.0)
     with s.group("s17-idea", bounds=Rect(64, 432, 1152, 146)) as g:
         C.add_card_in(g, 64, 432, 366, 146, tone="sky", radius=14)
         C.add_rich_text_in(g, 88, 452, 318, "① 废除固定编号", size=20.0, bold=True, color=C.PRIMARY_DARK, leading=1.0)
@@ -46,8 +46,8 @@ def slide_18_node_pool() -> None:
             "3": (604, 336, 128, 52, "id=2 cnt=1", "[5, 8]", "violet"),
             "4": (504, 434, 128, 52, "id=3 cnt=1", "[5, 6]", "violet"),
             "5": (690, 434, 116, 48, "空 (rs=0)", "[7, 8]", "slate"),
-            "6": (424, 524, 114, 46, "空 (0)", "[5, 5]", "slate"),
-            "7": (582, 524, 128, 50, "id=4 cnt=1", "[6, 6]", "mint"),
+            "6": (424, 522, 114, 52, "空 (0)", "[5, 5]", "slate"),
+            "7": (582, 522, 128, 52, "id=4 cnt=1", "[6, 6]", "mint"),
         }
         edges = [
             ("1", "2", "#CBD5E1", 1.8, False, "5,4"),
@@ -78,7 +78,7 @@ def slide_18_node_pool() -> None:
         )
         C.add_rich_text_in(g, 828, 456, 364, "只开了 **4 个节点**（满树要 15 个）！\n虚线节点全是 `0`，不占任何数组下标。", size=17.5, color=C.TEXT_SUB, leading=1.42)
         C.add_chip_in(g, 828, 524, 364, 34, "严禁使用 new 动态申请（慢且易 MLE）", tone="pink", size=16.0)
-    C.add_callout(s, "s18-call", 64, 596, 1152, 56, "空间估算铁律：单次修改最多新增 `⌈log_{2} V⌉ + 1` 个节点，`V = 10^{9}` 时每次约 31 个节点。", tone="sky", size=19.0)
+    C.add_callout(s, "s18-call", 64, 596, 1152, 56, "空间估算铁律：单次修改最多新增 `ceil(log_{2} V) + 1` 个节点，`V = 10^{9}` 时每次约 31 个节点。", tone="sky", size=19.0)
     M.save_slide(s, 18, "node_pool")
 
 
@@ -181,9 +181,9 @@ def slide_21_neg_mid_trap() -> None:
         C.add_card_in(g, 656, 152, 560, 422, tone="mint", radius=16, accent_top="#10B981")
         C.add_chip_in(g, 680, 172, 260, 34, "√ 黄金解法：整体偏移成正区间", tone="mint", size=16.0)
         C.add_bullets_in(g, 680, 228, 512, [
-            "原值域：`x ∈ [-10^{7}, 10^{7}]`",
+            "原值域：`x` 在 `[-10^{7}, 10^{7}]` 内",
             "设偏移量 **`OFF = 10000001`**",
-            "映射后：`x + OFF ∈ [1, 20000001]`",
+            "映射后：`x + OFF` 在 `[1, 20000001]` 内",
             "设 `V = 20000001`，全过程为**严格正整数**！",
         ], size=19.0, bullet_color="#10B981", space_after=14)
         C.add_card_in(g, 680, 412, 512, 130, tone="white", radius=12, border_w=1.4)
@@ -287,11 +287,11 @@ def slide_25_p3369_code1() -> None:
         C.add_bullets_in(g, 794, 210, 398, [
             "`OFF = 10000001`：`[-10^{7}, 10^{7}]` → `[1, V]`",
             "`Maxnode = 2500000`：约 `25 × 10^{5}`",
-            "总内存：`3 × 2.5M × 4B ≈` **30 MB**",
+            "总内存：`3 × 2.5M × 4B` 约 **30 MB**",
         ], size=18.0, bullet_color="#8B5CF6", space_after=12)
         C.add_card_in(g, 770, 392, 446, 192, tone="amber", radius=16)
         C.add_rich_text_in(g, 794, 412, 398, "如果值域扩大到 10^{9}？", size=20.0, bold=True, color="#B45309", leading=1.0)
-        C.add_rich_text_in(g, 794, 452, 398, "`log_{2}(2×10^{9}) ≈ 31`，把节点池扩到 `3200000` 并把 `l, r, mid` 换成 `ll` 即可（约 40 MB）！", size=17.5, color=C.TEXT, leading=1.42)
+        C.add_rich_text_in(g, 794, 452, 398, "`log_{2}(2×10^{9})` 约 `31`，把节点池扩到 `3200000` 并把 `l, r, mid` 换成 `ll` 即可（约 40 MB）！", size=17.5, color=C.TEXT, leading=1.42)
     C.add_callout(s, "s25-call", 64, 602, 1152, 52, "提醒：第 8 行 `int &u` 引用符号是动态开点的命门，漏写则整棵树永远为空！", tone="pink", size=18.5)
     M.save_slide(s, 25, "p3369_code1")
 
@@ -393,10 +393,10 @@ def slide_30_space_calc() -> None:
             g, 64, 152, 1152, 290,
             headers=["修改次数 q", "值域跨度 V", "单次最多新建", "建议 Maxnode", "约占内存（3 个 int）"],
             rows=[
-                ["1 × 10^{5}", "2 × 10^{7}", "26 节点", "2.6 × 10^{6}", "≈ 31 MB"],
-                ["1 × 10^{5}", "2 × 10^{9}", "32 节点", "3.2 × 10^{6}", "≈ 38 MB"],
-                ["2 × 10^{5}", "1 × 10^{9}", "31 节点", "6.2 × 10^{6}", "≈ 74 MB"],
-                ["5 × 10^{5}", "1 × 10^{9}", "31 节点", "1.55 × 10^{7}", "≈ 186 MB（偏紧！）"],
+                ["1 × 10^{5}", "2 × 10^{7}", "26 节点", "2.6 × 10^{6}", "约 31 MB"],
+                ["1 × 10^{5}", "2 × 10^{9}", "32 节点", "3.2 × 10^{6}", "约 38 MB"],
+                ["2 × 10^{5}", "1 × 10^{9}", "31 节点", "6.2 × 10^{6}", "约 74 MB"],
+                ["5 × 10^{5}", "1 × 10^{9}", "31 节点", "1.55 × 10^{7}", "约 186 MB（偏紧！）"],
             ],
             col_widths=[1.6, 1.8, 1.9, 2.1, 2.6],
             header_size=18.5,
@@ -411,7 +411,7 @@ def slide_30_space_calc() -> None:
         C.add_card_in(g, 656, 462, 560, 120, tone="amber", radius=14)
         C.add_rich_text_in(g, 680, 480, 512, "省空间绝招二：只开必须的字段", size=19.0, bold=True, color="#B45309", leading=1.0)
         C.add_rich_text_in(g, 680, 516, 512, "不把 `l, r` 存进 `struct node`，递归传参直省 40% 内存！", size=17.5, color=C.TEXT, leading=1.35)
-    C.add_callout(s, "s29-call", 64, 598, 1152, 56, "算账公式：`节点数 ≈ q × (⌈log_{2} V⌉ + 1)`；开完数组立刻核对 `数组大小 × 字节数 ≤ 内存限制 × 0.8`。", tone="sky", size=18.5)
+    C.add_callout(s, "s29-call", 64, 598, 1152, 56, "算账公式：节点数约 `q × (ceil(log_{2} V) + 1)`；开完数组立刻核对 `数组大小 × 字节数 ≤ 内存限制 × 0.8`。", tone="sky", size=18.5)
     M.save_slide(s, 30, "space_calc")
 
 
@@ -450,10 +450,13 @@ def slide_31_dynamic_range_preview() -> None:
             [
                 "void pushdown(int u, int l, int r)",
                 "{",
-                "    if (!tag[u]) return;",
+                "    if (!tag[u])",
+                "        return;",
                 "    int mid = (l + r) >> 1;",
-                "    if (!ls[u]) ls[u] = ++tot;",
-                "    if (!rs[u]) rs[u] = ++tot;",
+                "    if (!ls[u])",
+                "        ls[u] = ++tot;",
+                "    if (!rs[u])",
+                "        rs[u] = ++tot;",
                 "    sum[ls[u]] += 1LL * tag[u] * (mid - l + 1);",
                 "    sum[rs[u]] += 1LL * tag[u] * (r - mid);",
                 "    tag[ls[u]] += tag[u];",
@@ -461,7 +464,7 @@ def slide_31_dynamic_range_preview() -> None:
                 "    tag[u] = 0;",
                 "}",
             ],
-            title="dynamic_lazy.cpp", hl_lines=[5, 6, 7, 8], size_px=17.5, line_h_px=26.0,
+            title="dynamic_lazy.cpp", hl_lines=[6, 7, 8, 9], size_px=16.5, line_h_px=22.5,
         )
     with s.group("s31-right", bounds=Rect(704, 152, 512, 424)) as g:
         C.add_card_in(g, 704, 152, 512, 206, tone="white", radius=16, accent_top="#8B5CF6")

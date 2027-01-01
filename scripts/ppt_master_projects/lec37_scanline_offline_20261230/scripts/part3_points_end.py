@@ -61,7 +61,7 @@ def slide_34_quadrant_ie() -> None:
         C.add_rich_text_in(g, ox - 56, oy - 126, 48, "b-1", size=16.0, color=C.TEXT_MUTED, latin_font=C.F_CODE, align="end", leading=1.0)
         C.add_rich_text_in(g, ox - 44, oy - 240, 36, "d", size=16.0, color=C.TEXT_MUTED, latin_font=C.F_CODE, align="end", leading=1.0)
     with s.group("s34-r", bounds=Rect(704, 150, 512, 426)) as g:
-        by = M.card_with_badge(g, 704, 150, 512, 426, "∑", "公式与事件拆解", tone="mint", accent_top="#10B981")
+        by = M.card_with_badge(g, 704, 150, 512, 426, "式", "公式与事件拆解", tone="mint", accent_top="#10B981")
         C.add_card_in(g, 728, by + 6, 464, 96, tone="mint", radius=12)
         C.add_rich_text_in(g, 742, by + 6, 436, "ans = F(c, d) - F(a-1, d)\n    - F(c, b-1) + F(a-1, b-1)", size=18.5, bold=True, color="#047857", latin_font=C.F_CODE, align="center", valign="middle", box_h=96, leading=1.35)
         C.add_bullets_in(g, 728, by + 124, 464, [
@@ -94,10 +94,10 @@ def slide_35_event_sort() -> None:
                 "{",
                 "    if (a.x != b.x)",
                 "        return a.x < b.x;",
-                "    return a.type < b.type; // 0 < 1",
+                "    return a.type < b.type;",
                 "}",
             ],
-            title="sort_events.cpp", hl_lines=[5], size_px=17.5, line_h_px=27.0,
+            title="sort_events.cpp", hl_lines=[4, 5], size_px=17.5, line_h_px=27.0,
         )
         C.add_rich_text_in(g, 680, 474, 512, "① 先把所有 `x = 2` 的点全部 `add` 进 BIT\n② 再执行所有 `x = 2` 的查询 → **边界点精确计入 √**", size=18.0, bold=True, color="#047857", align="center", leading=1.45)
     C.add_callout(s, "s35-call", 64, 598, 1152, 56, "扩展：如果是**开区间**（不含边界 `x`），反过来只需把查询放加点前面（`type` 反转）即可！", tone="sky", size=18.5)
@@ -139,7 +139,7 @@ def _p2163_code_slide(page: int, part: str, title: str, start: int, end: int, hl
     sz = 16.5 if wide else 17.5
     C.add_code_box(
         s, f"s{page}-code", 64, 150, cw, M.P2163_CODE[start - 1:end],
-        title=f"P2163_points.cpp (L{start}-{end})", hl_lines=hl, size_px=sz, line_h_px=25.5, head_h=34, pad_y=10, start_ln=start,
+        title=f"P2163_points.cpp (L{start}-{end})", hl_lines=hl, size_px=sz, line_h_px=22.5, head_h=34, pad_y=10, start_ln=start,
     )
     with s.group(f"s{page}-r", bounds=Rect(rx, 150, rw, 434)) as g:
         C.add_card_in(g, rx, 150, rw, 224, tone="white", radius=16, accent_top=C.TONES[tone]["strong"])
@@ -327,32 +327,32 @@ def build_part3() -> None:
     slide_35_event_sort()
     slide_36_p2163_trace()
     _p2163_code_slide(
-        37, "1/5", "P2163 源码：事件数组与排序规则", 1, 14, [2, 6, 13],
+        37, "1/5", "P2163 源码：事件数组与排序规则", 1, 15, [2, 6, 13, 14],
         "事件结构体", ["`ev[]` 开 **`5 × Maxn`**", "`type=0` 加点，`type=1` 查询", "`sgn` 存容斥符号 `+1 / -1`"],
         "排序优先级", "先按 `x` 升序，同 `x` 按 `type` 升序（加点 `0` 排在查询 `1` 之前）。",
         "忘记按 `type` 排序是闭区间二维数点 WA 的头号元凶！", "mint",
     )
     _p2163_code_slide(
-        38, "2/5", "P2163 源码：超短 12 行树状数组", 15, 28, [16, 20, 26],
+        38, "2/5", "P2163 源码：超短 16 行树状数组", 16, 31, [18, 22, 23, 28, 29],
         "BIT 极简三函数", ["`lowbit(x) = x & (-x)`", "`add(p, v)` 单点加 1", "`ask(p)` 查前缀 `[1, p]` 和"],
         "为何能省下 40 行？", "因为查询永远是左下角 `(0, 0)` 到 `(X, Y)` 的前缀矩形，树状数组天生为它而生！",
         "BIT 空间 `tr[Maxn * 5 + 5]`，比线段树小 4 倍且跑得飞快。", "sky",
     )
     _p2163_code_slide(
-        39, "3/5", "P2163 源码：读入点与拆解 4 类查询", 29, 42, [39, 46 if False else 35, 40],
+        39, "3/5", "P2163 源码：读入点与预处理", 32, 44, [37, 42, 43],
         "读入点集阶段", ["点坐标 `(x, y)` 生成 `type = 0`", "`id` 与 `sgn` 占位无需使用", "把点 `y` 压入 `raw[]` 待离散"],
         "边界兼容检查", "若出现 `y = 0` 或 `b = 0` 导致 `b - 1 = -1`，离散化时 `-1` 照常排到最前面作为下标 1，**无需任何特判！**",
         "统一 `1-indexed` 离散化让树状数组永远不会陷入 `p = 0` 死循环！", "violet",
     )
     _p2163_code_slide(
-        40, "4/5", "P2163 源码：四象限拆分与离散排序", 43, 56, [47, 48, 49, 50, 55],
+        40, "4/5", "P2163 源码：四象限拆分与离散排序", 45, 58, [49, 50, 51, 52, 57],
         "4 条事件核对", ["`(c, d)` → `+1`", "`(a-1, d)` → `-1`", "`(c, b-1)` → `-1`", "`(a-1, b-1)` → `+1`"],
         "只离散 y 不离散 x", "`raw[]` 只收 `d, b-1` 与点 `y`，最多 `n+2q` 个数，空间紧凑。",
         "离散化前务必核对 `m` 是去重后长度，用于 `add()` 上界！", "sky",
     )
     _p2163_code_slide(
-        41, "5/5", "P2163 源码：扫线汇总与编译验收", 57, 70, [60, 62, 64, 67],
-        "最后 14 行收官", ["`lower_bound` 映射 `pos`", "加点调 `add(pos, 1)`", "查询累加 `sgn * ask(pos)`"],
+        41, "5/5", "P2163 源码：扫线汇总与编译验收", 59, 70, [61, 63, 65, 68],
+        "最后 12 行收官", ["`lower_bound` 映射 `pos`", "加点调 `add(pos, 1)`", "查询累加 `sgn * ask(pos)`"],
         "实测验收结果", "3 点 2 查样例 → **`3`、`1`** √\n`g++-15 -Wall -Werror` 零警告！",
         "注意：答案数组 `ans[]` 对应原查询编号 `1..q`，顺序输出即可。", "mint",
     )

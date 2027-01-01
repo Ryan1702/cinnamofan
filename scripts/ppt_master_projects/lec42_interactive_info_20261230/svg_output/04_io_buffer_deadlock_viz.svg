@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#E86CA0" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">02 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">死锁时序图</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">一图看懂</tspan><tspan fill="#1B3550" font-weight="bold"> ILE </tspan><tspan fill="#1B3550" font-weight="bold">死锁：消息卡在</tspan><tspan fill="#1B3550" font-weight="bold"> OS </tspan><tspan fill="#1B3550" font-weight="bold">管道缓冲区里！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 42 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">04 / 40</tspan></tspan></text>
+  </g>
+  <g id="s4v-main" data-pptx-bounds="64 150 1152 424">
+    <rect x="64" y="150" width="1152" height="424" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="150" width="1120" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <rect x="110" y="196" width="220" height="68" rx="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="220" y="226.245" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="220" dy="0"><tspan fill="#2563EB" font-weight="bold">你的程序</tspan></tspan></text>
+    <text x="220" y="249.055" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="220" dy="0"><tspan fill="#526A85">sol.cpp</tspan></tspan></text>
+    <rect x="530" y="196" width="220" height="68" rx="14" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
+    <text x="640" y="226.42" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#B45309" font-weight="bold">OS </tspan><tspan fill="#B45309" font-weight="bold">输出缓冲区</tspan></tspan></text>
+    <text x="640" y="249.055" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#526A85">默认暂存不发出</tspan></tspan></text>
+    <rect x="950" y="196" width="220" height="68" rx="14" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="1060" y="226.245" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1060" dy="0"><tspan fill="#6D28D9" font-weight="bold">评测器</tspan></tspan></text>
+    <text x="1060" y="249.055" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1060" dy="0"><tspan fill="#526A85">judge.cpp</tspan></tspan></text>
+    <line x1="336" y1="294" x2="524" y2="294" fill="none" stroke="#E86CA0" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="342" y="255" width="176" height="26" rx="13" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="430" y="273.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="430" dy="0"><tspan fill="#BE2E6B" font-weight="bold">cout &lt;&lt; '? 1 5\n'</tspan></tspan></text>
+    <rect x="530" y="276" width="220" height="42" rx="8" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.4" />
+    <text x="640" y="302.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#BE2E6B" font-weight="bold">滞留！未送达评测器</tspan></tspan></text>
+    <rect x="110" y="344" width="220" height="54" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.4" />
+    <text x="220" y="377" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="220" dy="0"><tspan fill="#1B3550" font-weight="bold">cin &gt;&gt; res;</tspan><tspan fill="#1B3550" font-weight="bold">（死等）</tspan></tspan></text>
+    <rect x="950" y="344" width="220" height="54" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.4" />
+    <text x="1060" y="377" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1060" dy="0"><tspan fill="#1B3550" font-weight="bold">cin &gt;&gt; op;</tspan><tspan fill="#1B3550" font-weight="bold">（死等）</tspan></tspan></text>
+    <line x1="336" y1="466" x2="944" y2="466" fill="none" stroke="#10B981" stroke-width="3.4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <rect x="490" y="424" width="300" height="28" rx="14" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="640" y="443.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#047857" font-weight="bold">加</tspan><tspan fill="#047857" font-weight="bold"> endl / cout.flush() </tspan><tspan fill="#047857" font-weight="bold">→</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">瞬间送达！</tspan></tspan></text>
+    <text x="640" y="511.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#047857" font-weight="bold">每次提问后立刻</tspan><tspan fill="#047857" font-weight="bold"> flush</tspan><tspan fill="#047857" font-weight="bold">，评测器瞬间收到并回传答案</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">→</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">零死锁</tspan><tspan fill="#047857" font-weight="bold"> AC </tspan><tspan fill="#047857" font-weight="bold">√</tspan></tspan></text>
+  </g>
+  <g id="s4v-call" data-pptx-bounds="64 598 1152 56">
+    <rect x="64" y="598" width="1152" height="56" rx="12" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="40" rx="2.5" fill="#E86CA0" stroke="none" />
+    <text x="642" y="632.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#BE2E6B" font-weight="bold">记住：判题机显示</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">Idleness Limit Exceeded</tspan><tspan fill="#BE2E6B" font-weight="bold">，</tspan><tspan fill="#BE2E6B" font-weight="bold">99% </tspan><tspan fill="#BE2E6B" font-weight="bold">就是你漏掉了</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#BE2E6B" font-size="18" font-weight="bold">endl</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">或</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#BE2E6B" font-size="18" font-weight="bold">fflush(stdout)</tspan><tspan fill="#BE2E6B" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

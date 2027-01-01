@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+    <marker id="marker-3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8B5CF6" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">12 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">选型决策</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">一图秒定：遇到</tspan><tspan fill="#1B3550" font-weight="bold"> MST </tspan><tspan fill="#1B3550" font-weight="bold">题该用哪种变形？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 52 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">41 / 42</tspan></tspan></text>
+  </g>
+  <g id="s39-flow" data-pptx-bounds="64 174 1152 360">
+    <rect x="64" y="174" width="1152" height="360" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="174" width="1120" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <rect x="92" y="232" width="240" height="72" rx="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="212" y="263.3875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="212" dy="0"><tspan fill="#2563EB" font-weight="bold">边数</tspan><tspan fill="#2563EB" font-weight="bold"> m </tspan><tspan fill="#2563EB" font-weight="bold">能不能存下？</tspan></tspan></text>
+    <text x="212" y="287.725" font-size="14.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="212" dy="0"><tspan fill="#526A85">n</tspan><tspan fill="#526A85" baseline-shift="super">2</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">完全图存不下</tspan></tspan></text>
+    <line x1="336" y1="268" x2="412" y2="224" fill="none" stroke="#10B981" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="416" y="196" width="310" height="58" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="571" y="221.72" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="571" dy="0"><tspan fill="#047857" font-weight="bold">存不下</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">→</tspan><tspan fill="#047857" font-weight="bold"> Boruvka + </tspan><tspan fill="#047857" font-weight="bold">数据结构</tspan></tspan></text>
+    <text x="571" y="240.98" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="571" dy="0"><tspan fill="#526A85">例：</tspan><tspan fill="#526A85">CF 888G </tspan><tspan fill="#526A85">异或</tspan><tspan fill="#526A85"> Trie</tspan></tspan></text>
+    <line x1="336" y1="286" x2="412" y2="312" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <rect x="416" y="284" width="310" height="58" rx="14" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
+    <text x="571" y="309.72" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="571" dy="0"><tspan fill="#B45309" font-weight="bold">存得下</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan fill="#B45309" font-weight="bold">→</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan fill="#B45309" font-weight="bold">问：查瓶颈</tspan><tspan fill="#B45309" font-weight="bold">/</tspan><tspan fill="#B45309" font-weight="bold">在线？</tspan></tspan></text>
+    <text x="571" y="328.98" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="571" dy="0"><tspan fill="#526A85">普通</tspan><tspan fill="#526A85"> MST </tspan><tspan fill="#526A85">直接</tspan><tspan fill="#526A85"> Kruskal</tspan></tspan></text>
+    <line x1="730" y1="312" x2="804" y2="312" fill="none" stroke="#8B5CF6" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-3)" />
+    <rect x="808" y="284" width="376" height="58" rx="14" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="996" y="309.72" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="996" dy="0"><tspan fill="#6D28D9" font-weight="bold">是</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">→</tspan><tspan fill="#6D28D9" font-weight="bold"> Kruskal </tspan><tspan fill="#6D28D9" font-weight="bold">重构树</tspan><tspan fill="#6D28D9" font-weight="bold"> (KRT)</tspan></tspan></text>
+    <text x="996" y="328.98" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="996" dy="0"><tspan fill="#526A85">例：</tspan><tspan fill="#526A85">P4768 </tspan><tspan fill="#526A85">归程</tspan><tspan fill="#526A85"> / AGC 002D</tspan></tspan></text>
+    <rect x="416" y="378" width="768" height="60" rx="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="800" y="404.73" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="800" dy="0"><tspan fill="#2563EB" font-weight="bold">要严格次小</tspan><tspan fill="#2563EB" font-weight="bold"> MST </tspan><tspan fill="#2563EB" font-weight="bold">→</tspan><tspan fill="#2563EB" font-weight="bold"> Kruskal + </tspan><tspan fill="#2563EB" font-weight="bold">倍增维护</tspan><tspan fill="#2563EB" font-weight="bold"> mx1 / mx2 (P4180)</tspan></tspan></text>
+    <text x="800" y="424.63" font-size="14.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="800" dy="0"><tspan fill="#526A85">非树边成环替换唯一最大</tspan><tspan fill="#526A85">/</tspan><tspan fill="#526A85">次大树边</tspan></tspan></text>
+    <text x="640" y="488.28" font-size="16.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#2563EB" font-weight="bold">记住这</tspan><tspan fill="#2563EB" font-weight="bold"> 4 </tspan><tspan fill="#2563EB" font-weight="bold">条路径，赛场上</tspan><tspan fill="#2563EB" font-weight="bold"> 3 </tspan><tspan fill="#2563EB" font-weight="bold">秒锁定最优</tspan><tspan fill="#2563EB" font-weight="bold"> MST </tspan><tspan fill="#2563EB" font-weight="bold">算法！</tspan></tspan></text>
+  </g>
+  <g id="s39-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">Stage 5 </tspan><tspan fill="#2563EB" font-weight="bold">的每一讲都在教你：</tspan><tspan fill="#2563EB" font-weight="bold">用更聪明的结构降维打击暴力复杂度！</tspan></tspan></text>
+  </g>
+</svg>

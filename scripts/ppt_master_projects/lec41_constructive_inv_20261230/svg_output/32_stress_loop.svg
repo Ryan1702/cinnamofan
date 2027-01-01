@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">07 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">对拍闭环</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">构造题自动化对拍流水线：</tspan><tspan fill="#1B3550" font-weight="bold">10 </tspan><tspan fill="#1B3550" font-weight="bold">秒横扫</tspan><tspan fill="#1B3550" font-weight="bold"> 1000 </tspan><tspan fill="#1B3550" font-weight="bold">组</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 41 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">32 / 40</tspan></tspan></text>
+  </g>
+  <g id="s20-flow" data-pptx-bounds="64 168 1152 138">
+    <rect x="64" y="168" width="1152" height="138" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="88" y="200" width="240" height="74" rx="14" fill="#F1F5F9" stroke="#64748B" stroke-width="1.8" />
+    <text x="208" y="233.025" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="208" dy="0"><tspan fill="#475569" font-weight="bold">gen.cpp</tspan></tspan></text>
+    <text x="208" y="257.8" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="208" dy="0"><tspan fill="#526A85">随机生成小</tspan><tspan fill="#526A85"> n</tspan></tspan></text>
+    <line x1="332" y1="237" x2="360" y2="237" fill="none" stroke="#4A90E2" stroke-width="2.5" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="364" y="200" width="240" height="74" rx="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="484" y="233.025" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="484" dy="0"><tspan fill="#2563EB" font-weight="bold">sol.cpp</tspan></tspan></text>
+    <text x="484" y="257.8" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="484" dy="0"><tspan fill="#526A85">待测构造解</tspan></tspan></text>
+    <line x1="608" y1="237" x2="636" y2="237" fill="none" stroke="#4A90E2" stroke-width="2.5" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="640" y="200" width="240" height="74" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="760" y="233.025" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="760" dy="0"><tspan fill="#047857" font-weight="bold">checker.cpp</tspan></tspan></text>
+    <text x="760" y="257.8" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="760" dy="0"><tspan fill="#526A85">独立验约束</tspan></tspan></text>
+    <line x1="884" y1="237" x2="912" y2="237" fill="none" stroke="#4A90E2" stroke-width="2.5" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="916" y="200" width="240" height="74" rx="14" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="1036" y="233.025" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1036" dy="0"><tspan fill="#BE2E6B" font-weight="bold">判停报告</tspan></tspan></text>
+    <text x="1036" y="257.8" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1036" dy="0"><tspan fill="#526A85">非</tspan><tspan fill="#526A85"> AC </tspan><tspan fill="#526A85">立即保存</tspan></tspan></text>
+  </g>
+  <g id="s20-code" data-pptx-bounds="64 326 1152 248">
+    <rect x="64" y="326" width="1152" height="182.5" rx="12" fill="#F3F8FF" stroke="#CCE0F7" stroke-width="1.4" />
+    <rect x="64" y="326" width="1152" height="36" rx="12" fill="#E5F0FD" stroke="none" />
+    <rect x="64" y="350" width="1152" height="12" fill="#E5F0FD" stroke="none" />
+    <rect x="64" y="362" width="1152" height="1.2" fill="#CCE0F7" stroke="none" />
+    <circle cx="86" cy="344" r="5.2" fill="#F497BE" stroke="none" />
+    <circle cx="104" cy="344" r="5.2" fill="#FCD34D" stroke="none" />
+    <circle cx="122" cy="344" r="5.2" fill="#6EE7B7" stroke="none" />
+    <text x="1200" y="349.8125" font-size="15.5" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1200" dy="0"><tspan font-family="Menlo" fill="#526A85">check_constructive.sh</tspan></tspan></text>
+    <text x="112" y="391.875" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="112" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">1</tspan></tspan></text>
+    <text x="122" y="392.55" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="122" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">for</tspan><tspan font-family="Menlo" fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#1B3550">i</tspan><tspan font-family="Menlo" fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#1B3550">in</tspan><tspan font-family="Menlo" fill="#1B3550"> $(</tspan><tspan font-family="Menlo" fill="#1B3550">seq</tspan><tspan font-family="Menlo" fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#BE2E6B">1</tspan><tspan font-family="Menlo" fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#BE2E6B">1000</tspan><tspan font-family="Menlo" fill="#1B3550">); </tspan><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">do</tspan></tspan></text>
+    <text x="112" y="416.375" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="112" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">2</tspan></tspan></text>
+    <text x="122" y="417.05" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="122" dy="0"><tspan font-family="Menlo" fill="#1B3550">    ./</tspan><tspan font-family="Menlo" fill="#1B3550">gen</tspan><tspan font-family="Menlo" fill="#1B3550"> &gt; </tspan><tspan font-family="Menlo" fill="#1B3550">in</tspan><tspan font-family="Menlo" fill="#1B3550">.</tspan><tspan font-family="Menlo" fill="#1B3550">txt</tspan><tspan font-family="Menlo" fill="#1B3550"> &amp;&amp; ./</tspan><tspan font-family="Menlo" fill="#1B3550">sol</tspan><tspan font-family="Menlo" fill="#1B3550"> &lt; </tspan><tspan font-family="Menlo" fill="#1B3550">in</tspan><tspan font-family="Menlo" fill="#1B3550">.</tspan><tspan font-family="Menlo" fill="#1B3550">txt</tspan><tspan font-family="Menlo" fill="#1B3550"> &gt; </tspan><tspan font-family="Menlo" fill="#1B3550">out</tspan><tspan font-family="Menlo" fill="#1B3550">.</tspan><tspan font-family="Menlo" fill="#1B3550">txt</tspan></tspan></text>
+    <rect x="70" y="424.1" width="1140" height="24.5" rx="5" fill="#DCEBFF" stroke="none" />
+    <rect x="70" y="426.1" width="3.5" height="20.5" rx="1.5" fill="#4A90E2" stroke="none" />
+    <text x="112" y="440.875" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="112" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">3</tspan></tspan></text>
+    <text x="122" y="441.55" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="122" dy="0"><tspan font-family="Menlo" fill="#1B3550">    </tspan><tspan font-family="Menlo" fill="#1B3550">res</tspan><tspan font-family="Menlo" fill="#1B3550">=$(</tspan><tspan font-family="Menlo" fill="#1B3550">cat</tspan><tspan font-family="Menlo" fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#1B3550">in</tspan><tspan font-family="Menlo" fill="#1B3550">.</tspan><tspan font-family="Menlo" fill="#1B3550">txt</tspan><tspan font-family="Menlo" fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#1B3550">out</tspan><tspan font-family="Menlo" fill="#1B3550">.</tspan><tspan font-family="Menlo" fill="#1B3550">txt</tspan><tspan font-family="Menlo" fill="#1B3550"> | ./</tspan><tspan font-family="Menlo" fill="#1B3550">checker</tspan><tspan font-family="Menlo" fill="#1B3550">)</tspan></tspan></text>
+    <rect x="70" y="448.6" width="1140" height="24.5" rx="5" fill="#DCEBFF" stroke="none" />
+    <rect x="70" y="450.6" width="3.5" height="20.5" rx="1.5" fill="#4A90E2" stroke="none" />
+    <text x="112" y="465.375" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="112" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">4</tspan></tspan></text>
+    <text x="122" y="466.05" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="122" dy="0"><tspan font-family="Menlo" fill="#1B3550">    [ </tspan><tspan font-family="Menlo" fill="#B45309">"$res"</tspan><tspan font-family="Menlo" fill="#1B3550"> != </tspan><tspan font-family="Menlo" fill="#B45309">"AC"</tspan><tspan font-family="Menlo" fill="#1B3550"> ] &amp;&amp; </tspan><tspan font-family="Menlo" fill="#1B3550">echo</tspan><tspan font-family="Menlo" fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#B45309">"FAIL #$i: $res"</tspan><tspan font-family="Menlo" fill="#1B3550"> &amp;&amp; </tspan><tspan font-family="Menlo" fill="#1B3550">cat</tspan><tspan font-family="Menlo" fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#1B3550">in</tspan><tspan font-family="Menlo" fill="#1B3550">.</tspan><tspan font-family="Menlo" fill="#1B3550">txt</tspan><tspan font-family="Menlo" fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#1B3550">out</tspan><tspan font-family="Menlo" fill="#1B3550">.</tspan><tspan font-family="Menlo" fill="#1B3550">txt</tspan><tspan font-family="Menlo" fill="#1B3550"> &amp;&amp; </tspan><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">break</tspan></tspan></text>
+    <text x="112" y="489.875" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="112" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">5</tspan></tspan></text>
+    <text x="122" y="490.55" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="122" dy="0"><tspan font-family="Menlo" fill="#1B3550">done</tspan></tspan></text>
+    <text x="640" y="551.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#6D28D9" font-weight="bold">遇到</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">NO SOLUTION</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">题时，顺手用</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">brute</tspan><tspan fill="#6D28D9" font-weight="bold">（全排列搜索）只校验「真的无解」而非「误判无解」！</tspan></tspan></text>
+  </g>
+  <g id="s20-call" data-pptx-bounds="64 598 1152 56">
+    <rect x="64" y="598" width="1152" height="56" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="40" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="632.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">考场保命：构造题</tspan><tspan fill="#047857" font-weight="bold">只要花</tspan><tspan fill="#047857" font-weight="bold"> 2 </tspan><tspan fill="#047857" font-weight="bold">分钟写个</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="18" font-weight="bold">checker</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">跑</tspan><tspan fill="#047857" font-weight="bold"> 1000 </tspan><tspan fill="#047857" font-weight="bold">组随机小数据</tspan><tspan fill="#047857" font-weight="bold">，基本能杜绝一切低级</tspan><tspan fill="#047857" font-weight="bold"> WA</tspan><tspan fill="#047857" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">06 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">进阶变体</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">变体</tspan><tspan fill="#1B3550" font-weight="bold"> 2</tspan><tspan fill="#1B3550" font-weight="bold">：颜色种类数</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">与</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">树上异或路径对数</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 55 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">37 / 46</tspan></tspan></text>
+  </g>
+  <g id="s35-l" data-pptx-bounds="64 156 560 412">
+    <rect x="64" y="156" width="560" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="156" width="528" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="186.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="192.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="194.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">子树内不同颜色种类数</tspan></tspan></text>
+    <text x="88" y="238.94" font-size="16.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan fill="#526A85">把</tspan><tspan fill="#526A85"> CF 600E </tspan><tspan fill="#526A85">的</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.9">mx / sum</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">改成一个</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.9">kind</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">计数器即可：</tspan></tspan></text>
+    <rect x="92" y="272" width="210" height="68" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="197" y="301.8" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="197" dy="0"><tspan fill="#047857" font-weight="bold">cnt[c] == 0 </tspan><tspan fill="#047857" font-weight="bold">→</tspan><tspan fill="#047857" font-weight="bold"> 1</tspan></tspan></text>
+    <text x="197" y="324.85" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="197" dy="0"><tspan fill="#526A85">新颜色出现</tspan><tspan fill="#526A85">: kind++</tspan></tspan></text>
+    <line x1="306" y1="306" x2="366" y2="306" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="370" y="272" width="224" height="68" rx="14" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="482" y="301.8" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="482" dy="0"><tspan fill="#BE2E6B" font-weight="bold">清空时</tspan><tspan fill="#BE2E6B" font-weight="bold"> cnt[c] == 0</tspan></tspan></text>
+    <text x="482" y="324.85" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="482" dy="0"><tspan fill="#526A85">直接重置</tspan><tspan fill="#526A85"> kind = 0</tspan></tspan></text>
+    <text x="88" y="389.77" font-size="16.2" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="103.4" y="389.77" font-size="16.2" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="103.4" dy="0"><tspan fill="#1B3550">适用题目：统计每棵子树内有多少种颜色</tspan><tspan fill="#1B3550"> / </tspan><tspan fill="#1B3550">多少种质因子。</tspan></tspan></text>
+    <text x="88" y="425.77" font-size="16.2" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="103.4" y="425.77" font-size="16.2" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="496.6"><tspan x="103.4" dy="0"><tspan fill="#1B3550">如果带多次离线查询</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.7">(u, k)</tspan><tspan fill="#1B3550">（第</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.7">k</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">级祖先），搭配倍增跳转即可</tspan></tspan><tspan x="103.4" dy="22" data-paragraph-join-space="0"><tspan fill="#1B3550">（例：</tspan><tspan fill="#1B3550">CF 208E</tspan><tspan fill="#1B3550">）。</tspan></tspan></text>
+  </g>
+  <g id="s35-r" data-pptx-bounds="652 156 564 412">
+    <rect x="652" y="156" width="564" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="668" y="156" width="532" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="688.5" cy="186.5" r="16.5" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="688.5" y="192.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.5" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">2</tspan></tspan></text>
+    <text x="719" y="194.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="719" dy="0"><tspan fill="#1B3550" font-weight="bold">树上异或等于</tspan><tspan fill="#1B3550" font-weight="bold"> k </tspan><tspan fill="#1B3550" font-weight="bold">的路径对数</tspan></tspan></text>
+    <text x="676" y="238.94" font-size="16.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan fill="#526A85">先预处理每个点到根的前缀异或</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.9">px[u]</tspan><tspan fill="#526A85">：</tspan></tspan></text>
+    <rect x="676" y="268" width="516" height="76" rx="14" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.4" />
+    <text x="676" y="389.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="691.2" y="389.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="500.8"><tspan x="691.2" dy="0"><tspan fill="#1B3550">固定</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.5">lca = u</tspan><tspan fill="#1B3550">：每遍历一个轻儿子子树，</tspan><tspan fill="#1B3550" font-weight="bold">先整棵查</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.5" font-weight="bold">cnt[px[v] ^</tspan></tspan><tspan x="691.2" dy="21.8" data-paragraph-join-space="1"><tspan font-family="Menlo" fill="#2563EB" font-size="15.5" font-weight="bold">px[u] ^ k]</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">累加答案</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="676" y="442.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="691.2" y="442.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="500.8"><tspan x="691.2" dy="0"><tspan fill="#1B3550">再整棵插入</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.5">cnt[px[v]]++</tspan><tspan fill="#1B3550">，保证一对</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.5">(v1, v2)</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550" font-weight="bold">绝不会来自同一</tspan></tspan><tspan x="691.2" dy="21.8" data-paragraph-join-space="0"><tspan fill="#1B3550" font-weight="bold">棵子树</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <text x="676" y="495.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="691.2" y="495.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="691.2" dy="0"><tspan fill="#1B3550">最后补上根节点</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.5">u</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">自己，清空规则与模板完全一致。</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="696 278 476 56" data-pptx-x="696" data-pptx-y="278" data-pptx-width="476" data-pptx-height="56" id="s35-xor-f">
+    <metadata type="application/json">{"latex":"\\mathrm{px}[a] \\oplus \\mathrm{px}[b] \\oplus w[\\mathrm{lca}] = k","display":"block","font_size":20.0,"color":"#6D28D9","align":"center"}</metadata>
+    <text x="934" y="311" font-size="20" text-anchor="middle" fill="#6D28D9">px[a] ^ px[b] ^ w[lca] = k</text>
+  </g>
+  <g id="s35-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">只要学会用</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#6D28D9" font-size="17.5" font-weight="bold">add() + query() + clear()</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">抽象问题，</tspan><tspan fill="#6D28D9" font-weight="bold">DSU on Tree </tspan><tspan fill="#6D28D9" font-weight="bold">能轻松横扫</tspan><tspan fill="#6D28D9" font-weight="bold"> CF 2200–2500</tspan><tspan fill="#6D28D9" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

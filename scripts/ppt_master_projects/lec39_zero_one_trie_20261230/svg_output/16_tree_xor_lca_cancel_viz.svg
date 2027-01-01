@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">05 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">抵消动画图</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">为什么</tspan><tspan fill="#1B3550" font-weight="bold"> treePathXor(u, v) </tspan><tspan fill="#1B3550" font-weight="bold">永远等于</tspan><tspan fill="#1B3550" font-weight="bold"> d[u] ^ d[v]</tspan><tspan fill="#1B3550" font-weight="bold">？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 39 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">16 / 40</tspan></tspan></text>
+  </g>
+  <g id="s16v-main" data-pptx-bounds="64 150 1152 424">
+    <rect x="64" y="150" width="1152" height="424" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="150" width="1120" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <rect x="112" y="224" width="240" height="82" rx="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="232" y="259.45" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="232" dy="0"><tspan fill="#2563EB" font-weight="bold">d[u]</tspan><tspan fill="#2563EB" font-weight="bold">（根到</tspan><tspan fill="#2563EB" font-weight="bold"> u</tspan><tspan fill="#2563EB" font-weight="bold">）</tspan></tspan></text>
+    <text x="232" y="287.025" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="232" dy="0"><tspan fill="#526A85">= (</tspan><tspan fill="#526A85">根→</tspan><tspan fill="#526A85">lca) ^ (lca</tspan><tspan fill="#526A85">→</tspan><tspan fill="#526A85">u)</tspan></tspan></text>
+    <rect x="430" y="224" width="60" height="82" rx="14" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="460" y="274.75" font-size="26" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="460" dy="0"><tspan fill="#6D28D9" font-weight="bold">^</tspan></tspan></text>
+    <rect x="568" y="224" width="240" height="82" rx="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="688" y="259.45" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688" dy="0"><tspan fill="#2563EB" font-weight="bold">d[v]</tspan><tspan fill="#2563EB" font-weight="bold">（根到</tspan><tspan fill="#2563EB" font-weight="bold"> v</tspan><tspan fill="#2563EB" font-weight="bold">）</tspan></tspan></text>
+    <text x="688" y="287.025" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688" dy="0"><tspan fill="#526A85">= (</tspan><tspan fill="#526A85">根→</tspan><tspan fill="#526A85">lca) ^ (lca</tspan><tspan fill="#526A85">→</tspan><tspan fill="#526A85">v)</tspan></tspan></text>
+    <line x1="816" y1="265" x2="868" y2="265" fill="none" stroke="#10B981" stroke-width="3.2" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="876" y="224" width="290" height="82" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="1021" y="259.825" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1021" dy="0"><tspan fill="#047857" font-weight="bold">path(u, v)</tspan></tspan></text>
+    <text x="1021" y="287.2125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1021" dy="0"><tspan fill="#526A85">= (lca</tspan><tspan fill="#526A85">→</tspan><tspan fill="#526A85">u) ^ (lca</tspan><tspan fill="#526A85">→</tspan><tspan fill="#526A85">v)</tspan></tspan></text>
+    <rect x="112" y="366" width="1054" height="160" rx="14" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.4" />
+    <rect x="112" y="378" width="5" height="136" rx="2.5" fill="#E86CA0" stroke="none" />
+    <text x="639" y="413.725" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="639" dy="0"><tspan fill="#BE2E6B" font-weight="bold">公共前缀</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">(</tspan><tspan fill="#2563EB" font-size="18" font-weight="bold">根</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold"> </tspan><tspan fill="#2563EB" font-size="18" font-weight="bold">→</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold"> lca)</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">被异或了</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">整整</tspan><tspan fill="#BE2E6B" font-weight="bold"> 2 </tspan><tspan fill="#BE2E6B" font-weight="bold">次</tspan><tspan fill="#BE2E6B" font-weight="bold">，利用异或自反律</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">P ^ P = 0</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">彻底蒸发！</tspan></tspan><tspan x="639" dy="26.825" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#BE2E6B" font-weight="bold">因此我们根本不需要写倍增</tspan><tspan fill="#BE2E6B" font-weight="bold"> LCA </tspan><tspan fill="#BE2E6B" font-weight="bold">或</tspan><tspan fill="#BE2E6B" font-weight="bold"> Tarjan </tspan><tspan fill="#BE2E6B" font-weight="bold">——</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">一遍</tspan><tspan fill="#BE2E6B" font-weight="bold"> DFS </tspan><tspan fill="#BE2E6B" font-weight="bold">算出</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">d[1..n]</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">直接丢进</tspan><tspan fill="#BE2E6B" font-weight="bold"> P10471 </tspan><tspan fill="#BE2E6B" font-weight="bold">模板！</tspan></tspan></text>
+  </g>
+  <g id="s16v-call" data-pptx-bounds="64 598 1152 56">
+    <rect x="64" y="598" width="1152" height="56" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="40" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="632.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">顺手记牢：根</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#6D28D9" font-size="18" font-weight="bold">1</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">的</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#6D28D9" font-size="18" font-weight="bold">d[1] = 0</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">自动被放进</tspan><tspan fill="#6D28D9" font-weight="bold"> Trie</tspan><tspan fill="#6D28D9" font-weight="bold">，天然兼容「起点就是根」的路径！</tspan></tspan></text>
+  </g>
+</svg>

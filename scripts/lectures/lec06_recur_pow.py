@@ -9,6 +9,7 @@ sys.path.insert(0, os.path.join(ROOT, "scripts"))
 from pptx.enum.text import MSO_ANCHOR, PP_ALIGN
 from ppt_kit import theme as T
 from ppt_kit.components import (
+    add_formula,
     add_array_strip,
     add_arrow,
     add_badge_title_row,
@@ -513,7 +514,7 @@ def slide_08_fac_code(prs):
     add_card(s, 770, 410, 446, 222, tone="pink", radius=16, accent_top=T.TONES["pink"]["strong"])
     add_text(s, 796, 434, 394, 30, "数据范围与边界提醒", size=22.5, color=T.TONES["pink"]["text"], bold=True)
     add_bullets(s, 796, 476, 394, 140, [
-        "`20! ≈ 2.43 × 10^{18}`，`ll` 刚好装下。",
+        "`20!` 约 `2.43 × 10^{18}`，`ll` 刚好装下。",
         "`21!` 超过 `LLONG_MAX` 直接溢出！",
         "若写成 `n == 1`，输入 `0` 会爆栈 RE。",
     ], size=19, bullet_color=T.TONES["pink"]["strong"], space_after=10, line_spacing=1.36)
@@ -998,7 +999,7 @@ def slide_20_recurrence_cheatsheet(prs):
     models = [
         ("斐波那契", "P1255 数楼梯", "第 i 项 / 爬 i 级方案数", "f[1] = 1, f[2] = 2", "f[i] = f[i - 1] + f[i - 2]", "sky"),
         ("数的计算", "P1028 奇偶化简", "以 i 开头的合法数列数", "f[1] = 1", "奇: f[i-1] | 偶: f[i-1]+f[i/2]", "mint"),
-        ("卡特兰数", "P1044 栈出栈序", "i 个数合法出栈序列数", "f[0] = f[1] = 1", "f[i] = Σ f[j]×f[i - 1 - j]", "violet"),
+        ("卡特兰数", "P1044 栈出栈序", "i 个数合法出栈序列数", "f[0] = f[1] = 1", "f[i] = sum(f[j]×f[i-1-j])", "violet"),
     ]
     for idx, (name, tag, state, init, trans, tone) in enumerate(models):
         ry = 212 + idx * 108
@@ -1013,8 +1014,16 @@ def slide_20_recurrence_cheatsheet(prs):
         add_text(s, 602, ry, 216, 92, init, size=18, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
 
         add_line(s, 830, ry + 16, 830, ry + 76, color=T.LINE, width_px=1.4)
-        add_rect(s, 846, ry + 20, 352, 52, fill=T.TONES[tone]["fill"], border=T.TONES[tone]["border"], radius=10)
-        add_text(s, 854, ry + 20, 336, 52, trans, size=17, color=T.TONES[tone]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
+        add_rect(s, 846, ry + 14, 352, 64, fill=T.TONES[tone]["fill"], border=T.TONES[tone]["border"], radius=10)
+        if idx == 2:
+            add_formula(
+                s, 852, ry + 16, 340, 60,
+                r"f[i] = \sum_{j=0}^{i-1} f[j]\cdot f[i-1-j]",
+                size=16.5, color=T.TONES[tone]["text"],
+                preview_text="f[i] = sum f[j] * f[i-1-j]",
+            )
+        else:
+            add_text(s, 854, ry + 14, 336, 64, trans, size=17, color=T.TONES[tone]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE)
 
     add_callout(
         s, 64, 550, 1152, 88,
@@ -1294,7 +1303,7 @@ def slide_28_p1226_intro(prs):
     add_card(s, 656, 148, 560, 266, tone="pink", radius=16, accent_top=T.TONES["pink"]["strong"])
     add_text(s, 684, 170, 504, 32, "交题前必查的两个坑！", size=23, color=T.TONES["pink"]["text"], bold=True)
     add_bullets(s, 684, 214, 504, 180, [
-        "**坑 1：`base × base` 爆 `int`**\n`p ≈ 2 × 10^{9}` 时平方高达 `4 × 10^{18}` → **全开 `ll`！**",
+        "**坑 1：`base × base` 爆 `int`**\n`p` 约 `2 × 10^{9}` 时平方高达 `4 × 10^{18}` → **全开 `ll`！**",
         "**坑 2：`b = 0, p = 1`**\n任何数 `mod 1` 都是 `0`！必须写 **`res = 1 % p`**！",
     ], size=19.5, bullet_color=T.TONES["pink"]["strong"], space_after=12, line_spacing=1.38)
 

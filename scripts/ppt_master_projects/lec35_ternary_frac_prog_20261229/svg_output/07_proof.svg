@@ -53,8 +53,8 @@
     <rect x="419.56" y="258.8067725" width="62" height="24" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
     <text x="450.56" y="276.8067725" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="450.56" dy="0"><tspan fill="#2563EB" font-weight="bold">m2</tspan></tspan></text>
     <line x1="308.8" y1="412.58536585" x2="421.96" y2="329.26829268" fill="none" stroke="#BE2E6B" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-2)" />
-    <rect x="323.92" y="392.92682927" width="146" height="28" rx="14" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
-    <text x="396.92" y="412.92682927" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="396.92" dy="0"><tspan fill="#BE2E6B" font-weight="bold">被迫再次上升</tspan><tspan fill="#BE2E6B" font-weight="bold">!</tspan></tspan></text>
+    <rect x="353.92" y="408.92682927" width="146" height="28" rx="14" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="426.92" y="428.92682927" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="426.92" dy="0"><tspan fill="#BE2E6B" font-weight="bold">被迫再次上升</tspan><tspan fill="#BE2E6B" font-weight="bold">!</tspan></tspan></text>
     <text x="359" y="529.725" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="359" dy="0"><tspan fill="#BE2E6B" font-weight="bold">图中在</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">x*</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">右侧竟然又升起了第二座山峰，</tspan></tspan><tspan x="359" dy="24.975" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#BE2E6B" font-weight="bold">直接违背「严格单峰」的定义！</tspan></tspan></text>
   </g>
   <g id="s7-right" data-pptx-bounds="674 146 542 444">

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8FA3B8" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">03 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">三帧动画</tspan><tspan fill="#2563EB" font-weight="bold"> (3/3)</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">第</tspan><tspan fill="#1B3550" font-weight="bold"> 3 </tspan><tspan fill="#1B3550" font-weight="bold">帧：回溯到点</tspan><tspan fill="#1B3550" font-weight="bold"> 1</tspan><tspan fill="#1B3550" font-weight="bold">，</tspan><tspan fill="#1B3550" font-weight="bold">dfn[1]==low[1] </tspan><tspan fill="#1B3550" font-weight="bold">一次弹空整个环！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 53 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">08 / 40</tspan></tspan></text>
+  </g>
+  <g id="s8-l" data-pptx-bounds="64 156 536 412">
+    <rect x="64" y="156" width="536" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="156" width="504" height="4" rx="2" fill="#10B981" stroke="none" />
+    <text x="332" y="188.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="332" dy="0"><tspan fill="#047857" font-weight="bold">回溯上传：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5" font-weight="bold">low[2] = 1</tspan><tspan fill="#047857" font-weight="bold">、</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5" font-weight="bold">low[1] = 1</tspan></tspan></text>
+    <line x1="206.3453686" y1="281.24303122" x2="304.44071206" y2="242.80026149" fill="none" stroke="#10B981" stroke-width="3.6" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="332" y1="256" x2="332" y2="326.4" fill="none" stroke="#10B981" stroke-width="3.6" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="310.08075473" y1="346.22520144" x2="211.03373583" y2="302.0555849" fill="none" stroke="#10B981" stroke-width="3.6" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="353.96756078" y1="346.33427326" x2="455.82199007" y2="301.51832437" fill="none" stroke="#8FA3B8" stroke-width="2.6" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <circle cx="184" cy="290" r="21" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="184" y="296.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="184" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="332" cy="232" r="21" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="332" y="238.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="332" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <circle cx="332" cy="356" r="21" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="332" y="362.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="332" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">3</tspan></tspan></text>
+    <circle cx="482" cy="290" r="21" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="482" y="296.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="482" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">4</tspan></tspan></text>
+    <text x="332" y="456.75" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="332" dy="0"><tspan fill="#526A85" font-weight="bold">底色：绿</tspan><tspan fill="#526A85" font-weight="bold">=</tspan><tspan fill="#526A85" font-weight="bold">SCC 2 {1,2,3}</tspan><tspan fill="#526A85" font-weight="bold"> </tspan><tspan fill="#526A85" font-weight="bold">·</tspan><tspan fill="#526A85" font-weight="bold"> </tspan><tspan fill="#526A85" font-weight="bold">紫</tspan><tspan fill="#526A85" font-weight="bold">=</tspan><tspan fill="#526A85" font-weight="bold">SCC 1 {4}</tspan><tspan fill="#526A85" font-weight="bold">（已出栈）</tspan></tspan></text>
+    <text x="332" y="501.43" font-size="15.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="332" dy="0"><tspan fill="#047857" font-weight="bold">点</tspan><tspan fill="#047857" font-weight="bold"> 1 </tspan><tspan fill="#047857" font-weight="bold">触发</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.3" font-weight="bold">dfn[1]==low[1]==1</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">→</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">弹栈直到</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.3" font-weight="bold">x==1</tspan><tspan fill="#047857" font-weight="bold">！</tspan></tspan></text>
+  </g>
+  <g id="s8-r" data-pptx-bounds="624 156 592 412">
+    <rect x="624" y="156" width="592" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="640" y="156" width="560" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="660.5" cy="186.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="660.5" y="192.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="660.5" dy="0"><tspan fill="#047857" font-weight="bold">出</tspan></tspan></text>
+    <text x="691" y="194.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="691" dy="0"><tspan fill="#1B3550" font-weight="bold">一次性弹出</tspan><tspan fill="#1B3550" font-weight="bold"> 3 </tspan><tspan fill="#1B3550" font-weight="bold">→</tspan><tspan fill="#1B3550" font-weight="bold"> 2 </tspan><tspan fill="#1B3550" font-weight="bold">→</tspan><tspan fill="#1B3550" font-weight="bold"> 1 </tspan><tspan fill="#1B3550" font-weight="bold">组成</tspan><tspan fill="#1B3550" font-weight="bold"> SCC 2</tspan><tspan fill="#1B3550" font-weight="bold">！</tspan></tspan></text>
+    <text x="743" y="266.325" font-size="14.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="743" dy="0"><tspan fill="#8FA3B8">弹第</tspan><tspan font-family="Menlo" fill="#8FA3B8">1</tspan><tspan fill="#8FA3B8">个</tspan></tspan></text>
+    <rect x="691" y="276" width="104" height="58" rx="9" fill="#ECFDF5" stroke="#10B981" stroke-width="1.6" />
+    <text x="743" y="312.5" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="743" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">3</tspan></tspan></text>
+    <text x="861" y="266.325" font-size="14.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="861" dy="0"><tspan fill="#8FA3B8">弹第</tspan><tspan font-family="Menlo" fill="#8FA3B8">2</tspan><tspan fill="#8FA3B8">个</tspan></tspan></text>
+    <rect x="809" y="276" width="104" height="58" rx="9" fill="#ECFDF5" stroke="#10B981" stroke-width="1.6" />
+    <text x="861" y="312.5" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="861" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <text x="979" y="266.325" font-size="14.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="979" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">x==u</tspan><tspan fill="#8FA3B8">停</tspan><tspan font-family="Menlo" fill="#8FA3B8">!</tspan></tspan></text>
+    <rect x="927" y="276" width="104" height="58" rx="9" fill="#ECFDF5" stroke="#10B981" stroke-width="1.6" />
+    <text x="979" y="312.5" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="979" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">1</tspan></tspan></text>
+    <text x="1097" y="266.325" font-size="14.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1097" dy="0"><tspan fill="#8FA3B8">栈空</tspan></tspan></text>
+    <rect x="1045" y="276" width="104" height="58" rx="9" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.3" />
+    <text x="1097" y="312.5" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1097" dy="0"><tspan fill="#1B3550">—</tspan></tspan></text>
+    <text x="650" y="394.11" font-size="16.6" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="650" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="665.8" y="394.11" font-size="16.6" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="665.8" dy="0"><tspan fill="#1B3550">点</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1">3</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">和点</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1">2</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">因为</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1">low=1 &lt; dfn</tspan><tspan fill="#1B3550">，</tspan><tspan fill="#1B3550" font-weight="bold">留在栈里没弹</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="650" y="430.71" font-size="16.6" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="650" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="665.8" y="430.71" font-size="16.6" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="665.8" dy="0"><tspan fill="#1B3550">直到回到环顶</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1">1</tspan><tspan fill="#1B3550">，才把整个闭环</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1" font-weight="bold">{1, 2, 3}</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">打包成</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1" font-weight="bold">SCC 2</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <rect x="700" y="485" width="440" height="38" rx="19" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="920" y="509.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="920" dy="0"><tspan fill="#2563EB" font-weight="bold">验证：边</tspan><tspan fill="#2563EB" font-weight="bold"> SCC2 </tspan><tspan fill="#2563EB" font-weight="bold">→</tspan><tspan fill="#2563EB" font-weight="bold"> SCC1</tspan><tspan fill="#2563EB" font-weight="bold">，满足编号</tspan><tspan fill="#2563EB" font-weight="bold"> 2 &gt; 1</tspan><tspan fill="#2563EB" font-weight="bold">！</tspan></tspan></text>
+  </g>
+  <g id="s8-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">看懂这</tspan><tspan fill="#047857" font-weight="bold"> 3 </tspan><tspan fill="#047857" font-weight="bold">帧就彻底悟了！</tspan><tspan fill="#047857" font-weight="bold">每个点入栈</tspan><tspan fill="#047857" font-weight="bold"> 1 </tspan><tspan fill="#047857" font-weight="bold">次、出栈</tspan><tspan fill="#047857" font-weight="bold"> 1 </tspan><tspan fill="#047857" font-weight="bold">次，总时间严格</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="17.5" font-weight="bold">O(n + m)</tspan><tspan fill="#047857" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

@@ -13,7 +13,7 @@
   <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
     <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
     <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 39 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
-    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">03 / 32</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">03 / 40</tspan></tspan></text>
   </g>
   <g id="s3-l" data-pptx-bounds="64 152 560 422">
     <rect x="64" y="152" width="560" height="422" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
@@ -28,6 +28,8 @@
     <text x="106.1" y="331.75" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="106.1" dy="0"><tspan fill="#1B3550">适合前缀匹配、单词存在性判定</tspan></tspan></text>
     <text x="88" y="373.55" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
     <text x="106.1" y="373.55" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="106.1" dy="0"><tspan fill="#1B3550">数组宽度</tspan><tspan fill="#1B3550"> 26</tspan><tspan fill="#1B3550">，每个节点占</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550" font-weight="bold">104 </tspan><tspan fill="#1B3550" font-weight="bold">字节</tspan></tspan></text>
+    <rect x="88" y="458" width="512" height="88" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.4" />
+    <text x="344" y="496.645" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#2563EB" font-weight="bold">适用：字符串集合、字典序与前缀匹配</tspan></tspan><tspan x="344" dy="23.46" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#2563EB" font-weight="bold">缺点：字母表</tspan><tspan fill="#2563EB" font-weight="bold"> 26 </tspan><tspan fill="#2563EB" font-weight="bold">导致单节点内存偏大</tspan></tspan></text>
   </g>
   <g id="s3-r" data-pptx-bounds="656 152 560 422">
     <rect x="656" y="152" width="560" height="422" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
@@ -42,6 +44,8 @@
     <text x="698.1" y="331.75" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="698.1" dy="0"><tspan fill="#1B3550">天然形成一棵</tspan><tspan fill="#1B3550" font-weight="bold">所有叶子等深</tspan><tspan fill="#1B3550">的二叉树</tspan></tspan></text>
     <text x="680" y="373.55" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="680" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
     <text x="698.1" y="373.55" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="698.1" dy="0"><tspan fill="#1B3550">数组宽度仅</tspan><tspan fill="#1B3550"> 2</tspan><tspan fill="#1B3550">，每个节点只占</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550" font-weight="bold">8 </tspan><tspan fill="#1B3550" font-weight="bold">字节</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <rect x="680" y="458" width="512" height="88" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.4" />
+    <text x="936" y="496.645" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="936" dy="0"><tspan fill="#047857" font-weight="bold">适用：最大</tspan><tspan fill="#047857" font-weight="bold">/</tspan><tspan fill="#047857" font-weight="bold">最小异或对、树上异或路径</tspan></tspan><tspan x="936" dy="23.46" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#047857" font-weight="bold">优势：单节点仅</tspan><tspan fill="#047857" font-weight="bold"> 8 </tspan><tspan fill="#047857" font-weight="bold">字节，查询严格</tspan><tspan fill="#047857" font-weight="bold"> O(log V)</tspan></tspan></text>
   </g>
   <g id="s3-call" data-pptx-bounds="64 598 1152 56">
     <rect x="64" y="598" width="1152" height="56" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />

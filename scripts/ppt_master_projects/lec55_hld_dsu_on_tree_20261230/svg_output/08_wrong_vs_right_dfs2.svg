@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">02 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">对比辨析</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">为什么</tspan><tspan fill="#1B3550" font-weight="bold"> dfs2 </tspan><tspan fill="#1B3550" font-weight="bold">必须「先重后轻」？反例一看就懂！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 55 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">08 / 46</tspan></tspan></text>
+  </g>
+  <g id="s8-l" data-pptx-bounds="64 156 560 412">
+    <rect x="64" y="156" width="560" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="156" width="528" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <circle cx="100.5" cy="186.5" r="16.5" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="100.5" y="192.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan fill="#BE2E6B" font-weight="bold">×</tspan></tspan></text>
+    <text x="131" y="194.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">错误：普通循环先搜轻儿子</tspan><tspan fill="#1B3550" font-weight="bold"> 4</tspan><tspan fill="#1B3550" font-weight="bold">、</tspan><tspan fill="#1B3550" font-weight="bold">3</tspan></tspan></text>
+    <text x="88" y="234.94" font-size="16.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan fill="#526A85">假设</tspan><tspan fill="#526A85"> 2 </tspan><tspan fill="#526A85">先搜轻儿子</tspan><tspan fill="#526A85"> 4(7)</tspan><tspan fill="#526A85">，再搜重儿子</tspan><tspan fill="#526A85"> 5(8-9)</tspan><tspan fill="#526A85">：</tspan></tspan></text>
+    <text x="116" y="281.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="116" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">1</tspan></tspan></text>
+    <rect x="90.5" y="291" width="51" height="48" rx="9" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.6" />
+    <text x="116" y="321.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="116" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="173" y="281.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="173" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">2</tspan></tspan></text>
+    <rect x="147.5" y="291" width="51" height="48" rx="9" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.6" />
+    <text x="173" y="321.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="173" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">2</tspan></tspan></text>
+    <text x="230" y="281.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="230" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">3</tspan></tspan></text>
+    <rect x="204.5" y="291" width="51" height="48" rx="9" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.3" />
+    <text x="230" y="321.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="230" dy="0"><tspan font-family="Menlo" fill="#1B3550">4</tspan></tspan></text>
+    <text x="287" y="281.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="287" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">4</tspan></tspan></text>
+    <rect x="261.5" y="291" width="51" height="48" rx="9" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.3" />
+    <text x="287" y="321.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="287" dy="0"><tspan font-family="Menlo" fill="#1B3550">7</tspan></tspan></text>
+    <text x="344" y="281.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">5</tspan></tspan></text>
+    <rect x="318.5" y="291" width="51" height="48" rx="9" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.6" />
+    <text x="344" y="321.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">5</tspan></tspan></text>
+    <text x="401" y="281.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="401" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">6</tspan></tspan></text>
+    <rect x="375.5" y="291" width="51" height="48" rx="9" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.6" />
+    <text x="401" y="321.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="401" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">8</tspan></tspan></text>
+    <text x="458" y="281.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="458" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">7</tspan></tspan></text>
+    <rect x="432.5" y="291" width="51" height="48" rx="9" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.6" />
+    <text x="458" y="321.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="458" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">9</tspan></tspan></text>
+    <text x="515" y="281.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="515" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">8</tspan></tspan></text>
+    <rect x="489.5" y="291" width="51" height="48" rx="9" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.3" />
+    <text x="515" y="321.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="515" dy="0"><tspan font-family="Menlo" fill="#1B3550">3</tspan></tspan></text>
+    <text x="572" y="281.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="572" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">9</tspan></tspan></text>
+    <rect x="546.5" y="291" width="51" height="48" rx="9" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.3" />
+    <text x="572" y="321.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="572" dy="0"><tspan font-family="Menlo" fill="#1B3550">6</tspan></tspan></text>
+    <text x="88" y="377.11" font-size="16.6" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan fill="#BE2E6B">重链</tspan><tspan fill="#BE2E6B"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1">1-2-5-8-9</tspan><tspan fill="#BE2E6B"> </tspan><tspan fill="#BE2E6B">的</tspan><tspan fill="#BE2E6B"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1">dfn</tspan><tspan fill="#BE2E6B"> </tspan><tspan fill="#BE2E6B">被插队撕碎成：</tspan></tspan><tspan x="88" dy="23.572" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan font-family="Menlo" fill="#2563EB" font-size="16.1" font-weight="bold">[1, 2]</tspan><tspan fill="#BE2E6B"> </tspan><tspan fill="#BE2E6B">和</tspan><tspan fill="#BE2E6B"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1" font-weight="bold">[5, 6, 7]</tspan><tspan fill="#BE2E6B"> </tspan><tspan fill="#BE2E6B">——</tspan><tspan fill="#BE2E6B"> </tspan><tspan fill="#BE2E6B">中间塞进了轻子树</tspan><tspan fill="#BE2E6B"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1">{4, 7}</tspan><tspan fill="#BE2E6B">！</tspan></tspan></text>
+    <rect x="116" y="487" width="456" height="42" rx="21" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="344" y="513.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#BE2E6B" font-weight="bold">灾难：</tspan><tspan fill="#BE2E6B" font-weight="bold">update(dfn[1], dfn[9]) </tspan><tspan fill="#BE2E6B" font-weight="bold">会误伤轻子树</tspan><tspan fill="#BE2E6B" font-weight="bold">!</tspan></tspan></text>
+  </g>
+  <g id="s8-r" data-pptx-bounds="652 156 564 412">
+    <rect x="652" y="156" width="564" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="668" y="156" width="532" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="688.5" cy="186.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="688.5" y="192.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.5" dy="0"><tspan fill="#047857" font-weight="bold">√</tspan></tspan></text>
+    <text x="719" y="194.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="719" dy="0"><tspan fill="#1B3550" font-weight="bold">正确：先递归重儿子，再扫轻儿子</tspan></tspan></text>
+    <text x="676" y="234.94" font-size="16.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan fill="#526A85">严格执行</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.9">if (son[u]) dfs2(son[u], tp);</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">优先：</tspan></tspan></text>
+    <text x="706" y="281.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="706" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">1</tspan></tspan></text>
+    <rect x="680.5" y="291" width="51" height="48" rx="9" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.6" />
+    <text x="706" y="321.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="706" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="763" y="281.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="763" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">2</tspan></tspan></text>
+    <rect x="737.5" y="291" width="51" height="48" rx="9" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.6" />
+    <text x="763" y="321.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="763" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">2</tspan></tspan></text>
+    <text x="820" y="281.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="820" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">3</tspan></tspan></text>
+    <rect x="794.5" y="291" width="51" height="48" rx="9" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.6" />
+    <text x="820" y="321.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="820" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">5</tspan></tspan></text>
+    <text x="877" y="281.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="877" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">4</tspan></tspan></text>
+    <rect x="851.5" y="291" width="51" height="48" rx="9" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.6" />
+    <text x="877" y="321.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="877" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">8</tspan></tspan></text>
+    <text x="934" y="281.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">5</tspan></tspan></text>
+    <rect x="908.5" y="291" width="51" height="48" rx="9" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.6" />
+    <text x="934" y="321.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">9</tspan></tspan></text>
+    <text x="991" y="281.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="991" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">6</tspan></tspan></text>
+    <rect x="965.5" y="291" width="51" height="48" rx="9" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.3" />
+    <text x="991" y="321.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="991" dy="0"><tspan font-family="Menlo" fill="#1B3550">4</tspan></tspan></text>
+    <text x="1048" y="281.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1048" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">7</tspan></tspan></text>
+    <rect x="1022.5" y="291" width="51" height="48" rx="9" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.3" />
+    <text x="1048" y="321.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1048" dy="0"><tspan font-family="Menlo" fill="#1B3550">7</tspan></tspan></text>
+    <text x="1105" y="281.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1105" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">8</tspan></tspan></text>
+    <rect x="1079.5" y="291" width="51" height="48" rx="9" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.3" />
+    <text x="1105" y="321.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1105" dy="0"><tspan font-family="Menlo" fill="#1B3550">3</tspan></tspan></text>
+    <text x="1162" y="281.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1162" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">9</tspan></tspan></text>
+    <rect x="1136.5" y="291" width="51" height="48" rx="9" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.3" />
+    <text x="1162" y="321.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1162" dy="0"><tspan font-family="Menlo" fill="#1B3550">6</tspan></tspan></text>
+    <text x="676" y="377.11" font-size="16.6" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan fill="#047857">重链</tspan><tspan fill="#047857"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1">1-2-5-8-9</tspan><tspan fill="#047857"> </tspan><tspan fill="#047857">严丝合缝占据</tspan><tspan fill="#047857"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1" font-weight="bold">[1, 2, 3, 4, 5]</tspan><tspan fill="#047857">！</tspan></tspan><tspan x="676" dy="23.572" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#047857">整条链一次</tspan><tspan fill="#047857"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1">update(1, 1, 5, v)</tspan><tspan fill="#047857"> </tspan><tspan fill="#047857">搞定，绝不波及无关点！</tspan></tspan></text>
+    <rect x="706" y="487" width="456" height="42" rx="21" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="934" y="513.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan fill="#047857" font-weight="bold">口诀：先重儿子继承</tspan><tspan fill="#047857" font-weight="bold"> tp</tspan><tspan fill="#047857" font-weight="bold">，再轻儿子自开新链</tspan></tspan></text>
+  </g>
+  <g id="s8-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#F59E0B" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#B45309" font-weight="bold">核心不变量：</tspan><tspan fill="#B45309" font-weight="bold">任意一条重链内部，节点</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#B45309" font-size="17.5" font-weight="bold">dfn</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan fill="#B45309" font-weight="bold">递增且公差恒为</tspan><tspan fill="#B45309" font-weight="bold"> 1</tspan><tspan fill="#B45309" font-weight="bold">——前提永远是</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#B45309" font-size="17.5" font-weight="bold">dfs2</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan fill="#B45309" font-weight="bold">先重后轻！</tspan></tspan></text>
+  </g>
+</svg>

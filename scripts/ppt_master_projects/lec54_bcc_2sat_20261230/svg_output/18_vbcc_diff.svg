@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">05 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">点双</tspan><tspan fill="#2563EB" font-weight="bold"> vs </tspan><tspan fill="#2563EB" font-weight="bold">边双</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">点双</tspan><tspan fill="#1B3550" font-weight="bold"> P8435 </tspan><tspan fill="#1B3550" font-weight="bold">与边双</tspan><tspan fill="#1B3550" font-weight="bold"> P8436 </tspan><tspan fill="#1B3550" font-weight="bold">写法核心</tspan><tspan fill="#1B3550" font-weight="bold"> 3 </tspan><tspan fill="#1B3550" font-weight="bold">行差异</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 54 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">18 / 45</tspan></tspan></text>
+  </g>
+  <g id="s16-l" data-pptx-bounds="64 166 560 384">
+    <rect x="64" y="166" width="560" height="384" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="166" width="528" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="100.5" cy="196.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="100.5" y="202.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan fill="#047857" font-weight="bold">边</tspan></tspan></text>
+    <text x="131" y="204.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">边双</tspan><tspan fill="#1B3550" font-weight="bold"> eBCC</tspan><tspan fill="#1B3550" font-weight="bold">（</tspan><tspan fill="#1B3550" font-weight="bold">P8436</tspan><tspan fill="#1B3550" font-weight="bold">）</tspan></tspan></text>
+    <text x="88" y="253.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.1" y="253.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.1" dy="0"><tspan fill="#1B3550">判定位置：标记</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">isBridge[e]</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">后单独再跑一次</tspan><tspan fill="#1B3550"> DFS</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="88" y="292.55" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.1" y="292.55" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.1" dy="0"><tspan fill="#1B3550">判定条件：</tspan><tspan fill="#1B3550" font-weight="bold">严格</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5" font-weight="bold">low[v] &gt; dfn[u]</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="88" y="331.65" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.1" y="331.65" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.1" dy="0"><tspan fill="#1B3550">重边处理：</tspan><tspan fill="#1B3550" font-weight="bold">必须</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">tot = 1</tspan><tspan fill="#1B3550"> + </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">e != (inEdge ^ 1)</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="88" y="370.75" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.1" y="370.75" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.1" dy="0"><tspan fill="#1B3550">特点：每个</tspan><tspan fill="#1B3550" font-weight="bold">点</tspan><tspan fill="#1B3550">只属于</tspan><tspan fill="#1B3550" font-weight="bold">恰好</tspan><tspan fill="#1B3550" font-weight="bold"> 1 </tspan><tspan fill="#1B3550" font-weight="bold">个</tspan><tspan fill="#1B3550">边双。</tspan></tspan></text>
+  </g>
+  <g id="s16-r" data-pptx-bounds="648 166 568 384">
+    <rect x="648" y="166" width="568" height="384" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="664" y="166" width="536" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="684.5" cy="196.5" r="16.5" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="684.5" y="202.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="684.5" dy="0"><tspan fill="#6D28D9" font-weight="bold">点</tspan></tspan></text>
+    <text x="715" y="204.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="715" dy="0"><tspan fill="#1B3550" font-weight="bold">点双</tspan><tspan fill="#1B3550" font-weight="bold"> vBCC</tspan><tspan fill="#1B3550" font-weight="bold">（</tspan><tspan fill="#1B3550" font-weight="bold">P8435</tspan><tspan fill="#1B3550" font-weight="bold">）</tspan></tspan></text>
+    <text x="672" y="253.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="688.1" y="253.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.1" dy="0"><tspan fill="#1B3550">判定位置：递归儿子</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">tarjan(v)</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550" font-weight="bold">返回后立刻</tspan><tspan fill="#1B3550">弹栈。</tspan></tspan></text>
+    <text x="672" y="292.55" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="688.1" y="292.55" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.1" dy="0"><tspan fill="#1B3550">判定条件：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5" font-weight="bold">low[v] &gt;= dfn[u]</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="672" y="331.65" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="688.1" y="331.65" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.1" dy="0"><tspan fill="#1B3550">弹栈终点：弹到</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5" font-weight="bold">x == v</tspan><tspan fill="#1B3550">，再手动把</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5" font-weight="bold">u</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">也加入</tspan><tspan fill="#1B3550">（不出栈！）。</tspan></tspan></text>
+    <text x="672" y="370.75" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="688.1" y="370.75" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.1" dy="0"><tspan fill="#1B3550">特点：</tspan><tspan fill="#1B3550" font-weight="bold">割点</tspan><tspan fill="#1B3550">会同时属于多个点双；孤立点单独成点双。</tspan></tspan></text>
+  </g>
+  <g id="s16-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">记住：</tspan><tspan fill="#6D28D9" font-weight="bold">边双按点划分互不相交；点双按边划分，割点可以身兼多职！</tspan></tspan></text>
+  </g>
+</svg>

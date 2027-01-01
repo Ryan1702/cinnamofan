@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">06 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">神级技巧</tspan></tspan></text>
+    <text x="64" y="99.5" font-size="36" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">异色最值神技：只需维护前</tspan><tspan fill="#1B3550" font-weight="bold"> 2 </tspan><tspan fill="#1B3550" font-weight="bold">名（</tspan><tspan fill="#1B3550" font-weight="bold">Top-2</tspan><tspan fill="#1B3550" font-weight="bold">）！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 52 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">24 / 42</tspan></tspan></text>
+  </g>
+  <g id="s22-l" data-pptx-bounds="64 166 560 384">
+    <rect x="64" y="166" width="560" height="384" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="166" width="528" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="196.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="202.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan fill="#2563EB" font-weight="bold">思</tspan></tspan></text>
+    <text x="131" y="204.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">为什么不需要删除同块元素？</tspan></tspan></text>
+    <text x="88" y="255.28" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104" y="255.28" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="496"><tspan x="104" dy="0"><tspan fill="#1B3550">在数据结构里，只要同时维护全局</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3" font-weight="bold">best1 = (val1, color1)</tspan></tspan><tspan x="104" dy="22.8" data-paragraph-join-space="1"><tspan fill="#1B3550">与</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3" font-weight="bold">best2 = (val2, color2)</tspan><tspan fill="#1B3550">（要求</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3" font-weight="bold">color1 != color2</tspan><tspan fill="#1B3550">！）。</tspan></tspan></text>
+    <text x="88" y="313.24" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104" y="313.24" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104" dy="0"><tspan fill="#1B3550">查询点</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">u</tspan><tspan fill="#1B3550">（颜色</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">c</tspan><tspan fill="#1B3550">）的异色最小边时：</tspan></tspan></text>
+    <text x="88" y="351.04" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104" y="351.04" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104" dy="0"><tspan fill="#1B3550">① </tspan><tspan fill="#1B3550">若</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">color1 != c</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">直接用</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3" font-weight="bold">val1</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <text x="88" y="388.84" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104" y="388.84" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104" dy="0"><tspan fill="#1B3550">② </tspan><tspan fill="#1B3550">否则</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">直接用</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3" font-weight="bold">val2</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+  </g>
+  <g id="s22-r" data-pptx-bounds="652 166 564 384">
+    <rect x="652" y="166" width="564" height="384" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="668" y="166" width="532" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="688.5" cy="196.5" r="16.5" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="688.5" y="202.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.5" dy="0"><tspan fill="#6D28D9" font-weight="bold">例</tspan></tspan></text>
+    <text x="719" y="204.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="719" dy="0"><tspan fill="#1B3550" font-weight="bold">应用场景一目了然</tspan></tspan></text>
+    <text x="824" y="276.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="824" dy="0"><tspan fill="#8FA3B8">全局第</tspan><tspan font-family="Menlo" fill="#8FA3B8"> 1 </tspan><tspan fill="#8FA3B8">名</tspan></tspan></text>
+    <rect x="728" y="286" width="192" height="58" rx="9" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.6" />
+    <text x="824" y="321.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="824" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">v1 (</tspan><tspan fill="#BE2E6B" font-weight="bold">红</tspan><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">)</tspan></tspan></text>
+    <text x="1044" y="276.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1044" dy="0"><tspan fill="#8FA3B8">异色第</tspan><tspan font-family="Menlo" fill="#8FA3B8"> 2 </tspan><tspan fill="#8FA3B8">名</tspan></tspan></text>
+    <rect x="948" y="286" width="192" height="58" rx="9" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.6" />
+    <text x="1044" y="321.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1044" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">v2 (</tspan><tspan fill="#2563EB" font-weight="bold">蓝</tspan><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">)</tspan></tspan></text>
+    <text x="934" y="400.11" font-size="16.6" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan fill="#6D28D9" font-weight="bold">无论问红色还是蓝色节点，</tspan></tspan><tspan x="934" dy="22.908" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan font-family="Menlo" fill="#2563EB" font-size="16.1" font-weight="bold">v1</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">和</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1" font-weight="bold">v2</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">里必定有一个不是它的颜色！</tspan></tspan></text>
+    <rect x="712" y="469" width="444" height="38" rx="19" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="934" y="493.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan fill="#6D28D9" font-weight="bold">代表题：</tspan><tspan fill="#6D28D9" font-weight="bold">CF 1550F / </tspan><tspan fill="#6D28D9" font-weight="bold">各种平面</tspan><tspan fill="#6D28D9" font-weight="bold"> Boruvka </tspan><tspan fill="#6D28D9" font-weight="bold">神题！</tspan></tspan></text>
+  </g>
+  <g id="s22-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">牢记：</tspan><tspan fill="#2563EB" font-weight="bold">「异色最值」永远只需维护来自两个不同颜色的</tspan><tspan fill="#2563EB" font-weight="bold"> Top-2</tspan><tspan fill="#2563EB" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

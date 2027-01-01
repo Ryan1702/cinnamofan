@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#E86CA0" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+    <marker id="marker-3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">05 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">期望</tspan><tspan fill="#2563EB" font-weight="bold"> DP </tspan><tspan fill="#2563EB" font-weight="bold">铁律</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">带自环的转移方程：三步移项消元法</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 46 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">15 / 40</tspan></tspan></text>
+  </g>
+  <g id="s13-left" data-pptx-bounds="64 152 404 424">
+    <rect x="64" y="152" width="404" height="424" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="372" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <text x="86" y="188.575" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="86" dy="0"><tspan fill="#6D28D9" font-weight="bold">状态转移图（存在原地自环）</tspan></tspan></text>
+    <path fill="none" stroke="#E86CA0" stroke-width="2.6" stroke-dasharray="6 4" marker-end="url(#marker-1)" d="M 138.4 307.0 C 66.5 269.7 249.5 269.7 180.1 303.2" />
+    <rect x="82" y="199.12" width="152" height="34" rx="17" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="158" y="221.9325" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="158" dy="0"><tspan fill="#BE2E6B" font-weight="bold">自环</tspan><tspan fill="#BE2E6B" font-weight="bold"> prob = p</tspan></tspan></text>
+    <line x1="193" y1="336" x2="328.2" y2="336" fill="none" stroke="#10B981" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <circle cx="158" cy="336" r="32" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="158" y="342.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="158" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">u</tspan></tspan></text>
+    <circle cx="368" cy="336" r="32" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="368" y="342.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="368" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">u+1</tspan></tspan></text>
+    <rect x="225" y="289" width="76" height="26" rx="13" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="263" y="307.0625" font-size="13.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="263" dy="0"><tspan fill="#047857" font-weight="bold">1 - p</tspan></tspan></text>
+    <rect x="84" y="424" width="364" height="132" rx="12" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.4" />
+    <text x="102" y="454.62" font-size="17.2" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="328"><tspan x="102" dy="0"><tspan fill="#1B3550">为什么不能直接写</tspan><tspan fill="#1B3550"> DP</tspan><tspan fill="#1B3550">？</tspan></tspan><tspan x="102" dy="24.424" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">右边又出现了</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.7">f[u]</tspan><tspan fill="#1B3550">，直接算会无</tspan></tspan><tspan x="102" dy="24.424" data-paragraph-join-space="0"><tspan fill="#1B3550">限循环。</tspan></tspan><tspan x="102" dy="24.424" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550" font-weight="bold">当一元一次方程，移项解出</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.7" font-weight="bold">f[u]</tspan><tspan fill="#1B3550" font-weight="bold">！</tspan></tspan></text>
+  </g>
+  <g id="s13-step0" data-pptx-bounds="490 152 726 148">
+    <rect x="490" y="152" width="726" height="130" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="490" y="164" width="5" height="106" rx="2.5" fill="#4A90E2" stroke="none" />
+    <circle cx="525.5" cy="179.5" r="15.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="525.5" y="185.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="525.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="555" y="186.625" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="555" dy="0"><tspan fill="#1B3550" font-weight="bold">列全概率期望方程</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">·</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">展开自环与推进两分支</tspan></tspan></text>
+    <line x1="853" y1="283" x2="853" y2="297" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-3)" />
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="510 206 686 66" data-pptx-x="510" data-pptx-y="206" data-pptx-width="686" data-pptx-height="66" id="s13-f0">
+    <metadata type="application/json">{"latex":"f[u] = p(f[u] + 1) + (1 - p)(f[u + 1] + 1)","display":"block","font_size":22.5,"color":"#1B3550","align":"center"}</metadata>
+    <text x="853" y="244.625" font-size="22.5" text-anchor="middle" fill="#1B3550">f[u] = p(f[u]+1) + (1-p)(f[u+1]+1)</text>
+  </g>
+  <g id="s13-step1" data-pptx-bounds="490 299 726 148">
+    <rect x="490" y="299" width="726" height="130" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="490" y="311" width="5" height="106" rx="2.5" fill="#F59E0B" stroke="none" />
+    <circle cx="525.5" cy="326.5" r="15.5" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
+    <text x="525.5" y="332.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="525.5" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">2</tspan></tspan></text>
+    <text x="555" y="333.625" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="555" dy="0"><tspan fill="#1B3550" font-weight="bold">含</tspan><tspan fill="#1B3550" font-weight="bold"> f[u] </tspan><tspan fill="#1B3550" font-weight="bold">项移到左边</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">·</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">提取公因式</tspan><tspan fill="#1B3550" font-weight="bold"> (1 - p)</tspan></tspan></text>
+    <line x1="853" y1="430" x2="853" y2="444" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-3)" />
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="510 353 686 66" data-pptx-x="510" data-pptx-y="353" data-pptx-width="686" data-pptx-height="66" id="s13-f1">
+    <metadata type="application/json">{"latex":"\\textcolor{#2563EB}{(1 - p)\\,f[u]} = (1 - p)\\,f[u + 1] + 1","display":"block","font_size":23.0,"color":"#1B3550","align":"center"}</metadata>
+    <text x="853" y="391.75" font-size="23" text-anchor="middle" fill="#1B3550">(1-p) f[u] = (1-p) f[u+1] + 1</text>
+  </g>
+  <g id="s13-step2" data-pptx-bounds="490 446 726 148">
+    <rect x="490" y="446" width="726" height="130" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="490" y="458" width="5" height="106" rx="2.5" fill="#10B981" stroke="none" />
+    <circle cx="525.5" cy="473.5" r="15.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="525.5" y="479.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="525.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">3</tspan></tspan></text>
+    <text x="555" y="480.625" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="555" dy="0"><tspan fill="#1B3550" font-weight="bold">两边同除以</tspan><tspan fill="#1B3550" font-weight="bold"> (1 - p) </tspan><tspan fill="#1B3550" font-weight="bold">·</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">得无自环递推闭式</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="510 496 686 70" data-pptx-x="510" data-pptx-y="496" data-pptx-width="686" data-pptx-height="70" id="s13-f2">
+    <metadata type="application/json">{"latex":"f[u] = f[u + 1] + \\textcolor{#047857}{\\frac{1}{1 - p}}","display":"block","font_size":23.5,"color":"#1B3550","align":"center"}</metadata>
+    <text x="853" y="536.875" font-size="23.5" text-anchor="middle" fill="#1B3550">f[u] = f[u+1] + 1 / (1 - p)</text>
+  </g>
+  <g id="s13-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="629.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">几何分布直觉：每次成功率</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="18" font-weight="bold">1 - p</tspan><tspan fill="#047857" font-weight="bold">，平均要抽</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="18" font-weight="bold">1 / (1 - p)</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">次才能推进——与移项结果分毫不差！</tspan></tspan></text>
+  </g>
+</svg>

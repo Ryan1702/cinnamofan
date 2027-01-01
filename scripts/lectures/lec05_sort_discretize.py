@@ -562,9 +562,9 @@ def slide_09_insert_code(prs):
         bot_title="为什么必须学更快的排序？", bot_tone="pink",
         bot_text=(
             "1 秒约算 `10^8` 次简单操作：\n"
-            "• `n = 5000`：`n^2 ≈ 2.5 × 10^7`（能过）\n"
+            "• `n = 5000`：`n^2` 约 `2.5 × 10^7`（能过）\n"
             "• `n = 10^5`：`n^2 = 10^{10}`（**必 TLE**！）\n"
-            "• `O(n log n) ≈ 1.7 × 10^6`（仅 0.02s）"
+            "• `O(n log n)` 约 `1.7 × 10^6`（仅 0.02s）"
         ),
         top_h=240, y_start=152, gap=18, bot_h=224,
     )
@@ -874,7 +874,7 @@ def slide_18_p1908_formula(prs):
 
     add_card(s, 656, 474, 560, 158, tone="amber", radius=16)
     add_text(s, 684, 492, 504, 32, "为什么 `ans` 必须开 `long long`？", size=22, color=T.TONES["amber"]["text"], bold=True)
-    add_text(s, 684, 532, 504, 86, "`n = 5 × 10^5` 全倒序时，逆序对总数是\n`n(n - 1) / 2 ≈ 1.25 × 10^{11}`，远超 `int` 上限 `2.1 × 10^9`！", size=19, color=T.TONES["amber"]["text"], line_spacing=1.42, valign=MSO_ANCHOR.MIDDLE)
+    add_text(s, 684, 532, 504, 86, "`n = 5 × 10^5` 全倒序时，逆序对总数是\n`n(n - 1) / 2` 约 `1.25 × 10^{11}`，远超 `int` 上限 `2.1 × 10^9`！", size=19, color=T.TONES["amber"]["text"], line_spacing=1.42, valign=MSO_ANCHOR.MIDDLE)
     _ftr(s, 18)
 
 

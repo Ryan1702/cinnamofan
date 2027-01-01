@@ -9,7 +9,7 @@ from svg_slide import Rect
 
 def _code_slide(page: int, part: str, title: str, start: int, end: int, hl: list[int], c1t: str, c1b: list[str], c2t: str, c2txt: str, callout: str, tone: str = "mint") -> None:
     s = M.make_slide(page, f"08 · 母题三代码 ({part})", title)
-    wide = page in (26, 28)
+    wide = page in (30, 32)
     cw = 796 if wide else 686
     rx = cw + 84
     rw = 1216 - rx
@@ -30,7 +30,7 @@ def _code_slide(page: int, part: str, title: str, start: int, end: int, hl: list
 
 
 def slide_21_pseudo_intro() -> None:
-    s = M.make_slide(21, "07 · 基环树入门", "什么是基环树（Pseudotree）？多出 1 条边的树")
+    s = M.make_slide(24, "07 · 基环树入门", "什么是基环树（Pseudotree）？多出 1 条边的树")
     with s.group("s21-diag", bounds=Rect(64, 152, 620, 422)) as g:
         C.add_card_in(g, 64, 152, 620, 422, tone="white", radius=16)
         C.add_chip_in(g, 88, 172, 240, 32, "n 个点、n 条边的连通图", tone="mint", size=16.0)
@@ -55,7 +55,7 @@ def slide_21_pseudo_intro() -> None:
             ("c", "t5", "#B9D7FA", 2.2, None, False),
         ]
         M.draw_graph(g, nodes, edges, r=21.0, size=17.0)
-        M.pill_tag(g, 290, 352, 130, 28, "唯一环边", tone="pink", size=16.0)
+        M.pill_tag(g, 250, 412, 120, 28, "唯一环边", tone="pink", size=15.5)
         C.add_rich_text_in(g, 88, 526, 572, "结构本质：**1 个唯一简单环** + 环上每个点挂着 1 棵普通子树", size=18.0, color=C.TEXT_SUB, align="center", leading=1.0)
     with s.group("s21-r", bounds=Rect(704, 152, 512, 422)) as g:
         by = M.card_with_badge(g, 704, 152, 512, 422, "!", "为什么每个连通块都是基环树？", tone="sky", accent_top=C.PRIMARY)
@@ -63,16 +63,16 @@ def slide_21_pseudo_intro() -> None:
             "只要题意给出「每个点恰有 1 条出边 `i → f[i]`」",
             "整个图必是若干**互不连通的基环树森林**！",
             "常见题型：P2607《骑士》、P1453《城市环路》",
-            "可能包含**二元环**（`1 ↔ 2`），是最致命陷阱！",
+            "可能包含**二元环**（`1 <-> 2`），是最致命陷阱！",
         ], size=18.5, bullet_color=C.PRIMARY, space_after=14)
         C.add_card_in(g, 728, 434, 464, 108, tone="mint", radius=12)
         C.add_rich_text_in(g, 744, 434, 432, "两大通用解题流派：\n① **断环边做 2 次树 DP**（独立集最香）\n② **拆环成链跑环形 DP**（最长路/直径）", size=17.5, bold=True, color="#047857", align="center", valign="middle", box_h=108, leading=1.35)
     C.add_callout(s, "s21-call", 64, 598, 1152, 56, "看见「`n` 个点每人讨厌/喜欢恰好 1 个人」→ 秒认基环树森林，别忘了外层循环遍历每个未访问连通块！", tone="mint", size=18.5)
-    M.save_slide(s, 21, "pseudo_intro")
+    M.save_slide(s, 24, "pseudo_intro")
 
 
 def slide_22_break_cycle() -> None:
-    s = M.make_slide(22, "07 · 断环破局", "核心等价定理：断开环边 (rt1, rt2) 为什么只需 2 次 DP？")
+    s = M.make_slide(25, "07 · 断环破局", "核心等价定理：断开环边 (rt1, rt2) 为什么只需 2 次 DP？")
     with s.group("s22-top", bounds=Rect(64, 152, 1152, 198)) as g:
         C.add_card_in(g, 64, 152, 1152, 198, tone="white", radius=16, accent_top="#8B5CF6")
         C.add_rich_text_in(g, 90, 170, 1100, "最大权独立集约束：相邻两人不能同时选！对环边 `(rt1, rt2)` 而言，只存在 3 种合法状态：", size=19.0, bold=True, color=C.TEXT, leading=1.0)
@@ -88,17 +88,17 @@ def slide_22_break_cycle() -> None:
             "本连通块最优解 = **`max(dp[rt1][0], dp[rt2][0])`**（完美不重不漏且绝不违背 `rt1–rt2` 互斥！）",
         ], size=18.5, bullet_color="#10B981", space_after=12)
     C.add_callout(s, "s22-call", 64, 598, 1152, 56, "无需真的把整条环找出来跑环形 DP——屏蔽任意一条环边，做两次普通树形 DP 即可满分 AC！", tone="mint", size=19.0)
-    M.save_slide(s, 22, "break_cycle")
+    M.save_slide(s, 25, "break_cycle")
 
 
 def slide_23_two_cycle_trap() -> None:
-    s = M.make_slide(23, "07 · 致命陷阱", "二元环陷阱：为何不能用 `v == fa` 而必须用 `e ^ 1`？")
+    s = M.make_slide(27, "07 · 致命陷阱", "二元环陷阱：为何不能用 `v == fa` 而必须用 `e ^ 1`？")
     with s.group("s23-l", bounds=Rect(64, 152, 560, 422)) as g:
         C.add_card_in(g, 64, 152, 560, 422, tone="pink", radius=16, accent_top="#E86CA0")
         C.add_chip_in(g, 88, 174, 316, 32, "× 错误写法：if (v == fa) continue;", tone="pink", size=16.0)
         # Draw 2-cycle with 2 parallel edges
-        g.path("M 232,294 Q 344,234 456,294", fill="none", stroke="#E86CA0", stroke_width=3.0)
-        g.path("M 456,314 Q 344,374 232,314", fill="none", stroke="#4A90E2", stroke_width=3.0)
+        g.path("M 236,294 Q 344,234 452,294", fill="none", stroke="#E86CA0", stroke_width=3.0, marker_end="arrow", marker_size="med")
+        g.path("M 452,314 Q 344,374 236,314", fill="none", stroke="#4A90E2", stroke_width=3.0, marker_end="arrow", marker_size="med")
         C.add_graph_node_in(g, 214, 304, 24, "1", tone="pink", size=19.0)
         C.add_graph_node_in(g, 474, 304, 24, "2", tone="sky", size=19.0)
         M.pill_tag(g, 344, 250, 128, 26, "边 2 / 3", tone="pink", size=16.0)
@@ -115,11 +115,11 @@ def slide_23_two_cycle_trap() -> None:
             "回边 **`5`** 不等于 `3`，立刻揪出二元环 `(1, 2)`！",
         ], size=18.5, bullet_color="#10B981", space_after=12)
     C.add_callout(s, "s23-call", 64, 598, 1152, 56, "顺便预告：第 54 讲求**边双连通分量 / 桥**遇到重边时，用的也是完全一模一样的 `e ^ 1` 绝招！", tone="sky", size=18.5)
-    M.save_slide(s, 23, "two_cycle_trap")
+    M.save_slide(s, 27, "two_cycle_trap")
 
 
 def slide_24_p2607_stmt() -> None:
-    s = M.make_slide(24, "08 · 母题三 P2607", "洛谷 P2607《骑士》：题意与完整流程")
+    s = M.make_slide(28, "08 · 母题三 P2607", "洛谷 P2607《骑士》：题意与完整流程")
     with s.group("s24-l", bounds=Rect(64, 152, 560, 422)) as g:
         by = M.card_with_badge(g, 64, 152, 560, 422, "题", "题目描述与约束", tone="mint", accent_top="#10B981")
         C.add_bullets_in(g, 88, by + 10, 512, [
@@ -143,25 +143,28 @@ def slide_24_p2607_stmt() -> None:
             C.add_flow_node_in(g, 680, y, 512, 62, tt, subtitle=sub, tone=tn, title_size=17.5, sub_size=16.0)
             y += 74
     C.add_callout(s, "s24-call", 64, 598, 1152, 56, "特别提醒：为什么 `findCycle` 里 `vis[v]` 命中时要连同 `banEdge` 一起更新？因为每个连通块只有 1 个环！", tone="sky", size=18.5)
-    M.save_slide(s, 24, "p2607_stmt")
+    M.save_slide(s, 28, "p2607_stmt")
 
 
 def slide_25_cycle_trace() -> None:
-    s = M.make_slide(25, "08 · 手推演练", "P2607 样例手推：3 节点环 w=[10, 20, 30]")
+    s = M.make_slide(29, "08 · 手推演练", "P2607 样例手推：3 节点环 w=[10, 20, 30]")
     with s.group("s25-diag", bounds=Rect(64, 152, 560, 422)) as g:
         C.add_card_in(g, 64, 152, 560, 422, tone="white", radius=16)
         C.add_chip_in(g, 88, 172, 240, 32, "断开环边 (1, 3) 变普通链", tone="mint", size=16.0)
         nodes = {
-            "1": (200, 320, "1(10)", "sky"),
-            "2": (344, 240, "2(20)", "violet"),
-            "3": (488, 320, "3(30)", "mint"),
+            "1": (200, 320, "1", "sky"),
+            "2": (344, 240, "2", "violet"),
+            "3": (488, 320, "3", "mint"),
         }
         edges = [
             ("1", "2", "#4A90E2", 2.8, None, False),
             ("2", "3", "#4A90E2", 2.8, None, False),
             ("1", "3", "#E86CA0", 2.8, "6,4", False),
         ]
-        M.draw_graph(g, nodes, edges, r=32.0, size=16.0)
+        M.draw_graph(g, nodes, edges, r=24.0, size=18.0)
+        M.pill_tag(g, 128, 320, 74, 26, "w=10", tone="sky", size=15.0)
+        M.pill_tag(g, 416, 240, 74, 26, "w=20", tone="violet", size=15.0)
+        M.pill_tag(g, 560, 320, 74, 26, "w=30", tone="mint", size=15.0)
         M.pill_tag(g, 344, 348, 156, 28, "banEdge (1, 3)", tone="pink", size=16.0)
         C.add_rich_text_in(g, 88, 434, 512, "屏蔽 `(1, 3)` 后只剩链 `1 — 2 — 3`，\n可放心跑标准「没有上司的舞会」树形独立集！", size=18.0, color=C.TEXT_SUB, align="center", leading=1.4)
     with s.group("s25-tbl", bounds=Rect(656, 152, 560, 422)) as g:
@@ -182,11 +185,11 @@ def slide_25_cycle_trace() -> None:
         C.add_card_in(g, 678, 462, 516, 86, tone="mint", radius=12)
         C.add_rich_text_in(g, 694, 462, 484, "最终答案：`max(dp[1][0], dp[3][0]) = max(30, 20) = 30` √！", size=18.5, bold=True, color="#047857", align="center", valign="middle", box_h=86, leading=1.0)
     C.add_callout(s, "s25-call", 64, 598, 1152, 56, "注意细节：两次 `dfs` 共用同一个 `dp[][]`，但每次 `dfs` 开头会重置 `dp[u][0]=0, dp[u][1]=w[u]`，无需 `memset`！", tone="sky", size=18.5)
-    M.save_slide(s, 25, "cycle_trace")
+    M.save_slide(s, 29, "cycle_trace")
 
 
 def slide_31_all_compare() -> None:
-    s = M.make_slide(31, "09 · 全景对比", "树形 DP 进阶三大武器横评")
+    s = M.make_slide(35, "09 · 全景对比", "树形 DP 进阶三大武器横评")
     with s.group("s31-tbl", bounds=Rect(64, 152, 1152, 316)) as g:
         C.add_table_in(
             g, 64, 152, 1152, 316,
@@ -206,11 +209,11 @@ def slide_31_all_compare() -> None:
         C.add_card_in(g, 64, 488, 1152, 92, tone="sky", radius=14, accent_left=C.PRIMARY)
         C.add_rich_text_in(g, 90, 488, 1100, "识别信号一句话：**「每个点都当根」→ 换根 DP；「选子必选父 + 限 k 个」→ 树上背包；「每人恰 1 条边」→ 基环树！**", size=18.5, bold=True, color=C.PRIMARY_DARK, align="center", valign="middle", box_h=92, leading=1.2)
     C.add_callout(s, "s31-call", 64, 598, 1152, 56, "从第 26 讲到第 38 讲，常规竞赛 95% 的树形 DP 题型已全部纳入你的武器库！", tone="mint", size=19.0)
-    M.save_slide(s, 31, "all_compare")
+    M.save_slide(s, 35, "all_compare")
 
 
 def slide_32_pitfalls1() -> None:
-    s = M.make_slide(32, "10 · 结构化避坑 (1/2)", "四大高频翻车现场：换根溢出与树背包退化")
+    s = M.make_slide(37, "10 · 结构化避坑 (1/2)", "四大高频翻车现场：换根溢出与树背包退化")
     with s.group("s32-p1", bounds=Rect(64, 152, 1152, 206)) as g:
         C.add_pitfall_row_in(
             g, 64, 152, 1152, 206, "1", "换根 DP 爆 int 或 dfs2 写反先后序",
@@ -232,11 +235,11 @@ def slide_32_pitfalls1() -> None:
             ],
         )
     C.add_callout(s, "s32-call", 64, 598, 1152, 56, "若树背包交上去 TLE，第一步先检查是不是把 `siz[u] += siz[v]` 写在了循环外面上面！", tone="pink", size=19.0)
-    M.save_slide(s, 32, "pitfalls1")
+    M.save_slide(s, 37, "pitfalls1")
 
 
 def slide_33_pitfalls2() -> None:
-    s = M.make_slide(33, "10 · 结构化避坑 (2/2)", "四大高频翻车现场：二元环与孤立连通块")
+    s = M.make_slide(38, "10 · 结构化避坑 (2/2)", "四大高频翻车现场：二元环与孤立连通块")
     with s.group("s33-p3", bounds=Rect(64, 152, 1152, 206)) as g:
         C.add_pitfall_row_in(
             g, 64, 152, 1152, 206, "3", "基环树用 v == fa 跳过导致漏判二元环",
@@ -258,11 +261,11 @@ def slide_33_pitfalls2() -> None:
             ],
         )
     C.add_callout(s, "s33-call", 64, 598, 1152, 56, "考场交 P2607 前，自己手写一组 `2 / 10 2 / 25 1` 的二元环小样例测一遍，稳拿满分！", tone="amber", size=19.0)
-    M.save_slide(s, 33, "pitfalls2")
+    M.save_slide(s, 38, "pitfalls2")
 
 
 def slide_34_contest_tips() -> None:
-    s = M.make_slide(34, "11 · 赛制实战", "OI / ICPC / CF 三大舞台实战策略")
+    s = M.make_slide(39, "11 · 赛制实战", "OI / ICPC / CF 三大舞台实战策略")
     with s.group("s34-cols", bounds=Rect(64, 152, 1152, 422)) as g:
         specs = [
             ("tabler-outline/trophy", "OI（CSP-S / NOIP / 省选）", "sky", [
@@ -288,11 +291,11 @@ def slide_34_contest_tips() -> None:
             by = M.icon_card_header(g, x + 20, 174, cw - 40, ic, tt, tone=tn, title_size=19.5)
             C.add_bullets_in(g, x + 20, by + 16, cw - 40, items, size=18.5, bullet_color=C.TONES[tn]["strong"], space_after=16)
     C.add_callout(s, "s34-call", 64, 596, 1152, 56, "顺手预告：本讲的树上背包与基环树思想，也是第 65 讲「虚树」与第 75 讲树上合并的直接基础。", tone="sky", size=19.0)
-    M.save_slide(s, 34, "contest_tips")
+    M.save_slide(s, 39, "contest_tips")
 
 
 def slide_35_hw_next() -> None:
-    s = M.make_slide(35, "12 · 总结与预告", "通关自检清单 · 分层刷题 · 下讲预告")
+    s = M.make_slide(40, "12 · 总结与预告", "通关自检清单 · 分层刷题 · 下讲预告")
     with s.group("s35-l", bounds=Rect(64, 152, 520, 326)) as g:
         by = M.card_with_badge(g, 64, 152, 520, 326, "√", "学完必须能默写", tone="mint", accent_top="#10B981")
         C.add_bullets_in(g, 88, by + 8, 472, [
@@ -326,7 +329,7 @@ def slide_35_hw_next() -> None:
         C.add_arrow_in(g, 824, 537, 874, 537, color="#8B5CF6", width=2.8)
         C.add_flow_node_in(g, 884, 498, 332, 78, "第 39 讲（下一站）", subtitle="0-1 Trie 与位运算综合", tone="violet")
     C.add_callout(s, "s35-call", 64, 598, 1152, 56, "CinnamoFan · C++ 算法竞赛课程 —— 下讲走进高位贪心「往相反树枝钻」的 0-1 Trie 世界！", tone="violet", size=19.0)
-    M.save_slide(s, 35, "hw_next")
+    M.save_slide(s, 40, "hw_next")
 
 
 def build_part3() -> None:
@@ -336,31 +339,31 @@ def build_part3() -> None:
     slide_24_p2607_stmt()
     slide_25_cycle_trace()
     _code_slide(
-        26, "1/5", "P2607 源码：成对前向星 tot = 1", 1, 15, [5, 6, 8, 9],
+        30, "1/5", "P2607 源码：成对前向星 tot = 1", 1, 14, [5, 6, 8, 9],
         "关键细节", ["第 5 行：**`tot = 1`**（不是 `0`！）", "第 6 行：`dp[][2]` 全开 `ll`", "第 9 行：`add()` 无须 `-1` 哨兵"],
         "为何不调 memset(-1)？", "`head[]` 全局默认 0 作为结束哨兵，省去初始化且边号刚好从 `2` 开始（`2 ^ 1 = 3`）。",
         "记住：成对存边 `2,3 / 4,5` 永远从 **`tot = 1`** 起步！", "mint",
     )
     _code_slide(
-        27, "2/5", "P2607 源码：findCycle() 揪出唯一环边", 16, 30, [19, 21, 25, 27, 29],
+        31, "2/5", "P2607 源码：findCycle() 揪出唯一环边", 15, 30, [20, 23, 27, 29],
         "防二元环关键", ["第 20 行：**`i == (inEdge ^ 1)`**", "只跳过刚刚走过来的反向边", "遇 `vis[v]` 即记录 `(rt1, rt2, banEdge)`"],
         "会不会找到同一条边两次？", "会！但正反两次记录的是同一条环边，只覆盖一次毫无副作用。",
         "如果把 `inEdge ^ 1` 错写成 `v == fa`，二元环测试用例立即阵亡！", "amber",
     )
     _code_slide(
-        28, "3/5", "P2607 源码：dfs() 屏蔽环边跑独立集", 31, 45, [35, 36, 39, 43, 44],
+        32, "3/5", "P2607 源码：dfs() 屏蔽环边跑独立集", 33, 46, [35, 36, 39, 43, 44],
         "树形独立集", ["第 35–36 行：每次覆盖式初始化", "第 39 行：屏蔽 `banEdge` 与 `^ 1`", "第 43–44 行：经典不选/选转移"],
         "为何两个方向都要屏蔽？", "因为无向边存成一对编号，从 `rt1` 看是 `banEdge`，从 `rt2` 看则是 `banEdge ^ 1`！",
         "少屏蔽 `banEdge ^ 1` 会让第二次 `dfs(rt2)` 悄悄穿回环里死循环！", "pink",
     )
     _code_slide(
-        29, "4/5", "P2607 源码：建图与森林外层枚举", 46, 60, [56, 57, 60],
+        33, "4/5", "P2607 源码：建图与森林外层枚举", 47, 60, [56, 57, 60],
         "建图核对", ["第 56–57 行：双向 `add(i, x)`", "第 60 行：外层枚举 `1..n`", "已访问连通块立刻 `continue`"],
         "单向输入为何建无向边？", "「`i` 恨 `x`」意味着 `(i, x)` 二者**相互排斥**，对称关系必须建无向边！",
         "漏扫非连通块会直接丢掉其余环的战斗力！", "sky",
     )
     _code_slide(
-        30, "5/5", "P2607 源码：两次 DP 取较大值与验收", 61, 74, [64, 65, 67, 69, 70],
+        34, "5/5", "P2607 源码：两次 DP 取较大值与验收", 61, 74, [64, 65, 67, 69, 70],
         "最后 14 行收官", ["先 `findCycle(i, 0)` 定环边", "以 `rt1`、`rt2` 各跑一次取 `dp[][0]`", "累加 `max(best1, best2)`"],
         "实测验收结果", "3 节点环样例 → **`30`** √\n2 节点二元环样例 → **`25`** √\n`g++-15 -Wall -Wextra -Werror` 零警告！",
         "基环树森林模板 74 行满血 AC！接下来做全讲横评与避坑。", "mint",

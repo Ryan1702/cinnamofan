@@ -52,7 +52,7 @@ def build_part3() -> None:
         C.add_card_in(g, 858, 192, 324, 126, tone="amber", radius=14, border_w=1.4)
         g.text(1020, 204, 280, spans=C.parse_spans("连边方向（务必看清!）", size=17.0, color="#B45309", bold=True), size=17.0, align="center", valign="middle", box_h=24, leading=1.0)
         M.rim_line(g, 922, 272, 26, 1118, 272, 26, color="#10B981", width=3.0)
-        M.pill_in(g, 1020, 246, "w", w=42, h=24, tone="white", border="#10B981", text_color="#047857", size=16.5)
+        M.pill_in(g, 1020, 246, "w", w=42, h=26, tone="white", border="#10B981", text_color="#047857", size=16.5)
         C.add_graph_node_in(g, 922, 272, 26, "u", tone="white", size=20)
         C.add_graph_node_in(g, 1118, 272, 26, "v", tone="mint", size=20)
         M.rim_line(g, 802, 255, 0, 856, 255, 0, color="#F59E0B", width=2.8)
@@ -146,8 +146,8 @@ def build_part3() -> None:
         # Negative cycle 2 <-> 3
         M.rim_line(g, 936, 368, 26, 1106, 368, 26, color="#E86CA0", width=2.5, curve=42)
         M.rim_line(g, 1106, 368, 26, 936, 368, 26, color="#E86CA0", width=2.5, curve=42)
-        M.pill_in(g, 1021, 336, "-1", w=38, h=22, tone="pink", border="#E86CA0", text_color="#BE2E6B", size=16)
-        M.pill_in(g, 1021, 404, "-1", w=38, h=22, tone="pink", border="#E86CA0", text_color="#BE2E6B", size=16)
+        M.pill_in(g, 1021, 336, "-1", w=42, h=26, tone="pink", border="#E86CA0", text_color="#BE2E6B", size=16)
+        M.pill_in(g, 1021, 404, "-1", w=42, h=26, tone="pink", border="#E86CA0", text_color="#BE2E6B", size=16)
         C.add_graph_node_in(g, sx, sy, 26, "0", tone="violet", size=20)
         C.add_graph_node_in(g, 766, 368, 26, "1", tone="sky", size=20)
         C.add_graph_node_in(g, 936, 368, 26, "2", tone="pink", size=20)
@@ -171,11 +171,11 @@ def build_part3() -> None:
         nr = 32.0
         # Super source edges 0 -> 1, 2, 3 (weight 0, dashed violet)
         M.rim_line(g, p0[0], p0[1], nr, p1[0], p1[1], nr, color="#8B5CF6", width=2.2, dash="6,4")
-        M.pill_in(g, 390, 248, "0", w=36, h=22, tone="violet", border="#8B5CF6", text_color="#6D28D9", size=16)
+        M.pill_in(g, 390, 248, "0", w=40, h=26, tone="violet", border="#8B5CF6", text_color="#6D28D9", size=16)
         M.rim_line(g, p0[0], p0[1], nr, p2[0], p2[1], nr, color="#8B5CF6", width=1.9, dash="6,4", curve=-32)
-        M.pill_in(g, 355, 342, "0", w=36, h=22, tone="violet", border="#8B5CF6", text_color="#6D28D9", size=16)
+        M.pill_in(g, 355, 342, "0", w=40, h=26, tone="violet", border="#8B5CF6", text_color="#6D28D9", size=16)
         M.rim_line(g, p0[0], p0[1], nr, p3[0], p3[1], nr, color="#8B5CF6", width=2.2, dash="6,4")
-        M.pill_in(g, 184, 370, "0", w=36, h=22, tone="violet", border="#8B5CF6", text_color="#6D28D9", size=16)
+        M.pill_in(g, 184, 370, "0", w=40, h=26, tone="violet", border="#8B5CF6", text_color="#6D28D9", size=16)
         # Constraint edges:
         # 2 -> 1 (w=3)
         M.rim_line(g, p2[0], p2[1], nr, p1[0], p1[1], nr, color="#2563EB", width=2.8)
@@ -257,9 +257,9 @@ def build_part3() -> None:
                 M.rim_line(g, cxs[i], 280, 28, cxs[i + 1], 280, 28, color="#94A3B8", width=2.4, dash="5,4")
             else:
                 M.rim_line(g, cxs[i], 280, 28, cxs[i + 1], 280, 28, color=C.PRIMARY, width=2.6)
-        M.pill_in(g, 236, 250, "边 1", w=52, h=22, tone="sky", border=C.PRIMARY, text_color="#2563EB", size=16)
-        M.pill_in(g, 408, 250, "边 2", w=52, h=22, tone="sky", border=C.PRIMARY, text_color="#2563EB", size=16)
-        M.pill_in(g, 924, 250, "边 n", w=52, h=22, tone="sky", border=C.PRIMARY, text_color="#2563EB", size=16)
+        M.pill_in(g, 236, 250, "边 1", w=54, h=26, tone="sky", border=C.PRIMARY, text_color="#2563EB", size=16)
+        M.pill_in(g, 408, 250, "边 2", w=54, h=26, tone="sky", border=C.PRIMARY, text_color="#2563EB", size=16)
+        M.pill_in(g, 924, 250, "边 n", w=54, h=26, tone="sky", border=C.PRIMARY, text_color="#2563EB", size=16)
         for i, lbl in enumerate(labels):
             C.add_graph_node_in(g, cxs[i], 280, 28, lbl, tone="violet" if i == 0 else ("slate" if i == 3 else "sky"), size=18)
         # Red extra edge n+1 wrapping back -> pigeonhole!
@@ -335,7 +335,7 @@ def build_part3() -> None:
     )
     M.code_walk_slide(
         45, "p5960_code_3", "04 · P5960 代码实现", "P5960 源码 (3/5)：SPFA 松弛与 n + 1 判负环",
-        M.P5960_CODE[31:50], 32, "p5960.cpp", [40, 42, 43, 44, 45],
+        M.P5960_CODE[31:45], 32, "p5960.cpp", [40, 42, 43, 44, 45],
         "1", "mint", "核心松弛与负环判断",
         [
             "L40：边权可负，严格按 `<` 执行最短路松弛",
@@ -353,7 +353,7 @@ def build_part3() -> None:
     )
     M.code_walk_slide(
         46, "p5960_code_4", "04 · P5960 代码实现", "P5960 源码 (4/5)：SPFA 结尾与加边主函数",
-        M.P5960_CODE[50:68], 51, "p5960.cpp", [54, 65, 66],
+        M.P5960_CODE[45:61], 46, "p5960.cpp", [54, 56, 61],
         "1", "mint", "核心建图方向（全讲最易错!）",
         [
             "L64：`c1 c2 y` 即 `x_{c1}-x_{c2}<=y`",
@@ -369,24 +369,24 @@ def build_part3() -> None:
         "自检一秒法：把 `add(u, v, w)` 默念成 **`dis[v] <= dis[u] + w`**，移项即 **`x_{v} - x_{u} <= w`**！",
         "mint", size_px=17.0, line_h_px=24.2,
     )
-    M.code_walk_slide(
-        47, "p5960_code_5", "04 · P5960 代码实现", "P5960 源码 (5/5)：超级源点与结果输出",
-        M.P5960_CODE[68:78], 69, "p5960.cpp", [69, 70, 71, 72, 75],
-        "1", "mint", "收尾三件事",
-        [
-            "L69–L70：超级源点 `0` 连向 `1..n`（权 `0`）",
-            "L71–L72：`!spfa(0)` 直接输出 `NO`",
-            "L75–L76：空格分隔输出 `dis[1..n]`，末尾换行",
-        ],
-        "√", "sky", "实测验收结果",
-        [
-            "样例 `3 3` → `0 -2 0`（回代 3 式全满足）",
-            "负环 & 非连通负环 → 均正确输出 `NO`",
-            "等式 `x_{1}-x_{2}=5` → `0 -5`（0 警告 0 错误）",
-        ],
-        "提醒：`init()` 必须在读入与加边之前调用！所有 `for` 循环结束显式 `return 0;`。",
-        "sky", size_px=17.5, line_h_px=30.0,
+    s = M.base_content(47, "04 · P5960 代码实现", "P5960 源码 (5/5)：超级源点与结果输出")
+    C.add_code_box(
+        s, "p5960-c5-l", 64, 148, 564, M.P5960_CODE[61:70],
+        title="p5960.cpp (L62-L70)", hl_lines=[66, 69, 70],
+        size_px=17.0, line_h_px=27.0, head_h=34.0, pad_y=10.0, start_ln=62,
     )
+    C.add_code_box(
+        s, "p5960-c5-r", 652, 148, 564, M.P5960_CODE[70:78],
+        title="p5960.cpp (L71-L78)", hl_lines=[71, 75],
+        size_px=17.0, line_h_px=27.0, head_h=34.0, pad_y=10.0, start_ln=71,
+    )
+    with s.group("p5960-c5-notes", bounds=C.Rect(64, 466, 1152, 118)) as g:
+        C.add_card_in(g, 64, 466, 564, 118, tone="mint", radius=14, accent_left="#10B981")
+        C.add_rich_text_in(g, 88, 480, 516, "L66 **`add(c2, c1, y);`**（减数 → 被减数）；\nL69–L70 超级源点 `0` 连向 `1..n`（权 `0`），`!spfa(0)` 判 `NO`。", size=17.5, color=C.TEXT, leading=1.42)
+        C.add_card_in(g, 652, 466, 564, 118, tone="sky", radius=14, accent_left=C.PRIMARY)
+        C.add_rich_text_in(g, 676, 480, 516, "实测验收：样例 `3 3` → `0 -2 0`（回代 3 式全满足）；\n负环 & 非连通负环均输出 `NO`（0 警告 0 错误）。", size=17.5, color=C.TEXT, leading=1.42)
+    C.add_callout(s, "p5960-c5-tip", 64, 598, 1152, 54, "提醒：`init()` 必须在读入与加边之前调用！所有 `for` 循环结束显式 `return 0;`。", tone="sky", size=18.5)
+    M.save_slide(s, 47, "p5960_code_5")
 
     # ------------------------------------------------------------------ 48 Diff Constraints Practice
     s = M.base_content(48, "04 · 差分约束系统", "举一反三：前缀和区间与经典实战题")

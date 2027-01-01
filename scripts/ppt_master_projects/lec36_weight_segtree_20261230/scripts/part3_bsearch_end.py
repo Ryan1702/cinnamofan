@@ -58,9 +58,9 @@ def slide_33_outer_vs_intree() -> None:
             g, 64, 152, 1152, 224,
             headers=["规模 n, q", "外层二分 + 区间查 O(q log^{2} n)", "线段树上二分 O(q log n)", "实测加速比"],
             rows=[
-                ["1 × 10^{5}", "约 2.9 × 10^{7} 次访问", "约 1.7 × 10^{6} 次访问", "≈ 17× 更快"],
-                ["2 × 10^{5}", "约 6.4 × 10^{7} 次访问（擦边）", "约 3.6 × 10^{6} 次访问", "≈ 18× 更快"],
-                ["5 × 10^{5}", "约 1.8 × 10^{8} 次访问（必 TLE）", "约 9.5 × 10^{6} 次访问", "≈ 19× 更快"],
+                ["1 × 10^{5}", "约 2.9 × 10^{7} 次访问", "约 1.7 × 10^{6} 次访问", "约 17× 更快"],
+                ["2 × 10^{5}", "约 6.4 × 10^{7} 次访问（擦边）", "约 3.6 × 10^{6} 次访问", "约 18× 更快"],
+                ["5 × 10^{5}", "约 1.8 × 10^{8} 次访问（必 TLE）", "约 9.5 × 10^{6} 次访问", "约 19× 更快"],
             ],
             col_widths=[1.8, 3.3, 3.1, 1.8],
             header_size=18.5,
@@ -96,9 +96,9 @@ def slide_34_firstge_proof() -> None:
             "int firstGe(int u, int l, int r, int L, int R, int x)",
             "{",
             "    if (mx[u] < x)",
-            "        return -1; // 整块最大值都不够，整棵剪掉！",
+            "        return -1;",
             "    if (l == r)",
-            "        return l;  // 走到叶子，必有 L ≤ l ≤ R",
+            "        return l;",
             "    int mid = (l + r) >> 1, ret = -1;",
             "    if (L <= mid)",
             "        ret = firstGe(u << 1, l, mid, L, R, x);",
@@ -107,7 +107,7 @@ def slide_34_firstge_proof() -> None:
             "    return ret;",
             "}",
         ],
-        title="firstGe.cpp", hl_lines=[3, 4, 8, 10], size_px=17.5, line_h_px=26.5,
+        title="firstGe.cpp", hl_lines=[4, 6, 9, 11], size_px=17.5, line_h_px=26.5,
     )
     with s.group("s34-r", bounds=Rect(746, 152, 470, 426)) as g:
         C.add_card_in(g, 746, 152, 470, 258, tone="white", radius=16, accent_top="#10B981")
@@ -226,8 +226,8 @@ def slide_38_bsearch_code2() -> None:
 def slide_39_bsearch_code3() -> None:
     s = M.make_slide(40, "11 · 母题三代码 (3/5)", "线段树二分源码：firstGe 核心实现")
     C.add_code_box(
-        s, "s39-code", 64, 150, 692, M.SEG_BSEARCH_CODE[30:46],
-        title="segBSearch.cpp (L31-46)", hl_lines=[35, 37, 39, 43, 44], size_px=17.5, line_h_px=23.2, head_h=34, pad_y=10, start_ln=31,
+        s, "s39-code", 64, 150, 692, M.SEG_BSEARCH_CODE[34:47],
+        title="segBSearch.cpp (L35-47)", hl_lines=[37, 38, 40, 43, 45], size_px=17.5, line_h_px=24.5, head_h=34, pad_y=10, start_ln=35,
     )
     with s.group("s39-r", bounds=Rect(776, 150, 440, 434)) as g:
         C.add_card_in(g, 776, 150, 440, 224, tone="white", radius=16, accent_top="#8B5CF6")
@@ -247,8 +247,8 @@ def slide_39_bsearch_code3() -> None:
 def slide_40_bsearch_code4() -> None:
     s = M.make_slide(41, "11 · 母题三代码 (4/5)", "线段树二分源码：main 读入与建树")
     C.add_code_box(
-        s, "s40-code", 64, 150, 680, M.SEG_BSEARCH_CODE[46:60],
-        title="segBSearch.cpp (L47-60)", hl_lines=[55, 56, 59], size_px=17.5, line_h_px=25.5, head_h=34, pad_y=10, start_ln=47,
+        s, "s40-code", 64, 150, 680, M.SEG_BSEARCH_CODE[47:60],
+        title="segBSearch.cpp (L48-60)", hl_lines=[55, 56, 59], size_px=17.5, line_h_px=25.5, head_h=34, pad_y=10, start_ln=48,
     )
     with s.group("s40-r", bounds=Rect(764, 150, 452, 434)) as g:
         C.add_card_in(g, 764, 150, 452, 224, tone="white", radius=16, accent_top=C.PRIMARY)

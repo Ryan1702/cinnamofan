@@ -8,7 +8,7 @@ from svg_slide import Rect
 
 
 def _slide_23_state_tbl() -> None:
-    s = M.make_slide(29, "07 · 选型对照", "五大经典数位 DP 状态设计对照表")
+    s = M.make_slide(32, "07 · 选型对照", "五大经典数位 DP 状态设计对照表")
     with s.group("s29-tbl", bounds=Rect(64, 152, 1152, 424)) as g:
         C.add_card_in(g, 64, 152, 1152, 424, tone="white", radius=16, accent_top=C.PRIMARY)
         C.add_table_in(
@@ -27,11 +27,11 @@ def _slide_23_state_tbl() -> None:
             row_tones=["sky", "mint", "violet", "amber", "slate"],
         )
     C.add_callout(s, "s29-call", 64, 594, 1152, 58, "规律一眼看清：**只有当 `0` 会破坏计数或破坏合法性时，才需要 `lead` 参数！**", tone="sky", size=18.5)
-    M.save_slide(s, 29, "state_tbl")
+    M.save_slide(s, 32, "state_tbl")
 
 
 def _slide_24_pitfalls1() -> None:
-    s = M.make_slide(30, "08 · 避坑指南", "数位 DP 高频易错点（1/2）")
+    s = M.make_slide(33, "08 · 避坑指南", "数位 DP 高频易错点（1/2）")
     with s.group("s30-rows", bounds=Rect(64, 148, 1152, 438)) as g:
         C.add_pitfall_row_in(
             g, 64, 148, 1152, 138, "1", "受限状态（lim = 1）也写入 dp 数组",
@@ -61,11 +61,11 @@ def _slide_24_pitfalls1() -> None:
             ],
         )
     C.add_callout(s, "s30-call", 64, 598, 1152, 54, "尤其坑 #3：如果某状态答案刚好是 `0`，用 `0` 判未访问会让记忆化**完全退化为指数级 TLE**！", tone="pink", size=18.0)
-    M.save_slide(s, 30, "pitfalls1")
+    M.save_slide(s, 33, "pitfalls1")
 
 
 def _slide_25_pitfalls2() -> None:
-    s = M.make_slide(31, "08 · 避坑指南", "数位 DP 高频易错点（2/2）")
+    s = M.make_slide(34, "08 · 避坑指南", "数位 DP 高频易错点（2/2）")
     with s.group("s31-rows", bounds=Rect(64, 148, 1152, 438)) as g:
         C.add_pitfall_row_in(
             g, 64, 148, 1152, 138, "4", "差分边界 L = 0 或固定位长 L - 1 降位",
@@ -95,17 +95,17 @@ def _slide_25_pitfalls2() -> None:
             ],
         )
     C.add_callout(s, "s31-call", 64, 598, 1152, 54, "交题前自检三步：**① `L = min` 边界 ② 小区间暴力对拍 ③ 极限 `R` 防 `int` 溢出！**", tone="amber", size=18.0)
-    M.save_slide(s, 31, "pitfalls2")
+    M.save_slide(s, 34, "pitfalls2")
 
 
 def _slide_26_dp_sizing() -> None:
-    s = M.make_slide(32, "09 · 工程技巧", "如何估算 dp 数组大小与时间复杂度？")
+    s = M.make_slide(35, "09 · 工程技巧", "如何估算 dp 数组大小与时间复杂度？")
     with s.group("s32-l", bounds=Rect(64, 152, 560, 424)) as g:
         by = M.card_with_badge(g, 64, 152, 560, 424, "1", "万能公式：状态数 × 转移数", tone="sky", accent_top=C.PRIMARY)
         C.add_bullets_in(g, 88, by + 10, 512, [
             "**总状态数** = `len × |state|`（例如 `19 × 10 = 190`）。",
             "**单状态转移** = 进制 `B`（十进制就是 `10`，二进制就是 `2`）。",
-            "**总运算量** ≈ `len × |state| × B`。",
+            "**总运算量** 约 `len × |state| × B`。",
             "提示：记住**不要把 `lim` 和 `lead` 当数组下标**，几乎所有题都只在 `!lim && !lead` 时缓存！",
         ], size=17.8, space_after=14)
         C.add_card_in(g, 88, 452, 512, 100, tone="sky", radius=12)
@@ -119,13 +119,13 @@ def _slide_26_dp_sizing() -> None:
             "如果 `dp` 超过 `10^{7}`，说明**你多存了可以合并或提前剪枝的维度**！",
         ], size=17.8, bullet_color=C.TONES["violet"]["strong"], space_after=15)
         C.add_card_in(g, 680, 452, 512, 100, tone="mint", radius=12)
-        C.add_rich_text_in(g, 702, 470, 468, "**多测不清空的加速奇迹**\n`T = 10^{5}` 组询问 × 19 位 ≈ `10^{7}` 次运算，\n**只要不 `memset(dp)` 就能稳过！**", size=16.8, bold=True, color=C.TONES["mint"]["text"], leading=1.36)
+        C.add_rich_text_in(g, 702, 470, 468, "**多测不清空的加速奇迹**\n`T = 10^{5}` 组询问 × 19 位 约 `10^{7}` 次运算，\n**只要不 `memset(dp)` 就能稳过！**", size=16.8, bold=True, color=C.TONES["mint"]["text"], leading=1.36)
     C.add_callout(s, "s32-call", 64, 594, 1152, 58, "记住：多测题如果 `T` 很大（如 `10^{4}`+），**把 `memset(dp, -1)` 放进 `while (T--)` 几乎必定 TLE！**", tone="pink", size=18.0)
-    M.save_slide(s, 32, "dp_sizing")
+    M.save_slide(s, 35, "dp_sizing")
 
 
 def _slide_27_cheatsheet() -> None:
-    s = M.make_slide(33, "10 · 速查卡片", "第 48 讲数位 DP 核心口诀一页速查")
+    s = M.make_slide(36, "10 · 速查卡片", "第 48 讲数位 DP 核心口诀一页速查")
     items = [
         ("差分公式", "solve(R) - solve(L - 1)", "sky"),
         ("免减 1 妙招", "solve(R) - solve(L) + check(L)", "mint"),
@@ -145,11 +145,11 @@ def _slide_27_cheatsheet() -> None:
             C.add_rich_text_in(g, x + 22, y + 14, cw - 44, ttl, size=17.5, bold=True, color=C.TONES[tn]["text"], leading=1.0)
             C.add_rich_text_in(g, x + 22, y + 48, cw - 44, eq, size=18.0, bold=True, color=C.TEXT, leading=1.0)
     C.add_callout(s, "s33-call", 64, 600, 1152, 52, "把这 8 行背进肌肉记忆：考场写任意数位 DP 基本 5 分钟一遍过！", tone="sky", size=18.0)
-    M.save_slide(s, 33, "cheatsheet")
+    M.save_slide(s, 36, "cheatsheet")
 
 
 def _slide_28_summary() -> None:
-    s = M.make_slide(34, "10 · 总结清单", "第 48 讲通关自检清单（6 条必会）")
+    s = M.make_slide(38, "10 · 总结清单", "第 48 讲通关自检清单（6 条必会）")
     items = [
         ("1", "能画出数位 Trie 复用直觉", "清楚解释为什么只有 `!lim && !lead` 才能读写 `dp[]`。", "sky"),
         ("2", "能默写四参记忆化 dfs 骨架", "包括终点、查表、`up`、转移、回写 5 个部件。", "mint"),
@@ -166,11 +166,11 @@ def _slide_28_summary() -> None:
             by = M.card_with_badge(g, x, y, cw, ch, num, ttl, tone=tn, accent_left=C.TONES[tn]["strong"], title_size=19.5)
             C.add_rich_text_in(g, x + 22, by + 2, cw - 44, desc, size=16.5, color=C.TEXT_SUB, leading=1.34)
     C.add_callout(s, "s34-call", 64, 596, 1152, 56, "自测目标：合上课件，独立 30 分钟内完成 **P2602 + P2657 + P4124** 三连 AC！", tone="mint", size=18.5)
-    M.save_slide(s, 34, "summary")
+    M.save_slide(s, 38, "summary")
 
 
 def _slide_29_homework() -> None:
-    s = M.make_slide(35, "11 · 精选训练", "课后分级刷题单（数位 DP 实战阶梯）")
+    s = M.make_slide(39, "11 · 精选训练", "课后分级刷题单（数位 DP 实战阶梯）")
     with s.group("s35-tbl", bounds=Rect(64, 152, 1152, 424)) as g:
         C.add_card_in(g, 64, 152, 1152, 424, tone="white", radius=16, accent_top=C.PRIMARY)
         C.add_table_in(
@@ -189,11 +189,11 @@ def _slide_29_homework() -> None:
             row_tones=["mint", "sky", "violet", "sky", "amber"],
         )
     C.add_callout(s, "s35-call", 64, 594, 1152, 58, "加练挑战：**CF 628D《Magic Numbers》**（大整数字符串 + 免减 1 + 模余数，完美验收！）。", tone="sky", size=18.5)
-    M.save_slide(s, 35, "homework")
+    M.save_slide(s, 39, "homework")
 
 
 def _slide_30_next() -> None:
-    s = M.make_slide(36, "11 · 结语与预告", "掌握数位的拆解，下一讲进阶组合计数三巨头")
+    s = M.make_slide(40, "11 · 结语与预告", "掌握数位的拆解，下一讲进阶组合计数三巨头")
     with s.group("s36-main", bounds=Rect(64, 168, 1152, 404)) as g:
         C.add_card_in(g, 64, 168, 550, 404, tone="white", radius=18, accent_top=C.PRIMARY)
         C.add_rich_text_in(g, 92, 198, 494, "本讲核心收获回顾", size=23.0, bold=True, color=C.PRIMARY_DARK, leading=1.0)
@@ -216,7 +216,40 @@ def _slide_30_next() -> None:
         ], size=18.5, bullet_color=C.TONES["violet"]["strong"], space_after=14)
         M.pill_tag(g, 941, 514, 260, 46, "敬请期待 · Lecture 49", tone="violet", size=17.5)
     C.add_callout(s, "s36-call", 64, 594, 1152, 58, "CinnamoFan · C++ 算法竞赛课程：把抽象的计数变成清晰的字典树，代码自然水到渠成！", tone="mint", size=18.5)
-    M.save_slide(s, 36, "next_lec")
+    M.save_slide(s, 40, "next_lec")
+
+
+def _slide_27b_digit_dp_pipeline() -> None:
+    s = M.make_slide(37, "09 · 万能流水线", "数位 DP 四步盲打流水线")
+    stages = [
+        ("1", "区间差分", "sky", ["求 `[L, R]` 合法数", "转 `solve(R) - solve(L-1)`", "特判 `x <= 0` 或位数", "防止 `L = 0` 下溢"]),
+        ("2", "拆位进数组", "mint", ["`dig[++len] = x % B;`", "`x /= B;` 倒序拆位", "从最高位 `len` 往下搜", "十进制 `B = 10`"]),
+        ("3", "设计最小状态", "violet", ["只保留影响未来的信息", "如 `pre / cnt / sum / mod`", "禁把无用历史塞进 `dp`", "算清数组维度乘积"]),
+        ("4", "记忆化 DFS", "amber", ["读写条件**完全一致**", "`!lim && !lead`", "出口 `pos == 0` 判合法", "规则不变只清空 1 次"]),
+    ]
+    cw, ch, gap = 264.0, 260.0, 32.0
+    for i, (num, ttl, tn, items) in enumerate(stages):
+        x = 64.0 + i * (cw + gap)
+        with s.group(f"s37f-c{i}", bounds=Rect(x, 170, cw, ch)) as g:
+            by = M.card_with_badge(g, x, 170, cw, ch, num, ttl, tone=tn, accent_top=C.TONES[tn]["strong"], title_size=19.0)
+            C.add_bullets_in(g, x + 16, by + 12, cw - 32, items, size=16.0, bullet_color=C.TONES[tn]["strong"], space_after=14)
+        if i < 3:
+            with s.group(f"s37f-arr{i}", bounds=Rect(x + cw, 284, gap, 32)) as ga:
+                C.add_arrow_in(ga, x + cw + 4, 300, x + cw + gap - 4, 300, color=C.PRIMARY, width=2.8)
+    invs = [
+        ("铁律 1", "读写 dp 必须同为 !lim && !lead", "mint"),
+        ("铁律 2", "多测规则变或未入维参数必清空", "pink"),
+        ("铁律 3", "大答案一律开 long long", "sky"),
+    ]
+    bw, bgap = 368.0, 24.0
+    for i, (k, txt, tn) in enumerate(invs):
+        bx = 64.0 + i * (bw + bgap)
+        with s.group(f"s37f-inv{i}", bounds=Rect(bx, 456, bw, 102)) as g:
+            C.add_card_in(g, bx, 456, bw, 102, tone=tn, radius=14)
+            C.add_rich_text_in(g, bx + 18, 474, bw - 36, k, size=17.5, bold=True, color=C.TONES[tn]["text"], align="center", leading=1.0)
+            C.add_rich_text_in(g, bx + 18, 510, bw - 36, txt, size=16.0, color=C.TEXT, align="center", leading=1.2)
+    C.add_callout(s, "s37f-call", 64, 594, 1152, 58, "背熟这 4 步流水线，95% 的数位 DP 考场 6 分钟就能稳定一遍 AC！", tone="sky", size=18.0)
+    M.save_slide(s, 37, "digit_dp_pipeline")
 
 
 def build_part3() -> None:
@@ -225,6 +258,7 @@ def build_part3() -> None:
     _slide_25_pitfalls2()
     _slide_26_dp_sizing()
     _slide_27_cheatsheet()
+    _slide_27b_digit_dp_pipeline()
     _slide_28_summary()
     _slide_29_homework()
     _slide_30_next()

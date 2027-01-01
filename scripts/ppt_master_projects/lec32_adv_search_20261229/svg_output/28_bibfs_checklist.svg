@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">03 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">母题二</tspan><tspan fill="#2563EB" font-weight="bold"> P1379</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">双向</tspan><tspan fill="#1B3550" font-weight="bold"> BFS </tspan><tspan fill="#1B3550" font-weight="bold">适用边界与考场</tspan><tspan fill="#1B3550" font-weight="bold"> 4 </tspan><tspan fill="#1B3550" font-weight="bold">项自检清单</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="chk-1" data-pptx-bounds="64 154 564 198">
+    <rect x="64" y="154" width="564" height="198" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="166" width="5" height="174" rx="2.5" fill="#4A90E2" stroke="none" />
+    <circle cx="106" cy="196" r="18" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="106" y="202.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="106" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="138" y="204.25" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="138" dy="0"><tspan fill="#1B3550" font-weight="bold">起点终点均已知</tspan></tspan></text>
+    <text x="88" y="252.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan fill="#526A85">若题目只问“走到任意一个满足条件的格”，</tspan></tspan><tspan x="88" dy="27.55" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">终点不唯一时难以反向初始化队列。</tspan></tspan></text>
+  </g>
+  <g id="chk-2" data-pptx-bounds="652 154 564 198">
+    <rect x="652" y="154" width="564" height="198" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="652" y="166" width="5" height="174" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <circle cx="694" cy="196" r="18" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="694" y="202.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="694" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">2</tspan></tspan></text>
+    <text x="726" y="204.25" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="726" dy="0"><tspan fill="#1B3550" font-weight="bold">状态转移可逆</tspan></tspan></text>
+    <text x="676" y="252.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan fill="#526A85">反向边必须容易构造（如交换、加减、</tspan></tspan><tspan x="676" dy="27.55" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">字符串变换规则对称或已知逆规则）。</tspan></tspan></text>
+  </g>
+  <g id="chk-3" data-pptx-bounds="64 374 564 198">
+    <rect x="64" y="374" width="564" height="198" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="386" width="5" height="174" rx="2.5" fill="#F59E0B" stroke="none" />
+    <circle cx="106" cy="416" r="18" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
+    <text x="106" y="422.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="106" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">3</tspan></tspan></text>
+    <text x="138" y="424.25" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="138" dy="0"><tspan fill="#1B3550" font-weight="bold">无权图</tspan><tspan fill="#1B3550" font-weight="bold"> / </tspan><tspan fill="#1B3550" font-weight="bold">边权为</tspan><tspan fill="#1B3550" font-weight="bold"> 1</tspan></tspan></text>
+    <text x="88" y="472.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan fill="#526A85">边权不等时不能仅靠整层首碰即停，</tspan></tspan><tspan x="88" dy="27.55" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">需要升级成双向</tspan><tspan fill="#526A85"> Dijkstra </tspan><tspan fill="#526A85">或</tspan><tspan fill="#526A85"> A*</tspan><tspan fill="#526A85">。</tspan></tspan></text>
+  </g>
+  <g id="chk-4" data-pptx-bounds="652 374 564 198">
+    <rect x="652" y="374" width="564" height="198" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="652" y="386" width="5" height="174" rx="2.5" fill="#10B981" stroke="none" />
+    <circle cx="694" cy="416" r="18" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="694" y="422.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="694" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">4</tspan></tspan></text>
+    <text x="726" y="424.25" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="726" dy="0"><tspan fill="#1B3550" font-weight="bold">边界特判不遗漏</tspan></tspan></text>
+    <text x="676" y="472.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan fill="#526A85">必查</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5">st == ed</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">直接返回</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5">0</tspan><tspan fill="#526A85">；</tspan></tspan><tspan x="676" dy="27.55" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">若多测，每次务必清空</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5">qa, qb, dis, vis</tspan><tspan fill="#526A85">！</tspan></tspan></text>
+  </g>
+  <g id="chk-co" data-pptx-bounds="64 594 1152 56">
+    <rect x="64" y="594" width="1152" height="56" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="40" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="628.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">顺便记住：如果</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">n</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">个字符串规则允许</tspan><tspan fill="#2563EB" font-weight="bold">单向替换</tspan><tspan fill="#2563EB" font-weight="bold">（如</tspan><tspan fill="#2563EB" font-weight="bold"> P1032 </tspan><tspan fill="#2563EB" font-weight="bold">字串变换），反向只需把规则</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">(A </tspan><tspan fill="#2563EB" font-size="18" font-weight="bold">→</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold"> B)</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">倒写成</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">(B </tspan><tspan fill="#2563EB" font-size="18" font-weight="bold">→</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold"> A)</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">即可！</tspan></tspan></text>
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 32 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">28 / 51</tspan></tspan></text>
+  </g>
+</svg>

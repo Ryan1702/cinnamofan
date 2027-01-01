@@ -1,9 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
   <defs>
     <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
-      <path d="M 0 0 L 10 5 L 0 10 z" fill="#F497BE" />
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#CBD5E1" />
     </marker>
     <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#F497BE" />
+    </marker>
+    <marker id="marker-3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
       <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
     </marker>
   </defs>
@@ -34,42 +37,42 @@
     <rect x="98" y="458" width="104" height="36" rx="18" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
     <text x="150" y="482.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="150" dy="0"><tspan fill="#047857" font-weight="bold">第</tspan><tspan fill="#047857" font-weight="bold"> 1 </tspan><tspan fill="#047857" font-weight="bold">层</tspan></tspan></text>
     <line x1="274" y1="278" x2="421" y2="278" fill="none" stroke="#94A3B8" stroke-width="2" stroke-opacity="1" />
-    <rect x="330.5" y="267" width="34" height="22" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
-    <text x="347.5" y="283.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="347.5" dy="0"><tspan fill="#64748B" font-weight="bold">5</tspan></tspan></text>
+    <rect x="329.5" y="243" width="36" height="26" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+    <text x="347.5" y="262" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="347.5" dy="0"><tspan fill="#64748B" font-weight="bold">5</tspan></tspan></text>
     <line x1="469" y1="278" x2="616" y2="278" fill="none" stroke="#94A3B8" stroke-width="2" stroke-opacity="1" />
-    <rect x="525.5" y="267" width="34" height="22" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
-    <text x="542.5" y="283.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="542.5" dy="0"><tspan fill="#64748B" font-weight="bold">5</tspan></tspan></text>
+    <rect x="524.5" y="243" width="36" height="26" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+    <text x="542.5" y="262" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="542.5" dy="0"><tspan fill="#64748B" font-weight="bold">5</tspan></tspan></text>
     <line x1="664" y1="278" x2="811" y2="278" fill="none" stroke="#94A3B8" stroke-width="2" stroke-opacity="1" />
-    <rect x="713.5" y="267" width="48" height="22" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
-    <text x="737.5" y="283.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="737.5" dy="0"><tspan fill="#64748B" font-weight="bold">3/5</tspan></tspan></text>
+    <rect x="713.5" y="243" width="48" height="26" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+    <text x="737.5" y="262" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="737.5" dy="0"><tspan fill="#64748B" font-weight="bold">3/5</tspan></tspan></text>
     <line x1="859" y1="278" x2="1006" y2="278" fill="none" stroke="#94A3B8" stroke-width="2" stroke-opacity="1" />
-    <rect x="915.5" y="267" width="34" height="22" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
-    <text x="932.5" y="283.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="932.5" dy="0"><tspan fill="#64748B" font-weight="bold">5</tspan></tspan></text>
-    <path fill="none" stroke="#CBD5E1" stroke-width="1.8" d="M 273.1 284.4 Q 445.0 332.0 616.9 284.4" />
-    <rect x="422" y="297.202549" width="46" height="22" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
-    <text x="445" y="313.602549" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="445" dy="0"><tspan fill="#64748B" font-weight="bold">100</tspan></tspan></text>
+    <rect x="914.5" y="243" width="36" height="26" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+    <text x="932.5" y="262" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="932.5" dy="0"><tspan fill="#64748B" font-weight="bold">5</tspan></tspan></text>
+    <path fill="none" stroke="#CBD5E1" stroke-width="1.8" marker-end="url(#marker-1)" d="M 272.3 286.9 Q 445.0 356.0 615.9 287.7" />
+    <rect x="475.53576165" y="349" width="46" height="26" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+    <text x="498.53576165" y="368" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="498.53576165" dy="0"><tspan fill="#64748B" font-weight="bold">100</tspan></tspan></text>
     <line x1="274" y1="476" x2="421" y2="476" fill="none" stroke="#94A3B8" stroke-width="2" stroke-opacity="1" />
-    <rect x="330.5" y="465" width="34" height="22" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
-    <text x="347.5" y="481.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="347.5" dy="0"><tspan fill="#64748B" font-weight="bold">5</tspan></tspan></text>
+    <rect x="329.5" y="441" width="36" height="26" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+    <text x="347.5" y="460" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="347.5" dy="0"><tspan fill="#64748B" font-weight="bold">5</tspan></tspan></text>
     <line x1="469" y1="476" x2="616" y2="476" fill="none" stroke="#94A3B8" stroke-width="2" stroke-opacity="1" />
-    <rect x="525.5" y="465" width="34" height="22" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
-    <text x="542.5" y="481.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="542.5" dy="0"><tspan fill="#64748B" font-weight="bold">5</tspan></tspan></text>
-    <path fill="none" stroke="#CBD5E1" stroke-width="1.8" d="M 273.1 469.6 Q 445.0 422.0 616.9 469.6" />
-    <rect x="422" y="434.797451" width="46" height="22" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
-    <text x="445" y="451.197451" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="445" dy="0"><tspan fill="#64748B" font-weight="bold">100</tspan></tspan></text>
-    <line x1="266.84052581" y1="295.09961082" x2="426.75609704" y2="457.47542161" fill="none" stroke="#F497BE" stroke-width="1.7" stroke-dasharray="5 4" stroke-opacity="1" marker-end="url(#marker-1)" />
-    <line x1="461.84052581" y1="295.09961082" x2="621.75609704" y2="457.47542161" fill="none" stroke="#F497BE" stroke-width="1.7" stroke-dasharray="5 4" stroke-opacity="1" marker-end="url(#marker-1)" />
-    <line x1="656.84052581" y1="295.09961082" x2="816.75609704" y2="457.47542161" fill="none" stroke="#F497BE" stroke-width="1.7" stroke-dasharray="5 4" stroke-opacity="1" marker-end="url(#marker-1)" />
-    <line x1="851.84052581" y1="295.09961082" x2="1011.75609704" y2="457.47542161" fill="none" stroke="#F497BE" stroke-width="1.7" stroke-dasharray="5 4" stroke-opacity="1" marker-end="url(#marker-1)" />
-    <line x1="271.40000246" y1="288.86461663" x2="616.816664" y2="464.22999865" fill="none" stroke="#10B981" stroke-width="3.4" stroke-dasharray="7 4" stroke-opacity="1" marker-end="url(#marker-2)" />
-    <rect x="386.10833323" y="359.54730764" width="92" height="26" rx="13" fill="#ECFDF5" stroke="#10B981" stroke-width="1.3" />
-    <text x="432.10833323" y="378.54730764" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="432.10833323" dy="0"><tspan fill="#047857" font-weight="bold">免</tspan><tspan fill="#047857" font-weight="bold"> 100</tspan><tspan fill="#047857" font-weight="bold">→</tspan><tspan fill="#047857" font-weight="bold">0</tspan></tspan></text>
-    <line x1="664" y1="476" x2="809" y2="476" fill="none" stroke="#10B981" stroke-width="3.4" stroke-opacity="1" marker-end="url(#marker-2)" />
-    <rect x="719.5" y="464" width="34" height="24" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="1.3" />
-    <text x="736.5" y="482" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="736.5" dy="0"><tspan fill="#047857" font-weight="bold">3</tspan></tspan></text>
-    <line x1="859" y1="476" x2="1004" y2="476" fill="none" stroke="#10B981" stroke-width="3.4" stroke-opacity="1" marker-end="url(#marker-2)" />
-    <rect x="914.5" y="464" width="34" height="24" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="1.3" />
-    <text x="931.5" y="482" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="931.5" dy="0"><tspan fill="#047857" font-weight="bold">5</tspan></tspan></text>
+    <rect x="524.5" y="441" width="36" height="26" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+    <text x="542.5" y="460" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="542.5" dy="0"><tspan fill="#64748B" font-weight="bold">5</tspan></tspan></text>
+    <path fill="none" stroke="#CBD5E1" stroke-width="1.8" marker-end="url(#marker-1)" d="M 272.3 467.1 Q 445.0 398.0 615.9 466.3" />
+    <rect x="261.53576165" y="381" width="46" height="26" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+    <text x="284.53576165" y="400" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="284.53576165" dy="0"><tspan fill="#64748B" font-weight="bold">100</tspan></tspan></text>
+    <line x1="266.84052581" y1="295.09961082" x2="426.75609704" y2="457.47542161" fill="none" stroke="#F497BE" stroke-width="1.7" stroke-dasharray="5 4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <line x1="461.84052581" y1="295.09961082" x2="621.75609704" y2="457.47542161" fill="none" stroke="#F497BE" stroke-width="1.7" stroke-dasharray="5 4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <line x1="656.84052581" y1="295.09961082" x2="816.75609704" y2="457.47542161" fill="none" stroke="#F497BE" stroke-width="1.7" stroke-dasharray="5 4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <line x1="851.84052581" y1="295.09961082" x2="1011.75609704" y2="457.47542161" fill="none" stroke="#F497BE" stroke-width="1.7" stroke-dasharray="5 4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <line x1="271.40000246" y1="288.86461663" x2="616.816664" y2="464.22999865" fill="none" stroke="#10B981" stroke-width="3.4" stroke-dasharray="7 4" stroke-opacity="1" marker-end="url(#marker-3)" />
+    <rect x="324.10833323" y="373.54730764" width="92" height="26" rx="13" fill="#ECFDF5" stroke="#10B981" stroke-width="1.3" />
+    <text x="370.10833323" y="392.54730764" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="370.10833323" dy="0"><tspan fill="#047857" font-weight="bold">免</tspan><tspan fill="#047857" font-weight="bold"> 100</tspan><tspan fill="#047857" font-weight="bold">→</tspan><tspan fill="#047857" font-weight="bold">0</tspan></tspan></text>
+    <line x1="664" y1="476" x2="809" y2="476" fill="none" stroke="#10B981" stroke-width="3.4" stroke-opacity="1" marker-end="url(#marker-3)" />
+    <rect x="718.5" y="439" width="36" height="26" rx="13" fill="#ECFDF5" stroke="#10B981" stroke-width="1.3" />
+    <text x="736.5" y="458" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="736.5" dy="0"><tspan fill="#047857" font-weight="bold">3</tspan></tspan></text>
+    <line x1="859" y1="476" x2="1004" y2="476" fill="none" stroke="#10B981" stroke-width="3.4" stroke-opacity="1" marker-end="url(#marker-3)" />
+    <rect x="913.5" y="439" width="36" height="26" rx="13" fill="#ECFDF5" stroke="#10B981" stroke-width="1.3" />
+    <text x="931.5" y="458" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="931.5" dy="0"><tspan fill="#047857" font-weight="bold">5</tspan></tspan></text>
     <circle cx="250" cy="278" r="24" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
     <text x="250" y="284" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="250" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">0,0</tspan></tspan></text>
     <circle cx="250" cy="476" r="24" fill="#FFFFFF" stroke="#4A90E2" stroke-width="2.2" />

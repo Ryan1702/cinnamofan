@@ -31,8 +31,8 @@
     <line x1="424" y1="266" x2="604" y2="310" fill="none" stroke="#8B5CF6" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-1)" />
     <line x1="604" y1="362" x2="504" y2="408" fill="none" stroke="#8B5CF6" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-1)" />
     <line x1="604" y1="362" x2="690" y2="410" fill="none" stroke="#CBD5E1" stroke-width="1.8" stroke-dasharray="5 4" stroke-opacity="1" />
-    <line x1="504" y1="460" x2="424" y2="501" fill="none" stroke="#CBD5E1" stroke-width="1.8" stroke-dasharray="5 4" stroke-opacity="1" />
-    <line x1="504" y1="460" x2="582" y2="499" fill="none" stroke="#10B981" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <line x1="504" y1="460" x2="424" y2="496" fill="none" stroke="#CBD5E1" stroke-width="1.8" stroke-dasharray="5 4" stroke-opacity="1" />
+    <line x1="504" y1="460" x2="582" y2="496" fill="none" stroke="#10B981" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-2)" />
     <rect x="360" y="214" width="128" height="52" rx="10" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.1" />
     <text x="424" y="237.56" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="424" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">id=1 cnt=1</tspan></tspan></text>
     <text x="424" y="258.84" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="424" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">[1, 8]</tspan></tspan></text>
@@ -48,12 +48,12 @@
     <rect x="632" y="410" width="116" height="48" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2.1" stroke-dasharray="5 4" />
     <text x="690" y="432.44" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="690" dy="0"><tspan fill="#8FA3B8" font-weight="bold">空</tspan><tspan font-family="Menlo" fill="#8FA3B8" font-weight="bold"> (rs=0)</tspan></tspan></text>
     <text x="690" y="450.96" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="690" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">[7, 8]</tspan></tspan></text>
-    <rect x="367" y="501" width="114" height="46" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2.1" stroke-dasharray="5 4" />
-    <text x="424" y="522.88" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="424" dy="0"><tspan fill="#8FA3B8" font-weight="bold">空</tspan><tspan font-family="Menlo" fill="#8FA3B8" font-weight="bold"> (0)</tspan></tspan></text>
-    <text x="424" y="540.02" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="424" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">[5, 5]</tspan></tspan></text>
-    <rect x="518" y="499" width="128" height="50" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2.1" />
-    <text x="582" y="522" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="582" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">id=4 cnt=1</tspan></tspan></text>
-    <text x="582" y="541.9" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="582" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">[6, 6]</tspan></tspan></text>
+    <rect x="367" y="496" width="114" height="52" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2.1" stroke-dasharray="5 4" />
+    <text x="424" y="519.56" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="424" dy="0"><tspan fill="#8FA3B8" font-weight="bold">空</tspan><tspan font-family="Menlo" fill="#8FA3B8" font-weight="bold"> (0)</tspan></tspan></text>
+    <text x="424" y="540.84" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="424" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">[5, 5]</tspan></tspan></text>
+    <rect x="518" y="496" width="128" height="52" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2.1" />
+    <text x="582" y="519.56" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="582" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">id=4 cnt=1</tspan></tspan></text>
+    <text x="582" y="540.84" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="582" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">[6, 6]</tspan></tspan></text>
   </g>
   <g id="s18-pool" data-pptx-bounds="804 150 412 424">
     <rect x="804" y="150" width="412" height="424" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
@@ -97,6 +97,6 @@
   <g id="s18-call" data-pptx-bounds="64 596 1152 56">
     <rect x="64" y="596" width="1152" height="56" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
     <rect x="64" y="604" width="5" height="40" rx="2.5" fill="#4A90E2" stroke="none" />
-    <text x="642" y="631.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">空间估算铁律：单次修改最多新增</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5" font-weight="bold">⌈log</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5" font-weight="bold" baseline-shift="sub">2</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5" font-weight="bold"> V⌉ + 1</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">个节点，</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5" font-weight="bold">V = 10</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5" font-weight="bold" baseline-shift="super">9</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">时每次约</tspan><tspan fill="#2563EB" font-weight="bold"> 31 </tspan><tspan fill="#2563EB" font-weight="bold">个节点。</tspan></tspan></text>
+    <text x="642" y="631.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">空间估算铁律：单次修改最多新增</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5" font-weight="bold">ceil(log</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5" font-weight="bold" baseline-shift="sub">2</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5" font-weight="bold"> V) + 1</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">个节点，</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5" font-weight="bold">V = 10</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5" font-weight="bold" baseline-shift="super">9</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">时每次约</tspan><tspan fill="#2563EB" font-weight="bold"> 31 </tspan><tspan fill="#2563EB" font-weight="bold">个节点。</tspan></tspan></text>
   </g>
 </svg>

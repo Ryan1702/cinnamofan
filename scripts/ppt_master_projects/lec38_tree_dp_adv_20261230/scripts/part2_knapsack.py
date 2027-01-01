@@ -9,7 +9,7 @@ from svg_slide import Rect
 
 def _code_slide(page: int, part: str, title: str, start: int, end: int, hl: list[int], c1t: str, c1b: list[str], c2t: str, c2txt: str, callout: str, tone: str = "violet") -> None:
     s = M.make_slide(page, f"06 · 母题二代码 ({part})", title)
-    wide = (page == 18)
+    wide = (page == 21)
     cw = 796 if wide else 686
     rx = cw + 84
     rw = 1216 - rx
@@ -30,7 +30,7 @@ def _code_slide(page: int, part: str, title: str, start: int, end: int, hl: list
 
 
 def slide_13_p2014_motiv() -> None:
-    s = M.make_slide(13, "05 · 树上背包", "洛谷 P2014《选课》：有先修依赖的背包问题")
+    s = M.make_slide(15, "05 · 树上背包", "洛谷 P2014《选课》：有先修依赖的背包问题")
     with s.group("s13-l", bounds=Rect(64, 152, 560, 422)) as g:
         by = M.card_with_badge(g, 64, 152, 560, 422, "题", "题目描述与约束", tone="violet", accent_top="#8B5CF6")
         C.add_bullets_in(g, 88, by + 10, 512, [
@@ -66,11 +66,11 @@ def slide_13_p2014_motiv() -> None:
         M.draw_graph(g, nodes, edges, r=20.0, size=17.5)
         M.pill_tag(g, 936, 540, 312, 28, "虚根必选 → 总容量改为 m + 1", tone="amber", size=16.0)
     C.add_callout(s, "s13-call", 64, 598, 1152, 56, "关键技巧：给 `0` 号虚根赋学分 `w[0] = 0` 且必选，最后答案直接输出 **`dp[0][m + 1]`**！", tone="violet", size=19.0)
-    M.save_slide(s, 13, "p2014_motiv")
+    M.save_slide(s, 15, "p2014_motiv")
 
 
 def slide_14_dp_def() -> None:
-    s = M.make_slide(14, "05 · 树上背包", "状态定义与转移方程：把每个儿子当成一组物品")
+    s = M.make_slide(16, "05 · 树上背包", "状态定义与转移方程：把每个儿子当成一组物品")
     with s.group("s14-top", bounds=Rect(64, 152, 1152, 128)) as g:
         C.add_card_in(g, 64, 152, 1152, 128, tone="sky", radius=16, accent_left=C.PRIMARY)
         C.add_rich_text_in(g, 92, 170, 1096, "状态定义：`dp[u][k]` = 在 **`u` 的子树中**、**必选 `u` 自身**、恰好选 `k` 门课的最大总学分", size=20.0, bold=True, color=C.PRIMARY_DARK, leading=1.0)
@@ -90,18 +90,18 @@ def slide_14_dp_def() -> None:
             "彻底杜绝同层污染，且逻辑比倒序枚举更直观！",
         ], size=18.0, bullet_color="#10B981", space_after=12)
     C.add_callout(s, "s14-call", 64, 598, 1152, 56, "特别注意：`i` 必须从 **`1`** 开始（保证必选根 `u`），而 `j` 从 **`0`** 开始（允许整棵子树 `v` 一门都不选）！", tone="amber", size=18.5)
-    M.save_slide(s, 14, "dp_def")
+    M.save_slide(s, 16, "dp_def")
 
 
 def slide_15_complexity_proof() -> None:
-    s = M.make_slide(15, "05 · 严谨证明", "树上背包复杂度：为什么严格卡上下界就是 O(n m)？")
+    s = M.make_slide(17, "05 · 严谨证明", "树上背包复杂度：为什么严格卡上下界就是 O(n m)？")
     with s.group("s15-diag", bounds=Rect(64, 152, 560, 422)) as g:
         C.add_card_in(g, 64, 152, 560, 422, tone="white", radius=16, accent_top="#10B981")
         C.add_chip_in(g, 88, 172, 308, 32, "每对点只在 LCA 处配对 1 次", tone="mint", size=16.0)
         nodes = {
             "u": (344, 248, "LCA", "amber"),
-            "p": (214, 336, "已并", "sky"),
-            "v": (474, 336, "儿子v", "violet"),
+            "p": (214, 336, "A", "sky"),
+            "v": (474, 336, "v", "violet"),
             "x": (154, 434, "x", "sky"),
             "x2": (274, 434, "·", "sky"),
             "y": (424, 434, "·", "violet"),
@@ -127,11 +127,11 @@ def slide_15_complexity_proof() -> None:
         C.add_rich_text_in(g, 682, 392, 508, "√ 严格卡死上下界：真 O(n m)", size=20.0, bold=True, color="#047857", leading=1.0)
         C.add_rich_text_in(g, 682, 434, 508, "`i <= min(m + 1, siz[u])`\n`j <= min(m + 1, siz[v])` 且 `i + j <= m + 1`\n• 若 `m = n`：全局总配对数 `= C(n, 2) = O(n^{2})`\n• 一般 `m`：任意 DFS 序中距离 `≤ m` 点对数 **`≤ O(n m)`**！", size=17.5, color=C.TEXT, leading=1.35)
     C.add_callout(s, "s15-call", 64, 598, 1152, 56, "特别提醒：**先算完本轮 `tmp[]` 再执行 `siz[u] += siz[v]`**！提前加会让 `limU` 虚胖而退化 TLE！", tone="pink", size=18.5)
-    M.save_slide(s, 15, "complexity_proof")
+    M.save_slide(s, 17, "complexity_proof")
 
 
 def slide_16_p2014_trace() -> None:
-    s = M.make_slide(16, "05 · 样例手推", "P2014 样例核对（n = 7, m = 4 → 容量 5）")
+    s = M.make_slide(19, "05 · 样例手推", "P2014 样例核对（n = 7, m = 4 → 容量 5）")
     with s.group("s16-tbl", bounds=Rect(64, 152, 1152, 294)) as g:
         C.add_table_in(
             g, 64, 152, 1152, 294,
@@ -153,11 +153,11 @@ def slide_16_p2014_trace() -> None:
         C.add_rich_text_in(g, 90, 486, 1100, "验算最优解：`{3(4分), 2(1分), 7(2分), 6(6分)}` — 满足先修 `0→3`、`0→2→7→6`，总课数 `4`，总学分 `4+1+2+6 = 13` √！", size=18.5, bold=True, color="#047857", leading=1.3)
         C.add_rich_text_in(g, 90, 534, 1100, "（加上虚根 `0` 共选 `4 + 1 = 5` 个节点，因此答案在 **`dp[0][m + 1] = dp[0][5]`**！）", size=17.5, color=C.TEXT_SUB, leading=1.0)
     C.add_callout(s, "s16-call", 64, 598, 1152, 56, "顺便思考：如果题面还允许「负学分课程」怎么办？必须把 `dp[][]` 初始化为 `-INF` 并判可达！", tone="sky", size=18.5)
-    M.save_slide(s, 16, "p2014_trace")
+    M.save_slide(s, 19, "p2014_trace")
 
 
 def slide_20_knapsack_note() -> None:
-    s = M.make_slide(20, "06 · 进阶视野", "树上背包另一派写法：DFS 序跳子树（防卡常数）")
+    s = M.make_slide(23, "06 · 进阶视野", "树上背包另一派写法：DFS 序跳子树（防卡常数）")
     with s.group("s20-l", bounds=Rect(64, 152, 560, 422)) as g:
         C.add_card_in(g, 64, 152, 560, 422, tone="white", radius=16, accent_top="#8B5CF6")
         C.add_chip_in(g, 88, 174, 240, 32, "传统合并写法（本讲）", tone="violet", size=16.0)
@@ -167,6 +167,8 @@ def slide_20_knapsack_note() -> None:
             "能轻松通过 `n, m ≤ 3000` 绝大多数赛题",
             "推荐 NOIP / ICPC 常规树背包首选！",
         ], size=18.5, bullet_color="#8B5CF6", space_after=14)
+        C.add_card_in(g, 88, 464, 512, 82, tone="violet", radius=12)
+        C.add_rich_text_in(g, 108, 464, 472, "推荐场景：首选合并写法，逻辑最直觉、\n写完只需核对 `tmp[]` 与 `siz[u] += siz[v]`。", size=17.0, bold=True, color="#6D28D9", align="center", valign="middle", box_h=82, leading=1.35)
     with s.group("s20-r", bounds=Rect(656, 152, 560, 422)) as g:
         C.add_card_in(g, 656, 152, 560, 422, tone="white", radius=16, accent_top=C.PRIMARY)
         C.add_chip_in(g, 680, 174, 260, 32, "DFS 序写法（第 44 讲伏笔）", tone="sky", size=16.0)
@@ -176,8 +178,10 @@ def slide_20_knapsack_note() -> None:
             "不选 `u` → 直接跳过整棵子树 `i + siz[u]`！",
             "彻底干掉 `tmp[]` 和三维递归栈，常数极小",
         ], size=18.5, bullet_color=C.PRIMARY, space_after=14)
+        C.add_card_in(g, 680, 464, 512, 82, tone="sky", radius=12)
+        C.add_rich_text_in(g, 700, 464, 472, "进阶场景：若遇到 `n, m = 5000` 极端卡常，\n改用 DFS 序倒推可提速约 **2–3 倍**！", size=17.0, bold=True, color=C.PRIMARY_DARK, align="center", valign="middle", box_h=82, leading=1.35)
     C.add_callout(s, "s20-call", 64, 598, 1152, 56, "先掌握透本讲合并写法，等第 44 讲学完 DFS 序再回头看「不选跳子树」，会有豁然开朗之感！", tone="sky", size=18.5)
-    M.save_slide(s, 20, "knapsack_note")
+    M.save_slide(s, 23, "knapsack_note")
 
 
 def build_part2() -> None:
@@ -186,19 +190,19 @@ def build_part2() -> None:
     slide_15_complexity_proof()
     slide_16_p2014_trace()
     _code_slide(
-        17, "1/3", "P2014 源码：声明与树上背包循环上下界", 1, 15, [5, 9, 10, 15],
+        20, "1/3", "P2014 源码：声明与树上背包循环上下界", 1, 15, [5, 9, 10, 15],
         "严格初始化", ["第 9–10 行：仅自己占 1 门课", "第 15–16 行：卡死 `limU` / `limV`", "防 `m` 过大时无意义空转"],
         "为何用 vector 存图？", "`n ≤ 300` 且是有向先修树（父 → 子），`vector<int> g[]` 最清爽，甚至无需判 `fa`！",
         "注意第 15–16 行：`limU` 与 `limV` 必须在 `siz[u] += siz[v]` 之前计算。", "violet",
     )
     _code_slide(
-        18, "2/3", "P2014 源码：tmp[] 防污染与状态转移", 16, 30, [16, 19, 20, 22, 23, 26],
+        21, "2/3", "P2014 源码：tmp[] 防污染与状态转移", 16, 29, [19, 20, 22, 23, 26],
         "核心转移 6 行", ["第 18–19 行：清空 `tmp[1..lim]`", "第 20 行：`i` 从 `1` 起保必选 `u`", "第 22 行：`j` 从 `0` 起容不选 `v`"],
         "防遗漏提示", "合并完 `tmp[]` 必须立刻拷回 `dp[u][1..lim]`，并更新 **`siz[u] += siz[v]`**！",
         "如果把 `tmp[]` 初始化漏掉，上一轮残留的较大旧值会污染本轮。", "sky",
     )
     _code_slide(
-        19, "3/3", "P2014 源码：虚根 0 建树与主函数验收", 31, 44, [37, 38, 41, 42],
+        22, "3/3", "P2014 源码：虚根 0 建树与主函数验收", 30, 44, [37, 38, 41, 42],
         "虚根 0 天然生效", ["无先修课 `k = 0` 直接 `g[0].push_back(i)`", "`w[0]` 全局默认 `0`", "答案取 `dp[0][m + 1]`"],
         "实测验收结果", "官方 7 课选 4 样例 → **`13`** √\n`g++-15 -Wall -Wextra -Werror` 零警告！",
         "仅 44 行就写出严格 `O(n m)` 的树上依赖背包满分模板！", "mint",

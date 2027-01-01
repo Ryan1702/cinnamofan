@@ -16,7 +16,7 @@ import cinnamo_svg as C  # noqa: E402
 from svg_slide import Group, Slide  # noqa: E402
 
 OUT = PROJ / "svg_output"
-TOTAL = 32
+TOTAL = 40
 FOOTER_LABEL = "CinnamoFan · C++ 算法竞赛课程 · 第 39 讲"
 
 P10471_CODE = [
@@ -297,6 +297,15 @@ def draw_labeled_tree(
             cjk_n = sum(1 for ch in bl if ord(ch) > 127)
             asc_n = len(bl) - cjk_n
             pill_w = max(34.0, cjk_n * 17.5 + asc_n * 10.5 + 18.0)
+            if r > 20.0:
+                if dx < -1.0:
+                    mx -= pill_w * 0.95
+                    my -= 10.0
+                elif dx > 1.0:
+                    mx += pill_w * 0.95
+                    my -= 10.0
+                else:
+                    mx += pill_w * 0.72
             pill_tag(g, mx, my, pill_w, pill_h, bl, tone="mint" if is_hl else "white", size=16.0)
     for nid, (cx, cy, lbl, tn) in nodes.items():
         C.add_graph_node_in(g, cx, cy, r, lbl, tone=tn, size=size)

@@ -193,10 +193,10 @@ def build_part1() -> None:
         C.add_graph_node_in(g, 490, 224, 26, "2", tone="mint", size=20)
         C.add_graph_node_in(g, 490, 336, 26, "1", tone="slate", size=20)
         C.add_graph_node_in(g, 790, 276, 26, "3", tone="sky", size=20)
-        M.pill_in(g, 336, 232, "100 (免费!)", w=116, h=28, tone="mint", border="#10B981", text_color="#047857", size=16)
-        M.pill_in(g, 642, 232, "1", w=46, h=28, tone="mint", border="#10B981", text_color="#047857", size=16)
-        M.pill_in(g, 336, 326, "5", w=46, h=28, tone="white", border="#94A3B8", text_color="#475569", size=16)
-        M.pill_in(g, 642, 326, "5", w=46, h=28, tone="white", border="#94A3B8", text_color="#475569", size=16)
+        M.pill_in(g, 336, 218, "100 (免费!)", w=116, h=28, tone="mint", border="#10B981", text_color="#047857", size=16)
+        M.pill_in(g, 642, 206, "1", w=46, h=28, tone="mint", border="#10B981", text_color="#047857", size=16)
+        M.pill_in(g, 336, 344, "5", w=46, h=28, tone="white", border="#94A3B8", text_color="#475569", size=16)
+        M.pill_in(g, 642, 344, "5", w=46, h=28, tone="white", border="#94A3B8", text_color="#475569", size=16)
         # Summary badges on right
         C.add_callout_in(g, 868, 206, 320, 72, "错误贪心（先求最短路）\n`0→1→3` 总价 10，减 5 = **5**", tone="pink", size=16.5)
         C.add_callout_in(g, 868, 294, 320, 72, "真正最优（免掉最重边）\n`0→2→3` 免 100 留 1 = **1**", tone="mint", size=16.5)
@@ -219,24 +219,25 @@ def build_part1() -> None:
     with s.group("layer-card", bounds=C.Rect(64, 146, 1152, 434)) as g:
         C.add_card_in(g, 64, 146, 1152, 434, tone="white", radius=16, accent_top=C.PRIMARY)
         layer_ys = [232.0, 366.0, 500.0]
-        xs = [350.0, 620.0, 890.0]
+        xs = [340.0, 600.0, 860.0]
         layer_tones = ["sky", "violet", "mint"]
         layer_labels = ["第 0 层：已免费 0 次", "第 1 层：已免费 1 次", "第 2 层：已免费 2 次"]
         # Z-layer 1: soft layer background bands
         for li, ly in enumerate(layer_ys):
             tn = C.TONES[layer_tones[li]]
-            g.rect(86, ly - 52, 1084, 102, rx=14, fill=tn["fill"], stroke=tn["border"], stroke_width=1.2)
+            g.rect(86, ly - 52, 856, 102, rx=14, fill=tn["fill"], stroke=tn["border"], stroke_width=1.2)
             C.add_chip_in(g, 104, ly - 18, 186, 36, layer_labels[li], tone="white", size=16.0)
         # Z-layer 2: same-layer edges (solid, bidirectional) & cross-layer free edges (dashed pink, downward)
         # Cross-layer first so same-layer & nodes sit cleanly
         for li in range(2):
             y1, y2 = layer_ys[li], layer_ys[li + 1]
+            gy_mid = (y1 + y2) / 2.0
             # 0 -> 1' (free)
             mx, my = M.rim_line(g, xs[0], y1, 24, xs[1], y2, 24, color="#E86CA0", width=2.4, dash="6,4")
-            M.pill_in(g, mx - 28, my - 4, "w=0", w=46, h=22, tone="pink", border="#E86CA0", text_color="#BE2E6B", size=16)
+            M.pill_in(g, mx - 58, gy_mid, "w=0", w=48, h=26, tone="pink", border="#E86CA0", text_color="#BE2E6B", size=16)
             # 1 -> 2' (free)
             mx2, my2 = M.rim_line(g, xs[1], y1, 24, xs[2], y2, 24, color="#E86CA0", width=2.4, dash="6,4")
-            M.pill_in(g, mx2 + 28, my2 - 4, "w=0", w=46, h=22, tone="pink", border="#E86CA0", text_color="#BE2E6B", size=16)
+            M.pill_in(g, mx2 + 58, gy_mid, "w=0", w=48, h=26, tone="pink", border="#E86CA0", text_color="#BE2E6B", size=16)
             # 1 -> 0' (reverse free example subtle dashed)
             M.rim_line(g, xs[1], y1, 24, xs[0], y2, 24, color="#F497BE", width=1.6, dash="4,4")
             M.rim_line(g, xs[2], y1, 24, xs[1], y2, 24, color="#F497BE", width=1.6, dash="4,4")
@@ -244,17 +245,17 @@ def build_part1() -> None:
         for li, ly in enumerate(layer_ys):
             col = C.TONES[layer_tones[li]]["strong"]
             m1x, m1y = M.rim_line(g, xs[0], ly, 24, xs[1], ly, 24, color=col, width=2.6, arrow=False)
-            M.pill_in(g, m1x, m1y, "w=5", w=48, h=24, tone="white", border=col, text_color=C.TONES[layer_tones[li]]["text"], size=16)
+            M.pill_in(g, m1x, m1y - 22, "w=5", w=48, h=26, tone="white", border=col, text_color=C.TONES[layer_tones[li]]["text"], size=16)
             m2x, m2y = M.rim_line(g, xs[1], ly, 24, xs[2], ly, 24, color=col, width=2.6, arrow=False)
-            M.pill_in(g, m2x, m2y, "w=4", w=48, h=24, tone="white", border=col, text_color=C.TONES[layer_tones[li]]["text"], size=16)
+            M.pill_in(g, m2x, m2y - 22, "w=4", w=48, h=26, tone="white", border=col, text_color=C.TONES[layer_tones[li]]["text"], size=16)
             # Top arc 0 -- 2 (w=12), curved cleanly above middle node (1, li)
-            ax, ay = M.rim_line(g, xs[0], ly, 24, xs[2], ly, 24, color=col, width=1.9, arrow=False, curve=-76)
-            M.pill_in(g, ax, ay, "w=12", w=54, h=20, tone="white", border=col, text_color=C.TONES[layer_tones[li]]["text"], size=16)
+            ax, ay = M.rim_line(g, xs[0], ly, 24, xs[2], ly, 24, color=col, width=1.9, arrow=True, curve=-76)
+            M.pill_in(g, ax, ay - 20, "w=12", w=54, h=26, tone="white", border=col, text_color=C.TONES[layer_tones[li]]["text"], size=16)
         # Z-layer 3: Nodes
         for li, ly in enumerate(layer_ys):
             for ni, nx in enumerate(xs):
-                lbl = f"({ni},{li})"
-                C.add_graph_node_in(g, nx, ly, 24, lbl, tone="white", size=16)
+                lbl = str(ni)
+                C.add_graph_node_in(g, nx, ly, 24, lbl, tone="white", size=17)
         # Right legend box
         C.add_card_in(g, 956, 186, 194, 344, tone="white", radius=12, border_w=1.3)
         g.text(974, 200, 158, spans=C.parse_spans("图例说明", size=18.5, color=C.TEXT, bold=True), size=18.5, leading=1.0)
@@ -314,11 +315,11 @@ def build_part1() -> None:
                 if ly == y1 and (a, b) in ((2, 3), (3, 4)):
                     continue
                 mx, my = M.rim_line(g, xs[a], ly, 24, xs[b], ly, 24, color="#94A3B8", width=2.0, arrow=False)
-                M.pill_in(g, mx, my, wlbl, w=48 if "/" in wlbl else 34, h=22, tone="white", border="#CBD5E1", text_color="#64748B", size=16)
+                M.pill_in(g, mx, my - 22, wlbl, w=48 if "/" in wlbl else 36, h=26, tone="white", border="#CBD5E1", text_color="#64748B", size=16)
             # Long arc 0-2 (w=100)
-            curve = 54 if ly == y0 else -54
-            ax, ay = M.rim_line(g, xs[0], ly, 24, xs[2], ly, 24, color="#CBD5E1", width=1.8, arrow=False, curve=curve)
-            M.pill_in(g, ax, ay, "100", w=46, h=22, tone="white", border="#CBD5E1", text_color="#64748B", size=16)
+            curve = 78 if ly == y0 else -78
+            ax, ay = M.rim_line(g, xs[0], ly, 24, xs[2], ly, 24, color="#CBD5E1", width=1.8, arrow=True, curve=curve)
+            M.pill_in(g, (ax + 54) if ly == y0 else (ax - 160), 362 if ly == y0 else 394, "100", w=46, h=26, tone="white", border="#CBD5E1", text_color="#64748B", size=16)
 
         # Key cross-layer non-optimal free edges (subtle)
         M.rim_line(g, xs[0], y0, 24, xs[1], y1, 24, color="#F497BE", width=1.7, dash="5,4")
@@ -328,11 +329,11 @@ def build_part1() -> None:
 
         # OPTIMAL PATH: (0,0) --[0, free]--> (2,1) --[3]--> (3,1) --[5]--> (4,1)
         ox, oy = M.rim_line(g, xs[0], y0, 24, xs[2], y1, 24, color="#10B981", width=3.4, dash="7,4")
-        M.pill_in(g, ox - 12, oy - 4, "免 100→0", w=92, h=26, tone="mint", border="#10B981", text_color="#047857", size=16)
+        M.pill_in(g, ox - 74, oy + 10, "免 100→0", w=92, h=26, tone="mint", border="#10B981", text_color="#047857", size=16)
         m23x, m23y = M.rim_line(g, xs[2], y1, 24, xs[3], y1, 24, color="#10B981", width=3.4)
-        M.pill_in(g, m23x, m23y, "3", w=34, h=24, tone="mint", border="#10B981", text_color="#047857", size=16)
+        M.pill_in(g, m23x, m23y - 24, "3", w=36, h=26, tone="mint", border="#10B981", text_color="#047857", size=16)
         m34x, m34y = M.rim_line(g, xs[3], y1, 24, xs[4], y1, 24, color="#10B981", width=3.4)
-        M.pill_in(g, m34x, m34y, "5", w=34, h=24, tone="mint", border="#10B981", text_color="#047857", size=16)
+        M.pill_in(g, m34x, m34y - 24, "5", w=36, h=26, tone="mint", border="#10B981", text_color="#047857", size=16)
 
         # Nodes
         for i in range(5):
@@ -435,13 +436,13 @@ def build_part1() -> None:
 
     # ------------------------------------------------------------------ 13-17 P4568 Code (5 slides, verbatim 71 lines)
     M.code_walk_slide(
-        13, "p4568_code_1", "02 · P4568 代码实现", "P4568 源码 (1/5)：结构体与二维状态数组",
-        M.P4568_CODE[0:17], 1, "p4568.cpp", [2, 3, 10, 12, 13, 15],
+        13, "p4568_code_1", "02 · P4568 代码实现", "P4568 源码 (1/5)：结构体与状态字段",
+        M.P4568_CODE[0:12], 1, "p4568.cpp", [2, 3, 10, 12],
         "1", "sky", "关键定义解析",
         [
             "L2–L3：`Maxn = 10000`, `Maxk = 10`",
             "L6–L9：`node` 存原图邻接边 `(to, w)`",
-            "L13–L16：重载 `<` 实现**小根堆**（`d` 小优先）",
+            "L10–L12：`state` 存 `(u, used, d)` 三元组",
         ],
         "!", "amber", "风格与安全提醒",
         [
@@ -449,12 +450,12 @@ def build_part1() -> None:
             "不用 `auto [..]`，结构体字段一目了然",
             "`Maxk + 5` 预留缓冲，防越界访问",
         ],
-        "小根堆口诀：`priority_queue` 默认是大根堆，`operator <` 里写 **`return d > o.d;`** 才能让最小花费浮顶！",
-        "sky", size_px=17.0, line_h_px=25.0,
+        "小根堆口诀：`priority_queue` 默认是大根堆，下一页 `operator <` 写 **`return d > o.d;`**！",
+        "sky", size_px=17.5, line_h_px=28.0,
     )
     M.code_walk_slide(
-        14, "p4568_code_2", "02 · P4568 代码实现", "P4568 源码 (2/5)：全局数组与 Dijkstra 初始化",
-        M.P4568_CODE[17:32], 18, "p4568.cpp", [19, 20, 24, 27, 28],
+        14, "p4568_code_2", "02 · P4568 代码实现", "P4568 源码 (2/5)：比较器与 Dijkstra 初始化",
+        M.P4568_CODE[12:28], 13, "p4568.cpp", [15, 19, 20, 24, 27, 28],
         "1", "sky", "初始化逐句看",
         [
             "L18：仅开 `g[Maxn + 5]`，不存 `(k+1)` 倍边",
@@ -468,11 +469,11 @@ def build_part1() -> None:
             "两个 `INF` 相加约 `2.12 × 10^{9}`，未超 `int`！",
         ],
         "起点初始化：出发时在第 `0` 层，故 `dis[s][0] = 0` 并压入 `{s, 0, 0}`。",
-        "mint", size_px=17.5, line_h_px=27.0,
+        "mint", size_px=16.8, line_h_px=24.0,
     )
     M.code_walk_slide(
-        15, "p4568_code_3", "02 · P4568 代码实现", "P4568 源码 (3/5)：出队判重与邻居遍历",
-        M.P4568_CODE[32:44], 33, "p4568.cpp", [34, 36, 40, 42, 43],
+        15, "p4568_code_3", "02 · P4568 代码实现", "P4568 源码 (3/5)：出队判重与同层松弛",
+        M.P4568_CODE[28:44], 29, "p4568.cpp", [34, 36, 40, 42, 43],
         "1", "sky", "同层松弛（不消耗券）",
         [
             "L34–L36：标准惰性删除，`vis[u][j]` 已确定直接跳过",
@@ -486,11 +487,11 @@ def build_part1() -> None:
             "L37 显式转 `(int)`，保证 `-Wall -Wextra` 零警告",
         ],
         "同层转移永远合法：哪怕 `j == k`（免费券已耗尽），仍然可以继续在当前层付费飞行！",
-        "sky", size_px=17.5, line_h_px=28.0,
+        "sky", size_px=16.8, line_h_px=24.0,
     )
     M.code_walk_slide(
-        16, "p4568_code_4", "02 · P4568 代码实现", "P4568 源码 (4/5)：跨层免费转移核心",
-        M.P4568_CODE[44:52], 45, "p4568.cpp", [45, 47, 48],
+        16, "p4568_code_4", "02 · P4568 代码实现", "P4568 源码 (4/5)：跨层免费转移与主函数入口",
+        M.P4568_CODE[44:57], 45, "p4568.cpp", [45, 47, 48, 57],
         "1", "mint", "跨层松弛（消耗 1 张券）",
         [
             "L45：**先判 `j < k`**，防越界访问",
@@ -501,17 +502,17 @@ def build_part1() -> None:
         [
             "同层：`(u, j) → (v, j)`，权 `+w`",
             "跨层：`(u, j) → (v, j + 1)`，权 `+0`",
-            "整道分层图的核心逻辑，浓缩在这 **8 行**！",
+            "核心逻辑浓缩在这几行，极易默写！",
         ],
         "若题目改为“**机票半价**”，只需把 L45–L47 的 `dis[u][j]` 改成 `dis[u][j] + w / 2` 即可！",
-        "mint", size_px=17.5, line_h_px=31.0,
+        "mint", size_px=17.5, line_h_px=27.5,
     )
     M.code_walk_slide(
         17, "p4568_code_5", "02 · P4568 代码实现", "P4568 源码 (5/5)：读入建图与层最小值输出",
-        M.P4568_CODE[52:71], 53, "p4568.cpp", [57, 62, 63, 67, 68],
+        M.P4568_CODE[57:71], 58, "p4568.cpp", [62, 63, 67, 68],
         "1", "sky", "主函数流程",
         [
-            "L55–L56：关闭同步加速 `cin/cout`",
+            "L60–L61：读入每条无向航线 `(u, v, w)`",
             "L62–L63：无向航线，双向 `push_back`",
             "L66–L68：枚举 `0..k` 取 `min` 零漏解",
         ],
@@ -522,7 +523,7 @@ def build_part1() -> None:
             "边界：`s=t`、`k=0`、边`<k` 全通过",
         ],
         "记住：P4568 城市编号是 **`0..n-1`**，但本题没用下标 1 循环读边，直接用 `u, v` 即可无缝兼容！",
-        "sky", size_px=16.8, line_h_px=23.5,
+        "sky", size_px=17.0, line_h_px=26.5,
     )
 
     # ------------------------------------------------------------------ 18 Layered Graph Variants

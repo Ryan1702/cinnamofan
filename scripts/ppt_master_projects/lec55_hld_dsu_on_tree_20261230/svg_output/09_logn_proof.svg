@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">02 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">复杂度证明</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">为什么任意路径最多经过</tspan><tspan fill="#1B3550" font-weight="bold"> O(log n) </tspan><tspan fill="#1B3550" font-weight="bold">条轻边与重链？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 55 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">09 / 46</tspan></tspan></text>
+  </g>
+  <g id="s9-l" data-pptx-bounds="64 154 586 416">
+    <rect x="64" y="154" width="586" height="416" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="154" width="554" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="100.5" cy="184.5" r="16.5" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="100.5" y="190.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan fill="#6D28D9" font-weight="bold">证</tspan></tspan></text>
+    <text x="131" y="192.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">跨轻边一次，子树规模至少翻倍！</tspan></tspan></text>
+    <line x1="334.92785255" y1="268.43812902" x2="249.07214745" y2="343.56187098" fill="none" stroke="#E86CA0" stroke-width="2.8" stroke-dasharray="6 4" stroke-opacity="1" />
+    <line x1="377.07214745" y1="268.43812902" x2="462.92785255" y2="343.56187098" fill="none" stroke="#4A90E2" stroke-width="4.4" stroke-opacity="1" />
+    <circle cx="356" cy="250" r="25" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="356" y="256.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="356" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">p</tspan></tspan></text>
+    <circle cx="228" cy="362" r="25" fill="#FDF0F6" stroke="#E86CA0" stroke-width="2.2" />
+    <text x="228" y="368.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="228" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">u</tspan></tspan></text>
+    <circle cx="484" cy="362" r="25" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="484" y="368.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="484" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">s</tspan></tspan></text>
+    <rect x="159" y="395" width="138" height="30" rx="15" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="228" y="415.325" font-size="14.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="228" dy="0"><tspan fill="#BE2E6B" font-weight="bold">轻儿子</tspan><tspan fill="#BE2E6B" font-weight="bold"> siz[u]</tspan></tspan></text>
+    <rect x="385" y="395" width="198" height="30" rx="15" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="484" y="415.325" font-size="14.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="484" dy="0"><tspan fill="#2563EB" font-weight="bold">重儿子</tspan><tspan fill="#2563EB" font-weight="bold"> siz[s] &gt;= siz[u]</tspan></tspan></text>
+    <text x="256" y="297.9" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="256" dy="0"><tspan fill="#BE2E6B" font-weight="bold">轻边</tspan></tspan></text>
+    <text x="416" y="297.9" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="416" dy="0"><tspan fill="#2563EB" font-weight="bold">重边</tspan></tspan></text>
+    <rect x="88" y="444" width="538" height="102" rx="14" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.4" />
+  </g>
+  <g id="s9-r" data-pptx-bounds="674 154 542 416">
+    <rect x="674" y="154" width="542" height="416" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="690" y="154" width="510" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="710.5" cy="184.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="710.5" y="190.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="710.5" dy="0"><tspan fill="#2563EB" font-weight="bold">表</tspan></tspan></text>
+    <text x="741" y="192.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="741" dy="0"><tspan fill="#1B3550" font-weight="bold">操作总复杂度账本</tspan></tspan></text>
+    <rect x="696" y="223" width="498" height="47.2" fill="#EBF4FF" stroke="none" />
+    <rect x="696" y="223" width="498" height="1.8" fill="#4A90E2" stroke="none" />
+    <rect x="696" y="268.6" width="498" height="1.6" fill="#4A90E2" stroke="none" />
+    <text x="794" y="252.7875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="794" dy="0"><tspan fill="#2563EB" font-weight="bold">操作</tspan></tspan></text>
+    <text x="971" y="252.7875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="971" dy="0"><tspan fill="#2563EB" font-weight="bold">线段树调用</tspan></tspan></text>
+    <text x="1122" y="252.7875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1122" dy="0"><tspan fill="#2563EB" font-weight="bold">总复杂度</tspan></tspan></text>
+    <rect x="696" y="270.2" width="498" height="47.2" fill="#ECFDF5" stroke="none" />
+    <rect x="696" y="316.4" width="498" height="1" fill="#DFECFB" stroke="none" />
+    <text x="794" y="299.6125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="794" dy="0"><tspan fill="#047857" font-weight="bold">dfs1 + dfs2 + build</tspan></tspan></text>
+    <text x="971" y="299.6125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="971" dy="0"><tspan fill="#1B3550">建树</tspan><tspan fill="#1B3550"> 1 </tspan><tspan fill="#1B3550">次</tspan></tspan></text>
+    <text x="1122" y="299.6125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1122" dy="0"><tspan fill="#1B3550">O(n)</tspan></tspan></text>
+    <rect x="696" y="317.4" width="498" height="47.2" fill="#EBF4FF" stroke="none" />
+    <rect x="696" y="363.6" width="498" height="1" fill="#DFECFB" stroke="none" />
+    <text x="794" y="346.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="794" dy="0"><tspan fill="#2563EB" font-weight="bold">路径修改</tspan><tspan fill="#2563EB" font-weight="bold"> / </tspan><tspan fill="#2563EB" font-weight="bold">查询</tspan></tspan></text>
+    <text x="971" y="346.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="971" dy="0"><tspan fill="#1B3550">最多</tspan><tspan fill="#1B3550"> 2 log n </tspan><tspan fill="#1B3550">段</tspan></tspan></text>
+    <text x="1122" y="346.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1122" dy="0"><tspan fill="#1B3550">O(log</tspan><tspan fill="#1B3550" baseline-shift="super">2</tspan><tspan fill="#1B3550"> n)</tspan></tspan></text>
+    <rect x="696" y="364.6" width="498" height="47.2" fill="#F5F3FF" stroke="none" />
+    <rect x="696" y="410.8" width="498" height="1" fill="#DFECFB" stroke="none" />
+    <text x="794" y="394.0125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="794" dy="0"><tspan fill="#6D28D9" font-weight="bold">子树修改</tspan><tspan fill="#6D28D9" font-weight="bold"> / </tspan><tspan fill="#6D28D9" font-weight="bold">查询</tspan></tspan></text>
+    <text x="971" y="394.0125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="971" dy="0"><tspan fill="#1B3550">恰好</tspan><tspan fill="#1B3550"> 1 </tspan><tspan fill="#1B3550">段</tspan></tspan></text>
+    <text x="1122" y="394.0125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1122" dy="0"><tspan fill="#1B3550">O(log n)</tspan></tspan></text>
+    <rect x="696" y="411.8" width="498" height="47.2" fill="#FFFBEB" stroke="none" />
+    <rect x="696" y="458" width="498" height="1" fill="#DFECFB" stroke="none" />
+    <text x="794" y="441.2125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="794" dy="0"><tspan fill="#B45309" font-weight="bold">HLD </tspan><tspan fill="#B45309" font-weight="bold">求</tspan><tspan fill="#B45309" font-weight="bold"> LCA</tspan></tspan></text>
+    <text x="971" y="441.2125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="971" dy="0"><tspan fill="#1B3550">不用线段树</tspan></tspan></text>
+    <text x="1122" y="441.2125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1122" dy="0"><tspan fill="#1B3550">O(log n)</tspan></tspan></text>
+    <text x="698" y="479.77" font-size="16.2" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="698" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="713.4" y="479.77" font-size="16.2" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="713.4" dy="0"><tspan fill="#1B3550">每多</tspan><tspan fill="#1B3550"> 1 </tspan><tspan fill="#1B3550">次换链</tspan><tspan fill="#1B3550"> = </tspan><tspan fill="#1B3550">多跨</tspan><tspan fill="#1B3550"> 1 </tspan><tspan fill="#1B3550">条轻边。</tspan></tspan></text>
+    <text x="698" y="511.77" font-size="16.2" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="698" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="713.4" y="511.77" font-size="16.2" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="713.4" dy="0"><tspan fill="#1B3550">根到任意点</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.7">x</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">至多</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.7">log</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.7" baseline-shift="sub">2</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.7"> n</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">条轻边。</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="94 456 526 78" data-pptx-x="94" data-pptx-y="456" data-pptx-width="526" data-pptx-height="78" id="s9-hld-f">
+    <metadata type="application/json">{"latex":"\\mathrm{siz}[p] \\ge \\mathrm{siz}[u] + \\mathrm{siz}[s] + 1 &gt; 2\\,\\mathrm{siz}[u] \\implies h_{\\mathrm{light}} \\le \\lfloor \\log_2 n \\rfloor","display":"block","font_size":17.6,"color":"#6D28D9","align":"center"}</metadata>
+    <text x="357" y="499.4" font-size="17.6" text-anchor="middle" fill="#6D28D9">siz[p] &gt; 2 siz[u] =&gt; light &lt;= floor(log2 n)</text>
+  </g>
+  <g id="s9-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">实际竞赛中</tspan><tspan fill="#2563EB" font-weight="bold"> HLD </tspan><tspan fill="#2563EB" font-weight="bold">常数极小：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">n = m = 10</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold" baseline-shift="super">5</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">跑</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">O(n log</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold" baseline-shift="super">2</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold"> n)</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">往往比很多理论单</tspan><tspan fill="#2563EB" font-weight="bold"> log </tspan><tspan fill="#2563EB" font-weight="bold">结构还快！</tspan></tspan></text>
+  </g>
+</svg>

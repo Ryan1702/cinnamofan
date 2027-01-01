@@ -223,7 +223,7 @@ def build_s33_jul_tables() -> None:
 def build_s34_jul_code_1() -> None:
     M.code_walk_slide(
         34, "jul_code_1", "03 · 儒略日求解", "源码 (1/5)：闰年判定与月天数",
-        M.JULIAN_CODE[0:18], 1, "julian_p7075.cpp", [4, 9, 16, 17],
+        M.JULIAN_CODE[0:16], 1, "julian_p7075.cpp", [4, 9, 16],
         "1", "sky", "纯函数分离历法规则",
         [
             "`md[13]` 下标 `1..12` 直接对应 1-12 月，避免 `-1` 偏移错误。",
@@ -234,55 +234,59 @@ def build_s34_jul_code_1() -> None:
             "同一函数通过 `greg` 参数服务儒略/格里高利两套表。",
             "儒略表里 `y = 0`（`y % 4 == 0`）也是闰年，与 `1200` / `4713 BC` 同步！",
         ],
-        "内存估算：`146105 × 3 × 4 B ≈ 1.75 MB`，远远小于竞赛 256 MB 限制。",
-        "sky", code_w=800.0, size_px=16.5, line_h_px=22.5,
+        "内存估算：`146105 × 3 × 4 B` 约 `1.75 MB`，远远小于竞赛 256 MB 限制。",
+        "sky", code_w=800.0, size_px=16.5, line_h_px=24.0,
     )
 
 
 def build_s35_jul_code_2() -> None:
     M.code_walk_slide(
         35, "jul_code_2", "03 · 儒略日求解", "源码 (2/5)：儒略历 4 年打表",
-        M.JULIAN_CODE[18:37], 19, "julian_p7075.cpp", [22, 24, 25, 26, 28],
+        M.JULIAN_CODE[16:32], 17, "julian_p7075.cpp", [22, 24, 25, 26, 28],
         "1", "mint", "朴素逐日递增打表",
         [
             "只需模拟 **1461 天**（4 年），代码直观到绝不可能出错。",
-            "顺序一定是：先记录 `jY[i], jM[i], jD[i]`，再推进 `d++` 与月年进位。",
+            "先记录 `jY[i], jM[i], jD[i]`，再推进 `d++`。",
+            "满月天数时 `d = 1` 并 `m++`，满 12 月进位年。",
         ],
         "!", "amber", "第 0 天与第 1460 天",
         [
             "`i = 0` 记录 `(y=0, m=1, d=1)`（闰年元旦）。",
             "`i = 1460` 记录 `(y=3, m=12, d=31)`（第 4 年末日）。",
+            "表体积仅 1461 项，启动瞬间即可打表完成。",
         ],
         "不要为了省 5 行去推 `if (rem < 366)` 公式——让计算机循环 1461 次稳赢人类心算！",
-        "mint", code_w=600.0, size_px=17.5, line_h_px=22.0,
+        "mint", code_w=600.0, size_px=17.0, line_h_px=24.0,
     )
 
 
 def build_s36_jul_code_3() -> None:
     M.code_walk_slide(
         36, "jul_code_3", "03 · 儒略日求解", "源码 (3/5)：格里高利 400 年打表",
-        M.JULIAN_CODE[37:57], 38, "julian_p7075.cpp", [41, 43, 44, 45, 47],
+        M.JULIAN_CODE[32:48], 33, "julian_p7075.cpp", [41, 44, 45, 47],
         "1", "amber", "400 年整周期包含 97 闰",
         [
-            "`y = 0, 4, ..., 96`（25 闰）+ `100`（平）+ `200`（平）+ `300`（平）。",
+            "`y = 0, 4, ..., 96`（25 闰）+ `100, 200, 300`（平）。",
             "恰好 `400 × 365 + 100 - 3 = 146097` 天！",
+            "重置 `y = 0, m = 1, d = 1` 复用相同进位逻辑。",
         ],
         "!", "violet", "周期封闭性自检",
         [
             "`i = 146096` 结束时正好是 `(y=399, m=12, d=31)`。",
-            "再加 1 天就会进位到 `(y=400, m=1, d=1)`，与 `i = 0` 完美无缝衔接。",
+            "再加 1 天就会进位到 `(y=400, m=1, d=1)`。",
+            "与下一周期 `i = 0` 完美无缝衔接，零偏差。",
         ],
         "工程彩蛋：也可把两段循环抽成同一个带参数函数，课堂展示分开写更易对照。",
-        "amber", code_w=600.0, size_px=17.0, line_h_px=21.2,
+        "amber", code_w=600.0, size_px=17.0, line_h_px=24.0,
     )
 
 
 def build_s37_jul_code_4() -> None:
     s = M.base_content(37, "03 · 儒略日求解", "源码 (4/5)：儒略分支求解")
     C.add_code_box(
-        s, "jul-c4", 64, 144, 1152, M.JULIAN_CODE[57:70],
-        title="julian_p7075.cpp (L58-L70)", hl_lines=[60, 62, 63, 65, 66],
-        size_px=17.5, line_h_px=23.5, head_h=34.0, pad_y=10.0, start_ln=58,
+        s, "jul-c4", 64, 144, 1152, M.JULIAN_CODE[48:64],
+        title="julian_p7075.cpp (L49-L64)", hl_lines=[60, 62, 64],
+        size_px=16.5, line_h_px=19.8, head_h=28.0, pad_y=6.0, start_ln=49,
     )
     with s.group("jul-c4-cards", bounds=C.Rect(64, 514, 1152, 134)) as g:
         C.add_card_in(g, 64, 514, 564, 134, tone="sky", radius=14, accent_left=C.PRIMARY)
@@ -297,24 +301,26 @@ def build_s37_jul_code_4() -> None:
 def build_s38_jul_code_5() -> None:
     s = M.base_content(38, "03 · 儒略日求解", "源码 (5/5)：格里高利分支与主函数")
     C.add_code_box(
-        s, "jul-c5-l", 64, 146, 740, M.JULIAN_CODE[70:79],
-        title="julian_p7075.cpp (L71-L79)", hl_lines=[73, 74, 75, 76],
-        size_px=17.5, line_h_px=28.0, head_h=34.0, pad_y=12.0, start_ln=71,
+        s, "jul-c5-l1", 64, 146, 770, M.JULIAN_CODE[64:72],
+        title="julian_p7075.cpp (L65-L72)", hl_lines=[68, 71],
+        size_px=16.0, line_h_px=19.8, head_h=28.0, pad_y=6.0, start_ln=65,
+    )
+    C.add_code_box(
+        s, "jul-c5-l2", 64, 356, 770, M.JULIAN_CODE[72:81],
+        title="julian_p7075.cpp (L73-L81)", hl_lines=[75, 76],
+        size_px=16.0, line_h_px=19.8, head_h=28.0, pad_y=6.0, start_ln=73,
     )
     # Card under left code box to balance right column!
-    with s.group("jul-c5-note", bounds=C.Rect(64, 476, 740, 168)) as g:
-        C.add_card_in(g, 64, 476, 740, 168, tone="mint", radius=14, accent_left=C.TONES["mint"]["strong"])
-        C.add_rich_text_in(g, 88, 494, 692, "实测核对：`r = 2299161`（1582-10-15）", size=18.5, bold=True, color=C.TONES["mint"]["text"])
-        C.add_rich_text_in(g, 88, 530, 692,
-            "• `off = 2299161 - 2159351 = 139810`（`< 146097`，`off / 146097 = 0`）\n"
-            "• `y = 1200 + gY[139810] = 1200 + 382 = 1582`\n"
-            "• `gM[139810] = 10, gD[139810] = 15` → 输出 **`15 10 1582`**！",
-            size=16.5, color=C.TEXT, leading=1.42,
+    with s.group("jul-c5-note", bounds=C.Rect(64, 582, 770, 72)) as g:
+        C.add_card_in(g, 64, 582, 770, 72, tone="mint", radius=14, accent_left=C.TONES["mint"]["strong"])
+        C.add_rich_text_in(g, 88, 594, 722,
+            "实测 `r = 2299161`：`off = 139810`，`y = 1200 + gY[139810] = 1582` → 输出 **`15 10 1582`**！",
+            size=16.5, color=C.TEXT, valign="middle", box_h=48,
         )
     C.add_code_box(
-        s, "jul-c5-r", 828, 146, 388, M.JULIAN_CODE[79:95],
-        title="julian_p7075.cpp (L80-L95)", hl_lines=[84, 89],
-        size_px=17.5, line_h_px=26.5, head_h=34.0, pad_y=12.0, start_ln=80,
+        s, "jul-c5-r", 854, 146, 362, M.JULIAN_CODE[81:96],
+        title="julian_p7075.cpp (L82-L96)", hl_lines=[85, 89],
+        size_px=16.0, line_h_px=23.5, head_h=32.0, pad_y=10.0, start_ln=82,
     )
     M.save_slide(s, 38, "jul_code_5")
 

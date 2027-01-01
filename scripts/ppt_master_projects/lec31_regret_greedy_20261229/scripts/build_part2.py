@@ -36,7 +36,7 @@ def s25_p1484_stmt():
         C.add_callout_in(g, 792, 336, 400, 92, "直觉拿最大值 `10` 再拿 `2`：\n总获利 = **`12`**（错失更优解！）", tone="pink", size=17.5, bold=False, align="start")
         C.add_callout_in(g, 792, 448, 400, 92, "最优选择坑位 `1` 与 `3`：\n总获利 = `7 + 8` = **`15`**（√）", tone="mint", size=17.5, bold=False, align="start")
 
-    C.add_callout(s, "p14-st-tip", 64, 598, 1152, 54, "为什么不能 DP？朴素状态 `dp[n][k]` 复杂度 **`O(nk)`** ≈ `10^{11}`，必 TLE / MLE！", tone="pink", size=19.5)
+    C.add_callout(s, "p14-st-tip", 64, 598, 1152, 54, "为什么不能 DP？朴素状态 `dp[n][k]` 复杂度 **`O(nk)`** 约 `10^{11}`，必 TLE / MLE！", tone="pink", size=19.5)
     C.add_footer(s, 25, TOTAL, FOOTER_LABEL)
     _save(s, "25_p1484_stmt.svg")
 

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">09 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> LCA </tspan><tspan fill="#2563EB" font-weight="bold">四强对比</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">四大</tspan><tspan fill="#1B3550" font-weight="bold"> LCA </tspan><tspan fill="#1B3550" font-weight="bold">算法全景选型表（考场秒选最稳方案）</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 45 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">37 / 40</tspan></tspan></text>
+  </g>
+  <g id="s37l-t" data-pptx-bounds="64 160 1152 340">
+    <rect x="64" y="160" width="1152" height="48" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="160" width="1152" height="1.8" fill="#4A90E2" stroke="none" />
+    <rect x="64" y="206.4" width="1152" height="1.6" fill="#4A90E2" stroke="none" />
+    <text x="169" y="190.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="169" dy="0"><tspan fill="#2563EB" font-weight="bold">算法</tspan></tspan></text>
+    <text x="364" y="190.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="364" dy="0"><tspan fill="#2563EB" font-weight="bold">预处理</tspan></tspan></text>
+    <text x="539" y="190.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="539" dy="0"><tspan fill="#2563EB" font-weight="bold">单次查询</tspan></tspan></text>
+    <text x="694" y="190.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="694" dy="0"><tspan fill="#2563EB" font-weight="bold">额外空间</tspan></tspan></text>
+    <text x="990" y="190.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="990" dy="0"><tspan fill="#2563EB" font-weight="bold">最适用场景</tspan></tspan></text>
+    <rect x="64" y="208" width="1152" height="73" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="280" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="169" y="250.575" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="169" dy="0"><tspan fill="#2563EB" font-weight="bold">倍增</tspan><tspan fill="#2563EB" font-weight="bold"> LCA</tspan></tspan></text>
+    <text x="364" y="250.575" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="364" dy="0"><tspan fill="#1B3550">O(n log n)</tspan></tspan></text>
+    <text x="539" y="250.575" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="539" dy="0"><tspan fill="#1B3550">O(log n)</tspan></tspan></text>
+    <text x="694" y="250.575" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="694" dy="0"><tspan fill="#1B3550">20 </tspan><tspan fill="#1B3550">×</tspan><tspan fill="#1B3550"> n</tspan></tspan></text>
+    <text x="990" y="250.575" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="990" dy="0"><tspan fill="#1B3550">顺便维护路径边权</tspan><tspan fill="#1B3550"> max/sum</tspan></tspan></text>
+    <rect x="64" y="281" width="1152" height="73" fill="#ECFDF5" stroke="none" />
+    <rect x="64" y="353" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="169" y="323.575" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="169" dy="0"><tspan fill="#047857" font-weight="bold">重链剖分</tspan><tspan fill="#047857" font-weight="bold"> HLD</tspan></tspan></text>
+    <text x="364" y="323.575" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="364" dy="0"><tspan fill="#1B3550">O(n)</tspan></tspan></text>
+    <text x="539" y="323.575" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="539" dy="0"><tspan fill="#1B3550">O(log n)</tspan></tspan></text>
+    <text x="694" y="323.575" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="694" dy="0"><tspan fill="#1B3550">5 </tspan><tspan fill="#1B3550">×</tspan><tspan fill="#1B3550"> n</tspan></tspan></text>
+    <text x="990" y="323.575" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="990" dy="0"><tspan fill="#1B3550">常数极小、兼顾路径修改</tspan></tspan></text>
+    <rect x="64" y="354" width="1152" height="73" fill="#F5F3FF" stroke="none" />
+    <rect x="64" y="426" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="169" y="396.575" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="169" dy="0"><tspan fill="#6D28D9" font-weight="bold">Tarjan </tspan><tspan fill="#6D28D9" font-weight="bold">离线</tspan></tspan></text>
+    <text x="364" y="396.575" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="364" dy="0"><tspan fill="#1B3550">O(n + q α(n))</tspan></tspan></text>
+    <text x="539" y="396.575" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="539" dy="0"><tspan fill="#1B3550">均摊</tspan><tspan fill="#1B3550"> O(α(n))</tspan></tspan></text>
+    <text x="694" y="396.575" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="694" dy="0"><tspan fill="#1B3550">n + q</tspan></tspan></text>
+    <text x="990" y="396.575" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="990" dy="0"><tspan fill="#1B3550">纯离线多组</tspan><tspan fill="#1B3550"> LCA </tspan><tspan fill="#1B3550">询问</tspan></tspan></text>
+    <rect x="64" y="427" width="1152" height="73" fill="#FFFBEB" stroke="none" />
+    <rect x="64" y="499" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="169" y="469.575" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="169" dy="0"><tspan fill="#B45309" font-weight="bold">欧拉序</tspan><tspan fill="#B45309" font-weight="bold"> + ST </tspan><tspan fill="#B45309" font-weight="bold">表</tspan></tspan></text>
+    <text x="364" y="469.575" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="364" dy="0"><tspan fill="#1B3550">O(n log n)</tspan></tspan></text>
+    <text x="539" y="469.575" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="539" dy="0"><tspan fill="#1B3550">O(1) </tspan><tspan fill="#1B3550">极速</tspan><tspan fill="#1B3550">!</tspan></tspan></text>
+    <text x="694" y="469.575" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="694" dy="0"><tspan fill="#1B3550">40 </tspan><tspan fill="#1B3550">×</tspan><tspan fill="#1B3550"> n</tspan></tspan></text>
+    <text x="990" y="469.575" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="990" dy="0"><tspan fill="#1B3550">超大在线查询</tspan><tspan fill="#1B3550"> Q &gt;= 10</tspan><tspan fill="#1B3550" baseline-shift="super">6</tspan></tspan></text>
+  </g>
+  <g id="s37l-call" data-pptx-bounds="64 536 1152 62">
+    <rect x="64" y="536" width="1152" height="62" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="544" width="5" height="46" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="573.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">选型口诀：</tspan><tspan fill="#2563EB" font-weight="bold">要路径修改找</tspan><tspan fill="#2563EB" font-weight="bold"> HLD</tspan><tspan fill="#2563EB" font-weight="bold">；要在线极速找欧拉序</tspan><tspan fill="#2563EB" font-weight="bold"> ST</tspan><tspan fill="#2563EB" font-weight="bold">；要路径边权聚合找倍增！</tspan></tspan></text>
+  </g>
+</svg>

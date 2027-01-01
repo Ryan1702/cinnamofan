@@ -11,7 +11,7 @@ def _code_slide(page: int, part: str, title: str, start: int, end: int, hl: list
     s = M.make_slide(page, f"08 · 母题三代码 ({part})", title)
     C.add_code_box(
         s, f"s{page}-code", 64, 150, 686, M.CF706D_CODE[start - 1:end],
-        title=f"CF706D_multiset.cpp (L{start}-{end})", hl_lines=hl, size_px=17.5, line_h_px=25.5, head_h=34, pad_y=10, start_ln=start,
+        title=f"CF706D_multiset.cpp (L{start}-{end})", hl_lines=hl, size_px=17.0, line_h_px=22.5, head_h=34, pad_y=8, start_ln=start,
     )
     with s.group(f"s{page}-r", bounds=Rect(770, 150, 446, 434)) as g:
         C.add_card_in(g, 770, 150, 446, 224, tone="white", radius=16, accent_top=C.TONES[tone]["strong"])
@@ -25,7 +25,7 @@ def _code_slide(page: int, part: str, title: str, start: int, end: int, hl: list
 
 
 def slide_21_dynamic_del_idea() -> None:
-    s = M.make_slide(21, "07 · 动态删除", "CF 706D：怎么在 0-1 Trie 上安全「删除」一个数？")
+    s = M.make_slide(27, "07 · 动态删除", "CF 706D：怎么在 0-1 Trie 上安全「删除」一个数？")
     with s.group("s21-diag", bounds=Rect(64, 152, 620, 422)) as g:
         C.add_card_in(g, 64, 152, 620, 422, tone="white", radius=16)
         C.add_chip_in(g, 88, 172, 344, 32, "逻辑删除：仅减 cnt[]，不拆指针", tone="mint", size=16.0)
@@ -40,11 +40,11 @@ def slide_21_dynamic_del_idea() -> None:
         C.add_rich_text_in(g, 752, by + 166, 416, "② query() 加一条存活判断", size=19.0, bold=True, color="#BE2E6B", leading=1.0)
         C.add_rich_text_in(g, 752, by + 204, 416, "`if (ch[p][!b] && cnt[ch[p][!b]] > 0)`\n漏写 `cnt > 0` 会走进已被删光的鬼节点！", size=17.5, color=C.TEXT, leading=1.35)
     C.add_callout(s, "s21-call", 64, 598, 1152, 56, "关键提醒：CF 706D 规定集合里**始终自带一个 `0`**，所以 `main()` 开头必须先 `update(0, 1);`！", tone="amber", size=19.0)
-    M.save_slide(s, 21, "dynamic_del_idea")
+    M.save_slide(s, 27, "dynamic_del_idea")
 
 
 def slide_22_cf706d_trace() -> None:
-    s = M.make_slide(22, "07 · 样例手推", "CF 706D 官方样例完整演练")
+    s = M.make_slide(28, "07 · 样例手推", "CF 706D 官方样例完整演练")
     with s.group("s22-top", bounds=Rect(64, 150, 1152, 74)) as g:
         C.add_card_in(g, 64, 150, 1152, 74, tone="white", radius=12, accent_left=C.PRIMARY)
         C.add_rich_text_in(g, 88, 150, 1104, "初始集合：`{0}`　→　依次执行 `+8, +9, +11, +6, +1` 后，当前多重集 `S = {0, 1, 6, 8, 9, 11}`", size=18.5, bold=True, color=C.TEXT, valign="middle", box_h=74, leading=1.0)
@@ -66,11 +66,11 @@ def slide_22_cf706d_trace() -> None:
             row_tones=["sky", "pink", "mint", "violet", "mint"],
         )
     C.add_callout(s, "s22-call", 64, 598, 1152, 56, "仔细看第 3 行：如果漏写 `cnt > 0`，`? 3` 依然会钻进已删除的 `8` 错误输出 `11`！", tone="pink", size=19.0)
-    M.save_slide(s, 22, "cf706d_trace")
+    M.save_slide(s, 28, "cf706d_trace")
 
 
 def slide_27_bit_ops_summary() -> None:
-    s = M.make_slide(27, "09 · 位运算综合", "0-1 Trie + 位运算常见高频拓展模型")
+    s = M.make_slide(35, "09 · 位运算综合", "0-1 Trie + 位运算常见高频拓展模型")
     with s.group("s27-tbl", bounds=Rect(64, 152, 1152, 316)) as g:
         C.add_table_in(
             g, 64, 152, 1152, 316,
@@ -91,11 +91,11 @@ def slide_27_bit_ops_summary() -> None:
         C.add_card_in(g, 64, 488, 1152, 92, tone="sky", radius=14, accent_left=C.PRIMARY)
         C.add_rich_text_in(g, 90, 488, 1100, "看到 **`x ^ y`** 且要求最值 / 计数 / 匹配 → **第一反应 0-1 Trie**，第二反应 **异或线性基（第 60 讲）**！", size=19.0, bold=True, color=C.PRIMARY_DARK, align="center", valign="middle", box_h=92, leading=1.0)
     C.add_callout(s, "s27-call", 64, 598, 1152, 56, "顺便记住：如果是「**区间子集**任意挑若干个数异或最大」，那是第 60 讲线性基的地盘（非两数异或对）。", tone="violet", size=18.5)
-    M.save_slide(s, 27, "bit_ops_summary")
+    M.save_slide(s, 35, "bit_ops_summary")
 
 
 def slide_28_compare_all() -> None:
-    s = M.make_slide(28, "09 · 全景对比", "0-1 Trie 三大母题模板对比总表")
+    s = M.make_slide(36, "09 · 全景对比", "0-1 Trie 三大母题模板对比总表")
     with s.group("s28-tbl", bounds=Rect(64, 152, 1152, 290)) as g:
         C.add_table_in(
             g, 64, 152, 1152, 290,
@@ -115,12 +115,12 @@ def slide_28_compare_all() -> None:
         C.add_card_in(g, 64, 462, 1152, 118, tone="mint", radius=14, accent_left="#10B981")
         C.add_rich_text_in(g, 90, 480, 1100, "空间估算速记：`节点数 = n × (位宽 + 1)`", size=19.5, bold=True, color="#047857", leading=1.0)
         C.add_rich_text_in(g, 90, 518, 1100, "纯静态 `ch[][2]` 每个节点 **8 字节**；带删除 `ch[][2] + cnt[]` 每个节点 **12 字节**。`n = 10^{5}` 约占 `25–37 MB`。", size=18.0, color=C.TEXT, leading=1.25)
-    C.add_callout(s, "s28-call", 64, 598, 1152, 56, "如果一道题有 `T` 组多测且 `∑n ≤ 2×10^{5}`，清零务必用 `for (i = 0; i <= tot; i++) ch[i][0]=ch[i][1]=cnt[i]=0;`！", tone="amber", size=18.5)
-    M.save_slide(s, 28, "compare_all")
+    C.add_callout(s, "s28-call", 64, 598, 1152, 56, "如果一道题有 `T` 组多测且总计 `n ≤ 2×10^{5}`，清零务必用 `for (i = 0; i <= tot; i++) ch[i][0]=ch[i][1]=cnt[i]=0;`！", tone="amber", size=18.5)
+    M.save_slide(s, 36, "compare_all")
 
 
 def slide_29_pitfalls1() -> None:
-    s = M.make_slide(29, "10 · 结构化避坑 (1/2)", "四大高频翻车现场：删除判活与数组位宽")
+    s = M.make_slide(37, "10 · 结构化避坑 (1/2)", "四大高频翻车现场：删除判活与数组位宽")
     with s.group("s29-p1", bounds=Rect(64, 152, 1152, 206)) as g:
         C.add_pitfall_row_in(
             g, 64, 152, 1152, 206, "1", "带删除 Trie 只判 ch[p][!b] 漏判 cnt > 0",
@@ -141,12 +141,12 @@ def slide_29_pitfalls1() -> None:
                 ("自检口诀", "先定最大位数 B\n空间必开 n × B", "amber"),
             ],
         )
-    C.add_callout(s, "s29-call", 64, 598, 1152, 56, "特别提醒：如果 `x ≤ 10^{9}` 且误写成 `i = 28` 起点（仅覆 `2^{29}-1 ≈ 5.3×10^{8}`），最高位会截断！", tone="pink", size=18.5)
-    M.save_slide(s, 29, "pitfalls1")
+    C.add_callout(s, "s29-call", 64, 598, 1152, 56, "特别提醒：如果 `x ≤ 10^{9}` 且误写成 `i = 28` 起点（仅覆 `2^{29}-1` 约 `5.3×10^{8}`），最高位会截断！", tone="pink", size=18.5)
+    M.save_slide(s, 37, "pitfalls1")
 
 
 def slide_30_pitfalls2() -> None:
-    s = M.make_slide(30, "10 · 结构化避坑 (2/2)", "四大高频翻车现场：漏插 0 与多测 memset")
+    s = M.make_slide(38, "10 · 结构化避坑 (2/2)", "四大高频翻车现场：漏插 0 与多测 memset")
     with s.group("s30-p3", bounds=Rect(64, 152, 1152, 206)) as g:
         C.add_pitfall_row_in(
             g, 64, 152, 1152, 206, "3", "子数组异或和 / CF 706D 忘记初始插入 0",
@@ -168,11 +168,11 @@ def slide_30_pitfalls2() -> None:
             ],
         )
     C.add_callout(s, "s30-call", 64, 598, 1152, 56, "这一条多测清空法则同时适用于第 23 讲字符 Trie 与第 59 讲 AC 自动机！", tone="amber", size=19.0)
-    M.save_slide(s, 30, "pitfalls2")
+    M.save_slide(s, 38, "pitfalls2")
 
 
 def slide_31_contest_tips() -> None:
-    s = M.make_slide(31, "11 · 赛制实战", "OI / ICPC / CF 三大舞台实战要点")
+    s = M.make_slide(39, "11 · 赛制实战", "OI / ICPC / CF 三大舞台实战要点")
     with s.group("s31-cols", bounds=Rect(64, 152, 1152, 422)) as g:
         specs = [
             ("tabler-outline/trophy", "OI（NOIP / 省选）", "sky", [
@@ -198,11 +198,11 @@ def slide_31_contest_tips() -> None:
             by = M.icon_card_header(g, x + 20, 174, cw - 40, ic, tt, tone=tn, title_size=19.5)
             C.add_bullets_in(g, x + 20, by + 16, cw - 40, items, size=18.5, bullet_color=C.TONES[tn]["strong"], space_after=16)
     C.add_callout(s, "s31-call", 64, 596, 1152, 56, "CF 神级小巧思：全局集合异或 `k`？完全不用动 Trie，插入 `x ^ tag`、查询 `x ^ tag` 即可！", tone="mint", size=18.5)
-    M.save_slide(s, 31, "contest_tips")
+    M.save_slide(s, 39, "contest_tips")
 
 
 def slide_32_hw_next() -> None:
-    s = M.make_slide(32, "12 · 总结与预告", "通关自检清单 · 分层刷题 · 下讲预告")
+    s = M.make_slide(40, "12 · 总结与预告", "通关自检清单 · 分层刷题 · 下讲预告")
     with s.group("s32-l", bounds=Rect(64, 152, 520, 326)) as g:
         by = M.card_with_badge(g, 64, 152, 520, 326, "√", "学完必须能默写", tone="mint", accent_top="#10B981")
         C.add_bullets_in(g, 88, by + 8, 472, [
@@ -236,32 +236,32 @@ def slide_32_hw_next() -> None:
         C.add_arrow_in(g, 824, 537, 874, 537, color="#8B5CF6", width=2.8)
         C.add_flow_node_in(g, 884, 498, 332, 78, "第 40 讲（Stage 4 半程）", subtitle="CRT · exCRT · 欧拉定理", tone="violet")
     C.add_callout(s, "s32-call", 64, 598, 1152, 56, "CinnamoFan · C++ 算法竞赛课程 —— 下讲迎来 Stage 4 第 10 讲里程碑：数论同余体系完整合体！", tone="violet", size=19.0)
-    M.save_slide(s, 32, "hw_next")
+    M.save_slide(s, 40, "hw_next")
 
 
 def build_part3() -> None:
     slide_21_dynamic_del_idea()
     slide_22_cf706d_trace()
     _code_slide(
-        23, "1/4", "CF 706D 源码：节点池与统一 update()", 1, 14, [2, 4, 5, 13],
+        29, "1/4", "CF 706D 源码：节点池与统一 update()", 1, 16, [2, 4, 13, 14],
         "极简增删合一", ["`Maxq = 200000`", "多开一个 `cnt[]` 记存活数", "沿路每节点 `cnt[p] += delta`"],
         "为何用 i = 29？", "本题 `x ≤ 10^{9} < 2^{30}`，`i = 29` 已足够；若同时把数组改 `Maxq * 30`，可省约 240 万字节（2.4 MB）！",
         "插入传 `delta = +1`，删除传 `delta = -1`，零重复代码！", "mint",
     )
     _code_slide(
-        24, "2/4", "CF 706D 源码：update 收尾与 query 判活", 15, 28, [16, 17, 23, 25],
+        30, "2/4", "CF 706D 源码：query() 判活核心", 17, 32, [22, 23, 25, 26],
         "生死线第 23 行", ["不仅要 `ch[p][!b]` 非零", "还必须 **`cnt[ch[p][!b]] > 0`**", "否则会误撞已删节点！"],
         "为什么 else 不需判 cnt？", "因为题设集合中始终有 `0`，沿路至少有一条存活分支，保证绝不会掉进空节点。",
         "写完动态 0-1 Trie，肉眼再三确认第 23 行的 `&& cnt[...] > 0`！", "pink",
     )
     _code_slide(
-        25, "3/4", "CF 706D 源码：query 返回与初始插入 0", 29, 41, [30, 37],
+        31, "3/4", "CF 706D 源码：main() 初始化与插入 0", 33, 44, [37, 39, 44],
         "初始化灵魂一行", ["第 37 行：**`update(0, 1);`**", "确保集合初始自带 `{0}`", "防空查询也防自身最劣匹配"],
         "若删除不存在的数？", "本题保证待删 `x` 存在；若遇未保证的变体，先查 `x` 计数是否 `> 0` 再删！",
         "漏写 `update(0, 1)` 是 CF 706D 交上去 WA 第 1 个点的经典原因。", "sky",
     )
     _code_slide(
-        26, "4/4", "CF 706D 源码：操作分发与实测验收", 42, 53, [46, 48, 50],
+        32, "4/4", "CF 706D 源码：操作分发与实测验收", 45, 53, [46, 48, 50],
         "三分支极简处理", ["`+`：`update(x, 1)`", "`-`：`update(x, -1)`", "`?`：输出 `query(x)`"],
         "实测验收结果", "官方 10 操作样例 → **`11 / 10 / 14 / 13`** √\n`g++-15 -Wall -Wextra -Werror` 零警告！",
         "CF 706D 仅 53 行满分 AC！下面汇总位运算延伸与 4 大避坑。", "mint",

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">05 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">复杂度证明</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">惊艳证明：每个点最多只会被暴力</tspan><tspan fill="#1B3550" font-weight="bold"> add() </tspan><tspan fill="#1B3550" font-weight="bold">扫描</tspan><tspan fill="#1B3550" font-weight="bold"> O(log n) </tspan><tspan fill="#1B3550" font-weight="bold">次！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 55 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">30 / 46</tspan></tspan></text>
+  </g>
+  <g id="s29-l" data-pptx-bounds="64 154 536 416">
+    <rect x="64" y="154" width="536" height="416" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="154" width="504" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="100.5" cy="184.5" r="16.5" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="100.5" y="190.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan fill="#6D28D9" font-weight="bold">图</tspan></tspan></text>
+    <text x="131" y="192.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">盯着任意一个点</tspan><tspan fill="#1B3550" font-weight="bold"> x </tspan><tspan fill="#1B3550" font-weight="bold">往上看！</tspan></tspan></text>
+    <line x1="291.0000224" y1="237.96426731" x2="240.9999776" y2="279.03573269" fill="none" stroke="#4A90E2" stroke-width="4.4" stroke-opacity="1" />
+    <line x1="240.24947258" y1="307.83086783" x2="283.35052742" y2="347.16913217" fill="none" stroke="#4A90E2" stroke-width="4.4" stroke-opacity="1" />
+    <line x1="299.6" y1="384" x2="299.6" y2="409" fill="none" stroke="#4A90E2" stroke-width="4.4" stroke-opacity="1" />
+    <line x1="299.6" y1="453" x2="299.6" y2="478" fill="none" stroke="#4A90E2" stroke-width="4.4" stroke-opacity="1" />
+    <line x1="140" y1="384" x2="140" y2="409" fill="none" stroke="#10B981" stroke-width="4.2" stroke-opacity="1" />
+    <line x1="442.4" y1="315" x2="442.4" y2="340" fill="none" stroke="#8B5CF6" stroke-width="4.2" stroke-opacity="1" />
+    <line x1="327.57143389" y1="234.04783436" x2="422.82856611" y2="282.95216564" fill="none" stroke="#8FA3B8" stroke-width="2.2" stroke-dasharray="6 4" stroke-opacity="1" />
+    <line x1="207.0000224" y1="306.96426731" x2="156.9999776" y2="348.03573269" fill="none" stroke="#8FA3B8" stroke-width="2.2" stroke-dasharray="6 4" stroke-opacity="1" />
+    <circle cx="308" cy="224" r="19" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="308" y="229.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="308" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="224" cy="293" r="19" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="224" y="298.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="224" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">2</tspan></tspan></text>
+    <circle cx="442.4" cy="293" r="19" fill="#F1F5F9" stroke="#64748B" stroke-width="2.2" />
+    <text x="442.4" y="298.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="442.4" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">3</tspan></tspan></text>
+    <circle cx="140" cy="362" r="19" fill="#FDF0F6" stroke="#E86CA0" stroke-width="2.2" />
+    <text x="140" y="367.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="140" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">4</tspan></tspan></text>
+    <circle cx="299.6" cy="362" r="19" fill="#F1F5F9" stroke="#64748B" stroke-width="2.2" />
+    <text x="299.6" y="367.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="299.6" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">5</tspan></tspan></text>
+    <circle cx="442.4" cy="362" r="19" fill="#F1F5F9" stroke="#64748B" stroke-width="2.2" />
+    <text x="442.4" y="367.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="442.4" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">6</tspan></tspan></text>
+    <circle cx="140" cy="431" r="19" fill="#FDF0F6" stroke="#E86CA0" stroke-width="2.2" />
+    <text x="140" y="436.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="140" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">7</tspan></tspan></text>
+    <circle cx="299.6" cy="431" r="19" fill="#F1F5F9" stroke="#64748B" stroke-width="2.2" />
+    <text x="299.6" y="436.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="299.6" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">8</tspan></tspan></text>
+    <circle cx="299.6" cy="500" r="19" fill="#F1F5F9" stroke="#64748B" stroke-width="2.2" />
+    <text x="299.6" y="505.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="299.6" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">9</tspan></tspan></text>
+    <rect x="83" y="301" width="114" height="26" rx="13" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="140" y="319.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="140" dy="0"><tspan fill="#BE2E6B" font-weight="bold">轻边</tspan><tspan fill="#BE2E6B" font-weight="bold">: +1 </tspan><tspan fill="#BE2E6B" font-weight="bold">次</tspan></tspan></text>
+    <rect x="155" y="200" width="118" height="28" rx="14" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="214" y="219.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="214" dy="0"><tspan fill="#2563EB" font-weight="bold">重边</tspan><tspan fill="#2563EB" font-weight="bold">: +0 </tspan><tspan fill="#2563EB" font-weight="bold">次</tspan></tspan></text>
+    <text x="332" y="539.09" font-size="15.4" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="332" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-size="14.9" font-weight="bold">x</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">仅在祖先经由</tspan><tspan fill="#6D28D9" font-weight="bold">轻边</tspan><tspan fill="#6D28D9" font-weight="bold">连向它时，才会被</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="14.9" font-weight="bold">add()</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">扫描！</tspan></tspan></text>
+  </g>
+  <g id="s29-r" data-pptx-bounds="624 154 592 416">
+    <rect x="624" y="154" width="592" height="416" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="640" y="154" width="560" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="660.5" cy="184.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="660.5" y="190.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="660.5" dy="0"><tspan fill="#2563EB" font-weight="bold">证</tspan></tspan></text>
+    <text x="691" y="192.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="691" dy="0"><tspan fill="#1B3550" font-weight="bold">用重链轻边结论直接秒杀</tspan></tspan></text>
+    <text x="650" y="231.025" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="650" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="665.7" y="231.025" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="665.7" dy="0"><tspan fill="#1B3550">从根到任意点</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16">x</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">最多只有</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16">log</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16" baseline-shift="sub">2</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16"> n</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">条轻边。</tspan></tspan></text>
+    <text x="650" y="263.425" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="650" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="665.7" y="263.425" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="665.7" dy="0"><tspan fill="#1B3550">每次被扫描，等价于经过一条轻边祖先的</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16">add()</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <rect x="648" y="304" width="544" height="98" rx="14" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.4" />
+    <rect x="648" y="420" width="544" height="42.66666667" fill="#EBF4FF" stroke="none" />
+    <rect x="648" y="420" width="544" height="1.8" fill="#4A90E2" stroke="none" />
+    <rect x="648" y="461.06666667" width="544" height="1.6" fill="#4A90E2" stroke="none" />
+    <text x="732" y="447.14583333" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="732" dy="0"><tspan fill="#2563EB" font-weight="bold">对比项</tspan></tspan></text>
+    <text x="910" y="447.14583333" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="910" dy="0"><tspan fill="#2563EB" font-weight="bold">DSU on Tree</tspan></tspan></text>
+    <text x="1098" y="447.14583333" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1098" dy="0"><tspan fill="#2563EB" font-weight="bold">线段树合并</tspan></tspan></text>
+    <rect x="648" y="462.66666667" width="544" height="42.66666667" fill="#ECFDF5" stroke="none" />
+    <rect x="648" y="504.33333333" width="544" height="1" fill="#DFECFB" stroke="none" />
+    <text x="732" y="489.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="732" dy="0"><tspan fill="#047857" font-weight="bold">空间复杂度</tspan></tspan></text>
+    <text x="910" y="489.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="910" dy="0"><tspan fill="#1B3550">O(n) </tspan><tspan fill="#1B3550">极省</tspan></tspan></text>
+    <text x="1098" y="489.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1098" dy="0"><tspan fill="#1B3550">O(n log n)</tspan></tspan></text>
+    <rect x="648" y="505.33333333" width="544" height="42.66666667" fill="#EBF4FF" stroke="none" />
+    <rect x="648" y="547" width="544" height="1" fill="#DFECFB" stroke="none" />
+    <text x="732" y="532.29166667" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="732" dy="0"><tspan fill="#2563EB" font-weight="bold">代码长度</tspan></tspan></text>
+    <text x="910" y="532.29166667" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="910" dy="0"><tspan fill="#1B3550">~25 </tspan><tspan fill="#1B3550">行极稳</tspan></tspan></text>
+    <text x="1098" y="532.29166667" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1098" dy="0"><tspan fill="#1B3550">~60 </tspan><tspan fill="#1B3550">行易错</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="658 316 524 74" data-pptx-x="658" data-pptx-y="316" data-pptx-width="524" data-pptx-height="74" id="s29-dsu-f">
+    <metadata type="application/json">{"latex":"\\sum_{x=1}^{n} \\mathrm{light}(x) \\le n \\lfloor \\log_2 n \\rfloor = O(n \\log n)","display":"block","font_size":19.2,"color":"#6D28D9","align":"center"}</metadata>
+    <text x="920" y="357.8" font-size="19.2" text-anchor="middle" fill="#6D28D9">sum light(x) &lt;= n floor(log2 n) = O(n log n)</text>
+  </g>
+  <g id="s29-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">记住适用前提：</tspan><tspan fill="#2563EB" font-weight="bold">DSU on Tree </tspan><tspan fill="#2563EB" font-weight="bold">是</tspan><tspan fill="#2563EB" font-weight="bold">离线无修改</tspan><tspan fill="#2563EB" font-weight="bold">子树统计神器（带修改或可持久化请用线段树合并）。</tspan></tspan></text>
+  </g>
+</svg>

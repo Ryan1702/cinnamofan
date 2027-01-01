@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#E86CA0" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">05 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">三帧动画</tspan><tspan fill="#2563EB" font-weight="bold"> (1/3)</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">第</tspan><tspan fill="#1B3550" font-weight="bold"> 1 </tspan><tspan fill="#1B3550" font-weight="bold">帧：先算轻儿子</tspan><tspan fill="#1B3550" font-weight="bold"> 3</tspan><tspan fill="#1B3550" font-weight="bold">（子树</tspan><tspan fill="#1B3550" font-weight="bold"> {3,6}</tspan><tspan fill="#1B3550" font-weight="bold">），算完立即擦黑板！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 55 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">27 / 46</tspan></tspan></text>
+  </g>
+  <g id="s26-l" data-pptx-bounds="64 156 512 412">
+    <rect x="64" y="156" width="512" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="156" width="480" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <text x="320" y="186.875" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="320" dy="0"><tspan fill="#BE2E6B" font-weight="bold">正在处理轻儿子</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17" font-weight="bold">u = 3</tspan><tspan fill="#BE2E6B" font-weight="bold"> (</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17" font-weight="bold">keep = false</tspan><tspan fill="#BE2E6B" font-weight="bold">)</tspan></tspan></text>
+    <line x1="296.94499855" y1="249.9586305" x2="243.05500145" y2="321.4013695" fill="none" stroke="#4A90E2" stroke-width="4.2" stroke-opacity="1" />
+    <line x1="215.83434076" y1="363.20025493" x2="172.96565924" y2="440.15974507" fill="none" stroke="#4A90E2" stroke-width="4.2" stroke-opacity="1" />
+    <line x1="240.16565924" y1="363.20025493" x2="283.03434076" y2="440.15974507" fill="none" stroke="#8FA3B8" stroke-width="2.2" stroke-dasharray="6 4" stroke-opacity="1" />
+    <line x1="330.15271055" y1="247.18950551" x2="411.44728945" y2="324.17049449" fill="none" stroke="#8FA3B8" stroke-width="2.2" stroke-dasharray="6 4" stroke-opacity="1" />
+    <line x1="429.6" y1="366.36" x2="429.6" y2="437" fill="none" stroke="#8B5CF6" stroke-width="3.6" stroke-opacity="1" />
+    <circle cx="312" cy="230" r="22" fill="#F1F5F9" stroke="#64748B" stroke-width="2.2" />
+    <text x="312" y="236.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="312" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="228" cy="341.36" r="22" fill="#F1F5F9" stroke="#64748B" stroke-width="2.2" />
+    <text x="228" y="347.735" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="228" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">2</tspan></tspan></text>
+    <circle cx="429.6" cy="341.36" r="22" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="429.6" y="347.735" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="429.6" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">3</tspan></tspan></text>
+    <circle cx="160.8" cy="462" r="22" fill="#F1F5F9" stroke="#64748B" stroke-width="2.2" />
+    <text x="160.8" y="468.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="160.8" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">4</tspan></tspan></text>
+    <circle cx="295.2" cy="462" r="22" fill="#F1F5F9" stroke="#64748B" stroke-width="2.2" />
+    <text x="295.2" y="468.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="295.2" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">5</tspan></tspan></text>
+    <circle cx="429.6" cy="462" r="22" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="429.6" y="468.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="429.6" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">6</tspan></tspan></text>
+    <text x="340" y="234.325" font-size="14.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="340" dy="0"><tspan fill="#526A85" font-weight="bold">c1</tspan></tspan></text>
+    <text x="200" y="345.685" font-size="14.5" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="200" dy="0"><tspan fill="#526A85" font-weight="bold">c2</tspan></tspan></text>
+    <text x="457.6" y="345.685" font-size="14.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="457.6" dy="0"><tspan fill="#526A85" font-weight="bold">c1</tspan></tspan></text>
+    <text x="160.8" y="499.325" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="160.8" dy="0"><tspan fill="#526A85" font-weight="bold">c2</tspan></tspan></text>
+    <text x="295.2" y="499.325" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="295.2" dy="0"><tspan fill="#526A85" font-weight="bold">c1</tspan></tspan></text>
+    <text x="429.6" y="499.325" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="429.6" dy="0"><tspan fill="#526A85" font-weight="bold">c3</tspan></tspan></text>
+    <text x="320" y="532.24" font-size="14.4" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="320" dy="0"><tspan fill="#B45309" font-weight="bold">底色</tspan><tspan fill="#B45309" font-weight="bold">=</tspan><tspan fill="#B45309" font-weight="bold">算法状态</tspan><tspan fill="#B45309" font-weight="bold">（橙</tspan><tspan fill="#B45309" font-weight="bold">=</tspan><tspan fill="#B45309" font-weight="bold">计算并清空、灰</tspan><tspan fill="#B45309" font-weight="bold">=</tspan><tspan fill="#B45309" font-weight="bold">未处理）</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan fill="#B45309" font-weight="bold">·</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan fill="#B45309" font-weight="bold">旁标</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="13.9" font-weight="bold">c</tspan><tspan fill="#B45309" font-weight="bold">=</tspan><tspan fill="#B45309" font-weight="bold">节点颜色</tspan></tspan></text>
+  </g>
+  <g id="s26-r" data-pptx-bounds="600 156 616 412">
+    <rect x="600" y="156" width="616" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="616" y="156" width="584" height="4" rx="2" fill="#F59E0B" stroke="none" />
+    <text x="624" y="188.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="624" dy="0"><tspan fill="#1B3550" font-weight="bold">① </tspan><tspan fill="#1B3550" font-weight="bold">统计完</tspan><tspan fill="#1B3550" font-weight="bold"> {3, 6} </tspan><tspan fill="#1B3550" font-weight="bold">时的黑板</tspan><tspan fill="#1B3550" font-weight="bold"> cnt[]</tspan><tspan fill="#1B3550" font-weight="bold">：</tspan></tspan></text>
+    <text x="774" y="230.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="774" dy="0"><tspan fill="#8FA3B8">颜色</tspan><tspan font-family="Menlo" fill="#8FA3B8"> 1</tspan></tspan></text>
+    <rect x="719" y="240" width="110" height="54" rx="9" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.6" />
+    <text x="774" y="274.5" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="774" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">1</tspan></tspan></text>
+    <text x="908" y="230.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="908" dy="0"><tspan fill="#8FA3B8">颜色</tspan><tspan font-family="Menlo" fill="#8FA3B8"> 2</tspan></tspan></text>
+    <rect x="853" y="240" width="110" height="54" rx="9" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.3" />
+    <text x="908" y="274.5" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="908" dy="0"><tspan font-family="Menlo" fill="#1B3550">0</tspan></tspan></text>
+    <text x="1042" y="230.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1042" dy="0"><tspan fill="#8FA3B8">颜色</tspan><tspan font-family="Menlo" fill="#8FA3B8"> 3</tspan></tspan></text>
+    <rect x="987" y="240" width="110" height="54" rx="9" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.6" />
+    <text x="1042" y="274.5" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1042" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">1</tspan></tspan></text>
+    <text x="908" y="319.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="908" dy="0"><tspan fill="#B45309" font-weight="bold">记录答案：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.5" font-weight="bold">mx = 1</tspan><tspan fill="#B45309" font-weight="bold">，</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.5" font-weight="bold">ans[3] = 1 + 3 = 4</tspan><tspan fill="#B45309" font-weight="bold">（并列众数！）</tspan></tspan></text>
+    <line x1="908" y1="336" x2="908" y2="368" fill="none" stroke="#E86CA0" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <text x="624" y="394.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="624" dy="0"><tspan fill="#BE2E6B" font-weight="bold">② </tspan><tspan fill="#BE2E6B" font-weight="bold">因</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5" font-weight="bold">keep = false</tspan><tspan fill="#BE2E6B" font-weight="bold">，调用</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5" font-weight="bold">add(3, 1, -1, 0)</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">清空：</tspan></tspan></text>
+    <text x="774" y="436.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="774" dy="0"><tspan fill="#8FA3B8">颜色</tspan><tspan font-family="Menlo" fill="#8FA3B8"> 1</tspan></tspan></text>
+    <rect x="719" y="446" width="110" height="54" rx="9" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.6" />
+    <text x="774" y="480.5" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="774" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">0</tspan></tspan></text>
+    <text x="908" y="436.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="908" dy="0"><tspan fill="#8FA3B8">颜色</tspan><tspan font-family="Menlo" fill="#8FA3B8"> 2</tspan></tspan></text>
+    <rect x="853" y="446" width="110" height="54" rx="9" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.3" />
+    <text x="908" y="480.5" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="908" dy="0"><tspan font-family="Menlo" fill="#1B3550">0</tspan></tspan></text>
+    <text x="1042" y="436.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1042" dy="0"><tspan fill="#8FA3B8">颜色</tspan><tspan font-family="Menlo" fill="#8FA3B8"> 3</tspan></tspan></text>
+    <rect x="987" y="446" width="110" height="54" rx="9" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.6" />
+    <text x="1042" y="480.5" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1042" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">0</tspan></tspan></text>
+    <text x="908" y="527.43" font-size="15.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="908" dy="0"><tspan fill="#BE2E6B" font-weight="bold">同时重置</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.3" font-weight="bold">mx = 0, sum = 0</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">——</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">黑板擦干净了！</tspan></tspan></text>
+  </g>
+  <g id="s26-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#F59E0B" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#B45309" font-weight="bold">轻儿子算完必须擦黑板，否则它留下的颜色会污染待会儿要算的重儿子！</tspan></tspan></text>
+  </g>
+</svg>

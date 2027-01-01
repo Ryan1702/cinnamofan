@@ -11,7 +11,7 @@ def _code_slide(page: int, part: str, title: str, start: int, end: int, hl: list
     s = M.make_slide(page, f"04 · 母题一代码 ({part})", title)
     C.add_code_box(
         s, f"s{page}-code", 64, 150, 686, M.P10471_CODE[start - 1:end],
-        title=f"P10471_maxXor.cpp (L{start}-{end})", hl_lines=hl, size_px=17.5, line_h_px=26.5, head_h=34, pad_y=12, start_ln=start,
+        title=f"P10471_maxXor.cpp (L{start}-{end})", hl_lines=hl, size_px=17.0, line_h_px=22.5, head_h=34, pad_y=8, start_ln=start,
     )
     with s.group(f"s{page}-r", bounds=Rect(770, 150, 446, 434)) as g:
         C.add_card_in(g, 770, 150, 446, 224, tone="white", radius=16, accent_top=C.TONES[tone]["strong"])
@@ -102,6 +102,8 @@ def slide_03_char_vs_bin() -> None:
             "适合前缀匹配、单词存在性判定",
             "数组宽度 26，每个节点占 **104 字节**",
         ], size=19.0, bullet_color=C.PRIMARY, space_after=16)
+        C.add_card_in(g, 88, 458, 512, 88, tone="sky", radius=12)
+        C.add_rich_text_in(g, 108, 458, 472, "适用：字符串集合、字典序与前缀匹配\n缺点：字母表 26 导致单节点内存偏大", size=17.0, bold=True, color=C.PRIMARY_DARK, align="center", valign="middle", box_h=88, leading=1.38)
     with s.group("s3-r", bounds=Rect(656, 152, 560, 422)) as g:
         C.add_card_in(g, 656, 152, 560, 422, tone="white", radius=16, accent_top="#10B981")
         C.add_chip_in(g, 680, 174, 316, 32, "本讲：0-1 Trie（极简二叉树）", tone="mint", size=16.0)
@@ -111,12 +113,14 @@ def slide_03_char_vs_bin() -> None:
             "天然形成一棵**所有叶子等深**的二叉树",
             "数组宽度仅 2，每个节点只占 **8 字节**！",
         ], size=19.0, bullet_color="#10B981", space_after=16)
+        C.add_card_in(g, 680, 458, 512, 88, tone="mint", radius=12)
+        C.add_rich_text_in(g, 700, 458, 472, "适用：最大/最小异或对、树上异或路径\n优势：单节点仅 8 字节，查询严格 O(log V)", size=17.0, bold=True, color="#047857", align="center", valign="middle", box_h=88, leading=1.38)
     C.add_callout(s, "s3-call", 64, 598, 1152, 56, "核心洞见：在二进制世界里，「两数异或最大」完全等价于在树上**每一位尽量与自己唱反调**！", tone="mint", size=19.0)
     M.save_slide(s, 3, "char_vs_bin")
 
 
 def slide_04_greedy_scale() -> None:
-    s = M.make_slide(4, "02 · 正确性直觉", "天平图解：为什么高位贪心 100% 是全局最优？")
+    s = M.make_slide(5, "02 · 正确性直觉", "天平图解：为什么高位贪心 100% 是全局最优？")
     with s.group("s4-top", bounds=Rect(64, 152, 1152, 236)) as g:
         C.add_card_in(g, 64, 152, 1152, 236, tone="white", radius=16, accent_top=C.PRIMARY)
         C.add_rich_text_in(g, 90, 172, 1100, "二进制位权霸权定律：第 `k` 位的 1 **严格大于**后面所有低位 `0..k-1` 全部为 1 的总和！", size=20.0, bold=True, color=C.TEXT, align="center", leading=1.0)
@@ -138,11 +142,11 @@ def slide_04_greedy_scale() -> None:
         C.add_rich_text_in(g, 682, 428, 512, "顺手延伸：求「最小异或对」？", size=20.0, bold=True, color="#6D28D9", leading=1.0)
         C.add_rich_text_in(g, 682, 470, 512, "反过来贪心即可：**优先走相同位 `b`**（得 `0`）；若不存在才走 `!b`（答案累加 `1 << i`）！\n（注：静态集合最小异或对直接排序查相邻更快！）", size=17.5, color=C.TEXT, leading=1.38)
     C.add_callout(s, "s4-call", 64, 598, 1152, 56, "注意顺序铁律：**必须从高位往低位插**（`30 → 0`）；从低位插会让贪心天平彻底失效！", tone="pink", size=19.0)
-    M.save_slide(s, 4, "greedy_scale")
+    M.save_slide(s, 5, "greedy_scale")
 
 
 def slide_05_trie_trace() -> None:
-    s = M.make_slide(5, "02 · 完整手推", "手推 {3, 5, 6}：在 3 位 0-1 Trie 上执行 query(5)")
+    s = M.make_slide(8, "02 · 完整手推", "手推 {3, 5, 6}：在 3 位 0-1 Trie 上执行 query(5)")
     with s.group("s5-tree", bounds=Rect(64, 150, 620, 426)) as g:
         C.add_card_in(g, 64, 150, 620, 426, tone="white", radius=16)
         C.add_chip_in(g, 88, 168, 286, 32, "query(5 = 101)：绿色路径命中 3", tone="mint", size=16.0)
@@ -167,19 +171,19 @@ def slide_05_trie_trace() -> None:
         C.add_card_in(g, 726, 468, 468, 86, tone="mint", radius=12)
         C.add_rich_text_in(g, 742, 468, 436, "核对所有数对：`3 ^ 5 = 6`, `3 ^ 6 = 5`, `5 ^ 6 = 3`\n全局最大值确实为 **`6`** √！", size=17.5, bold=True, color="#047857", align="center", valign="middle", box_h=86, leading=1.38)
     C.add_callout(s, "s5-call", 64, 598, 1152, 56, "顺手注意：`x` 自己也在树里时，自己和自己异或得 `0`，绝不会影响找最大值（`ans >= 0`）！", tone="sky", size=18.5)
-    M.save_slide(s, 5, "trie_trace")
+    M.save_slide(s, 8, "trie_trace")
 
 
 def slide_06_bit_width() -> None:
-    s = M.make_slide(6, "03 · 细节核查", "位宽与空间账本：30 位、31 位还是 60 位？")
+    s = M.make_slide(9, "03 · 细节核查", "位宽与空间账本：30 位、31 位还是 60 位？")
     with s.group("s6-tbl", bounds=Rect(64, 152, 1152, 286)) as g:
         C.add_table_in(
             g, 64, 152, 1152, 286,
             headers=["数据范围", "起始高位 i", "每数最多节点", "n = 10^{5} 建议数组", "ch[][2] 约占内存"],
             rows=[
-                ["0 ≤ x < 2^{30}（约 10^{9}）", "i = 29 → 0", "30 个", "Maxn * 30 + 5", "≈ 24 MB"],
-                ["0 ≤ x < 2^{31}（int 满）", "i = 30 → 0", "31 个", "Maxn * 31 + 5", "≈ 25 MB"],
-                ["0 ≤ x < 2^{60}（ll 大数）", "i = 59 → 0", "60 个", "Maxn * 60 + 5", "≈ 48 MB（用 1LL << i）"],
+                ["0 ≤ x < 2^{30}（约 10^{9}）", "i = 29 → 0", "30 个", "Maxn * 30 + 5", "约 24 MB"],
+                ["0 ≤ x < 2^{31}（int 满）", "i = 30 → 0", "31 个", "Maxn * 31 + 5", "约 25 MB"],
+                ["0 ≤ x < 2^{60}（ll 大数）", "i = 59 → 0", "60 个", "Maxn * 60 + 5", "约 48 MB（用 1LL << i）"],
             ],
             col_widths=[2.7, 1.5, 1.6, 2.2, 2.0],
             header_size=18.0,
@@ -191,12 +195,12 @@ def slide_06_bit_width() -> None:
         C.add_card_in(g, 64, 458, 1152, 120, tone="pink", radius=14, accent_left="#E86CA0")
         C.add_rich_text_in(g, 90, 476, 1100, "64 位 `long long` 致命位运算坑", size=19.5, bold=True, color="#BE2E6B", leading=1.0)
         C.add_rich_text_in(g, 90, 514, 1100, "遇到 `x ≥ 2^{31}` 时，禁写 `(x >> i) & 1` 与 `1 << i`！**必须用 `((x >> i) & 1)` 与 `(1LL << i)`**（防 `1 << 31` 溢出 UB！）", size=18.0, color=C.TEXT, leading=1.25)
-    C.add_callout(s, "s6-call", 64, 598, 1152, 56, "省空间技巧：如果 `n = 2×10^{5}` 且含 `cnt[]`，总内存 `2×10^{5} × 31 × 12B ≈ 74 MB`，提交前务必算准！", tone="amber", size=18.5)
-    M.save_slide(s, 6, "bit_width")
+    C.add_callout(s, "s6-call", 64, 598, 1152, 56, "省空间技巧：如果 `n = 2×10^{5}` 且含 `cnt[]`，总内存 `2×10^{5} × 31 × 12B` 约 `74 MB`，提交前务必算准！", tone="amber", size=18.5)
+    M.save_slide(s, 9, "bit_width")
 
 
 def slide_07_p10471_stmt() -> None:
-    s = M.make_slide(7, "04 · 母题一 P10471", "洛谷 P10471《最大异或对》：边插边查零冗余")
+    s = M.make_slide(10, "04 · 母题一 P10471", "洛谷 P10471《最大异或对》：边插边查零冗余")
     with s.group("s7-l", bounds=Rect(64, 152, 560, 422)) as g:
         by = M.card_with_badge(g, 64, 152, 560, 422, "题", "题目描述与规模", tone="sky", accent_top=C.PRIMARY)
         C.add_bullets_in(g, 88, by + 10, 512, [
@@ -214,12 +218,14 @@ def slide_07_p10471_stmt() -> None:
             "若要求**严格不同下标** `i ≠ j`：只需**先 `query` 再 `insert`**（第 1 个数跳过查询）！",
             "由于异或对称 `a[i] ^ a[j] = a[j] ^ a[i]`，每对数必在后者插入时被完美匹配一次！",
         ], size=18.5, bullet_color="#10B981", space_after=16)
+        C.add_card_in(g, 680, 456, 512, 88, tone="mint", radius=12)
+        C.add_rich_text_in(g, 700, 456, 472, "复杂度：`O(n log V)`（`n=10^{5}` 约 `3×10^{6}` 步）\n相比暴力 `O(n^{2})` 快了整整 **3000 倍**！", size=17.0, bold=True, color="#047857", align="center", valign="middle", box_h=88, leading=1.38)
     C.add_callout(s, "s7-call", 64, 598, 1152, 56, "记住这句对称套路：遇「找一对 `(i, j)` 且 `i < j`」，永远是**先查旧树再插新点**！", tone="mint", size=19.0)
-    M.save_slide(s, 7, "p10471_stmt")
+    M.save_slide(s, 10, "p10471_stmt")
 
 
 def slide_12_subarray_xor() -> None:
-    s = M.make_slide(12, "04 · 极速延伸", "变式秒杀：区间 [l, r] 最大子数组异或和")
+    s = M.make_slide(15, "04 · 极速延伸", "变式秒杀：区间 [l, r] 最大子数组异或和")
     with s.group("s12-top", bounds=Rect(64, 152, 1152, 154)) as g:
         C.add_card_in(g, 64, 152, 1152, 154, tone="violet", radius=16, accent_left="#8B5CF6")
         C.add_rich_text_in(g, 92, 174, 1096, "前缀异或自反律：`a[l] ^ a[l+1] ^ ... ^ a[r] = pre[r] ^ pre[l - 1]`！", size=21.0, bold=True, color="#6D28D9", align="center", leading=1.0)
@@ -236,7 +242,7 @@ def slide_12_subarray_xor() -> None:
         C.add_rich_text_in(g, 680, 348, 512, "为什么必须先插 pre[0] = 0？", size=20.0, bold=True, color="#BE2E6B", leading=1.0)
         C.add_rich_text_in(g, 680, 394, 512, "若最优子数组恰好从下标 `1` 开始（`a[1..r]`），它等价于 **`pre[r] ^ pre[0]`**！\n漏插 `0` 就会彻底丢掉所有前缀区间答案！", size=18.5, color=C.TEXT, leading=1.45)
     C.add_callout(s, "s12-call", 64, 598, 1152, 56, "顺便记住：下一章的「树上最长异或路径」与「CF 706D」同样都必须先有 `0` 在树里！", tone="violet", size=19.0)
-    M.save_slide(s, 12, "subarray_xor")
+    M.save_slide(s, 15, "subarray_xor")
 
 
 def build_part1() -> None:
@@ -248,27 +254,27 @@ def build_part1() -> None:
     slide_06_bit_width()
     slide_07_p10471_stmt()
     _code_slide(
-        8, "1/4", "P10471 源码：静态数组与节点声明", 1, 12, [2, 5, 10, 11],
+        11, "1/4", "P10471 源码：静态数组与节点声明", 1, 16, [2, 5, 11, 12],
         "极简结构", ["`ch[Maxn*31 + 5][2]`", "根节点编号固定为 **`0`**", "`tot` 记录新节点编号"],
         "为何用 ch[p][b] 而非 ch[b][p]？", "连续访问同一节点 `p` 的两个儿子 `[0]`、`[1]` 对 **CPU Cache 更友好**，实测常数更快！",
         "所有全局变量默认 `0`，无需额外 `memset` 清空。", "sky",
     )
     _code_slide(
-        9, "2/4", "P10471 源码：insert() 高位插入", 13, 24, [13, 14, 15, 22, 23],
-        "insert() 逐行", ["`b = (x >> i) & 1` 取第 `i` 位", "若 `!ch[p][b]` 分配 `++tot`", "指针下移 `p = ch[p][b]`"],
-        "必须从 i = 30 降到 0！", "如果误写成 `for (int i = 0; i <= 30; i++)`，树会变成按低位建树，贪心立刻失效！",
-        "与第 23 讲字符 Trie 相比，只是把 `s[i] - 'a'` 换成了 `(x >> i) & 1`。", "violet",
-    )
-    _code_slide(
-        10, "3/4", "P10471 源码：query() 贪心走反位", 25, 36, [25, 26, 27, 29, 31],
+        12, "2/4", "P10471 源码：query() 贪心走反位", 17, 32, [22, 23, 25, 26],
         "query() 灵魂 6 行", ["有反位 `!b`：答案 **`|= (1 << i)`**", "无反位：被迫走同位 `b`", "全树等深，绝不会遇空"],
         "为什么不用判 ch[p][b] 是否为 0？", "因为至少有 1 个数已经插进树里，走不通 `!b` 时 `b` 分支必定存在！",
-        "注意：若想查空树必须先判空，或者保证至少先插过 `0`。", "mint",
+        "注意：若想查空树必须先判空，或者保证至少先插过 `0`。", "violet",
     )
     _code_slide(
-        11, "4/4", "P10471 源码：main 边插边查与验收", 37, 48, [42, 43, 44],
+        13, "3/4", "P10471 源码：main() 边插边查与验收", 33, 48, [42, 43, 44],
         "主循环 3 行", ["读入 `a[i]`", "立刻 `insert(a[i])`", "更新 `ans = max(ans, query(a[i]))`"],
         "实测验收结果", "样例 `1 2 3` → 输出 **`3`**（`1 ^ 2`）√\n`g++-15 -Wall -Wextra -Werror` 零警告！",
-        "48 行干净清爽的 0-1 Trie 标准母模版，接下来直接上树！", "sky",
+        "48 行干净清爽的 0-1 Trie 标准母模版，接下来直接上树！", "mint",
+    )
+    _code_slide(
+        14, "4/4", "P10471 源码：完整位宽与复杂度速查", 6, 16, [9, 11, 12, 13],
+        "insert() 复盘", ["`b = (x >> i) & 1` 取第 `i` 位", "若 `!ch[p][b]` 分配 `++tot`", "指针下移 `p = ch[p][b]`"],
+        "必须从 i = 30 降到 0！", "如果误写成 `for (int i = 0; i <= 30; i++)`，树会变成按低位建树，贪心立刻失效！",
+        "与第 23 讲字符 Trie 相比，只是把 `s[i] - 'a'` 换成了 `(x >> i) & 1`。", "sky",
     )
     slide_12_subarray_xor()

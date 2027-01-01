@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8B5CF6" />
+    </marker>
+    <marker id="marker-3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#F59E0B" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">05 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">倒推手推</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">4 </tspan><tspan fill="#1B3550" font-weight="bold">点</tspan><tspan fill="#1B3550" font-weight="bold"> DAG </tspan><tspan fill="#1B3550" font-weight="bold">倒推期望演练：从终点</tspan><tspan fill="#1B3550" font-weight="bold"> T = 0 </tspan><tspan fill="#1B3550" font-weight="bold">往回算！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 46 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">14 / 40</tspan></tspan></text>
+  </g>
+  <g id="s14v-l" data-pptx-bounds="64 156 560 412">
+    <rect x="64" y="156" width="560" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="156" width="528" height="4" rx="2" fill="#10B981" stroke="none" />
+    <line x1="174.96097599" y1="315.70681402" x2="314.60151717" y2="258.12308571" fill="none" stroke="#4A90E2" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="174.96097599" y1="336.29318598" x2="314.60151717" y2="393.87691429" fill="none" stroke="#4A90E2" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="368.92307692" y1="256.38461538" x2="506.64615385" y2="313.76923077" fill="none" stroke="#8B5CF6" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <line x1="368.92307692" y1="395.61538462" x2="506.64615385" y2="338.23076923" fill="none" stroke="#F59E0B" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-3)" />
+    <circle cx="150" cy="326" r="24" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="150" y="332.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="150" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">S</tspan></tspan></text>
+    <circle cx="344" cy="246" r="24" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="344" y="252.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">A</tspan></tspan></text>
+    <circle cx="344" cy="406" r="24" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="344" y="412.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">B</tspan></tspan></text>
+    <circle cx="536" cy="326" r="24" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="536" y="332.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="536" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">T</tspan></tspan></text>
+    <rect x="202" y="238" width="88" height="28" rx="14" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="246" y="257.0625" font-size="13.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="246" dy="0"><tspan fill="#2563EB" font-weight="bold">p=0.5,w=2</tspan></tspan></text>
+    <rect x="202" y="386" width="88" height="28" rx="14" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="246" y="405.0625" font-size="13.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="246" dy="0"><tspan fill="#2563EB" font-weight="bold">p=0.5,w=4</tspan></tspan></text>
+    <rect x="402" y="238" width="88" height="28" rx="14" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="446" y="257.0625" font-size="13.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="446" dy="0"><tspan fill="#6D28D9" font-weight="bold">p=1, w=1</tspan></tspan></text>
+    <rect x="402" y="386" width="88" height="28" rx="14" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.2" />
+    <text x="446" y="405.0625" font-size="13.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="446" dy="0"><tspan fill="#B45309" font-weight="bold">p=1, w=3</tspan></tspan></text>
+    <text x="344" y="509.43" font-size="15.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#526A85" font-weight="bold">每条边标注：</tspan><tspan fill="#526A85" font-weight="bold">转移概率</tspan><tspan fill="#526A85" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.3" font-weight="bold">p</tspan><tspan fill="#526A85" font-weight="bold"> </tspan><tspan fill="#526A85" font-weight="bold">与边权代价</tspan><tspan fill="#526A85" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.3" font-weight="bold">w</tspan></tspan></text>
+  </g>
+  <g id="s14v-r" data-pptx-bounds="652 156 564 412">
+    <rect x="652" y="156" width="564" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="668" y="156" width="532" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="688.5" cy="186.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="688.5" y="192.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.5" dy="0"><tspan fill="#047857" font-weight="bold">算</tspan></tspan></text>
+    <text x="719" y="194.5625" font-size="21.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="719" dy="0"><tspan fill="#1B3550" font-weight="bold">按拓扑逆序逐点填表</tspan></tspan></text>
+    <rect x="676" y="231" width="516" height="48" fill="#EBF4FF" stroke="none" />
+    <rect x="676" y="231" width="516" height="1.8" fill="#4A90E2" stroke="none" />
+    <rect x="676" y="277.4" width="516" height="1.6" fill="#4A90E2" stroke="none" />
+    <text x="736" y="261.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="736" dy="0"><tspan fill="#2563EB" font-weight="bold">节点</tspan></tspan></text>
+    <text x="924" y="261.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="924" dy="0"><tspan fill="#2563EB" font-weight="bold">倒推式</tspan></tspan></text>
+    <text x="1122" y="261.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1122" dy="0"><tspan fill="#2563EB" font-weight="bold">期望值</tspan><tspan fill="#2563EB" font-weight="bold"> dp[u]</tspan></tspan></text>
+    <rect x="676" y="279" width="516" height="48" fill="#ECFDF5" stroke="none" />
+    <rect x="676" y="326" width="516" height="1" fill="#DFECFB" stroke="none" />
+    <text x="736" y="309.075" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="736" dy="0"><tspan fill="#047857" font-weight="bold">T (</tspan><tspan fill="#047857" font-weight="bold">终点</tspan><tspan fill="#047857" font-weight="bold">)</tspan></tspan></text>
+    <text x="924" y="309.075" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="924" dy="0"><tspan fill="#1B3550">边界条件</tspan></tspan></text>
+    <text x="1122" y="309.075" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1122" dy="0"><tspan fill="#1B3550">0.0</tspan></tspan></text>
+    <rect x="676" y="327" width="516" height="48" fill="#F5F3FF" stroke="none" />
+    <rect x="676" y="374" width="516" height="1" fill="#DFECFB" stroke="none" />
+    <text x="736" y="357.075" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="736" dy="0"><tspan fill="#6D28D9" font-weight="bold">A</tspan></tspan></text>
+    <text x="924" y="357.075" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="924" dy="0"><tspan fill="#1B3550">1 </tspan><tspan fill="#1B3550">×</tspan><tspan fill="#1B3550"> (dp[T] + 1)</tspan></tspan></text>
+    <text x="1122" y="357.075" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1122" dy="0"><tspan fill="#1B3550">1.0</tspan></tspan></text>
+    <rect x="676" y="375" width="516" height="48" fill="#FFFBEB" stroke="none" />
+    <rect x="676" y="422" width="516" height="1" fill="#DFECFB" stroke="none" />
+    <text x="736" y="405.075" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="736" dy="0"><tspan fill="#B45309" font-weight="bold">B</tspan></tspan></text>
+    <text x="924" y="405.075" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="924" dy="0"><tspan fill="#1B3550">1 </tspan><tspan fill="#1B3550">×</tspan><tspan fill="#1B3550"> (dp[T] + 3)</tspan></tspan></text>
+    <text x="1122" y="405.075" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1122" dy="0"><tspan fill="#1B3550">3.0</tspan></tspan></text>
+    <rect x="676" y="423" width="516" height="48" fill="#EBF4FF" stroke="none" />
+    <rect x="676" y="470" width="516" height="1" fill="#DFECFB" stroke="none" />
+    <text x="736" y="453.075" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="736" dy="0"><tspan fill="#2563EB" font-weight="bold">S (</tspan><tspan fill="#2563EB" font-weight="bold">起点</tspan><tspan fill="#2563EB" font-weight="bold">)</tspan></tspan></text>
+    <text x="924" y="453.075" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="924" dy="0"><tspan fill="#1B3550">0.5</tspan><tspan fill="#1B3550">×</tspan><tspan fill="#1B3550">(1+2) + 0.5</tspan><tspan fill="#1B3550">×</tspan><tspan fill="#1B3550">(3+4)</tspan></tspan></text>
+    <text x="1122" y="453.075" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1122" dy="0"><tspan fill="#1B3550">5.0</tspan></tspan></text>
+    <text x="934" y="506.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan fill="#2563EB" font-weight="bold">最终直接输出</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16" font-weight="bold">dp[S] = 5.0</tspan><tspan fill="#2563EB" font-weight="bold">，清爽零误差！</tspan></tspan></text>
+  </g>
+  <g id="s14v-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">牢记：</tspan><tspan fill="#047857" font-weight="bold">DAG </tspan><tspan fill="#047857" font-weight="bold">期望</tspan><tspan fill="#047857" font-weight="bold"> DP = </tspan><tspan fill="#047857" font-weight="bold">拓扑逆序（或记忆化</tspan><tspan fill="#047857" font-weight="bold"> DFS</tspan><tspan fill="#047857" font-weight="bold">）</tspan><tspan fill="#047857" font-weight="bold">，所有后继算完就能一步汇总当前点！</tspan></tspan></text>
+  </g>
+</svg>

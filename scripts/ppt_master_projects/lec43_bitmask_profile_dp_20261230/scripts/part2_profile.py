@@ -8,7 +8,7 @@ from svg_slide import Rect
 
 
 def slide_10_p2704_stmt() -> None:
-    s = M.make_slide(10, "04 · 母题二 P2704", "洛谷 P2704《炮兵阵地》：两行冲突与状态瘦身")
+    s = M.make_slide(12, "04 · 母题二 P2704", "洛谷 P2704《炮兵阵地》：两行冲突与状态瘦身")
     with s.group("s10-l", bounds=Rect(64, 152, 560, 422)) as g:
         by = M.card_with_badge(g, 64, 152, 560, 422, "题", "题目描述与规模", tone="violet", accent_top="#8B5CF6")
         C.add_bullets_in(g, 88, by + 10, 512, [
@@ -30,11 +30,11 @@ def slide_10_p2704_stmt() -> None:
         C.add_card_in(g, 680, 452, 512, 92, tone="mint", radius=12)
         C.add_rich_text_in(g, 700, 452, 472, "滚动压缩：`dp[2][65][65]` 仅占 **33 KB**！\n（相比朴素 `dp[100][1024][1024]` 节省 **12000×**！）", size=17.5, bold=True, color="#047857", align="center", valign="middle", box_h=92, leading=1.38)
     C.add_callout(s, "s10-call", 64, 598, 1152, 56, "这就是状态过滤的威力：`m = 10` 时合法单行最多只有 **`60` 个**，直接把不可能的三维数组变成 33 KB！", tone="violet", size=18.5)
-    M.save_slide(s, 10, "p2704_stmt")
+    M.save_slide(s, 12, "p2704_stmt")
 
 
 def slide_15_p2704_mem() -> None:
-    s = M.make_slide(15, "04 · 复杂度核对", "P2704 滚动数组与 __builtin_popcount 细节")
+    s = M.make_slide(17, "04 · 复杂度核对", "P2704 滚动数组与 __builtin_popcount 细节")
     with s.group("s15-cols", bounds=Rect(64, 152, 1152, 314)) as g:
         C.add_card_in(g, 64, 152, 560, 314, tone="white", radius=16, accent_top="#10B981")
         C.add_chip_in(g, 88, 174, 240, 32, "为什么每轮必须 memset？", tone="mint", size=16.0)
@@ -50,17 +50,17 @@ def slide_15_p2704_mem() -> None:
             "`__builtin_popcount(s)` 硬件指令级统计 `1` 的个数",
             "预存入 `num[cnt]` 数组，DP 循环零开销查表",
             "注意：`long long` 版本是 `__builtin_popcountll(s)`",
-            "最坏 `100 × 60^{3} ≈ 2.16 × 10^{7}`，加 `continue` 后远小于此！",
+            "最坏 `100 × 60^{3}` 约 `2.16 × 10^{7}`，加 `continue` 后远小于此！",
         ], size=18.0, bullet_color="#8B5CF6", space_after=14)
     with s.group("s15-bot", bounds=Rect(64, 488, 1152, 86)) as g:
         C.add_card_in(g, 64, 488, 1152, 86, tone="sky", radius=14, accent_left=C.PRIMARY)
         C.add_rich_text_in(g, 90, 488, 1100, "优化小彩蛋：若提前验证 `st[b]` 是否满足 `g[i-1]`、`st[c]` 是否满足 `g[i-2]`，还能再快 **5 倍**！", size=18.5, color=C.TEXT, valign="middle", box_h=86, leading=1.0)
     C.add_callout(s, "s15-call", 64, 598, 1152, 56, "注意细节：因为 `i = 1` 时 `dp[pre]` 全为 `0`，所以第 1、2 行的地形与冲突也能**无需特判**自然兼容！", tone="amber", size=18.5)
-    M.save_slide(s, 15, "p2704_mem")
+    M.save_slide(s, 17, "p2704_mem")
 
 
 def slide_16_why_profile() -> None:
-    s = M.make_slide(16, "05 · 轮廓线 DP 登场", "为什么骨牌铺砖要从「逐行」改成「逐格」？")
+    s = M.make_slide(19, "05 · 轮廓线 DP 登场", "为什么骨牌铺砖要从「逐行」改成「逐格」？")
     with s.group("s16-cols", bounds=Rect(64, 152, 1152, 316)) as g:
         C.add_card_in(g, 64, 152, 560, 316, tone="white", radius=16, accent_top="#E86CA0")
         C.add_chip_in(g, 88, 174, 240, 32, "传统逐行转移（太慢）", tone="pink", size=16.0)
@@ -68,7 +68,7 @@ def slide_16_why_profile() -> None:
             "一次决定整行 `m` 个格子的所有摆法",
             "需要枚举 `prev`（`2^{m}`）× `cur`（`2^{m}`）",
             "总复杂度：**`O(n × 4^{m})`**",
-            "当 `m = 11` 时 `4^{11} ≈ 4.2 × 10^{6}` / 行 → 极慢！",
+            "当 `m = 11` 时 `4^{11}` 约 `4.2 × 10^{6}` / 行 → 极慢！",
         ], size=18.5, bullet_color="#E86CA0", space_after=14)
         C.add_card_in(g, 656, 152, 560, 316, tone="white", radius=16, accent_top="#10B981")
         C.add_chip_in(g, 680, 174, 248, 32, "轮廓线逐格推进（飞快！）", tone="mint", size=16.0)
@@ -80,13 +80,14 @@ def slide_16_why_profile() -> None:
         ], size=18.5, bullet_color="#10B981", space_after=14)
     with s.group("s16-bot", bounds=Rect(64, 488, 1152, 86)) as g:
         C.add_card_in(g, 64, 488, 1152, 86, tone="violet", radius=14, accent_left="#8B5CF6")
-        C.add_rich_text_in(g, 90, 488, 1100, "破局比喻：别一次指挥整排士兵齐步走，改成**一个一个格子里填砖**——你永远只看**脚边紧挨着的 2 块砖**！", size=18.5, color=C.TEXT, valign="middle", box_h=86, leading=1.0)
+        C.add_rich_text_in(g, 90, 488, 560, "逐行改逐格：每次只看正上与正左 2 格！", size=19.0, bold=True, color=C.TEXT, valign="middle", box_h=86, leading=1.0)
+    C.add_formula(s, "s16-cmp-f", r"O(n \cdot 4^m) \longrightarrow O(n \cdot m \cdot 2^m)", 664, 498, 524, 66, size=20.5, color="#6D28D9")
     C.add_callout(s, "s16-call", 64, 598, 1152, 56, "口诀：**「逐行 `4^{m}` 改逐格 `m × 2^{m}`，只要多滚动一维，指数底数瞬间减半！」**", tone="mint", size=19.0)
-    M.save_slide(s, 16, "why_profile")
+    M.save_slide(s, 19, "why_profile")
 
 
 def slide_17_profile_visual() -> None:
-    s = M.make_slide(17, "05 · 几何直觉", "轮廓线二进制掩码 s：每一位到底代表哪一格？")
+    s = M.make_slide(20, "05 · 几何直觉", "轮廓线二进制掩码 s：每一位到底代表哪一格？")
     with s.group("s17-diag", bounds=Rect(64, 152, 580, 422)) as g:
         C.add_card_in(g, 64, 152, 580, 422, tone="white", radius=16)
         C.add_chip_in(g, 88, 174, 304, 30, "当前正准备决策格子 (i, j) = (1, 2)", tone="sky", size=16.0)
@@ -114,11 +115,11 @@ def slide_17_profile_visual() -> None:
             "走完所有 `n × m` 格后，要求最后一行**全部填满无漏洞** → 读取 **`dp[cur][full - 1]`**！",
         ], size=18.0, bullet_color="#10B981", space_after=16)
     C.add_callout(s, "s17-call", 64, 598, 1152, 56, "极简美学：整个棋盘的边界封口竟然只需要**开局与结尾都用 `full - 1`** 一行搞定！", tone="mint", size=18.5)
-    M.save_slide(s, 17, "profile_visual")
+    M.save_slide(s, 20, "profile_visual")
 
 
 def slide_18_transitions() -> None:
-    s = M.make_slide(18, "05 · 三种转移", "站在 (i, j) 面前，只有 3 种合法骨牌放法！")
+    s = M.make_slide(25, "05 · 三种转移", "站在 (i, j) 面前，只有 3 种合法骨牌放法！")
     with s.group("s18-cards", bounds=Rect(64, 152, 1152, 316)) as g:
         specs = [
             ("情况 1 · 竖放填坑", "pink", "正上方 bit j == 0", "s | (1 << j)", "上方 `(i-1, j)` 还是空的！唯一合法动作就是**竖放骨牌**把上方填满，顺带填上 `(i, j)` → bit `j` 变 `1`！"),
@@ -131,18 +132,24 @@ def slide_18_transitions() -> None:
             C.add_card_in(g, x, 152, cw, 316, tone="white", radius=16, accent_top=C.TONES[tn]["strong"])
             C.add_chip_in(g, x + 20, 176, 224, 30, tt, tone=tn, size=16.0)
             C.add_rich_text_in(g, x + 20, 222, cw - 40, f"条件：{cond}", size=17.0, bold=True, color=C.TONES[tn]["text"], leading=1.0)
-            C.add_card_in(g, x + 20, 258, cw - 40, 48, tone=tn, radius=10)
-            C.add_rich_text_in(g, x + 28, 258, cw - 56, f"新状态：{nxt}", size=16.5, bold=True, color=C.TONES[tn]["text"], latin_font=C.F_CODE, align="center", valign="middle", box_h=48, leading=1.0)
-            C.add_rich_text_in(g, x + 20, 322, cw - 40, desc, size=17.0, color=C.TEXT, leading=1.38)
+            C.add_card_in(g, x + 20, 258, cw - 40, 54, tone=tn, radius=10)
+            C.add_rich_text_in(g, x + 20, 326, cw - 40, desc, size=17.0, color=C.TEXT, leading=1.38)
+    for i, (tn, tex) in enumerate([
+        ("pink", r"s' = s \mid 2^j"),
+        ("sky", r"s' = s \oplus 2^j"),
+        ("mint", r"s' = s \mid 2^{j-1}"),
+    ]):
+        x = 64 + i * (cw + 18)
+        C.add_formula(s, f"s18-tr-{i}", tex, x + 24, 260, cw - 48, 50, size=20.0, color=C.TONES[tn]["text"])
     with s.group("s18-tip", bounds=Rect(64, 490, 1152, 84)) as g:
         C.add_card_in(g, 64, 490, 1152, 84, tone="amber", radius=14, accent_left="#F59E0B")
         C.add_rich_text_in(g, 90, 490, 1100, "注意：**三种放法彼此完全互斥且不漏任何合法覆盖**，所以可以直接累加 `+= v`，最后答案**绝不会重复计数**！", size=18.5, color=C.TEXT, valign="middle", box_h=84, leading=1.0)
     C.add_callout(s, "s18-call", 64, 598, 1152, 56, "顺手核对：第 3 种横放时 **`bit j` 本来就是 `1`**，所以 `s | (1 << (j - 1))` 自动把两位全置为 `1`！", tone="mint", size=18.5)
-    M.save_slide(s, 18, "transitions")
+    M.save_slide(s, 25, "transitions")
 
 
 def slide_19_poj2411_stmt() -> None:
-    s = M.make_slide(19, "05 · 母题三 POJ 2411", "Mondriaan's Dream：1×2 骨牌铺满 n×m 棋盘")
+    s = M.make_slide(26, "05 · 母题三 POJ 2411", "Mondriaan's Dream：1×2 骨牌铺满 n×m 棋盘")
     with s.group("s19-l", bounds=Rect(64, 152, 560, 422)) as g:
         by = M.card_with_badge(g, 64, 152, 560, 422, "题", "题目描述与规模", tone="mint", accent_top="#10B981")
         C.add_bullets_in(g, 88, by + 10, 512, [
@@ -151,6 +158,8 @@ def slide_19_poj2411_stmt() -> None:
             "求**合法铺法总数**（务必开 **`long long`**！）",
             "剪枝：若 `n × m` 为**奇数**，直接输出 `0`！",
         ], size=18.5, bullet_color="#10B981", space_after=15)
+        C.add_card_in(g, 88, 446, 512, 102, tone="mint", radius=12)
+        C.add_rich_text_in(g, 108, 446, 472, "时间复杂度：`O(n × m × 2^{m})`\n空间（滚动）：`dp[2][2048]` 仅 **32 KB**", size=17.5, bold=True, color="#047857", align="center", valign="middle", box_h=102, leading=1.4)
     with s.group("s19-r", bounds=Rect(656, 152, 560, 422)) as g:
         by = M.card_with_badge(g, 656, 152, 560, 422, "√", "官方样例实测对照", tone="sky", accent_top=C.PRIMARY)
         C.add_table_in(
@@ -170,34 +179,34 @@ def slide_19_poj2411_stmt() -> None:
         )
         C.add_rich_text_in(g, 680, 466, 512, "提示：若 `n < m`，可顺手 `swap(n, m)` 让较小边做位宽 `m`，再提速数倍！", size=17.5, color=C.PRIMARY_DARK, bold=True, align="center", leading=1.35)
     C.add_callout(s, "s19-call", 64, 598, 1152, 56, "`8 × 11` 已达 `8.94 × 10^{9}`，`10 × 11` 更达 **`3.85 × 10^{12}`**，用 `int` 必爆 WA！", tone="pink", size=18.5)
-    M.save_slide(s, 19, "poj2411_stmt")
+    M.save_slide(s, 26, "poj2411_stmt")
 
 
 def build_part2() -> None:
     slide_10_p2704_stmt()
     M.add_code_slide(
-        11, "04 · 母题二代码 (1/4)", "P2704 源码：地图读入与二维滚动声明", "p2704_code1",
+        13, "04 · 母题二代码 (1/4)", "P2704 源码：地图读入与二维滚动声明", "p2704_code1",
         M.P2704_CODE, "p2704_artillery.cpp", 1, 14, [4, 5, 11],
         "数组精巧尺寸", ["`st[65]`：10 列合法状态最多 60", "`num[65]`：预存每个状态炮兵数", "`dp[2][65][65]`：仅占 33 KB"],
         "为何用 string 读地图？", "本题每行是紧挨的 `P/H` 字符串，用 `string s` 比 `char` 跳过换行更安全！",
         "写 `st[65]` 前务必确认 `m ≤ 10` 时合法状态确实只有 `60` 个。", "violet",
     )
     M.add_code_slide(
-        12, "04 · 母题二代码 (2/4)", "P2704 源码：两格间距预处理与 popcount", "p2704_code2",
+        14, "04 · 母题二代码 (2/4)", "P2704 源码：两格间距预处理与 popcount", "p2704_code2",
         M.P2704_CODE, "p2704_artillery.cpp", 15, 27, [17, 22, 24, 25],
         "两格不冲突检查", ["第 17 行：`P` 记为 `1`，`H` 记为 `0`", "第 22 行：同时判 `<< 1` 与 `<< 2`", "第 25 行：`__builtin_popcount(s)`"],
         "为什么不用查右移？", "`(s & (s << 1))` 与 `(s & (s >> 1))` 完全对称，只需检查一个方向！",
         "多一行地形编码，后面所有合法判断都只需一条 `&`！", "sky",
     )
     M.add_code_slide(
-        13, "04 · 母题二代码 (3/4)", "P2704 源码：滚动清空与前两层枚举", "p2704_code3",
+        15, "04 · 母题二代码 (3/4)", "P2704 源码：滚动清空与前两层枚举", "p2704_code3",
         M.P2704_CODE, "p2704_artillery.cpp", 28, 40, [30, 31, 34, 38],
         "滚动数组黄金写法", ["第 30 行：`cur = i & 1, pre = cur ^ 1`", "第 31 行：**每行必 `memset(dp[cur], 0)`**", "第 38 行：`st[a] & st[b]` 防相邻行冲突"],
         "为什么第 1 行不会出问题？", "`dp[pre]` 全局默认全 `0`，第 1 行只能从 `0` 转移上来并加上 `num[a]`。",
         "写滚动数组永远盯紧这两行：`cur/pre` 交替 + `memset(dp[cur], 0)`！", "amber",
     )
     M.add_code_slide(
-        14, "04 · 母题二代码 (4/4)", "P2704 源码：三行互斥转移与实测验收", "p2704_code4",
+        16, "04 · 母题二代码 (4/4)", "P2704 源码：三行互斥转移与实测验收", "p2704_code4",
         M.P2704_CODE, "p2704_artillery.cpp", 41, 54, [43, 45, 47, 48],
         "三行两两不相交", ["第 43 行：`a` 与 `c`、`b` 与 `c` 均互斥", "第 47 行：`best + num[a]` 更新状态", "第 48 行：随时维护全局最大 `ans`"],
         "实测验收结果", "官方样例 `5 4`（含 `P/H` 地图）→ **`6`** √\n`-Wall -Wextra -Werror` 零警告！",
@@ -209,28 +218,28 @@ def build_part2() -> None:
     slide_18_transitions()
     slide_19_poj2411_stmt()
     M.add_code_slide(
-        20, "05 · 轮廓线代码 (1/4)", "POJ 2411 源码：多测框架与奇数剪枝", "poj2411_code1",
+        27, "05 · 轮廓线代码 (1/4)", "POJ 2411 源码：多测框架与奇数剪枝", "poj2411_code1",
         M.POJ2411_CODE, "poj2411_profile.cpp", 1, 16, [4, 10, 12],
         "防爆与多测", ["第 4 行：`ll dp[2][2048]`（`2^{11}=2048`）", "第 10 行：读到 `0 0` 结束", "第 12 行：奇数面积直接输出 `0`"],
         "为何用 long long？", "`10 × 11` 方案数达 `3.85 × 10^{12}`，远超 32 位 `int` 上限！",
         "铺砖问题第一反射：先判面积是不是偶数，不是直接 `0`！", "sky",
     )
     M.add_code_slide(
-        21, "05 · 轮廓线代码 (2/4)", "POJ 2411 源码：初始化与双层逐格循环", "poj2411_code2",
+        28, "05 · 轮廓线代码 (2/4)", "POJ 2411 源码：初始化与双层逐格循环", "poj2411_code2",
         M.POJ2411_CODE, "poj2411_profile.cpp", 17, 26, [20, 25, 26],
         "滚动推进框架", ["第 20 行：`dp[cur][full - 1] = 1` 封顶", "第 25 行：每进入一格 **`cur ^= 1`**", "第 26 行：立即清空新一层 `dp[cur]`"],
         "只有 32 KB 内存！", "`2 × 2048 × 8B = 32 KB`，完全常驻 CPU L1 缓存，运行飞快！",
         "切记 `dp[cur][full - 1] = 1` 前要先清空 `dp[cur]`（多测防残留）！", "violet",
     )
     M.add_code_slide(
-        22, "05 · 轮廓线代码 (3/4)", "POJ 2411 源码：三种互斥转移核心", "poj2411_code3",
+        29, "05 · 轮廓线代码 (3/4)", "POJ 2411 源码：三种互斥转移核心", "poj2411_code3",
         M.POJ2411_CODE, "poj2411_profile.cpp", 27, 37, [30, 32, 34, 35, 36],
         "灵魂 6 行代码", ["第 30 行：`!v` 跳过空状态省一半时间", "第 34 行：上方已满 → 留空（`s ^ (1<<j)`）", "第 35–36 行：左空 → 横放两格置 `1`"],
         "为什么不用担心 j-1 越界？", "第 35 行显式判断了 **`j > 0`**，第 0 列左侧是棋盘外墙绝不横放！",
         "逐格转移只有 `3` 个分支，代码甚至比逐行 DFS 还要短一半！", "mint",
     )
     M.add_code_slide(
-        23, "05 · 轮廓线代码 (4/4)", "POJ 2411 源码：竖放填坑与实测验收", "poj2411_code4",
+        30, "05 · 轮廓线代码 (4/4)", "POJ 2411 源码：竖放填坑与实测验收", "poj2411_code4",
         M.POJ2411_CODE, "poj2411_profile.cpp", 38, 46, [39, 43],
         "收尾与答案", ["第 39 行：上方空 → 竖放（`s | (1<<j)`）", "第 43 行：输出全满封底 **`dp[cur][full-1]`**", "整段程序仅 **46 行**！"],
         "实测验收结果", "`(2,4)→5`, `(2,3)→3`, `(4,11)→51205`, `(1,3)→0` √\n`-Wall -Wextra -Werror` 零警告！",

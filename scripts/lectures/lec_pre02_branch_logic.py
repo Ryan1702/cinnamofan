@@ -934,7 +934,7 @@ def slide_14_drawer_axis(prs):
     s = _new_content(prs, 14, "04 · 分支结构", "数轴抽屉直觉：不重不漏切分区间")
     # 顶部数轴分段图：成绩 [0, 100]
     add_card(s, 64, 146, 1152, 228, accent_top=T.PRIMARY, radius=14)
-    add_text(s, 90, 162, 1100, 28, "示例：把分数 `s ∈ [0, 100]` 精准切进 4 个**互斥且完备**的抽屉：", size=19, color=T.TEXT, bold=True, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+    add_text(s, 90, 162, 1100, 28, "示例：把分数 `s` 在 `[0, 100]` 精准切进 4 个**互斥且完备**的抽屉：", size=19, color=T.TEXT, bold=True, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
 
     # 数轴基准 x=114..1166 -> 宽 1052，按 0..100 严格等比例！1 分 = 10.52 px
     ax0 = 114.0

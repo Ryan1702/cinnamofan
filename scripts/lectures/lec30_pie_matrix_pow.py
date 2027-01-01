@@ -18,6 +18,7 @@ from pptx.oxml import parse_xml
 from pptx.oxml.ns import nsdecls, qn
 from ppt_kit import theme as T
 from ppt_kit.components import (
+    add_formula,
     add_arrow,
     add_badge_title_row,
     add_blank_slide,
@@ -474,20 +475,20 @@ def slide_03_pie_two_sets(prs):
     add_text(s, 198, 336, 114, 64, "仅 A\n计 +1", size=18.5, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.3)
     add_text(s, 436, 336, 114, 64, "仅 B\n计 +1", size=18.5, color=T.TONES["pink"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.3)
     add_rect(s, 326, 326, 96, 84, fill=T.WHITE, border=T.TONES["violet"]["strong"], border_w=1.8, radius=12)
-    add_text(s, 328, 328, 92, 80, "A ∩ B\n1+1-1=1", size=16.5, color=T.TONES["violet"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.28)
+    add_text(s, 328, 328, 92, 80, "A 与 B 交\n1+1-1=1", size=16.5, color=T.TONES["violet"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.28)
     add_text(s, 120, 514, 508, 28, "全集 U = {1..100}：|A| = 被 2 整除，|B| = 被 3 整除", size=17, color=T.TEXT_MUTED, align=PP_ALIGN.CENTER, line_spacing=1.0)
 
     add_card(s, 708, 154, 508, 192, tone="sky", radius=16, accent_left=T.PRIMARY)
     add_badge_title_row(s, 734, 176, 456, "1", "二集合公式", tone="sky", r=18, num_size=16.5, title_size=22)
     add_rect(s, 734, 232, 456, 56, fill=T.WHITE, border=T.TONES["sky"]["border"], border_w=1.4, radius=10)
-    add_text(s, 744, 232, 436, 56, "|A ∪ B| = |A| + |B| - |A ∩ B|", size=20, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE, line_spacing=1.0)
+    add_formula(s, 744, 230, 436, 60, r"|A \cup B| = |A| + |B| - |A \cap B|", size=20.5, color=T.PRIMARY_DARK, preview_text="|A U B| = |A| + |B| - |A n B|")
     add_text(s, 734, 298, 456, 32, "核心口诀：**先全加上，重叠的扣回一遍！**", size=18.5, color=T.TEXT, align=PP_ALIGN.CENTER, line_spacing=1.0)
 
     add_card(s, 708, 370, 508, 192, tone="mint", radius=16, accent_left=T.TONES["mint"]["strong"])
     add_badge_title_row(s, 734, 392, 456, "2", "手算验证（1..100 被 2 或 3 整除）", tone="mint", r=18, num_size=16.5, title_size=21.5)
     add_bullets(s, 734, 442, 456, 114, [
         "`|A| = 100 / 2 = 50`，`|B| = 100 / 3 = 33`。",
-        "`|A ∩ B| = 100 / 6 = 16`（向下取整）。",
+        "`|A 交 B| = 100 / 6 = 16`（向下取整）。",
         "答案：`50 + 33 - 16 =` **`67`**！√",
     ], size=18.0, bullet_color=T.TONES["mint"]["strong"], space_after=6, line_spacing=1.22)
 
@@ -531,12 +532,11 @@ def slide_04_pie_three_sets(prs):
     # 右侧：公式与 3 类区域被计次数核验表
     add_card(s, 704, 152, 512, 166, tone="sky", radius=16, accent_left=T.PRIMARY)
     add_text(s, 730, 170, 460, 28, "三集合容斥公式（奇加偶减）", size=20.5, color=T.PRIMARY_DARK, bold=True, line_spacing=1.0)
-    add_text(
-        s, 728, 206, 464, 96,
-        "`+ |A| + |B| + |C|`\n"
-        "`- |A∩B| - |A∩C| - |B∩C|`\n"
-        "`+ |A∩B∩C|`",
-        size=19, color=T.TEXT, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE, line_spacing=1.35,
+    add_formula(
+        s, 720, 204, 480, 102,
+        r"\begin{aligned}|A \cup B \cup C| &= |A| + |B| + |C| - |A \cap B| \\ &\quad - |A \cap C| - |B \cap C| + |A \cap B \cap C|\end{aligned}",
+        size=16.5, color=T.TEXT,
+        preview_text="|A U B U C| = |A|+|B|+|C| - |A n B|-|A n C|-|B n C| + |A n B n C|",
     )
 
     add_card(s, 704, 340, 512, 234, tone="white", radius=16, accent_top=T.TONES["mint"]["strong"])
@@ -594,7 +594,7 @@ def slide_06_pie_bitmask(prs):
     add_header(s, "02 · 容斥原理", "推广到 `k` 个集合：用二进制 `mask` 一网打尽全部子集！", kicker_size=18, title_size=38)
 
     add_card(s, 64, 152, 1152, 124, tone="sky", radius=16, accent_left=T.PRIMARY)
-    add_text(s, 96, 170, 1088, 30, "通用公式：`k` 个集合一共 **`2^{k} - 1`** 个非空子集，对应整数 `mask ∈ [1, (1 << k) - 1]`！", size=21, color=T.PRIMARY_DARK, bold=True, line_spacing=1.0)
+    add_text(s, 96, 170, 1088, 30, "通用公式：`k` 个集合一共 **`2^{k} - 1`** 个非空子集，对应整数 `mask` 在 `[1, (1 << k) - 1]` 内！", size=21, color=T.PRIMARY_DARK, bold=True, line_spacing=1.0)
     add_text(s, 96, 210, 1088, 48, "第 `i` 位为 **`1`** → 选中第 `i` 个集合；选中的个数 `cnt` 为 **奇数加、偶数减**（奇加偶减）！", size=19.5, color=T.TEXT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
 
     # 7 个非空子集 mask 卡片可视化（k = 3，a = {2, 3, 5}）
@@ -621,7 +621,7 @@ def slide_06_pie_bitmask(prs):
         add_text(s, cx + 20, 456, cw - 40, 36, f"{sgn} n/{lcm_v}", size=17, color=tn["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, latin_family=T.F_CODE, line_spacing=1.0)
         add_text(s, cx + 10, 502, cw - 20, 28, "奇加" if sgn == "+" else "偶减", size=16, color=tn["text"], bold=True, align=PP_ALIGN.CENTER, line_spacing=1.0)
 
-    add_callout(s, 64, 574, 1152, 74, "复杂度：总枚举次数 `O(k · 2^{k})`；一般适用于 **`k ≤ 20`**（若 `k = 20`，`2^{20} ≈ 10^{6}`，轻松秒过！）。", tone="violet", size=19.5)
+    add_callout(s, 64, 574, 1152, 74, "复杂度：总枚举次数 `O(k · 2^{k})`；一般适用于 **`k ≤ 20`**（若 `k = 20`，`2^{20}` 约 `10^{6}`，轻松秒过！）。", tone="violet", size=19.5)
     add_footer(s, 6, TOTAL, LABEL, size=15)
 
 
@@ -769,7 +769,7 @@ def slide_12_derangement_recur_clean(prs):
 
     add_card(s, 64, 154, 1152, 240, tone="white", radius=16, accent_left=T.PRIMARY)
     add_badge_title_row(s, 90, 176, 1080, "1", "两步分类证明：盯住第 `n` 封信放进信封 `k`（共 `n - 1` 种选法）", tone="sky", r=18, num_size=16.5, title_size=21.5)
-    add_flow_node(s, 96, 240, 300, 118, "第 n 封信 → 信封 k", "k ∈ {1..n-1}，共 n-1 种", tone="sky", title_size=20, sub_size=16)
+    add_flow_node(s, 96, 240, 300, 118, "第 n 封信 → 信封 k", "k 取 1..n-1，共 n-1 种", tone="sky", title_size=20, sub_size=16)
     add_arrow(s, 404, 276, 466, 260, color=T.TONES["mint"]["strong"], width_px=2.4)
     add_arrow(s, 404, 320, 466, 336, color=T.TONES["violet"]["strong"], width_px=2.4)
     add_flow_node(s, 474, 228, 706, 62, "情况 A：第 k 封信 → 信封 n（互换）→ 剩 D(n - 2)", tone="mint", title_size=18.5)
@@ -929,7 +929,7 @@ def slide_18_pie_to_matrix_bridge(prs):
     add_badge_title_row(s, 90, 180, 508, "×", "洛谷 P1962：普通递推彻底超时", tone="pink", r=18, num_size=17, title_size=22)
     add_bullets(s, 90, 238, 508, 156, [
         "求斐波那契第 `n` 项 `F(n) mod (10^{9} + 7)`。",
-        "数据范围：**`1 ≤ n < 2^{63} ≈ 9.2 × 10^{18}`**！",
+        "数据范围：**`1 ≤ n < 2^{63}` 约 `9.2 × 10^{18}`**！",
         "就算 `O(n)` 每秒跑 `10^{8}`，也需要 **2900 年**！",
     ], size=19.5, bullet_color=T.TONES["pink"]["strong"], space_after=14)
 
@@ -1293,7 +1293,7 @@ def slide_30_p1939_code_2(prs):
         ("1", "多测千万别忘 `continue`", [
             "`n ≤ 3` 输出 `1` 后 `continue`。",
             "绝不能写成 `return 0;`！",
-            "总计算量仅 `≈ 8 × 10^{4}`。",
+            "总计算量仅约 `8 × 10^{4}`。",
         ], "amber"),
         ("2", "自测样例核对", [
             "`n = 1, 2, 3` → `1, 1, 1` √。",
@@ -1372,8 +1372,13 @@ def slide_31_graph_walk_visual(prs):
               cell_tones={(0, 3): "mint"})
 
     # 解释行列公式
-    add_rect(s, 558, 492, 624, 52, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["border"], border_w=1.4, radius=10)
-    add_text(s, 570, 492, 600, 52, "`A^{2}[1][4] = ∑ A[1][t]·A[t][4] = 1·1 (t=2) + 1·1 (t=3) =` **`2`**！√", size=17.0, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.0)
+    add_rect(s, 558, 486, 624, 62, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["border"], border_w=1.4, radius=10)
+    add_formula(
+        s, 566, 486, 608, 62,
+        r"A^2[1][4] = \sum_{t} A[1][t]\cdot A[t][4] = 1\cdot 1 + 1\cdot 1 = 2",
+        size=17.5, color=T.TONES["mint"]["text"],
+        preview_text="A^2[1][4] = sum A[1][t]*A[t][4] = 2",
+    )
 
     add_callout(s, 64, 586, 1152, 64, "想算「走 **`k = 10^{9}`** 步从 `S` 到 `T` 有多少条路径」？只需 **`mpow(A, k)`**，把 `A` 算一遍 `O(n^{3} log k)`！", tone="violet", size=19.5)
     add_footer(s, 31, TOTAL, LABEL, size=15)
@@ -1404,7 +1409,7 @@ def slide_32_mat_graph_ext(prs):
     ], size=18.5, bullet_color=T.TONES["violet"]["strong"], space_after=10)
 
     add_callout(s, 64, 476, 1152, 158,
-        "打开新世界大门：只要你的转移运算 **`(⊕, ⊗)` 满足结合律**，就能套用矩阵快速幂！\n"
+        "打开新世界大门：只要你的转移运算 **`(+, ×)` 满足结合律**，就能套用矩阵快速幂！\n"
         "• 普通 `(+, ×)` → 线性递推 / 图路径计数（本讲）    • **`(min, +)`** → 恰好 `k` 步最短路（Floyd 倍增）\n"
         "• **`(max, +)`** → Stage 6 第 81 讲「动态 DP」       • **`(OR, AND)`** → 布尔可达性矩阵（`bitset` 加速）",
         tone="mint", size=19.0, align=PP_ALIGN.LEFT,
@@ -1418,12 +1423,12 @@ def slide_33_mat_complexity(prs):
 
     add_table(
         s, 64, 160, 1152, 316,
-        headers=["矩阵维度 k", "单次 mul (k^{3})", "n = 10^{18} (log n ≈ 60)", "预计耗时 (C++ O2)", "考场安全评级"],
+        headers=["矩阵维度 k", "单次 mul (k^{3})", "n = 10^{18} (log n 约 60)", "预计耗时 (C++ O2)", "考场安全评级"],
         rows=[
             ["`k = 2 ~ 10`", "8 ~ 1,000", "≤ 6 × 10^{4}", "< 1 ms", "**极安全 √**"],
-            ["`k = 50`", "1.25 × 10^{5}", "≈ 7.5 × 10^{6}", "~15 ms", "**安全 √**"],
-            ["`k = 100`", "1.0 × 10^{6}", "≈ 6.0 × 10^{7}", "~120 ms", "**稳过（需常数好）**"],
-            ["`k = 200`", "8.0 × 10^{6}", "≈ 4.8 × 10^{8}", "> 1.5 s", "**极易 TLE ×**"],
+            ["`k = 50`", "1.25 × 10^{5}", "约 7.5 × 10^{6}", "~15 ms", "**安全 √**"],
+            ["`k = 100`", "1.0 × 10^{6}", "约 6.0 × 10^{7}", "~120 ms", "**稳过（需常数好）**"],
+            ["`k = 200`", "8.0 × 10^{6}", "约 4.8 × 10^{8}", "> 1.5 s", "**极易 TLE ×**"],
         ],
         col_widths=[180, 210, 270, 240, 252],
         header_size=18.5, cell_size=18.0,
@@ -1432,7 +1437,7 @@ def slide_33_mat_complexity(prs):
     )
 
     add_card(s, 64, 502, 1152, 144, tone="sky", radius=16, accent_left=T.PRIMARY)
-    add_text(s, 96, 520, 1088, 30, "考场 3 条救命优化（当 `k ≈ 100` 卡在 1 秒边缘时）", size=21, color=T.PRIMARY_DARK, bold=True, line_spacing=1.0)
+    add_text(s, 96, 520, 1088, 30, "考场 3 条救命优化（当 `k` 约 `100` 卡在 1 秒边缘时）", size=21, color=T.PRIMARY_DARK, bold=True, line_spacing=1.0)
     add_bullets(s, 96, 558, 1088, 72, [
         "**`i-k-j` 循环顺序** + 若 `x.a[i][k] == 0` 直接 `continue;`（稀疏转移矩阵提速数倍！）；"
         "先预处理 `T` 的 `2^{0}, 2^{1}, ..., 2^{60}` 次幂：多组查询用「行向量 × 矩阵」降为 **`O(q · k^{2} log n)`**！",
@@ -1576,7 +1581,7 @@ def slide_38_mini_walkthrough_2(prs):
     add_header(s, "08 · 思维演练", "综合思考 2：0/1 串不含连续 `111` 的 `3 × 3` 转移矩阵", kicker_size=18, title_size=38)
 
     add_card(s, 64, 154, 1152, 128, tone="white", radius=16, accent_left=T.TONES["violet"]["strong"])
-    add_text(s, 96, 174, 1088, 30, "状态定义：`dp[n][j]` = 长度为 `n`，**末尾恰好连续 `j` 个 `1`**（`j ∈ {0, 1, 2}`）的合法串个数", size=19.5, color=T.TONES["violet"]["text"], bold=True, line_spacing=1.0)
+    add_text(s, 96, 174, 1088, 30, "状态定义：`dp[n][j]` = 长度为 `n`，**末尾恰好连续 `j` 个 `1`**（`j` 取 `0, 1, 2`）的合法串个数", size=19.5, color=T.TONES["violet"]["text"], bold=True, line_spacing=1.0)
     add_bullets(s, 96, 214, 1088, 56, [
         "新填 `0`：任何状态 `0, 1, 2` 都回到 **`j = 0`**！    新填 `1`：`j = 0 → 1`，`j = 1 → 2`（`j = 2` 禁填 `1`！）。",
     ], size=18.5, bullet_color=T.TONES["violet"]["strong"], space_after=6)

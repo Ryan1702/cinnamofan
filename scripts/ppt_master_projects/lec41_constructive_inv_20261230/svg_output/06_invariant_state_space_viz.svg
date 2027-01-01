@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">02 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">状态空间视角</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">不变量把状态宇宙切成互不连通的孤岛！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 41 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">06 / 40</tspan></tspan></text>
+  </g>
+  <g id="s6v-main" data-pptx-bounds="64 150 1152 424">
+    <rect x="64" y="150" width="1152" height="424" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="150" width="1120" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <rect x="112" y="206" width="440" height="290" rx="18" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="2.2" />
+    <rect x="140" y="228" width="220" height="30" rx="15" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="250" y="249" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="250" dy="0"><tspan fill="#2563EB" font-weight="bold">孤岛</tspan><tspan fill="#2563EB" font-weight="bold"> A</tspan><tspan fill="#2563EB" font-weight="bold">：</tspan><tspan fill="#2563EB" font-weight="bold">I(S) = </tspan><tspan fill="#2563EB" font-weight="bold">偶数</tspan></tspan></text>
+    <line x1="246.86600414" y1="341.31339959" x2="393.13399586" y2="326.68660041" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" />
+    <line x1="401.28606466" y1="343.46249275" x2="338.71393534" y2="408.53750725" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" />
+    <line x1="240.67403135" y1="361.36618633" x2="299.32596865" y2="410.63381367" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" />
+    <circle cx="220" cy="344" r="24" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="220" y="350.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="220" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">S0</tspan></tspan></text>
+    <circle cx="420" cy="324" r="24" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="420" y="330.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="420" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">S1</tspan></tspan></text>
+    <circle cx="320" cy="428" r="24" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="320" y="434.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="320" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">S2</tspan></tspan></text>
+    <line x1="640" y1="204" x2="640" y2="328" fill="none" stroke="#E86CA0" stroke-width="3.2" stroke-dasharray="8 6" stroke-opacity="1" />
+    <line x1="640" y1="376" x2="640" y2="502" fill="none" stroke="#E86CA0" stroke-width="3.2" stroke-dasharray="8 6" stroke-opacity="1" />
+    <rect x="572" y="337" width="136" height="30" rx="15" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="640" y="357.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#BE2E6B" font-weight="bold">×</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">永不可跨越</tspan></tspan></text>
+    <rect x="728" y="206" width="440" height="290" rx="18" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="2.2" />
+    <rect x="756" y="228" width="220" height="30" rx="15" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="866" y="249" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="866" dy="0"><tspan fill="#047857" font-weight="bold">孤岛</tspan><tspan fill="#047857" font-weight="bold"> B</tspan><tspan fill="#047857" font-weight="bold">：</tspan><tspan fill="#047857" font-weight="bold">I(S) = </tspan><tspan fill="#047857" font-weight="bold">奇数</tspan></tspan></text>
+    <line x1="875" y1="336" x2="1021" y2="336" fill="none" stroke="#10B981" stroke-width="2.4" stroke-opacity="1" />
+    <line x1="1028.71625334" y1="354.89807172" x2="967.28374666" y2="415.10192828" fill="none" stroke="#10B981" stroke-width="2.4" stroke-opacity="1" />
+    <circle cx="848" cy="336" r="24" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="848" y="342.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="848" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">T0</tspan></tspan></text>
+    <circle cx="1048" cy="336" r="24" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="1048" y="342.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1048" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">T1</tspan></tspan></text>
+    <circle cx="948" cy="434" r="24" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="948" y="440.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="948" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">T*</tspan></tspan></text>
+    <text x="640" y="529.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#BE2E6B" font-weight="bold">只要起点</tspan><tspan fill="#BE2E6B" font-weight="bold"> S0 </tspan><tspan fill="#BE2E6B" font-weight="bold">与终点</tspan><tspan fill="#BE2E6B" font-weight="bold"> T* </tspan><tspan fill="#BE2E6B" font-weight="bold">的不变量值不同（</tspan><tspan fill="#BE2E6B" font-weight="bold">I(S0) != I(T*)</tspan><tspan fill="#BE2E6B" font-weight="bold">），无论操作多少亿次都绝对到不了！</tspan></tspan></text>
+  </g>
+  <g id="s6v-call" data-pptx-bounds="64 598 1152 56">
+    <rect x="64" y="598" width="1152" height="56" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="40" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="632.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">注意区分：</tspan><tspan font-family="Menlo" fill="#6D28D9" font-size="18" font-weight="bold">I(S0) != I(T*)</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">一定无解（必要）；但</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#6D28D9" font-size="18" font-weight="bold">I(S0) == I(T*)</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">仍需构造法证明充分！</tspan></tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8B5CF6" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">03 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">标准范式</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">换根</tspan><tspan fill="#1B3550" font-weight="bold"> DP </tspan><tspan fill="#1B3550" font-weight="bold">万能两阶段流水线（二次扫描）</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 38 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">06 / 40</tspan></tspan></text>
+  </g>
+  <g id="s5-flow" data-pptx-bounds="64 154 1152 232">
+    <rect x="64" y="190" width="320" height="152" rx="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="224" y="250.325" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="224" dy="0"><tspan fill="#2563EB" font-weight="bold">阶段一：</tspan><tspan fill="#2563EB" font-weight="bold">dfs1(u, fa, dep)</tspan></tspan></text>
+    <text x="224" y="294.3375" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="224" dy="0"><tspan fill="#526A85">自底向上汇总（后序）</tspan></tspan><tspan x="224" dy="16.5" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">算出</tspan><tspan fill="#526A85"> siz[u] </tspan><tspan fill="#526A85">与</tspan><tspan fill="#526A85"> f[1]</tspan></tspan></text>
+    <line x1="396" y1="266" x2="466" y2="266" fill="none" stroke="#4A90E2" stroke-width="3.2" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="478" y="190" width="320" height="152" rx="14" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="638" y="250.325" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="638" dy="0"><tspan fill="#6D28D9" font-weight="bold">阶段二：</tspan><tspan fill="#6D28D9" font-weight="bold">dfs2(u, fa)</tspan></tspan></text>
+    <text x="638" y="294.3375" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="638" dy="0"><tspan fill="#526A85">自顶向下换根（先序）</tspan></tspan><tspan x="638" dy="16.5" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">由已求出的</tspan><tspan fill="#526A85"> f[u] </tspan><tspan fill="#526A85">推</tspan><tspan fill="#526A85"> f[v]</tspan></tspan></text>
+    <line x1="810" y1="266" x2="880" y2="266" fill="none" stroke="#8B5CF6" stroke-width="3.2" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <rect x="892" y="190" width="324" height="152" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="1054" y="250.325" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1054" dy="0"><tspan fill="#047857" font-weight="bold">阶段三：扫描</tspan><tspan fill="#047857" font-weight="bold"> f[1..n]</tspan></tspan></text>
+    <text x="1054" y="294.3375" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1054" dy="0"><tspan fill="#526A85">取</tspan><tspan fill="#526A85"> max(f[i]) </tspan><tspan fill="#526A85">的</tspan></tspan><tspan x="1054" dy="16.5" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">最小编号答案</tspan></tspan></text>
+  </g>
+  <g id="s5-note" data-pptx-bounds="64 404 1152 174">
+    <rect x="64" y="404" width="560" height="174" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="416" width="5" height="150" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="90" y="440.575" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="90" dy="0"><tspan fill="#2563EB" font-weight="bold">为什么</tspan><tspan fill="#2563EB" font-weight="bold"> dfs2 </tspan><tspan fill="#2563EB" font-weight="bold">必须是先序（先改后递归）？</tspan></tspan></text>
+    <text x="90" y="481.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="512"><tspan x="90" dy="0"><tspan fill="#1B3550">因为算儿子</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">f[v]</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">时必须用到父亲</tspan><tspan fill="#1B3550" font-weight="bold">已经算好的全局答案</tspan></tspan><tspan x="90" dy="25.56" data-paragraph-join-space="1"><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">f[u]</tspan><tspan fill="#1B3550">！所以务必先写</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">f[v] = ...;</tspan><tspan fill="#1B3550">，再调用</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">dfs2(v, u);</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <rect x="656" y="404" width="560" height="174" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="656" y="416" width="5" height="150" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="682" y="440.575" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="682" dy="0"><tspan fill="#6D28D9" font-weight="bold">如果不是「距离和」而是「最大值」？</tspan></tspan></text>
+    <text x="682" y="481.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="512"><tspan x="682" dy="0"><tspan fill="#1B3550">如求「每个点当根的最大树高」，只需额外维护</tspan><tspan fill="#1B3550" font-weight="bold">最长链</tspan><tspan fill="#1B3550" font-weight="bold"> + </tspan><tspan fill="#1B3550" font-weight="bold">次</tspan></tspan><tspan x="682" dy="25.56" data-paragraph-join-space="0"><tspan fill="#1B3550" font-weight="bold">长链</tspan><tspan fill="#1B3550">（防儿子撞上自身那条链），换根逻辑完全一致！</tspan></tspan></text>
+  </g>
+  <g id="s5-call" data-pptx-bounds="64 598 1152 56">
+    <rect x="64" y="598" width="1152" height="56" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="40" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="633.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">口诀：</tspan><tspan fill="#6D28D9" font-weight="bold">先下后上算子树（</tspan><tspan font-family="Menlo" fill="#6D28D9" font-size="18.5" font-weight="bold">dfs1</tspan><tspan fill="#6D28D9" font-weight="bold">），先上后下推全局（</tspan><tspan font-family="Menlo" fill="#6D28D9" font-size="18.5" font-weight="bold">dfs2</tspan><tspan fill="#6D28D9" font-weight="bold">）</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">——</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">两遍</tspan><tspan fill="#6D28D9" font-weight="bold"> DFS </tspan><tspan fill="#6D28D9" font-weight="bold">搞定全树换根！</tspan></tspan></text>
+  </g>
+</svg>

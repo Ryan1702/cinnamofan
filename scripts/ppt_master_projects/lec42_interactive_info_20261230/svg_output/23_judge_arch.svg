@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8B5CF6" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">05 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">本地交互模拟器</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">不用交上去吃罚时：在本机搭一套管道评测器</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 42 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">23 / 40</tspan></tspan></text>
+  </g>
+  <g id="s15-flow" data-pptx-bounds="64 168 1152 152">
+    <rect x="64" y="168" width="1152" height="152" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="110" y="204" width="240" height="80" rx="14" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="230" y="239.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="230" dy="0"><tspan fill="#6D28D9" font-weight="bold">judge.cpp</tspan></tspan></text>
+    <text x="230" y="266" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="230" dy="0"><tspan fill="#526A85">隐藏数组</tspan><tspan fill="#526A85"> + </tspan><tspan fill="#526A85">计次数</tspan></tspan></text>
+    <rect x="520" y="204" width="240" height="80" rx="14" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
+    <text x="640" y="238.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#B45309" font-weight="bold">Python / FIFO </tspan><tspan fill="#B45309" font-weight="bold">管道</tspan></tspan></text>
+    <text x="640" y="266" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#526A85">双向转发</tspan><tspan fill="#526A85"> stdin/stdout</tspan></tspan></text>
+    <rect x="930" y="204" width="240" height="80" rx="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="1050" y="239.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1050" dy="0"><tspan fill="#2563EB" font-weight="bold">sol.cpp</tspan></tspan></text>
+    <text x="1050" y="266" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1050" dy="0"><tspan fill="#526A85">CF 1486C2 </tspan><tspan fill="#526A85">解法</tspan></tspan></text>
+    <line x1="356" y1="232" x2="514" y2="232" fill="none" stroke="#8B5CF6" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="514" y1="256" x2="356" y2="256" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <line x1="766" y1="232" x2="924" y2="232" fill="none" stroke="#8B5CF6" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="924" y1="256" x2="766" y2="256" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-2)" />
+  </g>
+  <g id="s15-bot" data-pptx-bounds="64 344 1152 232">
+    <rect x="64" y="344" width="560" height="232" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="344" width="528" height="4" rx="2" fill="#10B981" stroke="none" />
+    <rect x="88" y="368" width="224" height="30" rx="15" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="200" y="389" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="200" dy="0"><tspan fill="#047857" font-weight="bold">评测器必须校验的三件事</tspan></tspan></text>
+    <text x="88" y="429.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="105.1" y="429.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="105.1" dy="0"><tspan fill="#1B3550">查询次数</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">++cnt &gt; 20</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">立即判</tspan><tspan fill="#1B3550"> WA</tspan></tspan></text>
+    <text x="88" y="465.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="105.1" y="465.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="105.1" dy="0"><tspan fill="#1B3550">区间合法性</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">1 </tspan><tspan fill="#2563EB" font-size="17.5">≤</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5"> l &lt; r </tspan><tspan fill="#2563EB" font-size="17.5">≤</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5"> n</tspan></tspan></text>
+    <text x="88" y="502.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="105.1" y="502.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="105.1" dy="0"><tspan fill="#1B3550">终局</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">! pos</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">与真实最大值比对（写</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">stderr</tspan><tspan fill="#1B3550">！）</tspan></tspan></text>
+    <rect x="656" y="344" width="560" height="232" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="672" y="344" width="528" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <rect x="680" y="368" width="224" height="30" rx="15" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="792" y="389" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="792" dy="0"><tspan fill="#BE2E6B" font-weight="bold">为什么结果打印到</tspan><tspan fill="#BE2E6B" font-weight="bold"> stderr</tspan><tspan fill="#BE2E6B" font-weight="bold">？</tspan></tspan></text>
+    <text x="680" y="433.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="512"><tspan x="680" dy="0"><tspan fill="#1B3550">因为</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">stdout</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">已经被管道接回给</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">sol.cpp</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">当输入了！</tspan></tspan><tspan x="680" dy="25.56" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">把</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">AC in 5 queries</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">或</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">WA: bad query</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">打印到</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">cerr</tspan><tspan fill="#1B3550">，</tspan></tspan><tspan x="680" dy="25.56" data-paragraph-join-space="0"><tspan fill="#1B3550">才能在终端一眼看见判决而不污染协议！</tspan></tspan></text>
+  </g>
+  <g id="s15-call" data-pptx-bounds="64 598 1152 56">
+    <rect x="64" y="598" width="1152" height="56" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="40" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="632.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">考场提效：花</tspan><tspan fill="#047857" font-weight="bold"> 2 </tspan><tspan fill="#047857" font-weight="bold">分钟写个</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="18" font-weight="bold">judge.cpp</tspan><tspan fill="#047857" font-weight="bold">，可以瞬间把</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="18" font-weight="bold">s == 1</tspan><tspan fill="#047857" font-weight="bold">、</tspan><tspan font-family="Menlo" fill="#047857" font-size="18" font-weight="bold">s == n</tspan><tspan fill="#047857" font-weight="bold">、</tspan><tspan font-family="Menlo" fill="#047857" font-size="18" font-weight="bold">n == 2</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">全测一遍！</tspan></tspan></text>
+  </g>
+</svg>

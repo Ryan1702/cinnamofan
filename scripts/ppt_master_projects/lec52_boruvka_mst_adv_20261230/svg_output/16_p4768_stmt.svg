@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">05 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">母题二：</tspan><tspan fill="#2563EB" font-weight="bold">P4768</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">洛谷</tspan><tspan fill="#1B3550" font-weight="bold"> P4768</tspan><tspan fill="#1B3550" font-weight="bold">《归程》：开车免步行</tspan><tspan fill="#1B3550" font-weight="bold"> + </tspan><tspan fill="#1B3550" font-weight="bold">强制在线！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 52 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">16 / 42</tspan></tspan></text>
+  </g>
+  <g id="s15-l" data-pptx-bounds="64 166 560 384">
+    <rect x="64" y="166" width="560" height="384" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="166" width="528" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="196.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="202.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan fill="#2563EB" font-weight="bold">题</tspan></tspan></text>
+    <text x="131" y="204.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">题意拆解</tspan></tspan></text>
+    <text x="88" y="255.28" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104" y="255.28" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="496"><tspan x="104" dy="0"><tspan fill="#1B3550">每条边有</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550" font-weight="bold">长度</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3" font-weight="bold">l</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">与</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550" font-weight="bold">海拔</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3" font-weight="bold">a</tspan><tspan fill="#1B3550">；水位线</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">p</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">以下的边会积水（不能开</tspan></tspan><tspan x="104" dy="22.8" data-paragraph-join-space="0"><tspan fill="#1B3550">车，只能步行）。</tspan></tspan></text>
+    <text x="88" y="314.24" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104" y="314.24" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="496"><tspan x="104" dy="0"><tspan fill="#1B3550">每次从起点</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">v</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">出发：先开车走海拔</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">&gt; p</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">的边到达某个点</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">x</tspan><tspan fill="#1B3550">，</tspan></tspan><tspan x="104" dy="22.8" data-paragraph-join-space="0"><tspan fill="#1B3550">再步行回</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">1</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">号点。</tspan></tspan></text>
+    <text x="88" y="373.2" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104" y="373.2" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104" dy="0"><tspan fill="#1B3550">求</tspan><tspan fill="#1B3550" font-weight="bold">最小步行距离</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3" font-weight="bold">dis[x]</tspan><tspan fill="#1B3550">（强制在线，需记</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">lastAns</tspan><tspan fill="#1B3550">）。</tspan></tspan></text>
+  </g>
+  <g id="s15-r" data-pptx-bounds="652 166 564 384">
+    <rect x="652" y="166" width="564" height="384" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="668" y="166" width="532" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="688.5" cy="196.5" r="16.5" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="688.5" y="202.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.5" dy="0"><tspan fill="#6D28D9" font-weight="bold">步</tspan></tspan></text>
+    <text x="719" y="204.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="719" dy="0"><tspan fill="#1B3550" font-weight="bold">3 </tspan><tspan fill="#1B3550" font-weight="bold">步满分流水线</tspan></tspan></text>
+    <rect x="696" y="250" width="476" height="58" rx="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="934" y="275.72" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan fill="#2563EB" font-weight="bold">① </tspan><tspan fill="#2563EB" font-weight="bold">从</tspan><tspan fill="#2563EB" font-weight="bold"> 1 </tspan><tspan fill="#2563EB" font-weight="bold">号点跑</tspan><tspan fill="#2563EB" font-weight="bold"> Dijkstra</tspan></tspan></text>
+    <text x="934" y="294.98" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan fill="#526A85">预处理</tspan><tspan fill="#526A85"> dis[1..n] </tspan><tspan fill="#526A85">步行最短路</tspan></tspan></text>
+    <line x1="934" y1="310" x2="934" y2="336" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="696" y="340" width="476" height="58" rx="14" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="934" y="365.72" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan fill="#6D28D9" font-weight="bold">② </tspan><tspan fill="#6D28D9" font-weight="bold">按海拔降序建</tspan><tspan fill="#6D28D9" font-weight="bold"> Kruskal </tspan><tspan fill="#6D28D9" font-weight="bold">重构树</tspan></tspan></text>
+    <text x="934" y="384.98" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan fill="#526A85">DFS </tspan><tspan fill="#526A85">维护子树最小</tspan><tspan fill="#526A85"> minDis[u]</tspan></tspan></text>
+    <line x1="934" y1="400" x2="934" y2="426" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="696" y="430" width="476" height="58" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="934" y="455.72" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan fill="#047857" font-weight="bold">③ </tspan><tspan fill="#047857" font-weight="bold">每次询问倍增上跳</tspan></tspan></text>
+    <text x="934" y="474.98" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan fill="#526A85">val[up[v][j]] &gt; p </tspan><tspan fill="#526A85">→</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">查</tspan><tspan fill="#526A85"> minDis[v]</tspan></tspan></text>
+  </g>
+  <g id="s15-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#E86CA0" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#BE2E6B" font-weight="bold">千万记住：</tspan><tspan fill="#BE2E6B" font-weight="bold">NOI2018 </tspan><tspan fill="#BE2E6B" font-weight="bold">当年著名的</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">「关于</tspan><tspan fill="#BE2E6B" font-weight="bold"> SPFA</tspan><tspan fill="#BE2E6B" font-weight="bold">，它死了」</tspan><tspan fill="#BE2E6B" font-weight="bold">——本讲一律用堆优化</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">Dijkstra</tspan><tspan fill="#BE2E6B" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

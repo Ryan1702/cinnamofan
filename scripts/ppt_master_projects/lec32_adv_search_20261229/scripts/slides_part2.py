@@ -214,21 +214,21 @@ def slide_23_p1379_code1():
     code_slide_split(
         "23_p1379_code1.svg", 23,
         "03 · 母题二 P1379",
-        "P1379 完整 C++17 源码（1/4）：全局状态与 `expand` 入口",
-        P1379_CODE[0:17],
+        "P1379 完整 C++17 源码（1/5）：全局状态与 `expand` 入口",
+        P1379_CODE[0:14],
         code_title="p1379_part1.cpp",
-        start_ln=1, hl_lines=[3, 6, 8, 10, 15, 16],
+        start_ln=1, hl_lines=[3, 6, 8, 10],
         top_title="数据结构与双队列",
         top_bullets=[
             "`ed = \"123804765\"` 螺旋目标态",
             "`dis` 记距离，`vis` 记颜色 `1/2`",
             "`qa`、`qb` 分别存正反向当前层",
         ],
-        bot_title="整层扩展与坐标还原",
+        bot_title="整层扩展",
         bot_bullets=[
             "第 10–11 行：先锁 `sz = q.size()`",
-            "第 15 行：`u.find('0')` 定位空格",
-            "第 16 行：`pos / 3` 行，`pos % 3` 列",
+            "按层推进保证首次相遇即最短",
+            "队首取出当前状态并立刻弹出",
         ],
         bot_tone="amber",
         line_h_px=26.0,
@@ -239,15 +239,15 @@ def slide_24_p1379_code2():
     code_slide_split(
         "24_p1379_code2.svg", 24,
         "03 · 母题二 P1379",
-        "P1379 完整 C++17 源码（2/4）：交换状态与相遇判定",
-        P1379_CODE[17:34],
+        "P1379 完整 C++17 源码（2/5）：定位空格与合法交换",
+        P1379_CODE[14:30],
         code_title="p1379_part2.cpp",
-        start_ln=18, hl_lines=[21, 24, 25, 27, 28, 31],
-        top_title="生成合法相邻棋盘",
+        start_ln=15, hl_lines=[15, 16, 21, 24, 27, 28],
+        top_title="坐标还原与生成相邻棋盘",
         top_bullets=[
+            "第 15–16 行：`pos / 3` 行，`pos % 3` 列",
             "第 21 行：越出 `3 × 3` 边界跳过",
             "第 23–24 行：拷贝 `u` 后交换两字符",
-            "不原地修改 `u`，避免影响其它方向",
         ],
         bot_title="核心相遇判定",
         bot_bullets=[
@@ -256,7 +256,7 @@ def slide_24_p1379_code2():
             "同色已访问则跳过，防兜圈重复入队",
         ],
         bot_tone="mint",
-        line_h_px=26.0,
+        line_h_px=25.0,
     )
 
 
@@ -264,24 +264,24 @@ def slide_25_p1379_code3():
     code_slide_split(
         "25_p1379_code3.svg", 25,
         "03 · 母题二 P1379",
-        "P1379 完整 C++17 源码（3/4）：`bfs` 初始化与小队优先",
-        P1379_CODE[34:51],
+        "P1379 完整 C++17 源码（3/5）：入队更新与 `bfs` 起点",
+        P1379_CODE[30:45],
         code_title="p1379_part3.cpp",
-        start_ln=35, hl_lines=[40, 41, 44, 46, 48],
-        top_title="双向初始化细节",
+        start_ln=31, hl_lines=[31, 32, 40, 41, 44],
+        top_title="新状态染色与入队",
         top_bullets=[
+            "第 31–33 行：标记 `side` 并距离 `+1`",
+            "`expand` 未相遇时统一返回 `-1`",
+            "只扩当前层，保持波前整齐",
+        ],
+        bot_title="双向初始化细节",
+        bot_bullets=[
             "第 40–41 行：特判 `st == ed` 返 `0`",
             "起点染 `1`、终点染 `2`，距离均为 `0`",
-            "`expand` 未相遇时统一返回 `-1`",
-        ],
-        bot_title="双队列结束条件",
-        bot_bullets=[
-            "必须是 `&&` 而非 `||`！",
-            "任意一侧队列为空说明两端不连通",
-            "用 `vis.count(v)` 保持哈希表干净",
+            "两个队列各自独立维护访问来源",
         ],
         bot_tone="sky",
-        line_h_px=26.0,
+        line_h_px=25.5,
     )
 
 
@@ -289,15 +289,40 @@ def slide_26_p1379_code4():
     code_slide_split(
         "26_p1379_code4.svg", 26,
         "03 · 母题二 P1379",
-        "P1379 完整 C++17 源码（4/4）：调度双队与主函数",
-        P1379_CODE[51:68],
+        "P1379 完整 C++17 源码（4/5）：小队优先与调度循环",
+        P1379_CODE[45:59],
         code_title="p1379_part4.cpp",
-        start_ln=52, hl_lines=[52, 54, 55, 56, 66],
-        top_title="小队列优先调度",
+        start_ln=46, hl_lines=[48, 51, 52, 54, 55],
+        top_title="双队列结束条件",
         top_bullets=[
+            "第 48 行：必须是 `&&` 而非 `||`！",
+            "任意一侧为空说明两端不连通",
+            "避免无解时继续空转浪费时间",
+        ],
+        bot_title="小队列优先调度",
+        bot_bullets=[
             "`qa.size() <= qb.size()` 则扩 `qa`",
             "否则扩 `qb`，保持两侧规模均衡",
             "一旦 `ret != -1` 立即返回最短步数",
+        ],
+        bot_tone="sky",
+        line_h_px=26.0,
+    )
+
+
+def slide_26b_p1379_code5():
+    code_slide_split(
+        "27_p1379_code5.svg", 27,
+        "03 · 母题二 P1379",
+        "P1379 完整 C++17 源码（5/5）：主函数与实测核验",
+        P1379_CODE[59:68],
+        code_title="p1379_part5.cpp",
+        start_ln=60, hl_lines=[62, 65, 66],
+        top_title="极简主函数",
+        top_bullets=[
+            "关闭同步加速字符串读入",
+            "读入 9 位起始状态串 `st`",
+            "直接输出 `bfs(st)` 返回值",
         ],
         bot_title="编译与实测核验",
         bot_bullets=[
@@ -306,7 +331,7 @@ def slide_26_p1379_code4():
             "最难串 `567408321` → **`30`**，毫秒级 AC",
         ],
         bot_tone="mint",
-        line_h_px=26.0,
+        line_h_px=27.0,
     )
 
 
@@ -329,8 +354,8 @@ def slide_27_bibfs_checklist():
             C.add_badge_title_row_in(g, cx + 24, cy + 24, cw - 48, num, title, tone=tone, r=18, title_size=22.0)
             C.add_rich_text_in(g, cx + 24, cy + 82, cw - 48, body, size=19.0, color=C.TEXT_SUB, leading=1.45)
     C.add_callout(s, "chk-co", 64, 594, 1152, 56, "顺便记住：如果 `n` 个字符串规则允许**单向替换**（如 P1032 字串变换），反向只需把规则 `(A → B)` 倒写成 `(B → A)` 即可！", tone="sky", size=18.5)
-    C.add_footer(s, 27, TOTAL, FOOTER_LABEL)
-    s.save(OUT / "27_bibfs_checklist.svg", force=True)
+    C.add_footer(s, 28, TOTAL, FOOTER_LABEL)
+    s.save(OUT / "28_bibfs_checklist.svg", force=True)
 
 
 def slide_28_iddfs_idea():
@@ -377,6 +402,10 @@ def slide_28_iddfs_idea():
                     for cdx in (-12, 12):
                         hit = (i == 2 and cdx == 12)
                         C.add_graph_node_in(g, rcx + pdx + cdx, ry0 + 150, 11, "T" if hit else "3", tone="mint" if hit else "sky", size=14.0)
+            if lim == 0:
+                g.text(rcx, 294, panel_ws - 28, spans=C.parse_spans("仅检查起点 S 本身", size=16.0, color=C.TEXT_SUB, bold=False), size=16.0, leading=1.0, align="center")
+                g.text(rcx, 336, panel_ws - 28, spans=C.parse_spans("不扩展任何邻居边", size=16.0, color=C.TEXT_SUB, bold=False), size=16.0, leading=1.0, align="center")
+                g.text(rcx, 384, panel_ws - 28, spans=C.parse_spans("未命中 → lim + 1", size=16.0, color="#64748B", bold=True), size=16.0, leading=1.0, align="center")
             if lim == 3:
                 g.text(rcx, 424, panel_ws - 20, spans=C.parse_spans("首次命中必是最浅层！", size=16.0, color="#047857", bold=True), size=16.0, leading=1.0, align="center")
 
@@ -388,8 +417,8 @@ def slide_28_iddfs_idea():
         C.add_card_in(g, 652, 500, 564, 150, tone="mint", radius=14, accent_left="#10B981")
         C.add_badge_title_row_in(g, 676, 518, 516, "√", "空间复杂度直接降到 `O(d)`", tone="mint", r=17, title_size=21.0)
         C.add_rich_text_in(g, 676, 566, 512, "只需维护当前递归栈（深度 `<= d`），**彻底告别 BFS 动辄爆掉的队列与判重哈希表！**", size=18.0, color=C.TEXT, leading=1.42)
-    C.add_footer(s, 28, TOTAL, FOOTER_LABEL)
-    s.save(OUT / "28_iddfs_idea.svg", force=True)
+    C.add_footer(s, 29, TOTAL, FOOTER_LABEL)
+    s.save(OUT / "29_iddfs_idea.svg", force=True)
 
 
 def slide_29_iddfs_vs_bfs():
@@ -412,8 +441,8 @@ def slide_29_iddfs_vs_bfs():
             col_code={1, 2},
         )
     C.add_callout(s, "id-co", 64, 524, 1152, 120, "记忆符号：`d` = 最优解深度，`m` = 搜索树最大深度（往往远大于 `d`），`b` = 平均分支因子。\nIDDFS 是 IDA* 的地基：先用 `for (lim = 0; lim <= MAXD; lim++)` 锁死深度上限，\n下一步只要加上乐观估价函数 `h(x)` 做截断，就正式进化为 IDA*！", tone="sky", size=19.0)
-    C.add_footer(s, 29, TOTAL, FOOTER_LABEL)
-    s.save(OUT / "29_iddfs_vs_bfs.svg", force=True)
+    C.add_footer(s, 30, TOTAL, FOOTER_LABEL)
+    s.save(OUT / "30_iddfs_vs_bfs.svg", force=True)
 
 
 def slide_30_astar_formula():
@@ -423,25 +452,26 @@ def slide_30_astar_formula():
         C.add_card_in(g, 64, 156, 1152, 260, tone="white", radius=16, accent_top=C.PRIMARY)
         g.text(640, 178, 1080, spans=C.parse_spans("从起点 `S` 经当前状态 `x` 到目标 `T` 的总代价分解", size=21.0, color=C.TEXT, bold=True), size=21.0, leading=1.0, align="center")
         # Number line bar
-        g.rect(128, 250, 410, 44, rx=10, fill="#EBF4FF", stroke=C.PRIMARY, stroke_width=2.0)
-        g.text(128 + 205, 250, 390, spans=C.parse_spans("`g(x)`：已走真实步数", size=18.5, color=C.PRIMARY_DARK, bold=True), size=18.5, leading=1.0, valign="middle", box_h=44, align="center")
+        g.rect(144, 250, 372, 44, rx=10, fill="#EBF4FF", stroke=C.PRIMARY, stroke_width=2.0)
+        g.text(144 + 186, 250, 356, spans=C.parse_spans("`g(x)`：已走真实步数", size=18.5, color=C.PRIMARY_DARK, bold=True), size=18.5, leading=1.0, valign="middle", box_h=44, align="center")
 
-        g.rect(546, 250, 410, 44, rx=10, fill="#ECFDF5", stroke="#10B981", stroke_width=2.0)
-        g.text(546 + 205, 250, 390, spans=C.parse_spans("`h(x)`：乐观估价（下界）", size=18.5, color="#047857", bold=True), size=18.5, leading=1.0, valign="middle", box_h=44, align="center")
+        g.rect(568, 250, 388, 44, rx=10, fill="#ECFDF5", stroke="#10B981", stroke_width=2.0)
+        g.text(568 + 194, 250, 368, spans=C.parse_spans("`h(x)`：乐观估价（下界）", size=18.5, color="#047857", bold=True), size=18.5, leading=1.0, valign="middle", box_h=44, align="center")
 
         # Dashed true remaining cost bar below h(x)
-        g.rect(546, 312, 578, 36, rx=8, fill="#FFFBEB", stroke="#F59E0B", stroke_width=1.8, dash="5,4")
-        g.text(546 + 289, 312, 560, spans=C.parse_spans("`h*(x)`：真实还需步数（必须满足 `h(x) <= h*(x)`）", size=17.5, color="#B45309", bold=True), size=17.5, leading=1.0, valign="middle", box_h=36, align="center")
+        g.rect(568, 312, 540, 36, rx=8, fill="#FFFBEB", stroke="#F59E0B", stroke_width=1.8, dash="5,4")
+        g.text(568 + 270, 312, 520, spans=C.parse_spans("`h*(x)`：真实还需步数（必须满足 `h(x) <= h*(x)`）", size=17.5, color="#B45309", bold=True), size=17.5, leading=1.0, valign="middle", box_h=36, align="center")
 
         C.add_graph_node_in(g, 118, 272, 22, "S", tone="sky", size=18)
         C.add_graph_node_in(g, 542, 272, 22, "x", tone="violet", size=18)
         C.add_graph_node_in(g, 1134, 272, 22, "T", tone="mint", size=18)
-        g.text(640, 376, 1080, spans=C.parse_spans("预估总代价  `f(x) = g(x) + h(x)  <=  g(x) + h*(x)`  （永不高于真实最优代价！）", size=19.5, color=C.TEXT, bold=True), size=19.5, leading=1.0, align="center")
+
+    C.add_formula(s, "s30-astar-f", r"f(x) = g(x) + h(x) \le g(x) + h^{\star}(x)", 240, 362, 800, 48, size=20.0, color=C.PRIMARY_DARK)
 
     cols = [
-        ("g(x)", "已付成本", "从起点到 `x` 实际花掉的步数\n在 DFS 中就是当前深度 `step`。", "sky"),
-        ("h(x)", "乐观未来", "对 `x → T` 还需步数的**下界估算**\n算得越接近真实 `h*(x)` 剪枝越狠。", "mint"),
-        ("f(x)", "决策总分", "A* 按 `f(x)` 最小先出堆；\nIDA* 只要 `f(x) > lim` 立刻剪枝！", "violet"),
+        ("g", "已付成本 g(x)", "从起点到 `x` 实际花掉的步数\n在 DFS 中就是当前深度 `step`。", "sky"),
+        ("h", "乐观未来 h(x)", "对 `x → T` 还需步数的**下界估算**\n算得越接近真实 `h*(x)` 剪枝越狠。", "mint"),
+        ("f", "决策总分 f(x)", "A* 按 `f(x)` 最小先出堆；\nIDA* 只要 `f(x) > lim` 立刻剪枝！", "violet"),
     ]
     cw = 368.0
     for i, (sym, head, body, tone) in enumerate(cols):
@@ -450,8 +480,8 @@ def slide_30_astar_formula():
             C.add_card_in(g, cx, 440, cw, 206, tone="white", radius=14, accent_left=C.TONES[tone]["strong"])
             C.add_badge_title_row_in(g, cx + 22, 460, cw - 44, sym, head, tone=tone, r=24, num_size=16.0, title_size=21.0)
             C.add_rich_text_in(g, cx + 22, 524, cw - 44, body, size=18.0, color=C.TEXT_SUB, leading=1.45)
-    C.add_footer(s, 30, TOTAL, FOOTER_LABEL)
-    s.save(OUT / "30_astar_formula.svg", force=True)
+    C.add_footer(s, 31, TOTAL, FOOTER_LABEL)
+    s.save(OUT / "31_astar_formula.svg", force=True)
 
 
 def slide_31_admissible_proof():
@@ -483,8 +513,8 @@ def slide_31_admissible_proof():
             "理想 `h(x) = h*(x)`：一步不歪直奔终点（神仙）",
             "红线 `h(x) > h*(x)`：哪怕只高估 `+1`，**立刻丢最优！**",
         ], size=17.5, space_after=8.0, code_color="#B45309")
-    C.add_footer(s, 31, TOTAL, FOOTER_LABEL)
-    s.save(OUT / "31_admissible_proof.svg", force=True)
+    C.add_footer(s, 32, TOTAL, FOOTER_LABEL)
+    s.save(OUT / "32_admissible_proof.svg", force=True)
 
 
 def build_part2():
@@ -498,6 +528,7 @@ def build_part2():
     slide_24_p1379_code2()
     slide_25_p1379_code3()
     slide_26_p1379_code4()
+    slide_26b_p1379_code5()
     slide_27_bibfs_checklist()
     slide_28_iddfs_idea()
     slide_29_iddfs_vs_bfs()

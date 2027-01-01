@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8B5CF6" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">02 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">异或与模不变量</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">条带追踪：为什么每次给相邻两数异或</tspan><tspan fill="#1B3550" font-weight="bold"> k </tspan><tspan fill="#1B3550" font-weight="bold">后总异或不变？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 41 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">09 / 40</tspan></tspan></text>
+  </g>
+  <g id="s9v-main" data-pptx-bounds="64 150 1152 424">
+    <rect x="64" y="150" width="1152" height="424" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="150" width="1120" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <rect x="88" y="170" width="376" height="32" rx="16" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="276" y="191.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="276" dy="0"><tspan fill="#2563EB" font-weight="bold">操作前：</tspan><tspan fill="#2563EB" font-weight="bold">XOR = 3 ^ 5 ^ 6 ^ 2 = 2</tspan></tspan></text>
+    <text x="204" y="230.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="204" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">a[1]</tspan></tspan></text>
+    <rect x="136" y="240" width="136" height="54" rx="9" fill="#F1F5F9" stroke="#64748B" stroke-width="1.6" />
+    <text x="204" y="274.875" font-size="21" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="204" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">3</tspan></tspan></text>
+    <text x="364" y="230.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="364" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">a[2]</tspan></tspan></text>
+    <rect x="296" y="240" width="136" height="54" rx="9" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.6" />
+    <text x="364" y="274.875" font-size="21" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="364" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">5</tspan></tspan></text>
+    <text x="524" y="230.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="524" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">a[3]</tspan></tspan></text>
+    <rect x="456" y="240" width="136" height="54" rx="9" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.6" />
+    <text x="524" y="274.875" font-size="21" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="524" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">6</tspan></tspan></text>
+    <text x="684" y="230.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="684" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">a[4]</tspan></tspan></text>
+    <rect x="616" y="240" width="136" height="54" rx="9" fill="#F1F5F9" stroke="#64748B" stroke-width="1.6" />
+    <text x="684" y="274.875" font-size="21" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="684" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">2</tspan></tspan></text>
+    <line x1="444" y1="314" x2="444" y2="360" fill="none" stroke="#8B5CF6" stroke-width="3" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="490" y="322" width="260" height="28" rx="14" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="620" y="341.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="620" dy="0"><tspan fill="#6D28D9" font-weight="bold">同时对</tspan><tspan fill="#6D28D9" font-weight="bold"> a[2], a[3] </tspan><tspan fill="#6D28D9" font-weight="bold">异或</tspan><tspan fill="#6D28D9" font-weight="bold"> k = 4</tspan></tspan></text>
+    <text x="204" y="386.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="204" dy="0"><tspan fill="#8FA3B8">不变</tspan></tspan></text>
+    <rect x="136" y="396" width="136" height="54" rx="9" fill="#F1F5F9" stroke="#64748B" stroke-width="1.6" />
+    <text x="204" y="430.875" font-size="21" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="204" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">3</tspan></tspan></text>
+    <text x="364" y="386.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="364" dy="0"><tspan fill="#8FA3B8">异或得</tspan><tspan font-family="Menlo" fill="#8FA3B8">1</tspan></tspan></text>
+    <rect x="296" y="396" width="136" height="54" rx="9" fill="#ECFDF5" stroke="#10B981" stroke-width="1.6" />
+    <text x="364" y="430.875" font-size="21" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="364" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">1</tspan></tspan></text>
+    <text x="524" y="386.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="524" dy="0"><tspan fill="#8FA3B8">异或得</tspan><tspan font-family="Menlo" fill="#8FA3B8">2</tspan></tspan></text>
+    <rect x="456" y="396" width="136" height="54" rx="9" fill="#ECFDF5" stroke="#10B981" stroke-width="1.6" />
+    <text x="524" y="430.875" font-size="21" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="524" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <text x="684" y="386.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="684" dy="0"><tspan fill="#8FA3B8">不变</tspan></tspan></text>
+    <rect x="616" y="396" width="136" height="54" rx="9" fill="#F1F5F9" stroke="#64748B" stroke-width="1.6" />
+    <text x="684" y="430.875" font-size="21" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="684" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">2</tspan></tspan></text>
+    <rect x="816" y="224" width="360" height="186" rx="14" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.4" />
+    <rect x="832" y="224" width="328" height="4" rx="2" fill="#10B981" stroke="none" />
+    <text x="996" y="265" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="996" dy="0"><tspan fill="#047857" font-weight="bold">操作后总异或</tspan></tspan></text>
+    <text x="996" y="311.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="996" dy="0"><tspan fill="#1B3550" font-weight="bold">3 ^ 1 ^ 2 ^ 2 = 2 </tspan><tspan fill="#1B3550" font-weight="bold">√</tspan></tspan><tspan x="996" dy="26.1" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550" font-weight="bold">（因为</tspan><tspan fill="#1B3550" font-weight="bold"> k ^ k = 0 </tspan><tspan fill="#1B3550" font-weight="bold">彻底抵消！）</tspan></tspan></text>
+    <text x="640" y="507.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#2563EB" font-weight="bold">同理：每次同时给两数</tspan><tspan fill="#2563EB" font-weight="bold"> +1/-1 </tspan><tspan fill="#2563EB" font-weight="bold">→</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">交替和不变；每次把一数拆成两半相加</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">→</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">总和不变！</tspan></tspan></text>
+  </g>
+  <g id="s9v-call" data-pptx-bounds="64 598 1152 56">
+    <rect x="64" y="598" width="1152" height="56" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="40" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="632.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">考场神技：只要操作是</tspan><tspan fill="#2563EB" font-weight="bold">成对</tspan><tspan fill="#2563EB" font-weight="bold">作用在元素上，第一秒就检查「</tspan><tspan fill="#2563EB" font-weight="bold">总异或</tspan><tspan fill="#2563EB" font-weight="bold"> / </tspan><tspan fill="#2563EB" font-weight="bold">奇偶</tspan><tspan fill="#2563EB" font-weight="bold"> / </tspan><tspan fill="#2563EB" font-weight="bold">交替和</tspan><tspan fill="#2563EB" font-weight="bold">」！</tspan></tspan></text>
+  </g>
+</svg>

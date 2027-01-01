@@ -53,9 +53,9 @@ def build_s01_cover() -> None:
     M.rim_line(pv, 822, 268, 22, 916, 268, 22, color=C.PRIMARY, width=2.0)
     M.rim_line(pv, 916, 268, 22, 1012, 268, 22, color=C.TONES["mint"]["strong"], width=2.0)
     M.rim_line(pv, 1012, 268, 22, 1110, 268, 22, color=C.TONES["amber"]["strong"], width=2.0)
-    M.pill_in(pv, 869, 250, "'/'", w=38, h=20, tone="white", size=16.0)
-    M.pill_in(pv, 964, 250, "'*'", w=38, h=20, tone="white", size=16.0)
-    M.pill_in(pv, 1061, 250, "'*'", w=38, h=20, tone="white", size=16.0)
+    M.pill_in(pv, 869, 244, "'/'", w=46, h=26, tone="white", size=16.0)
+    M.pill_in(pv, 964, 244, "'*'", w=46, h=26, tone="white", size=16.0)
+    M.pill_in(pv, 1061, 244, "'*'", w=46, h=26, tone="white", size=16.0)
     for cx, lb, tn in [(822, "N", "sky"), (916, "/", "mint"), (1012, "/*", "amber"), (1110, "*/", "violet")]:
         C.add_graph_node_in(pv, cx, 268, 22, lb, tone=tn, size=16.0)
 
@@ -180,7 +180,7 @@ def build_s05_dfa_intro() -> None:
     # Three-element formula strip
     items = [
         ("S · 状态集合", "系统当前记住的唯一状态\n如：代码 / 注释 / 字符串", "sky"),
-        ("Σ · 输入字母表", "把字符归并成少量类别\n如：`/`、`*`、`\"`、`\\`、`\\n`、其他", "mint"),
+        ("字符集 · 输入字母表", "把字符归并成少量类别\n如：`/`、`*`、`\"`、`\\`、`\\n`、其他", "mint"),
         ("δ · 转移与动作", "查表直接得到下一状态与输出\n`nxt[st][k]` + `act[st][k]`", "violet"),
     ]
     cw, gap = 364.0, 30.0
@@ -323,26 +323,26 @@ def build_s07_dfa_diagram() -> None:
         l_str = M.self_loop_in(g, *pos["STR"], r, 108, loop_r=22, color=C.TONES["pink"]["strong"], dash="4,3")
 
         # Layer 2: Label pills (drawn cleanly over lines, zero overlap with nodes!)
-        M.pill_in(g, 134, 334, "初态", w=52, h=22, tone="sky", size=16.0)
-        M.pill_in(g, mx - 6, my - 12, "'/'", w=40, h=24, tone="mint", size=16.0)
-        M.pill_in(g, mx2 - 12, my2 + 4, "其他", w=52, h=24, tone="white", border=C.TONES["slate"]["border"], text_color=C.TEXT_SUB, size=16.0)
-        M.pill_in(g, m_sl_lc[0] - 6, m_sl_lc[1] - 4, "'/'", w=40, h=24, tone="slate", size=16.0)
-        M.pill_in(g, 434, 192, "'\\n'", w=46, h=24, tone="sky", size=16.0)
-        M.pill_in(g, m_sl_bc[0], m_sl_bc[1] + 4, "'*'", w=40, h=24, tone="amber", size=16.0)
-        M.pill_in(g, m_bc_st[0], m_bc_st[1] - 8, "'*'", w=40, h=24, tone="violet", size=16.0)
-        M.pill_in(g, m_st_bc[0], m_st_bc[1] + 10, "其他", w=52, h=24, tone="amber", size=16.0)
-        M.pill_in(g, 650, 152, "'/' (块注释结束)", w=142, h=24, tone="mint", size=16.0)
-        M.pill_in(g, m_n_str[0] + 22, m_n_str[1] + 10, "'\"'", w=40, h=24, tone="pink", size=16.0)
-        M.pill_in(g, m_str_n[0] - 20, m_str_n[1] + 16, "'\"'", w=40, h=24, tone="sky", size=16.0)
-        M.pill_in(g, m_sl_str[0], m_sl_str[1], "'\"'", w=40, h=24, tone="pink", size=16.0)
-        M.pill_in(g, m_str_esc[0], m_str_esc[1] - 8, "'\\\\'", w=46, h=24, tone="violet", size=16.0)
-        M.pill_in(g, m_esc_str[0], m_esc_str[1] + 10, "任意", w=52, h=24, tone="pink", size=16.0)
+        M.pill_in(g, 134, 332, "初态", w=54, h=26, tone="sky", size=16.0)
+        M.pill_in(g, mx - 6, my - 12, "'/'", w=42, h=26, tone="mint", size=16.0)
+        M.pill_in(g, mx2 - 12, my2 + 4, "其他", w=54, h=26, tone="white", border=C.TONES["slate"]["border"], text_color=C.TEXT_SUB, size=16.0)
+        M.pill_in(g, m_sl_lc[0] - 26, m_sl_lc[1] - 20, "'/'", w=42, h=26, tone="slate", size=16.0)
+        M.pill_in(g, 434, 192, "'\\n'", w=56, h=26, tone="sky", size=16.0)
+        M.pill_in(g, m_sl_bc[0], m_sl_bc[1] + 4, "'*'", w=42, h=26, tone="amber", size=16.0)
+        M.pill_in(g, m_bc_st[0], m_bc_st[1] - 8, "'*'", w=42, h=26, tone="violet", size=16.0)
+        M.pill_in(g, m_st_bc[0], m_st_bc[1] + 10, "其他", w=54, h=26, tone="amber", size=16.0)
+        M.pill_in(g, 650, 152, "'/' (块注释结束)", w=158, h=26, tone="mint", size=16.0)
+        M.pill_in(g, m_n_str[0] + 22, m_n_str[1] + 10, "'\"'", w=42, h=26, tone="pink", size=16.0)
+        M.pill_in(g, m_str_n[0] - 20, m_str_n[1] + 16, "'\"'", w=42, h=26, tone="sky", size=16.0)
+        M.pill_in(g, m_sl_str[0] + 34, m_sl_str[1], "'\"'", w=42, h=26, tone="pink", size=16.0)
+        M.pill_in(g, m_str_esc[0], m_str_esc[1] - 8, "'\\\\'", w=56, h=26, tone="violet", size=16.0)
+        M.pill_in(g, m_esc_str[0], m_esc_str[1] + 10, "任意", w=54, h=26, tone="pink", size=16.0)
         # Self-loop labels
-        M.pill_in(g, l_n[0] - 18, l_n[1] + 8, "其他", w=52, h=22, tone="white", border=C.TONES["slate"]["border"], text_color=C.TEXT_SUB, size=16.0)
-        M.pill_in(g, l_lc[0] + 12, l_lc[1], "非\\n", w=54, h=22, tone="white", border=C.TONES["slate"]["border"], text_color=C.TEXT_SUB, size=16.0)
-        M.pill_in(g, l_bc[0], l_bc[1] + 14, "非*", w=50, h=22, tone="white", border=C.TONES["amber"]["border"], text_color=C.TONES["amber"]["text"], size=16.0)
-        M.pill_in(g, l_st[0] + 8, l_st[1], "'*'", w=38, h=22, tone="violet", size=16.0)
-        M.pill_in(g, l_str[0] - 32, l_str[1] - 6, "其他", w=52, h=22, tone="white", border=C.TONES["pink"]["border"], text_color=C.TONES["pink"]["text"], size=16.0)
+        M.pill_in(g, l_n[0] - 18, l_n[1] + 8, "其他", w=54, h=26, tone="white", border=C.TONES["slate"]["border"], text_color=C.TEXT_SUB, size=16.0)
+        M.pill_in(g, l_lc[0] + 12, l_lc[1], "非\\n", w=56, h=26, tone="white", border=C.TONES["slate"]["border"], text_color=C.TEXT_SUB, size=16.0)
+        M.pill_in(g, l_bc[0], l_bc[1] + 14, "非*", w=52, h=26, tone="white", border=C.TONES["amber"]["border"], text_color=C.TONES["amber"]["text"], size=16.0)
+        M.pill_in(g, l_st[0] + 8, l_st[1], "'*'", w=46, h=26, tone="violet", size=16.0)
+        M.pill_in(g, l_str[0] - 32, l_str[1] - 6, "其他", w=54, h=26, tone="white", border=C.TONES["pink"]["border"], text_color=C.TONES["pink"]["text"], size=16.0)
 
     # Layer 3: State circles (drawn LAST so nothing overlaps them!)
     with s.group("dfa-nodes", bounds=C.Rect(64, 140, 1152, 444)) as g:
@@ -576,7 +576,7 @@ def build_s13_dfa_code_3() -> None:
 def build_s14_dfa_code_4() -> None:
     M.code_walk_slide(
         14, "dfa_code_4", "01 · 注释过滤机", "源码 (4/5)：字符分类函数 classify",
-        M.DFA_CODE[34:49], 35, "dfa_comment.cpp", [37, 39, 41, 43, 45],
+        M.DFA_CODE[34:48], 35, "dfa_comment.cpp", [37, 39, 41, 43, 45],
         "1", "mint", "等价类压缩技巧",
         [
             "ASCII 有 256 个字符，但注释语法只关心 5 个特殊符号。",

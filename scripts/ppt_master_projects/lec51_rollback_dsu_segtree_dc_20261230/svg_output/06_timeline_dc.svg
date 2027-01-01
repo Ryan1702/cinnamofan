@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">03 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">线段树分治</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">把每条边的存活期</tspan><tspan fill="#1B3550" font-weight="bold"> [L, R] </tspan><tspan fill="#1B3550" font-weight="bold">挂到时间轴线段树上！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 51 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">06 / 45</tspan></tspan></text>
+  </g>
+  <g id="s6-l" data-pptx-bounds="64 156 628 412">
+    <rect x="64" y="156" width="628" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="156" width="596" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <text x="378" y="188.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="378" dy="0"><tspan fill="#2563EB" font-weight="bold">时间轴</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5" font-weight="bold">1..4</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">上的线段树（边</tspan><tspan fill="#2563EB" font-weight="bold"> e </tspan><tspan fill="#2563EB" font-weight="bold">存活在</tspan><tspan fill="#2563EB" font-weight="bold"> [1, 3]</tspan><tspan fill="#2563EB" font-weight="bold">）</tspan></tspan></text>
+    <line x1="354.27383692" y1="264.86839553" x2="251.72616308" y2="329.13160447" fill="none" stroke="#8FA3B8" stroke-width="2.8" stroke-opacity="1" />
+    <line x1="401.72616308" y1="264.86839553" x2="504.27383692" y2="329.13160447" fill="none" stroke="#8FA3B8" stroke-width="2.8" stroke-opacity="1" />
+    <line x1="211.34439585" y1="366.50757318" x2="170.65560415" y2="421.49242682" fill="none" stroke="#4A90E2" stroke-width="2.8" stroke-opacity="1" />
+    <line x1="244.65560415" y1="366.50757318" x2="285.34439585" y2="421.49242682" fill="none" stroke="#4A90E2" stroke-width="2.8" stroke-opacity="1" />
+    <line x1="511.34439585" y1="366.50757318" x2="470.65560415" y2="421.49242682" fill="none" stroke="#10B981" stroke-width="2.8" stroke-opacity="1" />
+    <line x1="544.65560415" y1="366.50757318" x2="585.34439585" y2="421.49242682" fill="none" stroke="#8FA3B8" stroke-width="2.4" stroke-opacity="1" />
+    <circle cx="378" cy="250" r="25" fill="#F1F5F9" stroke="#64748B" stroke-width="2.2" />
+    <text x="378" y="255.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="378" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">1..4</tspan></tspan></text>
+    <circle cx="228" cy="344" r="25" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="228" y="349.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="228" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">1..2</tspan></tspan></text>
+    <circle cx="528" cy="344" r="25" fill="#F1F5F9" stroke="#64748B" stroke-width="2.2" />
+    <text x="528" y="349.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="528" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">3..4</tspan></tspan></text>
+    <circle cx="154" cy="444" r="25" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="154" y="449.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="154" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="302" cy="444" r="25" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="302" y="449.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="302" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">2</tspan></tspan></text>
+    <circle cx="454" cy="444" r="25" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="454" y="449.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="454" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">3</tspan></tspan></text>
+    <circle cx="602" cy="444" r="25" fill="#F1F5F9" stroke="#64748B" stroke-width="2.2" />
+    <text x="602" y="449.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="602" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">4</tspan></tspan></text>
+    <text x="378" y="514.58" font-size="14.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="378" dy="0"><tspan fill="#526A85" font-weight="bold">底色：绿</tspan><tspan fill="#526A85" font-weight="bold">=</tspan><tspan fill="#526A85" font-weight="bold">边</tspan><tspan fill="#526A85" font-weight="bold"> e </tspan><tspan fill="#526A85" font-weight="bold">挂载的</tspan><tspan fill="#526A85" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="14.3" font-weight="bold">O(log T)</tspan><tspan fill="#526A85" font-weight="bold"> </tspan><tspan fill="#526A85" font-weight="bold">个节点</tspan><tspan fill="#526A85" font-weight="bold"> </tspan><tspan fill="#526A85" font-weight="bold">·</tspan><tspan fill="#526A85" font-weight="bold"> </tspan><tspan fill="#526A85" font-weight="bold">蓝</tspan><tspan fill="#526A85" font-weight="bold">=</tspan><tspan fill="#526A85" font-weight="bold">叶查询时刻</tspan></tspan></text>
+  </g>
+  <g id="s6-r" data-pptx-bounds="716 156 500 412">
+    <rect x="716" y="156" width="500" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="732" y="156" width="468" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="752.5" cy="186.5" r="16.5" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="752.5" y="192.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="752.5" dy="0"><tspan fill="#6D28D9" font-weight="bold">法</tspan></tspan></text>
+    <text x="783" y="187.85" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="413"><tspan x="783" dy="0"><tspan fill="#1B3550" font-weight="bold">进门</tspan><tspan fill="#1B3550" font-weight="bold"> merge</tspan><tspan fill="#1B3550" font-weight="bold">，到叶回答，</tspan></tspan><tspan x="783" dy="21" data-paragraph-join-space="0"><tspan fill="#1B3550" font-weight="bold">出门</tspan><tspan fill="#1B3550" font-weight="bold"> rollback</tspan><tspan fill="#1B3550" font-weight="bold">！</tspan></tspan></text>
+    <text x="740" y="240.94" font-size="16.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="740" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="755.6" y="240.94" font-size="16.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="755.6" dy="0"><tspan fill="#1B3550">每条边最多被拆分挂进</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.9" font-weight="bold">2 log T</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">个线段树节点。</tspan></tspan></text>
+    <text x="740" y="277.24" font-size="16.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="740" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="755.6" y="277.24" font-size="16.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="436.4"><tspan x="755.6" dy="0"><tspan fill="#1B3550">DFS </tspan><tspan fill="#1B3550">遍历整棵时间轴线段树时，</tspan><tspan fill="#1B3550" font-weight="bold">从根到叶子的路径上挂</tspan></tspan><tspan x="755.6" dy="22.3" data-paragraph-join-space="0"><tspan fill="#1B3550" font-weight="bold">着的边，恰好就是当前时刻存活的全部边！</tspan></tspan></text>
+    <rect x="744" y="424" width="444" height="102" rx="14" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.4" />
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="756 442 420 66" data-pptx-x="756" data-pptx-y="442" data-pptx-width="420" data-pptx-height="66" id="s6-comp-f">
+    <metadata type="application/json">{"latex":"O(m \\log T \\cdot \\log n)","display":"block","font_size":22.0,"color":"#6D28D9","align":"center"}</metadata>
+    <text x="966" y="480.5" font-size="22" text-anchor="middle" fill="#6D28D9">O(m log T log n)</text>
+  </g>
+  <g id="s6-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">核心升华：</tspan><tspan fill="#6D28D9" font-weight="bold">线段树分治</tspan><tspan fill="#6D28D9" font-weight="bold"> = </tspan><tspan fill="#6D28D9" font-weight="bold">用</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#6D28D9" font-size="17.5" font-weight="bold">O(log T)</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">倍空间与时间，彻底消灭任何“删除操作”！</tspan></tspan></text>
+  </g>
+</svg>

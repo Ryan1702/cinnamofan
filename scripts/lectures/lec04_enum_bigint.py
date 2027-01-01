@@ -452,7 +452,7 @@ def slide_04_enum_budget(prs):
     add_text(s, 684, 466, 504, 32, "警报：什么时候必须降维？", size=23, color=T.TONES["pink"]["text"], bold=True, line_spacing=1.0)
     add_bullets(s, 684, 512, 504, 116, [
         "遇到 `n = 1000` 还开三重循环（`10^9` 必炸）。",
-        "遇到排列型题（如 `9^9 ≈ 3.8 × 10^8` 太慢）。",
+        "遇到排列型题（如 `9^9` 约 `3.8 × 10^8` 太慢）。",
     ], size=20, bullet_color=T.TONES["pink"]["strong"], space_after=10)
     _ftr(s, 4)
 

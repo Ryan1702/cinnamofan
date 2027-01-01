@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">07 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">互质纯环图</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">当</tspan><tspan fill="#1B3550" font-weight="bold"> gcd(a, m) = 1</tspan><tspan fill="#1B3550" font-weight="bold">：</tspan><tspan fill="#1B3550" font-weight="bold">2</tspan><tspan fill="#1B3550" font-weight="bold" baseline-shift="super">k</tspan><tspan fill="#1B3550" font-weight="bold"> mod 5 </tspan><tspan fill="#1B3550" font-weight="bold">没有尾巴，纯环回到</tspan><tspan fill="#1B3550" font-weight="bold"> 1</tspan><tspan fill="#1B3550" font-weight="bold">！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 40 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">25 / 40</tspan></tspan></text>
+  </g>
+  <g id="s25v-main" data-pptx-bounds="64 150 1152 424">
+    <rect x="64" y="150" width="1152" height="424" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="150" width="1120" height="4" rx="2" fill="#10B981" stroke="none" />
+    <rect x="88" y="174" width="340" height="30" rx="15" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="258" y="195" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="258" dy="0"><tspan fill="#047857" font-weight="bold">a = 2, m = 5, φ(5) = 4</tspan><tspan fill="#047857" font-weight="bold">（纯环无柄）</tspan></tspan></text>
+    <circle cx="390" cy="290" r="26" fill="#ECFDF5" stroke="#10B981" stroke-width="2.4" />
+    <text x="390" y="297.5" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="390" dy="0"><tspan fill="#047857" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="640" cy="290" r="26" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.4" />
+    <text x="640" y="297.5" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#2563EB" font-weight="bold">2</tspan></tspan></text>
+    <circle cx="640" cy="446" r="26" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.4" />
+    <text x="640" y="453.5" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#2563EB" font-weight="bold">4</tspan></tspan></text>
+    <circle cx="390" cy="446" r="26" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.4" />
+    <text x="390" y="453.5" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="390" dy="0"><tspan fill="#2563EB" font-weight="bold">3</tspan></tspan></text>
+    <path fill="none" stroke="#10B981" stroke-width="2.8" marker-end="url(#marker-1)" d="M 417.6,281.2 Q 515.0,250.0 606.9,279.4" />
+    <path fill="none" stroke="#10B981" stroke-width="2.8" marker-end="url(#marker-1)" d="M 655.7,314.4 Q 690.0,368.0 658.8,416.7" />
+    <path fill="none" stroke="#10B981" stroke-width="2.8" marker-end="url(#marker-1)" d="M 612.4,454.8 Q 515.0,486.0 423.1,456.6" />
+    <path fill="none" stroke="#10B981" stroke-width="2.8" marker-end="url(#marker-1)" d="M 374.3,421.6 Q 340.0,368.0 371.2,319.3" />
+    <rect x="472" y="220" width="86" height="24" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="515" y="237.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="515" dy="0"><tspan fill="#047857" font-weight="bold">×</tspan><tspan fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <rect x="760" y="254" width="412" height="224" rx="14" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.4" />
+    <rect x="776" y="254" width="380" height="4" rx="2" fill="#10B981" stroke="none" />
+    <text x="788" y="297" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="788" dy="0"><tspan fill="#047857" font-weight="bold">互质情况无需担心柄部！</tspan></tspan></text>
+    <text x="788" y="341.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="788" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="805.1" y="341.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="805.1" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">2</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" baseline-shift="super">0</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5"> = 1 </tspan><tspan fill="#2563EB" font-size="17.5">→</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5"> 2 </tspan><tspan fill="#2563EB" font-size="17.5">→</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5"> 4 </tspan><tspan fill="#2563EB" font-size="17.5">→</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5"> 3 </tspan><tspan fill="#2563EB" font-size="17.5">→</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5"> 1</tspan></tspan></text>
+    <text x="788" y="377.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="788" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="805.1" y="377.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="805.1" dy="0"><tspan fill="#1B3550">周期直接整除</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">φ(5) = 4</tspan></tspan></text>
+    <text x="788" y="414.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="788" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="805.1" y="414.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="805.1" dy="0"><tspan fill="#1B3550">所以</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">2</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" baseline-shift="super">b</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5"> mod 5 = 2</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" baseline-shift="super">b % 4</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5"> mod 5</tspan></tspan></text>
+  </g>
+  <g id="s25v-call" data-pptx-bounds="64 598 1152 56">
+    <rect x="64" y="598" width="1152" height="56" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="40" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="632.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">只有当</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="18" font-weight="bold">gcd(a, m) &gt; 1</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">时，才可能走不回</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="18" font-weight="bold">1</tspan><tspan fill="#047857" font-weight="bold">，变成下一页的</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">ρ </tspan><tspan fill="#047857" font-weight="bold">形带柄环</tspan><tspan fill="#047857" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

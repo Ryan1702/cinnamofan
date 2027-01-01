@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">05 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">点双与圆方树</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">圆方树（</tspan><tspan fill="#1B3550" font-weight="bold">Block-Cut Tree</tspan><tspan fill="#1B3550" font-weight="bold">）：把任意无向图彻底树化！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 54 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">17 / 45</tspan></tspan></text>
+  </g>
+  <g id="s15-l" data-pptx-bounds="64 156 568 412">
+    <rect x="64" y="156" width="568" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="156" width="536" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <text x="348" y="188.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="348" dy="0"><tspan fill="#6D28D9" font-weight="bold">每个点双建一个「方点」，连向它包含的所有「圆点」</tspan></tspan></text>
+    <line x1="179.66011285" y1="287.93649709" x2="252.33988715" y2="332.06350291" fill="none" stroke="#8B5CF6" stroke-width="2.8" stroke-opacity="1" />
+    <line x1="179.66011285" y1="400.06350291" x2="252.33988715" y2="355.93649709" fill="none" stroke="#8B5CF6" stroke-width="2.8" stroke-opacity="1" />
+    <line x1="361" y1="344" x2="295" y2="344" fill="none" stroke="#8B5CF6" stroke-width="2.8" stroke-opacity="1" />
+    <line x1="407" y1="344" x2="473" y2="344" fill="none" stroke="#8B5CF6" stroke-width="2.8" stroke-opacity="1" />
+    <line x1="551.27869749" y1="291.79234126" x2="512.72130251" y2="328.20765874" fill="none" stroke="#8B5CF6" stroke-width="2.8" stroke-opacity="1" />
+    <line x1="551.27869749" y1="396.20765874" x2="512.72130251" y2="359.79234126" fill="none" stroke="#8B5CF6" stroke-width="2.8" stroke-opacity="1" />
+    <circle cx="160" cy="276" r="20" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="160" y="282" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="160" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="160" cy="412" r="20" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="160" y="418" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="160" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">2</tspan></tspan></text>
+    <circle cx="272" cy="344" r="20" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="272" y="350" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="272" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">A</tspan></tspan></text>
+    <circle cx="384" cy="344" r="20" fill="#FDF0F6" stroke="#E86CA0" stroke-width="2.2" />
+    <text x="384" y="350" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="384" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">3</tspan></tspan></text>
+    <circle cx="496" cy="344" r="20" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="496" y="350" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="496" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">B</tspan></tspan></text>
+    <circle cx="568" cy="276" r="20" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="568" y="282" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="568" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">4</tspan></tspan></text>
+    <circle cx="568" cy="412" r="20" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="568" y="418" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="568" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">5</tspan></tspan></text>
+    <text x="348" y="492.41" font-size="14.6" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="348" dy="0"><tspan fill="#526A85" font-weight="bold">底色：蓝</tspan><tspan fill="#526A85" font-weight="bold">/</tspan><tspan fill="#526A85" font-weight="bold">绿</tspan><tspan fill="#526A85" font-weight="bold">=</tspan><tspan fill="#526A85" font-weight="bold">普通圆点</tspan><tspan fill="#526A85" font-weight="bold"> </tspan><tspan fill="#526A85" font-weight="bold">·</tspan><tspan fill="#526A85" font-weight="bold"> </tspan><tspan fill="#526A85" font-weight="bold">粉</tspan><tspan fill="#526A85" font-weight="bold">=</tspan><tspan fill="#526A85" font-weight="bold">割点圆点</tspan><tspan fill="#526A85" font-weight="bold"> </tspan><tspan fill="#526A85" font-weight="bold">·</tspan><tspan fill="#526A85" font-weight="bold"> </tspan><tspan fill="#526A85" font-weight="bold">紫</tspan><tspan fill="#526A85" font-weight="bold">=</tspan><tspan fill="#526A85" font-weight="bold">方点</tspan><tspan fill="#526A85" font-weight="bold">(</tspan><tspan fill="#526A85" font-weight="bold">代表点双</tspan><tspan fill="#526A85" font-weight="bold">)</tspan></tspan></text>
+    <text x="348" y="527.09" font-size="15.4" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="348" dy="0"><tspan fill="#6D28D9" font-weight="bold">割点</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="14.9" font-weight="bold">3</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">同时连着方点</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="14.9" font-weight="bold">A</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">和</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="14.9" font-weight="bold">B</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">→</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">圆方交替构成一棵树！</tspan></tspan></text>
+  </g>
+  <g id="s15-r" data-pptx-bounds="656 156 560 412">
+    <rect x="656" y="156" width="560" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="672" y="156" width="528" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="692.5" cy="186.5" r="16.5" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="692.5" y="192.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="692.5" dy="0"><tspan fill="#6D28D9" font-weight="bold">神</tspan></tspan></text>
+    <text x="723" y="194.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="723" dy="0"><tspan fill="#1B3550" font-weight="bold">为什么省选爱考圆方树？</tspan></tspan></text>
+    <text x="680" y="241.11" font-size="16.6" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="680" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="695.8" y="241.11" font-size="16.6" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="695.8" dy="0"><tspan fill="#1B3550" font-weight="bold">点数可控</tspan><tspan fill="#1B3550">：总点数最多</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1">&lt; 2n</tspan><tspan fill="#1B3550">，依然是线性大小！</tspan></tspan></text>
+    <text x="680" y="279.71" font-size="16.6" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="680" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="695.8" y="279.71" font-size="16.6" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="496.2"><tspan x="695.8" dy="0"><tspan fill="#1B3550" font-weight="bold">核心性质</tspan><tspan fill="#1B3550">：原图两点间「所有简单路径的并集」，</tspan></tspan><tspan x="695.8" dy="22.6" data-paragraph-join-space="0"><tspan fill="#1B3550">恰好就是圆方树上对应路径经过的</tspan><tspan fill="#1B3550" font-weight="bold">所有方点覆盖的点</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <text x="680" y="338.23" font-size="16.6" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="680" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="695.8" y="338.23" font-size="16.6" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="496.2"><tspan x="695.8" dy="0"><tspan fill="#1B3550" font-weight="bold">经典题</tspan><tspan fill="#1B3550" font-weight="bold"> P4630</tspan><tspan fill="#1B3550" font-weight="bold">《铁人两项》</tspan><tspan fill="#1B3550">：方点权值设为</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#2563EB" font-size="16.1">点双大小</tspan><tspan fill="#1B3550">，</tspan></tspan><tspan x="695.8" dy="22.6" data-paragraph-join-space="0"><tspan fill="#1B3550">圆点权值设为</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1">-1</tspan><tspan fill="#1B3550">，转化为树上路径和问题！</tspan></tspan></text>
+    <rect x="712" y="475" width="448" height="42" rx="21" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="936" y="501.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="936" dy="0"><tspan fill="#6D28D9" font-weight="bold">建模技巧：方点权值</tspan><tspan fill="#6D28D9" font-weight="bold"> = +siz</tspan><tspan fill="#6D28D9" font-weight="bold">，圆点权值</tspan><tspan fill="#6D28D9" font-weight="bold"> = -1</tspan></tspan></text>
+  </g>
+  <g id="s15-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">牢记：</tspan><tspan fill="#6D28D9" font-weight="bold">遇「简单路径经过的所有点」或「仙人掌图」→</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">立刻想到圆方树！</tspan></tspan></text>
+  </g>
+</svg>

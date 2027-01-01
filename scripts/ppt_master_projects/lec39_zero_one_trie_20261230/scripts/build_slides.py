@@ -11,6 +11,7 @@ import common as M  # noqa: E402
 from part1_static import build_part1  # noqa: E402
 from part2_tree import build_part2  # noqa: E402
 from part3_dynamic import build_part3  # noqa: E402
+from part_vis import build_vis  # noqa: E402
 
 
 def main() -> None:
@@ -20,6 +21,7 @@ def main() -> None:
     build_part1()
     build_part2()
     build_part3()
+    build_vis()
     count = len(list(M.OUT.glob("*.svg")))
     print(f"Generated {count} SVG slides in {M.OUT}")
     assert count == M.TOTAL, f"Expected {M.TOTAL}, got {count}"

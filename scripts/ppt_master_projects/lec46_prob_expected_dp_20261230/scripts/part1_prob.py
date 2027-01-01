@@ -18,28 +18,33 @@ def _slide_01_cover() -> None:
         tags=[("期望线性性", "sky"), ("自环消元法", "mint"), ("正推与倒推", "violet")],
     )
     try:
-        C.add_rich_text_in(g, 764, 152, 424, "核心直觉：拆成砖头再相加", size=20.0, bold=True, color=C.PRIMARY_DARK, leading=1.0)
-        C.add_rich_text_in(g, 764, 184, 424, "E[X_{1} + X_{2} + ... + X_{n}] = Σ E[X_{i}]", size=17.5, bold=True, color=C.TEXT, leading=1.0)
-        # Visual probability tree / brick decomposition
-        M.pill_tag(g, 976, 240, 176, 40, "复杂随机变量 X", tone="violet", size=16.5)
+        C.add_rich_text_in(g, 764, 144, 424, "核心直觉：拆成砖头再相加", size=20.0, bold=True, color=C.PRIMARY_DARK, leading=1.0)
+        # Visual probability tree / brick decomposition (roomy spacing, zero overlap with hero formula!)
+        M.pill_tag(g, 976, 274, 178, 38, "复杂随机变量 X", tone="violet", size=16.5)
         for idx, (bx, lbl, tn) in enumerate([(830, "砖头 I_{1}", "sky"), (976, "砖头 I_{2}", "mint"), (1122, "砖头 I_{3}", "amber")], 1):
-            C.add_arrow_in(g, 976, 260, bx, 304, color=C.PRIMARY, width=2.2)
-            M.pill_tag(g, bx, 328, 124, 42, lbl, tone=tn, size=16.5)
-            C.add_arrow_in(g, bx, 350, bx, 392, color=C.TONES[tn]["strong"], width=2.2)
-            C.add_rich_text_in(g, bx - 62, 398, 124, f"P(I_{{{idx}}} = 1)", size=16.0, color=C.TEXT_SUB, align="center", leading=1.0)
+            C.add_arrow_in(g, 976, 294, bx, 320, color=C.PRIMARY, width=2.2)
+            M.pill_tag(g, bx, 342, 124, 40, lbl, tone=tn, size=16.5)
+            C.add_arrow_in(g, bx, 364, bx, 394, color=C.TONES[tn]["strong"], width=2.2)
+            C.add_rich_text_in(g, bx - 62, 400, 124, f"P(I_{{{idx}}} = 1)", size=16.0, color=C.TEXT_SUB, align="center", leading=1.0)
         # Expected DP mini bar
-        C.add_card_in(g, 768, 444, 416, 128, tone="sky", radius=14)
-        C.add_rich_text_in(g, 790, 462, 372, "期望 DP 黄金法则", size=17.5, bold=True, color=C.PRIMARY_DARK, leading=1.0)
+        C.add_card_in(g, 768, 442, 416, 134, tone="sky", radius=14)
+        C.add_rich_text_in(g, 790, 456, 372, "期望 DP 黄金法则", size=17.5, bold=True, color=C.PRIMARY_DARK, leading=1.0)
         # Backward chain: Start <- ... <- End
         nodes = {
-            "0": (836, 526, "起点", "sky"),
-            "i": (976, 526, "态 i", "violet"),
-            "n": (1116, 526, "终点", "mint"),
+            "0": (836, 534, "0", "sky"),
+            "i": (976, 534, "i", "violet"),
+            "n": (1116, 534, "n", "mint"),
         }
-        M.draw_graph(g, nodes, [("n", "i", C.TONES["mint"]["strong"], 2.4, None, True), ("i", "0", C.TONES["violet"]["strong"], 2.4, None, True)], r=24, size=14.0)
+        M.draw_graph(g, nodes, [("n", "i", C.TONES["mint"]["strong"], 2.4, None, True), ("i", "0", C.TONES["violet"]["strong"], 2.4, None, True)], r=24, size=17.0)
         C.add_rich_text_in(g, 892, 488, 168, "倒推：已知终点推起点", size=15.0, bold=True, color=C.TEXT_SUB, align="center", leading=1.0)
     finally:
         g.__exit__(None, None, None)
+    C.add_formula(
+        s, "s1-hero-f",
+        r"E\left[\sum_{i=1}^{n} X_i\right] = \sum_{i=1}^{n} E[X_i]",
+        764, 172, 424, 74, size=19.0, color=C.TEXT, align="center",
+        preview_text="E[sum X_i] = sum E[X_i]",
+    )
     M.save_slide(s, 1, "cover")
 
 
@@ -69,12 +74,12 @@ def _slide_03_prob_basics() -> None:
         by = M.card_with_badge(g, 64, 152, 560, 424, "1", "三大概率公理", tone="sky", accent_top=C.PRIMARY)
         C.add_bullets_in(g, 86, by + 6, 516, [
             "**非负性**：对任意事件 A，都有 `0 <= P(A) <= 1`。",
-            "**规范性**：全空间 `P(Ω) = 1`，空事件 `P(空) = 0`。",
-            "**可加性**：互斥事件（`A ∩ B = 空`）满足 `P(A ∪ B) = P(A) + P(B)`。",
+            "**规范性**：全空间概率恒为 `1`，空事件概率恒为 `0`。",
+            "**可加性**：互斥事件（交集为空）概率直接相加。",
             "**补事件**：`P(A') = 1 - P(A)`，正难则反第一步。",
         ], size=18.5, space_after=14)
-        C.add_card_in(g, 88, 456, 512, 96, tone="amber", radius=12)
-        C.add_rich_text_in(g, 110, 472, 468, "**一般容斥（不要求互斥）**\nP(A ∪ B) = P(A) + P(B) - P(A ∩ B)", size=17.5, color=C.TEXT, leading=1.38)
+        C.add_card_in(g, 88, 452, 512, 102, tone="amber", radius=12)
+        C.add_rich_text_in(g, 110, 460, 468, "**一般容斥（不要求互斥）**", size=17.5, bold=True, color=C.TONES["amber"]["text"], leading=1.0)
     with s.group("s3-right", bounds=Rect(652, 152, 564, 424)) as g:
         by = M.card_with_badge(g, 652, 152, 564, 424, "2", "古典概型与几何直觉", tone="mint", accent_top=C.TONES["mint"]["strong"])
         # Venn diagram drawn with translucent overlapping circles
@@ -84,45 +89,69 @@ def _slide_03_prob_basics() -> None:
         g.circle(974, 326, 68, fill="#FCE7F3", fill_opacity=0.72, stroke="#E86CA0", stroke_width=2.0)
         C.add_rich_text_in(g, 826, 314, 52, "A", size=21.0, bold=True, color=C.PRIMARY_DARK, align="center", leading=1.0)
         C.add_rich_text_in(g, 974, 314, 52, "B", size=21.0, bold=True, color="#BE2E6B", align="center", leading=1.0)
-        C.add_rich_text_in(g, 896, 314, 60, "A∩B", size=16.5, bold=True, color=C.TEXT, align="center", leading=1.0)
-        C.add_bullets_in(g, 676, 438, 516, [
-            "古典概型：`P(A) = |A| / |Ω|`（等可能前提）。",
+        C.add_rich_text_in(g, 896, 314, 60, "A&B", size=16.0, bold=True, color=C.TEXT, align="center", leading=1.0)
+        C.add_bullets_in(g, 676, 496, 516, [
             "计数与概率一体两面：能算方案数就能求概率。",
             "例：两枚骰子点数和为 7 的概率 = `6 / 36 = 1/6`。",
-        ], size=18.0, bullet_color=C.TONES["mint"]["strong"], space_after=10)
+        ], size=18.0, bullet_color=C.TONES["mint"]["strong"], space_after=8)
+    C.add_formula(
+        s, "s3-ie-f",
+        r"P(A \cup B) = P(A) + P(B) - P(A \cap B)",
+        102, 484, 484, 64, size=22.0, color=C.TEXT, align="center",
+        preview_text="P(A U B) = P(A) + P(B) - P(A & B)",
+    )
+    C.add_formula(
+        s, "s3-cls-f",
+        r"P(A) = \frac{|A|}{|\Omega|}",
+        676, 424, 516, 66, size=23.0, color=C.TONES["mint"]["text"], align="center",
+        preview_text="P(A) = |A| / |Omega|",
+    )
     C.add_callout(s, "s3-call", 64, 594, 1152, 58, "先看清**样本空间是否等可能**：例如掷两枚硬币，出现“一正一反”的概率是 1/2 而非 1/3。", tone="sky", size=18.5)
     M.save_slide(s, 3, "prob_basics")
 
 
 def _slide_04_cond_indep() -> None:
     s = M.make_slide(4, "02 · 概率基础", "条件概率、乘法公式与独立事件")
-    with s.group("s4-top", bounds=Rect(64, 152, 1152, 186)) as g:
-        C.add_card_in(g, 64, 152, 560, 186, tone="white", radius=16, accent_left=C.PRIMARY)
-        C.add_rich_text_in(g, 90, 170, 510, "条件概率 P(A | B)", size=22.0, bold=True, color=C.PRIMARY_DARK, leading=1.0)
-        C.add_rich_text_in(g, 90, 212, 510, "在已知事件 B 发生的前提下，A 发生的概率：", size=18.0, color=C.TEXT_SUB, leading=1.2)
-        M.pill_tag(g, 344, 286, 420, 48, "P(A | B) = P(A ∩ B) / P(B)   (P(B) > 0)", tone="sky", size=18.0)
+    with s.group("s4-top", bounds=Rect(64, 150, 1152, 190)) as g:
+        C.add_card_in(g, 64, 150, 560, 190, tone="white", radius=16, accent_left=C.PRIMARY)
+        C.add_rich_text_in(g, 90, 166, 510, "条件概率 P(A | B)", size=22.0, bold=True, color=C.PRIMARY_DARK, leading=1.0)
+        C.add_rich_text_in(g, 90, 204, 510, "已知事件 B 发生时，A 发生的概率（要求 P(B) > 0）：", size=17.8, color=C.TEXT_SUB, leading=1.1)
+        C.add_card_in(g, 106, 244, 476, 76, tone="sky", radius=14)
 
-        C.add_card_in(g, 656, 152, 560, 186, tone="white", radius=16, accent_left=C.TONES["violet"]["strong"])
-        C.add_rich_text_in(g, 682, 170, 510, "乘法公式与独立性", size=22.0, bold=True, color=C.TONES["violet"]["text"], leading=1.0)
-        C.add_rich_text_in(g, 682, 212, 510, "乘法公式：P(A ∩ B) = P(B) · P(A | B)", size=18.0, color=C.TEXT, leading=1.2)
-        M.pill_tag(g, 936, 286, 450, 48, "独立定义：P(A ∩ B) = P(A) · P(B)", tone="violet", size=18.0)
+        C.add_card_in(g, 656, 150, 560, 190, tone="white", radius=16, accent_left=C.TONES["violet"]["strong"])
+        C.add_rich_text_in(g, 682, 166, 510, "乘法公式与独立性", size=22.0, bold=True, color=C.TONES["violet"]["text"], leading=1.0)
+        C.add_rich_text_in(g, 682, 204, 510, "两事件同时发生 = 先 B 后 A|B，独立时简化为：", size=17.8, color=C.TEXT_SUB, leading=1.1)
+        C.add_card_in(g, 698, 244, 476, 76, tone="violet", radius=14)
+
+    C.add_formula(
+        s, "s4-cond-f",
+        r"P(A \mid B) = \frac{P(A \cap B)}{P(B)}",
+        114, 246, 460, 72, size=24.0, color=C.PRIMARY_DARK, align="center",
+        preview_text="P(A | B) = P(A & B) / P(B)",
+    )
+    C.add_formula(
+        s, "s4-indep-f",
+        r"P(A \cap B) = P(A) \cdot P(B)",
+        706, 246, 460, 72, size=24.0, color=C.TONES["violet"]["text"], align="center",
+        preview_text="P(A & B) = P(A) * P(B)",
+    )
 
     with s.group("s4-bot", bounds=Rect(64, 360, 1152, 216)) as g:
         C.add_card_in(g, 64, 360, 1152, 216, tone="white", radius=16, accent_top=C.TONES["pink"]["strong"])
         C.add_rich_text_in(g, 90, 380, 1100, "最常混淆概念辨析：互斥（Mutually Exclusive） vs 独立（Independent）", size=21.0, bold=True, color=C.TONES["pink"]["text"], leading=1.0)
         C.add_table_in(
             g, 90, 420, 1100, 136,
-            headers=["概念", "数学定义", "直观含义", "若 P(A), P(B) > 0 能否同时成立"],
+            headers=["概念", "核心判定条件", "直观含义", "若 P(A), P(B) > 0 能否同时成立"],
             rows=[
-                ["互斥", "P(A ∩ B) = 0", "你发生我就绝不能发生", "不能（互斥反而强相关）"],
-                ["独立", "P(A ∩ B) = P(A) · P(B)", "你发不发生完全不影响我", "能（此时 P(A)·P(B) > 0 合法）"],
+                ["互斥", "P(A 与 B 同时发生) = 0", "你发生我就绝不能发生", "不能（互斥反而强相关）"],
+                ["独立", "P(A 与 B 同时发生) = P(A)·P(B)", "你发不发生完全不影响我", "能（此时 P(A)·P(B) > 0 合法）"],
             ],
-            col_widths=[140, 290, 320, 350],
-            header_size=17.5, cell_size=17.0,
+            col_widths=[130, 310, 310, 350],
+            header_size=17.5, cell_size=16.8,
             aligns=["center", "center", "left", "left"],
             row_tones=["pink", "mint"],
         )
-    C.add_callout(s, "s4-call", 64, 594, 1152, 58, "缩空间直觉：条件概率 `P(A | B)` 本质是把全空间从 `Ω` 缩小成 `B`，再看 `A ∩ B` 占 `B` 的比例。", tone="sky", size=18.5)
+    C.add_callout(s, "s4-call", 64, 594, 1152, 58, "缩空间直觉：条件概率 `P(A | B)` 本质是把全空间从 `Ω` 缩小成 `B`，再看交集占 `B` 的比例。", tone="sky", size=18.5)
     M.save_slide(s, 4, "cond_indep")
 
 
@@ -148,14 +177,24 @@ def _slide_05_total_prob() -> None:
 
     with s.group("s5-rhs", bounds=Rect(708, 152, 508, 424)) as g:
         C.add_card_in(g, 708, 152, 508, 198, tone="sky", radius=16)
-        C.add_rich_text_in(g, 732, 174, 460, "全概率公式（正推常用）", size=20.5, bold=True, color=C.PRIMARY_DARK, leading=1.0)
-        C.add_rich_text_in(g, 732, 214, 460, "P(A) = Σ (i=1..k) P(B_{i}) · P(A | B_{i})", size=19.0, bold=True, color=C.TEXT, leading=1.2)
-        C.add_rich_text_in(g, 732, 258, 460, "只要 B_{1}..B_{k} **两两互斥**且并集覆盖全空间 Ω，\n即可把复杂事件 A 拆成 k 个简单分支。", size=17.0, color=C.TEXT_SUB, leading=1.42)
+        C.add_rich_text_in(g, 732, 168, 460, "全概率公式（正推常用）", size=20.5, bold=True, color=C.PRIMARY_DARK, leading=1.0)
+        C.add_rich_text_in(g, 732, 278, 460, "只要 B_{1}..B_{k} **两两互斥**且并集覆盖全空间 Ω，\n即可把复杂事件 A 拆成 k 个简单分支。", size=17.2, color=C.TEXT_SUB, leading=1.38)
 
         C.add_card_in(g, 708, 372, 508, 204, tone="violet", radius=16)
-        C.add_rich_text_in(g, 732, 394, 460, "贝叶斯公式（由果溯因）", size=20.5, bold=True, color=C.TONES["violet"]["text"], leading=1.0)
-        C.add_rich_text_in(g, 732, 434, 460, "P(B_{i} | A) = P(B_{i}) · P(A | B_{i}) / P(A)", size=18.5, bold=True, color=C.TEXT, leading=1.2)
-        C.add_rich_text_in(g, 732, 480, 460, "分子是第 i 条分支贡献，分母是所有分支之和。\n竞赛中常用于后验概率更新与分类判定。", size=17.0, color=C.TEXT_SUB, leading=1.42)
+        C.add_rich_text_in(g, 732, 388, 460, "贝叶斯公式（由果溯因）", size=20.5, bold=True, color=C.TONES["violet"]["text"], leading=1.0)
+        C.add_rich_text_in(g, 732, 498, 460, "分子是第 i 条分支贡献，分母是所有分支之和。\n竞赛中常用于后验概率更新与分类判定。", size=17.2, color=C.TEXT_SUB, leading=1.38)
+    C.add_formula(
+        s, "s5-total-f",
+        r"P(A) = \sum_{i=1}^{k} P(B_i) \cdot P(A \mid B_i)",
+        720, 196, 484, 78, size=19.5, color=C.TEXT, align="center",
+        preview_text="P(A) = sum P(B_i) * P(A | B_i)",
+    )
+    C.add_formula(
+        s, "s5-bayes-f",
+        r"P(B_i \mid A) = \frac{P(B_i) \cdot P(A \mid B_i)}{P(A)}",
+        720, 418, 484, 74, size=22.0, color=C.TEXT, align="center",
+        preview_text="P(B_i | A) = P(B_i) P(A | B_i) / P(A)",
+    )
     C.add_callout(s, "s5-call", 64, 594, 1152, 58, "全概率公式就是 **期望 DP 与概率 DP 状态转移的数学骨架**——把上一层互斥决策全部加权求和。", tone="mint", size=18.5)
     M.save_slide(s, 5, "total_prob")
 
@@ -164,44 +203,66 @@ def _slide_06_expect_linearity() -> None:
     s = M.make_slide(6, "03 · 线性性神技", "期望定义与线性性：无需独立的魔法")
     with s.group("s6-top", bounds=Rect(64, 152, 1152, 154)) as g:
         C.add_card_in(g, 64, 152, 560, 154, tone="white", radius=16, accent_left=C.PRIMARY)
-        C.add_rich_text_in(g, 90, 172, 510, "数学期望定义（加权平均）", size=21.0, bold=True, color=C.PRIMARY_DARK, leading=1.0)
-        C.add_rich_text_in(g, 90, 218, 510, "E[X] = Σ x_{i} · P(X = x_{i})", size=22.0, bold=True, color=C.TEXT, leading=1.0)
-        C.add_rich_text_in(g, 90, 260, 510, "直觉：重复做一万次实验，结果的长期平均值。", size=17.0, color=C.TEXT_SUB, leading=1.0)
+        C.add_rich_text_in(g, 90, 168, 510, "数学期望定义（加权平均）", size=20.5, bold=True, color=C.PRIMARY_DARK, leading=1.0)
+        C.add_rich_text_in(g, 90, 266, 510, "直觉：重复做一万次实验，结果的长期平均值。", size=16.8, color=C.TEXT_SUB, leading=1.0)
 
         C.add_card_in(g, 656, 152, 560, 154, tone="mint", radius=16, accent_left=C.TONES["mint"]["strong"])
-        C.add_rich_text_in(g, 682, 172, 510, "期望的线性性（竞赛第一神技）", size=21.0, bold=True, color=C.TONES["mint"]["text"], leading=1.0)
-        C.add_rich_text_in(g, 682, 218, 510, "E[aX + bY] = a · E[X] + b · E[Y]", size=22.0, bold=True, color=C.TEXT, leading=1.0)
-        C.add_rich_text_in(g, 682, 260, 510, "**无论 X 与 Y 是否独立，永远严格成立！**", size=17.5, bold=True, color=C.TONES["mint"]["text"], leading=1.0)
+        C.add_rich_text_in(g, 682, 168, 510, "期望的线性性（竞赛第一神技）", size=20.5, bold=True, color=C.TONES["mint"]["text"], leading=1.0)
+        C.add_rich_text_in(g, 682, 266, 510, "**无论 X 与 Y 是否独立，永远严格成立！**", size=17.2, bold=True, color=C.TONES["mint"]["text"], leading=1.0)
 
     with s.group("s6-bot", bounds=Rect(64, 330, 1152, 246)) as g:
         C.add_card_in(g, 64, 330, 560, 246, tone="white", radius=16, accent_top=C.TONES["violet"]["strong"])
-        C.add_rich_text_in(g, 90, 352, 510, "为什么不独立也能相加？（3 行证明）", size=20.0, bold=True, color=C.TONES["violet"]["text"], leading=1.0)
-        C.add_bullets_in(g, 90, 392, 510, [
-            "按样本点 ω 展开：`E[X + Y] = Σ (x(ω) + y(ω)) · P(ω)`。",
-            "直接拆括号：`= Σ x(ω) · P(ω) + Σ y(ω) · P(ω)`。",
-            "左边就是 `E[X]`，右边就是 `E[Y]`！",
-            "全程只用了加法交换律，从未假设独立性。",
-        ], size=17.0, bullet_color=C.TONES["violet"]["strong"], space_after=10)
+        C.add_rich_text_in(g, 90, 350, 510, "为什么不独立也能相加？（3 行等号对齐证明）", size=19.8, bold=True, color=C.TONES["violet"]["text"], leading=1.0)
+        C.add_rich_text_in(g, 90, 534, 510, "全程只用分配律与加法交换律，从未假设独立性。", size=16.5, color=C.TEXT_SUB, leading=1.0)
 
         C.add_card_in(g, 656, 330, 560, 246, tone="pink", radius=16, accent_top=C.TONES["pink"]["strong"])
-        C.add_rich_text_in(g, 682, 352, 510, "反例警示：乘法必须要求独立！", size=20.0, bold=True, color=C.TONES["pink"]["text"], leading=1.0)
-        C.add_bullets_in(g, 682, 392, 510, [
-            "一般情形：`E[X · Y] ≠ E[X] · E[Y]`。",
+        C.add_rich_text_in(g, 682, 350, 510, "反例警示：乘法必须要求独立！", size=19.8, bold=True, color=C.TONES["pink"]["text"], leading=1.0)
+        C.add_bullets_in(g, 682, 444, 510, [
             "仅当 X 与 Y 相互独立时，乘法公式才成立。",
             "典型反例：求 `E[X^{2}]`，`X` 与自己绝不独立。",
-            "掷骰子：`E[X]^{2} = 12.25`，但 `E[X^{2}] ≈ 15.17`！",
-        ], size=17.0, bullet_color=C.TONES["pink"]["strong"], space_after=10)
+            "掷骰子：`E[X]^{2} = 12.25`，但 `E[X^{2}] = 15.17`！",
+        ], size=17.8, bullet_color=C.TONES["pink"]["strong"], space_after=10)
+
+    C.add_formula(
+        s, "s6-def-f",
+        r"E[X] = \sum_{i} x_i \cdot P(X = x_i)",
+        90, 194, 508, 68, size=23.0, color=C.TEXT, align="center",
+        preview_text="E[X] = sum x_i * P(X = x_i)",
+    )
+    C.add_formula(
+        s, "s6-lin-f",
+        r"E[aX + bY] = a \cdot E[X] + b \cdot E[Y]",
+        682, 196, 508, 64, size=23.5, color=C.TEXT, align="center",
+        preview_text="E[aX + bY] = a E[X] + b E[Y]",
+    )
+    C.add_formula(
+        s, "s6-proof-f",
+        r"\begin{aligned} E[X+Y] &= \sum_{\omega} (x(\omega) + y(\omega)) P(\omega) \\ &= \sum_{\omega} x(\omega) P(\omega) + \sum_{\omega} y(\omega) P(\omega) \\ &= \textcolor{#047857}{E[X] + E[Y]} \end{aligned}",
+        80, 380, 528, 148, size=19.5, color=C.TEXT, align="center",
+        preview_text="E[X+Y] = sum (x+y)P = E[X] + E[Y]",
+    )
+    C.add_formula(
+        s, "s6-neq-f",
+        r"E[X \cdot Y] \neq E[X] \cdot E[Y]",
+        682, 382, 508, 52, size=23.0, color=C.TONES["pink"]["text"], align="center",
+        preview_text="E[X * Y] != E[X] * E[Y]",
+    )
     C.add_callout(s, "s6-call", 64, 594, 1152, 58, "牢记：**加减永远随意拆，平方/乘积绝不能直接拆**——求 `E[X^{2}]` 时要多维护一层 `E[X]`！", tone="amber", size=18.5)
     M.save_slide(s, 6, "expect_linearity")
 
 
 def _slide_07_indicator() -> None:
-    s = M.make_slide(7, "03 · 线性性神技", "指示随机变量：把计数变成概率求和")
-    with s.group("s7-top", bounds=Rect(64, 152, 1152, 150)) as g:
-        C.add_card_in(g, 64, 152, 1152, 150, tone="sky", radius=16, accent_left=C.PRIMARY)
-        C.add_rich_text_in(g, 92, 172, 1096, "什么是 0/1 指示随机变量（Indicator Random Variable）？", size=21.0, bold=True, color=C.PRIMARY_DARK, leading=1.0)
-        C.add_rich_text_in(g, 92, 214, 1096, "定义：`I_{A} = 1`（事件 A 发生）或 `0`（不发生）。于是它的期望就是概率：**E[I_{A}] = 1 · P(A) + 0 · P(A') = P(A)**。", size=19.0, color=C.TEXT, leading=1.35)
-        C.add_rich_text_in(g, 92, 256, 1096, "只要把总分拆成 `X = Σ I_{i}`，立刻得到：**E[X] = Σ P(第 i 项得分)**。", size=19.0, bold=True, color=C.PRIMARY_DARK, leading=1.0)
+    s = M.make_slide(8, "03 · 线性性神技", "指示随机变量：把计数变成概率求和")
+    with s.group("s7-top", bounds=Rect(64, 150, 1152, 158)) as g:
+        C.add_card_in(g, 64, 150, 1152, 158, tone="sky", radius=16, accent_left=C.PRIMARY)
+        C.add_rich_text_in(g, 92, 168, 1096, "什么是 0/1 指示随机变量（Indicator Random Variable）？", size=21.0, bold=True, color=C.PRIMARY_DARK, leading=1.0)
+        C.add_rich_text_in(g, 92, 202, 1096, "定义：`I_{A} = 1`（事件 A 发生）或 `0`（不发生）。把总分拆成若干个 0/1 指示变量之和，即可立刻转化为概率求和：", size=18.0, color=C.TEXT, leading=1.15)
+    C.add_formula(
+        s, "s7-ind-f",
+        r"E[I_A] = 1 \cdot P(A) + 0 \cdot P(\overline{A}) = P(A),\qquad E[X] = \sum_{i=1}^{n} P(I_i = 1)",
+        92, 228, 1096, 76, size=19.8, color=C.PRIMARY_DARK, align="center",
+        preview_text="E[I_A] = P(A), E[X] = sum P(I_i = 1)",
+    )
 
     cases = [
         ("1", "随机排列不动点", "sky", "1..n 随机排列中，a[i]=i 的期望个数？", "设 `I_{i} = [a[i] = i]`。\n每个位置 `P(I_{i} = 1) = 1/n`。\n不独立也能相加：**n · (1/n) = 1**！"),
@@ -211,17 +272,17 @@ def _slide_07_indicator() -> None:
     cw, gap = 368.0, 24.0
     for idx, (num, title, tone, q, ans) in enumerate(cases):
         x = 64.0 + idx * (cw + gap)
-        with s.group(f"s7-c{idx}", bounds=Rect(x, 324, cw, 252)) as g:
-            by = M.card_with_badge(g, x, 324, cw, 252, num, title, tone=tone, accent_top=C.TONES[tone]["strong"], title_size=20.0)
-            C.add_rich_text_in(g, x + 20, by + 4, cw - 40, q, size=16.5, bold=True, color=C.TONES[tone]["text"], leading=1.32)
-            C.add_card_in(g, x + 18, by + 64, cw - 36, 120, tone=tone, radius=12)
-            C.add_rich_text_in(g, x + 32, by + 76, cw - 64, ans, size=16.5, color=C.TEXT, leading=1.38)
+        with s.group(f"s7-c{idx}", bounds=Rect(x, 328, cw, 248)) as g:
+            by = M.card_with_badge(g, x, 328, cw, 248, num, title, tone=tone, accent_top=C.TONES[tone]["strong"], title_size=20.0)
+            C.add_rich_text_in(g, x + 20, by + 4, cw - 40, q, size=17.2, bold=True, color=C.TONES[tone]["text"], leading=1.3)
+            C.add_card_in(g, x + 18, by + 64, cw - 36, 118, tone=tone, radius=12)
+            C.add_rich_text_in(g, x + 32, by + 76, cw - 64, ans, size=17.2, color=C.TEXT, leading=1.36)
     C.add_callout(s, "s7-call", 64, 594, 1152, 58, "破局口诀：看到“求期望个数/期望和”，第一反应不是算总方案，而是问“**单个小元素贡献的概率是多少？**”", tone="mint", size=18.5)
-    M.save_slide(s, 7, "indicator")
+    M.save_slide(s, 8, "indicator")
 
 
 def _slide_08_p1297_stmt() -> None:
-    s = M.make_slide(8, "04 · 母题一：P1297", "洛谷 P1297《单选错位》：题意与数据生成")
+    s = M.make_slide(9, "04 · 母题一：P1297", "洛谷 P1297《单选错位》：题意与数据生成")
     with s.group("s8-left", bounds=Rect(64, 152, 590, 424)) as g:
         by = M.card_with_badge(g, 64, 152, 590, 424, "题", "题目描述", tone="sky", accent_top=C.PRIMARY)
         C.add_bullets_in(g, 88, by + 8, 542, [
@@ -245,37 +306,55 @@ def _slide_08_p1297_stmt() -> None:
         C.add_card_in(g, 704, 472, 486, 80, tone="slate", radius=12)
         C.add_rich_text_in(g, 724, 488, 446, "生成公式：`a[i] = (1LL·a[i-1]·A + B) % 100000001`\n最后统一：`a[i] = a[i] % C + 1`（**防 32 位溢出**）", size=16.0, color=C.TEXT, leading=1.35)
     C.add_callout(s, "s8-call", 64, 594, 1152, 58, "先想：第 i 题做对和第 `i+1` 题做对**显然不独立**（共用 `a[i]`）——但期望线性性根本不在乎！", tone="sky", size=18.5)
-    M.save_slide(s, 8, "p1297_stmt")
+    M.save_slide(s, 9, "p1297_stmt")
 
 
 def _slide_09_p1297_derive() -> None:
-    s = M.make_slide(9, "04 · 母题一：P1297", "单题做对概率推导：分两种大小关系讨论")
+    s = M.make_slide(10, "04 · 母题一：P1297", "单题做对概率推导：分两种大小关系讨论")
     with s.group("s9-cases", bounds=Rect(64, 152, 1152, 260)) as g:
         # Case 1: a[pre] <= a[i]
         C.add_card_in(g, 64, 152, 560, 260, tone="white", radius=16, accent_top=C.PRIMARY)
-        C.add_rich_text_in(g, 90, 174, 510, "情形 1：`a[pre] <= a[i]`（选项变多了）", size=20.5, bold=True, color=C.PRIMARY_DARK, leading=1.0)
-        C.add_rich_text_in(g, 90, 214, 510, "抄来的答案 `x` 一定落在 `1..a[pre] ⊆ 1..a[i]` 内。\n无论 `x` 取何值，真实答案 `y` 撞上 `x` 的概率都是：", size=17.5, color=C.TEXT, leading=1.4)
-        M.pill_tag(g, 344, 348, 340, 48, "P(y = x) = 1 / a[i]", tone="sky", size=19.5)
+        C.add_rich_text_in(g, 90, 174, 510, "情形 1：`a[pre] <= a[i]`（选项变多了）", size=20.8, bold=True, color=C.PRIMARY_DARK, leading=1.0)
+        C.add_rich_text_in(g, 90, 214, 510, "抄来的答案 `x` 一定落在 `1..a[i]` 的范围内。\n无论 `x` 取何值，真实答案 `y` 撞上 `x` 的概率都是：", size=18.2, color=C.TEXT, leading=1.38)
+        C.add_card_in(g, 110, 304, 468, 86, tone="sky", radius=14)
 
         # Case 2: a[pre] > a[i]
         C.add_card_in(g, 656, 152, 560, 260, tone="white", radius=16, accent_top=C.TONES["mint"]["strong"])
-        C.add_rich_text_in(g, 682, 174, 510, "情形 2：`a[pre] > a[i]`（选项变少了）", size=20.5, bold=True, color=C.TONES["mint"]["text"], leading=1.0)
-        C.add_rich_text_in(g, 682, 214, 510, "先要求抄来的 `x` 落在 `1..a[i]`（概率 `a[i]/a[pre]`），\n再要求真实答案 `y` 刚好等于 `x`（概率 `1/a[i]`）：", size=17.5, color=C.TEXT, leading=1.4)
-        M.pill_tag(g, 936, 348, 430, 48, "(a[i]/a[pre]) × (1/a[i]) = 1 / a[pre]", tone="mint", size=18.5)
+        C.add_rich_text_in(g, 682, 174, 510, "情形 2：`a[pre] > a[i]`（选项变少了）", size=20.8, bold=True, color=C.TONES["mint"]["text"], leading=1.0)
+        C.add_rich_text_in(g, 682, 214, 510, "先要求抄来的 `x` 落在 `1..a[i]`（概率 `a[i]/a[pre]`），\n再要求真实答案 `y` 刚好等于 `x`（概率 `1/a[i]`）：", size=18.2, color=C.TEXT, leading=1.38)
+        C.add_card_in(g, 702, 304, 468, 86, tone="mint", radius=14)
 
-    with s.group("s9-merge", bounds=Rect(64, 434, 1152, 142)) as g:
-        C.add_card_in(g, 64, 434, 1152, 142, tone="violet", radius=16)
-        C.add_rich_text_in(g, 92, 456, 1096, "两种情形惊人统一 + 样例手算验证（`n=3, A=1, B=1, C=2, a[1]=1`）", size=20.0, bold=True, color=C.TONES["violet"]["text"], leading=1.0)
-        C.add_rich_text_in(g, 92, 498, 520, "统一公式：**E[X] = Σ (i=1..n) 1 / max(a[i], a[pre])**", size=19.5, bold=True, color=C.TEXT, leading=1.0)
-        C.add_rich_text_in(g, 620, 498, 560, "mod 2 后 `a = [2, 1, 2]` → `1/2 + 1/2 + 1/2 = 1.500`", size=18.0, color=C.TEXT_SUB, leading=1.0)
-        C.add_rich_text_in(g, 92, 536, 1096, "几何理解：有效重合区间有 `min(a[i], a[pre])` 个，除以总组合 `a[i] · a[pre]`，约分即得 `1 / max(a[i], a[pre])`！", size=16.5, color=C.TEXT_SUB, leading=1.0)
+    with s.group("s9-merge", bounds=Rect(64, 434, 1152, 144)) as g:
+        C.add_card_in(g, 64, 434, 1152, 144, tone="violet", radius=16)
+        C.add_rich_text_in(g, 92, 452, 1096, "两种情形惊人统一 + 样例手算验证（`n=3, A=1, B=1, C=2, a[1]=1`）", size=19.8, bold=True, color=C.TONES["violet"]["text"], leading=1.0)
+        C.add_rich_text_in(g, 614, 492, 568, "mod 2 后 `a = [2, 1, 2]` → `1/2 + 1/2 + 1/2 = 1.500`", size=18.2, bold=True, color=C.TEXT, leading=1.0)
+        C.add_rich_text_in(g, 614, 532, 568, "重合区间 `min(a[i], a[pre])` 除以 `a[i]·a[pre]` 约分即得！", size=17.2, color=C.TEXT_SUB, leading=1.0)
+
+    C.add_formula(
+        s, "s9-c1-f",
+        r"P(y = x) = \frac{1}{a_i}",
+        118, 310, 452, 74, size=26.0, color=C.PRIMARY_DARK, align="center",
+        preview_text="P(y = x) = 1 / a_i",
+    )
+    C.add_formula(
+        s, "s9-c2-f",
+        r"\frac{a_i}{a_{\mathrm{pre}}} \cdot \frac{1}{a_i} = \frac{1}{a_{\mathrm{pre}}}",
+        710, 310, 452, 74, size=24.0, color=C.TONES["mint"]["text"], align="center",
+        preview_text="(a_i / a_pre) * (1 / a_i) = 1 / a_pre",
+    )
+    C.add_formula(
+        s, "s9-all-f",
+        r"E[X] = \sum_{i=1}^{n} \frac{1}{\max(a_i, a_{\mathrm{pre}})}",
+        90, 476, 506, 86, size=23.5, color=C.TEXT, align="center",
+        preview_text="E[X] = sum 1 / max(a_i, a_pre)",
+    )
     C.add_callout(s, "s9-call", 64, 594, 1152, 58, "特别注意环边界：第 1 题对应的前驱是 `pre = n`（若 `n = 1`，则 `pre = 1`，答案 `1 / a[1]`）。", tone="amber", size=18.5)
-    M.save_slide(s, 9, "p1297_derive")
+    M.save_slide(s, 10, "p1297_derive")
 
 
 def _slide_10_p1297_code1() -> None:
     M.add_code_slide(
-        10, "04 · 母题一：P1297", "P1297 完整代码（1/2）：读入与防溢出生成", "p1297_code1",
+        11, "04 · 母题一：P1297", "P1297 完整代码（1/2）：读入与防溢出生成", "p1297_code1",
         M.P1297_CODE, "p1297.cpp", 1, 11, [10, 11],
         "核心要点",
         [
@@ -292,7 +371,7 @@ def _slide_10_p1297_code1() -> None:
 
 def _slide_11_p1297_code2() -> None:
     M.add_code_slide(
-        11, "04 · 母题一：P1297", "P1297 完整代码（2/2）：线性性累加输出", "p1297_code2",
+        12, "04 · 母题一：P1297", "P1297 完整代码（2/2）：线性性累加输出", "p1297_code2",
         M.P1297_CODE, "p1297.cpp", 12, 22, [13, 17, 18],
         "核心要点",
         [
@@ -307,6 +386,35 @@ def _slide_11_p1297_code2() -> None:
     )
 
 
+def _slide_06b_linearity_dice_viz() -> None:
+    s = M.make_slide(7, "03 · 线性性图解", "直观验证：相关变量也能直接拆！E[X + Y] = E[X] + E[Y]")
+    with s.group("s7v-l", bounds=Rect(64, 156, 560, 412)) as g:
+        by = M.card_with_badge(g, 64, 156, 560, 412, "例", "抛 1 枚骰子：X = 点数奇偶，Y = 点数>=4", tone="sky", accent_top=C.PRIMARY)
+        C.add_table_in(
+            g, 88, by + 12, 512, 232,
+            headers=["点数", "1", "2", "3", "4", "5", "6"],
+            rows=[
+                ["X (奇数)", "1", "0", "1", "0", "1", "0"],
+                ["Y (>=4)", "0", "0", "0", "1", "1", "1"],
+                ["X + Y", "1", "0", "1", "1", "2", "1"],
+            ],
+            col_widths=[122, 65, 65, 65, 65, 65, 65],
+            header_size=16.0, cell_size=16.8,
+            aligns=["center"] * 7,
+            row_tones=["sky", "mint", "violet"],
+        )
+        C.add_rich_text_in(g, 88, 496, 512, "分别算：**`E[X] = 3/6 = 0.5`**，**`E[Y] = 3/6 = 0.5`**", size=16.5, bold=True, color=C.PRIMARY_DARK, align="center", leading=1.0)
+    with s.group("s7v-r", bounds=Rect(652, 156, 564, 412)) as g:
+        by = M.card_with_badge(g, 652, 156, 564, 412, "神", "不用管 X 和 Y 是否独立！", tone="mint", accent_top=C.TONES["mint"]["strong"])
+        C.add_flow_node_in(g, 696, 238, 476, 66, "直接按结果算：E[X + Y]", subtitle="(1+0+1+1+2+1) / 6 = 6 / 6 = 1.0", tone="violet", title_size=18.0, sub_size=14.5)
+        C.add_arrow_in(g, 934, 306, 934, 336, color=C.TONES["mint"]["strong"], width=2.8)
+        C.add_flow_node_in(g, 696, 338, 476, 66, "拆开分别算：E[X] + E[Y]", subtitle="0.5 + 0.5 = 1.0（分毫不差！）", tone="mint", title_size=18.0, sub_size=14.5)
+        C.add_card_in(g, 696, 434, 476, 96, tone="pink", radius=14)
+        C.add_rich_text_in(g, 718, 452, 432, "警告：**`E[X × Y] = E[X] × E[Y]`** 必须独立！\n**`E[X + Y] = E[X] + E[Y]`** 永远成立！", size=16.5, bold=True, color=C.TONES["pink"]["text"], align="center", leading=1.38)
+    C.add_callout(s, "s7v-call", 64, 594, 1152, 58, "牢记竞赛第一神技：**求和期望拆成单个指示变量期望之和，永远不用管它们是否相关！**", tone="mint", size=18.0)
+    M.save_slide(s, 7, "linearity_dice_viz")
+
+
 def build_part1() -> None:
     _slide_01_cover()
     _slide_02_roadmap()
@@ -314,6 +422,7 @@ def build_part1() -> None:
     _slide_04_cond_indep()
     _slide_05_total_prob()
     _slide_06_expect_linearity()
+    _slide_06b_linearity_dice_viz()
     _slide_07_indicator()
     _slide_08_p1297_stmt()
     _slide_09_p1297_derive()

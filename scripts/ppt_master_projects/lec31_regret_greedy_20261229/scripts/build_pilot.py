@@ -97,7 +97,7 @@ def slide_03_diagram():
         C.add_card_in(g, 652, 412, 564, 166, tone="white", radius=14, accent_left="#10B981")
         C.add_badge_title_row_in(g, 676, 428, 516, "B", "堆内只弹不赚亏：仅当 `p > q.top()`", tone="mint", r=17, title_size=21)
         C.add_bullets_in(g, 676, 476, 512, ["如果堆顶 >= `p`，卖出无利可图，仅压入 1 个 `p`", "时间复杂度 `O(n log n)`，空间 `O(n)`"], size=18.5, space_after=8)
-    C.add_callout(s, "d3-tip", 64, 598, 1152, 54, "注意：答案上限可达 `n × 10^{9}` ≈ `3 × 10^{14}`，必须使用 `long long`！", tone="pink", size=19.0)
+    C.add_callout(s, "d3-tip", 64, 598, 1152, 54, "注意：答案上限可达 `n × 10^{9}` 约 `3 × 10^{14}`，必须使用 `long long`！", tone="pink", size=19.0)
     C.add_footer(s, 3, TOTAL, FOOTER_LABEL)
     s.save(OUT / "03_diagram.svg", force=True)
 

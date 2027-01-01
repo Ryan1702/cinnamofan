@@ -353,7 +353,7 @@ def slide_01_cover(prs):
     add_rect(s, 774, 412, 406, 94, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["border"], border_w=1.4, radius=14)
     add_text(
         s, 788, 422, 378, 74,
-        "`return fa[x] = Find(fa[x]);`\n双优化摊还 **`O(α(n))` ≈ `O(1)`**",
+        "`return fa[x] = Find(fa[x]);`\n双优化摊还 **`O(α(n))` 约 `O(1)`**",
         size=18, color=T.TONES["mint"]["text"], bold=True,
         align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.42,
     )
@@ -537,7 +537,7 @@ def slide_06_chain_counterexample(prs):
 
     add_callout(
         s, 64, 558, 1152, 92,
-        "灾难后果：`n = 2 × 10^{5}` 成链后做 `m = 10^{6}` 次 `Find(n)`，总步数 ≈ **`2 × 10^{11}`** 必超时！\n拯救只需要两招：**① 路径压缩（查时拍扁）  +  ② 按大小合并（合时小挂大）**！",
+        "灾难后果：`n = 2 × 10^{5}` 成链后做 `m = 10^{6}` 次 `Find(n)`，总步数约 **`2 × 10^{11}`** 必超时！\n拯救只需要两招：**① 路径压缩（查时拍扁）  +  ② 按大小合并（合时小挂大）**！",
         tone="mint", size=20.5,
     )
     add_footer(s, 6, TOTAL, LABEL, size=15)
@@ -738,7 +738,7 @@ def slide_11_complexity(prs):
             ["朴素版（无优化）", "最坏 **`O(n)`**", "可能退化成链，**超时 TLE**", "基础写法"],
             ["仅按大小合并", "最坏 **`O(log n)`**", "约 `1.8 × 10^{7}` 次，稳过", "多 `sz[]` 与 3 行"],
             ["仅路径压缩", "摊还 `O(log n)`", "均摊极快，极少数数据可卡", "只改 1 行递归"],
-            ["**路径压缩 + 按大小合并**", "**摊还 `O(α(n))`**", "**≈ `O(1)`，毫秒级 AC！**", "双优化仅 12 行"],
+            ["**路径压缩 + 按大小合并**", "**摊还 `O(α(n))`**", "**约 `O(1)`，毫秒级 AC！**", "双优化仅 12 行"],
         ],
         col_widths=[320, 240, 362, 230],
         header_size=20, cell_size=19,

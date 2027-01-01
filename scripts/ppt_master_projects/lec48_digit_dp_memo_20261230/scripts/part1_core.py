@@ -171,25 +171,24 @@ def _slide_06_memo_rule() -> None:
             '}',
         ]
         # Wait: 18 lines, trim to 16 crisp lines so line height stays generous!
-        code16 = [
+        code14 = [
             'll dfs(int pos, int st, int lim, int lead)',
             '{',
-            '    if (pos == 0) return check(st, lead);',
+            '    if (pos == 0)',
+            '        return check(st, lead);',
             '    if (!lim && !lead && dp[pos][st] != -1)',
             '        return dp[pos][st];',
             '    int up = lim ? dig[pos] : 9;',
             '    ll ret = 0;',
             '    for (int d = 0; d <= up; d++)',
-            '    {',
-            '        int nlead = lead && (d == 0);',
-            '        int nl = lim && (d == up);',
-            '        ret += dfs(pos - 1, nxt(st, d), nl, nlead);',
-            '    }',
-            '    if (!lim && !lead) dp[pos][st] = ret;',
+            '        ret += dfs(pos - 1, nxt(st, d),',
+            '                   lim && (d == up), lead && (d == 0));',
+            '    if (!lim && !lead)',
+            '        dp[pos][st] = ret;',
             '    return ret;',
             '}',
         ]
-        C.add_code_box_in(g, 64, 152, 616, code16, title="digit_dp_template.cpp", hl_lines=[4, 5, 14], size_px=16.5, line_h_px=23.2, head_h=34, pad_y=8)
+        C.add_code_box_in(g, 64, 152, 616, code14, title="digit_dp_template.cpp", hl_lines=[3, 5, 6, 12, 13], size_px=16.5, line_h_px=24.4, head_h=34, pad_y=8)
 
     with s.group("s6-rhs", bounds=Rect(704, 152, 512, 424)) as g:
         C.add_card_in(g, 704, 152, 512, 212, tone="mint", radius=16, accent_left=C.TONES["mint"]["strong"])
@@ -211,7 +210,7 @@ def _slide_06_memo_rule() -> None:
 
 
 def _slide_07_lead_faces() -> None:
-    s = M.make_slide(7, "02 · 核心框架", "前导零的两副面孔：最容易写错的 1 行代码")
+    s = M.make_slide(8, "02 · 核心框架", "前导零的两副面孔：最容易写错的 1 行代码")
     with s.group("s7-l", bounds=Rect(64, 152, 560, 424)) as g:
         by = M.card_with_badge(g, 64, 152, 560, 424, "A", "面孔一：计数前导零本身（P2602）", tone="sky", accent_top=C.PRIMARY)
         C.add_rich_text_in(g, 88, by + 6, 512, "数字 **`007`** 实际是 **`7`**，前面的两个 `0` **不能计入数字 0 的出现次数！**", size=18.0, color=C.TEXT, leading=1.38)
@@ -226,11 +225,11 @@ def _slide_07_lead_faces() -> None:
         C.add_rich_text_in(g, 702, 322, 468, "正确判断：**`if (!lead && abs(d - pre) < 2)`**\n`    continue;`", size=17.5, bold=True, color=C.TONES["violet"]["text"], leading=1.42)
         C.add_rich_text_in(g, 680, 444, 512, "例：`001` 也是合法 windy 数！因为填入 `1` 时 `lead` 仍是 `1`，直接跳过相邻差检查，然后 `nlead = 0`。", size=17.0, color=C.TEXT_SUB, leading=1.38)
     C.add_callout(s, "s7-call", 64, 594, 1152, 58, "细节对比：**计数用 `!nlead`（填完当前位后），相邻比较用 `!lead`（填当前位前）**——记死这一句！", tone="pink", size=18.0)
-    M.save_slide(s, 7, "lead_faces")
+    M.save_slide(s, 8, "lead_faces")
 
 
 def _slide_08_p2602_stmt() -> None:
-    s = M.make_slide(8, "03 · 母题一：P2602", "洛谷 P2602《数字计数》：统计 0..9 出现次数")
+    s = M.make_slide(11, "03 · 母题一：P2602", "洛谷 P2602《数字计数》：统计 0..9 出现次数")
     with s.group("s8-l", bounds=Rect(64, 152, 580, 424)) as g:
         by = M.card_with_badge(g, 64, 152, 580, 424, "题", "题目描述", tone="sky", accent_top=C.PRIMARY)
         C.add_bullets_in(g, 88, by + 10, 532, [
@@ -251,13 +250,13 @@ def _slide_08_p2602_stmt() -> None:
             "终点 `pos == 0` 直接返回 **`cnt`**！",
         ], size=17.8, bullet_color=C.TONES["mint"]["strong"], space_after=14)
         C.add_card_in(g, 694, 448, 496, 104, tone="sky", radius=12)
-        C.add_rich_text_in(g, 716, 466, 452, "**时间复杂度**\n`10 × 13 × 13 × 10 ≈ 1.7 × 10^{4}` 次运算！\n**比暴力扫 `10^{12}` 快一亿倍！**", size=17.0, bold=True, color=C.PRIMARY_DARK, leading=1.38)
+        C.add_rich_text_in(g, 716, 466, 452, "**时间复杂度**\n`10 × 13 × 13 × 10` 约 `1.7 × 10^{4}` 次运算！\n**比暴力扫 `10^{12}` 快一亿倍！**", size=17.0, bold=True, color=C.PRIMARY_DARK, leading=1.38)
     C.add_callout(s, "s8-call", 64, 594, 1152, 58, "提醒：答案最大可达 `1.2 × 10^{12}`（`1..10^{12}`），必须使用 **`typedef long long ll;`**！", tone="amber", size=18.5)
-    M.save_slide(s, 8, "p2602_stmt")
+    M.save_slide(s, 11, "p2602_stmt")
 
 
 def _slide_09_p2602_trace() -> None:
-    s = M.make_slide(9, "03 · 母题一：P2602", "图解数码 0 的前导零轨迹：为什么 005 得 0 而 105 得 1？")
+    s = M.make_slide(12, "03 · 母题一：P2602", "图解数码 0 的前导零轨迹：为什么 005 得 0 而 105 得 1？")
     with s.group("s9-t1", bounds=Rect(64, 152, 560, 424)) as g:
         M.card_with_badge(g, 64, 152, 560, 424, "A", "数字 005（实际为 5，tar = 0）", tone="mint", accent_top=C.TONES["mint"]["strong"])
         rows_a = [
@@ -288,12 +287,12 @@ def _slide_09_p2602_trace() -> None:
             C.add_rich_text_in(g, 1042, yy, 134, res, size=16.5, bold=True, color=C.TONES[tn]["text"], align="right", valign="middle", box_h=74, leading=1.0)
         C.add_rich_text_in(g, 684, 520, 504, "最终返回 **`cnt = 1`**（中间的 0 准确计入！）", size=17.5, bold=True, color=C.PRIMARY_DARK, align="center", leading=1.0)
     C.add_callout(s, "s9-call", 64, 594, 1152, 58, "特别核对 `x = 1, tar = 0`：`solve(1, 0) = 0`, `solve(0, 0) = 0`，差为 **`0`**，与样例 `[1, 1]` 完全一致！", tone="sky", size=18.0)
-    M.save_slide(s, 9, "p2602_trace")
+    M.save_slide(s, 12, "p2602_trace")
 
 
 def _slide_10_p2602_code1() -> None:
     M.add_code_slide(
-        10, "03 · 母题一：P2602", "P2602 完整代码：核心记忆化 dfs（续 1/2）", "p2602_code1_p1",
+        13, "03 · 母题一：P2602", "P2602 完整代码：核心记忆化 dfs（续 1/2）", "p2602_code1_p1",
         M.P2602_CODE, "p2602.cpp", 1, 13, [9],
         "核心要点",
         [
@@ -307,7 +306,7 @@ def _slide_10_p2602_code1() -> None:
         "sky",
     )
     M.add_code_slide(
-        11, "03 · 母题一：P2602", "P2602 完整代码：核心记忆化 dfs（续 2/2）", "p2602_code1_p2",
+        14, "03 · 母题一：P2602", "P2602 完整代码：核心记忆化 dfs（续 2/2）", "p2602_code1_p2",
         M.P2602_CODE, "p2602.cpp", 14, 25, [17, 18, 19, 20, 22],
         "核心要点",
         [
@@ -324,7 +323,7 @@ def _slide_10_p2602_code1() -> None:
 
 def _slide_11_p2602_code2() -> None:
     M.add_code_slide(
-        12, "03 · 母题一：P2602", "P2602 完整代码：拆位 solve 与主函数（续 1/2）", "p2602_code2_p1",
+        15, "03 · 母题一：P2602", "P2602 完整代码：拆位 solve 与主函数（续 1/2）", "p2602_code2_p1",
         M.P2602_CODE, "p2602.cpp", 26, 38, [28, 36, 37],
         "核心要点",
         [
@@ -338,7 +337,7 @@ def _slide_11_p2602_code2() -> None:
         "mint",
     )
     M.add_code_slide(
-        13, "03 · 母题一：P2602", "P2602 完整代码：拆位 solve 与主函数（续 2/2）", "p2602_code2_p2",
+        16, "03 · 母题一：P2602", "P2602 完整代码：拆位 solve 与主函数（续 2/2）", "p2602_code2_p2",
         M.P2602_CODE, "p2602.cpp", 39, 51, [46, 47],
         "核心要点",
         [
@@ -353,6 +352,85 @@ def _slide_11_p2602_code2() -> None:
     )
 
 
+def _slide_06b_digit_tree_lim() -> None:
+    s = M.make_slide(7, "02 · 搜索树图解", "DFS 填数树可视化：上界 N = 235 的紧绷主干与自由子树")
+    with s.group("s7v-l", bounds=Rect(64, 156, 668, 412)) as g:
+        C.add_card_in(g, 64, 156, 668, 412, tone="white", radius=16, accent_top=C.PRIMARY)
+        C.add_rich_text_in(g, 84, 174, 628, "逐位填写 3 位数 `<= 235`（`pos = 3 → 2 → 1`）", size=17.0, bold=True, color=C.PRIMARY_DARK, align="center", leading=1.0)
+        nodes = {
+            "r": (398, 240, "根", "slate"),
+            "0": (176, 336, "0", "mint"),
+            "1": (398, 336, "1", "mint"),
+            "2": (608, 336, "2", "pink"),
+            "0x": (176, 444, "自", "mint"),
+            "1x": (398, 444, "自", "mint"),
+            "22": (526, 444, "0..2", "mint"),
+            "23": (668, 444, "3", "pink"),
+        }
+        edges = [
+            ("r", "0", C.TONES["mint"]["strong"], 2.8, None, False),
+            ("r", "1", C.TONES["mint"]["strong"], 2.8, None, False),
+            ("r", "2", C.TONES["pink"]["strong"], 3.4, None, False),
+            ("0", "0x", C.TONES["mint"]["strong"], 2.6, None, False),
+            ("1", "1x", C.TONES["mint"]["strong"], 2.6, None, False),
+            ("2", "22", C.TONES["mint"]["strong"], 2.6, None, False),
+            ("2", "23", C.TONES["pink"]["strong"], 3.4, None, False),
+        ]
+        M.draw_graph(g, nodes, edges, r=24, size=14.5)
+        C.add_rich_text_in(g, 84, 514, 628, "颜色语义：红=**紧贴上界 `lim = 1`（不可记忆化）** · 绿「自」=**自由 `lim = 0`（复用 `dp[]`）**", size=14.6, bold=True, color=C.TEXT_SUB, align="center", leading=1.0)
+    with s.group("s7v-r", bounds=Rect(756, 156, 460, 412)) as g:
+        by = M.card_with_badge(g, 756, 156, 460, 412, "悟", "为何时间复杂度骤降？", tone="mint", accent_top=C.TONES["mint"]["strong"])
+        C.add_bullets_in(g, 780, by + 14, 412, [
+            "红色 `lim = 1` 路径整棵树**只有 1 条链**（长度最多 18）！",
+            "其余所有绿色分支均是自由填写 `0..9` 的**完整十叉子树**。",
+            "只要 `dp[pos][st]` 算过 1 次，后续千万条同状态分支**`O(1)` 直接命中返回！**",
+        ], size=16.5, bullet_color=C.TONES["mint"]["strong"], space_after=16)
+        M.pill_tag(g, 986, 496, 360, 38, "这就是数位 DP 快十万亿倍的秘密！", tone="mint", size=14.8)
+    C.add_callout(s, "s7v-call", 64, 594, 1152, 58, "牢记：**紧贴上界永远只有一条窄脊柱；真正占满 99.99% 的自由子树全靠 `dp[]` 秒杀！**", tone="sky", size=18.0)
+    M.save_slide(s, 7, "digit_tree_lim")
+
+
+def _slide_07b_lead_zero_contrast() -> None:
+    s = M.make_slide(9, "02 · 前导零反例", "直观对比：007（前导零）vs 107（真实零）")
+    with s.group("s9v-l", bounds=Rect(64, 156, 560, 412)) as g:
+        by = M.card_with_badge(g, 64, 156, 560, 412, "假", "实际数字 7（补位写作 007）", tone="amber", accent_top=C.TONES["amber"]["strong"])
+        C.add_array_strip_in(g, 146, 252, ["0", "0", "7"], cell_w=92, cell_h=60, gap=24, tones=["amber", "amber", "sky"], indices=["lead=1", "lead=1", "lead=0"], index_size=14.5, val_size=24.0, center_in=(88, 512))
+        C.add_bullets_in(g, 88, 362, 512, [
+            "前两位 `0` 只是**占位符**，根本不是数字 `0`！",
+            "**计数题**：`nlead = 1` 时绝不能把 `0` 计入出现次数！",
+            "**相邻差题 (P2657)**：`lead = 1` 时 `7` 是首位，无需和前面的 `0` 比 `|7 - 0| >= 2`！",
+        ], size=16.2, bullet_color=C.TONES["amber"]["strong"], space_after=14)
+    with s.group("s9v-r", bounds=Rect(652, 156, 564, 412)) as g:
+        by = M.card_with_badge(g, 652, 156, 564, 412, "真", "实际数字 107（中间的 0 是真数字）", tone="mint", accent_top=C.TONES["mint"]["strong"])
+        C.add_array_strip_in(g, 738, 252, ["1", "0", "7"], cell_w=92, cell_h=60, gap=24, tones=["sky", "mint", "sky"], indices=["lead=0", "lead=0", "lead=0"], index_size=14.5, val_size=24.0, center_in=(676, 516))
+        C.add_bullets_in(g, 676, 362, 516, [
+            "首位填了 `1` 之后，**`lead` 永久变成 `0`**！",
+            "**计数题**：中间的 `0` 是货真价实的 `0`，必须正常计数 `+1`！",
+            "**相邻差题 (P2657)**：必须检查 `|1 - 0| = 1 < 2`，因此 **`107` 不是 Windy 数！**",
+        ], size=16.2, bullet_color=C.TONES["mint"]["strong"], space_after=14)
+    C.add_callout(s, "s9v-call", 64, 594, 1152, 58, "一眼分清：`lead` 状态迁移只需 1 行 **`int nlead = lead && (d == 0);`**——一旦非零，永不回头！", tone="amber", size=18.0)
+    M.save_slide(s, 9, "lead_zero_contrast")
+
+
+def _slide_07c_memo_hit_viz() -> None:
+    s = M.make_slide(10, "02 · 记忆化命中", "为什么 0xx 和 1xx 可以共享同一份 dp[2][st]？")
+    with s.group("s10v-top", bounds=Rect(64, 166, 1152, 396)) as g:
+        C.add_card_in(g, 64, 166, 1152, 396, tone="white", radius=16, accent_top=C.TONES["violet"]["strong"])
+        C.add_flow_node_in(g, 112, 232, 280, 74, "分支 A：1xx", subtitle="pos=2, lim=0, lead=0", tone="sky", title_size=18.5, sub_size=14.5)
+        C.add_flow_node_in(g, 112, 368, 280, 74, "分支 B：0xx（无前导零约束）", subtitle="pos=2, lim=0, lead=0", tone="mint", title_size=17.5, sub_size=14.5)
+        C.add_arrow_in(g, 396, 269, 496, 326, color=C.PRIMARY, width=3.0)
+        C.add_arrow_in(g, 396, 405, 496, 348, color=C.TONES["mint"]["strong"], width=3.0)
+        C.add_card_in(g, 502, 272, 290, 130, tone="violet", radius=16)
+        C.add_rich_text_in(g, 522, 296, 250, "共享缓存格\n**dp[2][st]**", size=20.0, bold=True, color=C.TONES["violet"]["text"], align="center", leading=1.35)
+        C.add_rich_text_in(g, 522, 366, 250, "剩余 2 位任选 00..99", size=14.5, color=C.TEXT_SUB, align="center", leading=1.0)
+        C.add_arrow_in(g, 796, 337, 868, 337, color=C.TONES["violet"]["strong"], width=3.0)
+        C.add_flow_node_in(g, 874, 240, 296, 72, "首次访问 → 算并写入", subtitle="保存进 dp[2][st]", tone="mint", title_size=17.5, sub_size=14.0)
+        C.add_flow_node_in(g, 874, 362, 296, 72, "再次访问 → O(1) 返回", subtitle="直接跳过 100 种组合！", tone="amber", title_size=17.5, sub_size=14.0)
+        C.add_rich_text_in(g, 92, 488, 1096, "注意：若 `2xx` 紧贴上界 `235`（`lim = 1`），剩余 2 位只能选 **`00..35`**，因此**绝不能读写 `dp[2][st]`**！", size=17.0, bold=True, color=C.TONES["pink"]["text"], align="center", leading=1.2)
+    C.add_callout(s, "s10v-call", 64, 594, 1152, 58, "只要剩余位不受上界与前导零约束，合法方案数就只取决于 **`(pos, st)`**——这正是无后效性！", tone="violet", size=18.0)
+    M.save_slide(s, 10, "memo_hit_viz")
+
+
 def build_part1() -> None:
     _slide_01_cover()
     _slide_02_roadmap()
@@ -360,7 +438,10 @@ def build_part1() -> None:
     _slide_04_trie_reuse()
     _slide_05_four_params()
     _slide_06_memo_rule()
+    _slide_06b_digit_tree_lim()
     _slide_07_lead_faces()
+    _slide_07b_lead_zero_contrast()
+    _slide_07c_memo_hit_viz()
     _slide_08_p2602_stmt()
     _slide_09_p2602_trace()
     _slide_10_p2602_code1()

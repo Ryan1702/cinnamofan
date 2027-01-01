@@ -1031,3 +1031,110 @@ def add_array_strip(
             color=tn["text"] if tkey != "white" else T.TEXT,
             bold=(tkey != "white"), latin_family=T.F_CODE,
         )
+
+
+def add_formula(
+    slide,
+    x: float,
+    y: float,
+    w: float,
+    h: float,
+    latex: str,
+    *,
+    size: float = 21.0,
+    color: str = T.TEXT,
+    align: str = "center",
+    preview_text: str = "",
+) -> None:
+    """Embed a native editable OMML equation box into a python-pptx slide."""
+    import sys
+    from xml.etree import ElementTree as ET
+
+    pm_scripts = "/Users/wuwei/.gemini/config/plugins/ppt-master/skills/ppt-master/scripts"
+    if pm_scripts not in sys.path:
+        sys.path.insert(0, pm_scripts)
+
+    from svg_to_pptx.native_objects.formula_compiler import compile_latex_to_omml
+    from svg_to_pptx.native_objects.formula_run_properties import (
+        merge_formula_control_properties,
+        merge_formula_run_properties,
+        serialize_styled_formula_omml,
+    )
+
+    DML_NS = "http://schemas.openxmlformats.org/drawingml/2006/main"
+    M_NS = "http://schemas.openxmlformats.org/officeDocument/2006/math"
+    A14_NS = "http://schemas.microsoft.com/office/drawing/2010/main"
+    MC_NS = "http://schemas.openxmlformats.org/markup-compatibility/2006"
+    P_NS = "http://schemas.openxmlformats.org/presentationml/2006/main"
+
+    ET.register_namespace("a", DML_NS)
+    ET.register_namespace("m", M_NS)
+
+    omml_raw = compile_latex_to_omml(latex)
+    root = ET.fromstring(omml_raw)
+
+    # Fix PowerPoint subscript scaling: <m:nor/> inside <m:sub>/<m:sup>/<m:lim> -> <m:sty m:val="p"/>
+    for ctag in ("sub", "sup", "lim"):
+        for sub_el in root.iter(f"{{{M_NS}}}{ctag}"):
+            for rPr in sub_el.iter(f"{{{M_NS}}}rPr"):
+                nors = list(rPr.findall(f"{{{M_NS}}}nor"))
+                if nors:
+                    for n in nors:
+                        rPr.remove(n)
+                    if rPr.find(f"{{{M_NS}}}sty") is None:
+                        sty = ET.Element(f"{{{M_NS}}}sty")
+                        sty.set(f"{{{M_NS}}}val", "p")
+                        rPr.insert(0, sty)
+
+    hpt = int(round(size * 0.75 * 100))
+    hex_col = color.lstrip("#").upper()
+    rpr = ET.Element(f"{{{DML_NS}}}rPr", {"sz": str(hpt), "i": "0"})
+    sf = ET.SubElement(rpr, f"{{{DML_NS}}}solidFill")
+    ET.SubElement(sf, f"{{{DML_NS}}}srgbClr", {"val": hex_col})
+    for ftag in ("latin", "ea", "cs"):
+        ET.SubElement(rpr, f"{{{DML_NS}}}{ftag}", {"typeface": "Cambria Math"})
+
+    for run in root.iter(f"{{{M_NS}}}r"):
+        merge_formula_run_properties(run, rpr)
+    merge_formula_control_properties(root, rpr)
+    omml_xml = serialize_styled_formula_omml(root)
+
+    algn = {"center": "ctr", "left": "l", "right": "r"}.get(align, "ctr")
+    off_x, off_y = int(T.px(x)), int(T.px(y))
+    ext_cx, ext_cy = int(T.px(w)), int(T.px(h))
+
+    max_id = 1
+    for cnv in slide.shapes._spTree.iter(f"{{{P_NS}}}cNvPr"):
+        try:
+            max_id = max(max_id, int(cnv.get("id", "1")))
+        except ValueError:
+            pass
+    sid = max_id + 1
+    fb = (preview_text or latex).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+    mc_xml = (
+        f'<mc:AlternateContent xmlns:mc="{MC_NS}" xmlns:p="{P_NS}" xmlns:a="{DML_NS}" xmlns:m="{M_NS}" xmlns:a14="{A14_NS}">'
+        f'<mc:Choice Requires="a14">'
+        f'<p:sp>'
+        f'<p:nvSpPr><p:cNvPr id="{sid}" name="Formula {sid}"/><p:cNvSpPr txBox="1"><a:spLocks noGrp="1"/></p:cNvSpPr><p:nvPr/></p:nvSpPr>'
+        f'<p:spPr><a:xfrm><a:off x="{off_x}" y="{off_y}"/><a:ext cx="{ext_cx}" cy="{ext_cy}"/></a:xfrm>'
+        f'<a:prstGeom prst="rect"><a:avLst/></a:prstGeom><a:noFill/><a:ln><a:noFill/></a:ln></p:spPr>'
+        f'<p:txBody><a:bodyPr lIns="0" tIns="0" rIns="0" bIns="0" wrap="none" anchor="ctr"><a:noAutofit/></a:bodyPr>'
+        f'<a:lstStyle/><a:p><a:pPr algn="{algn}"/><a14:m>{omml_xml}</a14:m></a:p></p:txBody>'
+        f'</p:sp>'
+        f'</mc:Choice>'
+        f'<mc:Fallback>'
+        f'<p:sp>'
+        f'<p:nvSpPr><p:cNvPr id="{sid}" name="FormulaFB {sid}"/><p:cNvSpPr txBox="1"/><p:nvPr/></p:nvSpPr>'
+        f'<p:spPr><a:xfrm><a:off x="{off_x}" y="{off_y}"/><a:ext cx="{ext_cx}" cy="{ext_cy}"/></a:xfrm>'
+        f'<a:prstGeom prst="rect"><a:avLst/></a:prstGeom><a:noFill/><a:ln><a:noFill/></a:ln></p:spPr>'
+        f'<p:txBody><a:bodyPr lIns="0" tIns="0" rIns="0" bIns="0" wrap="square" anchor="ctr"><a:noAutofit/></a:bodyPr>'
+        f'<a:lstStyle/><a:p><a:pPr algn="{algn}"/>'
+        f'<a:r><a:rPr sz="{hpt}" lang="zh-CN"><a:solidFill><a:srgbClr val="{hex_col}"/></a:solidFill>'
+        f'<a:latin typeface="{T.F_CN}"/><a:ea typeface="{T.F_CN}"/><a:cs typeface="{T.F_CN}"/></a:rPr>'
+        f'<a:t>{fb}</a:t></a:r></a:p></p:txBody>'
+        f'</p:sp>'
+        f'</mc:Fallback>'
+        f'</mc:AlternateContent>'
+    )
+    slide.shapes._spTree.append(parse_xml(mc_xml))

@@ -16,7 +16,7 @@ import cinnamo_svg as C  # noqa: E402
 from svg_slide import Group, Slide  # noqa: E402
 
 OUT = PROJ / "svg_output"
-TOTAL = 26
+TOTAL = 40
 FOOTER_LABEL = "CinnamoFan · C++ 算法竞赛课程 · 第 40 讲"
 
 P1495_CODE = [

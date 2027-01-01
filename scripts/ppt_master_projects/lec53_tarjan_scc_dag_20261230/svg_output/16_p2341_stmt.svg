@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">06 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">母题二：</tspan><tspan fill="#2563EB" font-weight="bold">P2341</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">洛谷</tspan><tspan fill="#1B3550" font-weight="bold"> P2341</tspan><tspan fill="#1B3550" font-weight="bold">《受欢迎的牛》：缩点后数零出度汇点！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 53 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">16 / 40</tspan></tspan></text>
+  </g>
+  <g id="s16-l" data-pptx-bounds="64 166 560 384">
+    <rect x="64" y="166" width="560" height="384" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="166" width="528" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="100.5" cy="196.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="100.5" y="202.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan fill="#047857" font-weight="bold">√</tspan></tspan></text>
+    <text x="131" y="204.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">恰有</tspan><tspan fill="#1B3550" font-weight="bold"> 1 </tspan><tspan fill="#1B3550" font-weight="bold">个零出度</tspan><tspan fill="#1B3550" font-weight="bold"> SCC </tspan><tspan fill="#1B3550" font-weight="bold">→</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">答案</tspan><tspan fill="#1B3550" font-weight="bold"> = siz[</tspan><tspan fill="#1B3550" font-weight="bold">汇点</tspan><tspan fill="#1B3550" font-weight="bold">]</tspan></tspan></text>
+    <line x1="221.41170913" y1="295.49954899" x2="433.31047436" y2="341.35823699" fill="none" stroke="#4A90E2" stroke-width="3.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="221.4503262" y1="398.68202139" x2="433.26383682" y2="354.42248186" fill="none" stroke="#4A90E2" stroke-width="3.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <circle cx="196" cy="290" r="23" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="196" y="296.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="196" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">A</tspan></tspan></text>
+    <circle cx="196" cy="404" r="23" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="196" y="410.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="196" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">B</tspan></tspan></text>
+    <circle cx="464" cy="348" r="23" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="464" y="354.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="464" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">C</tspan></tspan></text>
+    <rect x="397" y="398" width="134" height="28" rx="14" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="464" y="417.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="464" dy="0"><tspan fill="#047857" font-weight="bold">out=0 (</tspan><tspan fill="#047857" font-weight="bold">唯一汇</tspan><tspan fill="#047857" font-weight="bold">!)</tspan></tspan></text>
+    <text x="344" y="479.43" font-size="15.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#047857" font-weight="bold">所有其他</tspan><tspan fill="#047857" font-weight="bold"> SCC </tspan><tspan fill="#047857" font-weight="bold">都能顺着边走到</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.3" font-weight="bold">C</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">→</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.3" font-weight="bold">C</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">内每头牛都是明星！</tspan></tspan></text>
+  </g>
+  <g id="s16-r" data-pptx-bounds="652 166 564 384">
+    <rect x="652" y="166" width="564" height="384" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="668" y="166" width="532" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <circle cx="688.5" cy="196.5" r="16.5" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="688.5" y="202.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.5" dy="0"><tspan fill="#BE2E6B" font-weight="bold">×</tspan></tspan></text>
+    <text x="719" y="204.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="719" dy="0"><tspan fill="#1B3550" font-weight="bold">有</tspan><tspan fill="#1B3550" font-weight="bold"> &gt;= 2 </tspan><tspan fill="#1B3550" font-weight="bold">个零出度</tspan><tspan fill="#1B3550" font-weight="bold"> SCC </tspan><tspan fill="#1B3550" font-weight="bold">→</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">答案</tspan><tspan fill="#1B3550" font-weight="bold"> = 0</tspan><tspan fill="#1B3550" font-weight="bold">！</tspan></tspan></text>
+    <line x1="913.44570488" y1="291.92234129" x2="816.82326411" y2="366.7707109" fill="none" stroke="#4A90E2" stroke-width="3.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="954.55429512" y1="291.92234129" x2="1051.17673589" y2="366.7707109" fill="none" stroke="#4A90E2" stroke-width="3.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <circle cx="934" cy="276" r="23" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="934" y="282.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">A</tspan></tspan></text>
+    <circle cx="792" cy="386" r="23" fill="#FDF0F6" stroke="#E86CA0" stroke-width="2.2" />
+    <text x="792" y="392.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="792" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">B</tspan></tspan></text>
+    <circle cx="1076" cy="386" r="23" fill="#FDF0F6" stroke="#E86CA0" stroke-width="2.2" />
+    <text x="1076" y="392.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1076" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">C</tspan></tspan></text>
+    <rect x="738" y="431" width="108" height="26" rx="13" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="792" y="449.0625" font-size="13.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="792" dy="0"><tspan fill="#BE2E6B" font-weight="bold">out = 0</tspan></tspan></text>
+    <rect x="1022" y="431" width="108" height="26" rx="13" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="1076" y="449.0625" font-size="13.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1076" dy="0"><tspan fill="#BE2E6B" font-weight="bold">out = 0</tspan></tspan></text>
+    <text x="934" y="493.43" font-size="15.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-size="15.3" font-weight="bold">B</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">和</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.3" font-weight="bold">C</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">互相看不上</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">→</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">没有任何一头牛被所有人喜欢！</tspan></tspan></text>
+  </g>
+  <g id="s16-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">核心定理：</tspan><tspan fill="#047857" font-weight="bold">DAG </tspan><tspan fill="#047857" font-weight="bold">中所有点都能到达某个点</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="17.5" font-weight="bold">x</tspan><tspan fill="#047857" font-weight="bold">，当且仅当</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="17.5" font-weight="bold">x</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">是唯一的零出度汇点！</tspan></tspan></text>
+  </g>
+</svg>

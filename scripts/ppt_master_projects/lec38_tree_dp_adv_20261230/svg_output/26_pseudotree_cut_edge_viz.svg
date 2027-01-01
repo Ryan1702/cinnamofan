@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#E86CA0" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">07 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">断环示意卡</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">基环树剪开唯一环边</tspan><tspan fill="#1B3550" font-weight="bold"> (rt1, rt2)</tspan><tspan fill="#1B3550" font-weight="bold">：秒变普通树跑两次</tspan><tspan fill="#1B3550" font-weight="bold"> DP</tspan><tspan fill="#1B3550" font-weight="bold">！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 38 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">26 / 40</tspan></tspan></text>
+  </g>
+  <g id="s26v-main" data-pptx-bounds="64 150 1152 424">
+    <rect x="64" y="150" width="1152" height="424" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="150" width="1120" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <rect x="112" y="212" width="290" height="96" rx="14" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
+    <text x="257" y="252.5375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="257" dy="0"><tspan fill="#B45309" font-weight="bold">基环树连通块</tspan></tspan></text>
+    <text x="257" y="285.0125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="257" dy="0"><tspan fill="#526A85">n </tspan><tspan fill="#526A85">个点、</tspan><tspan fill="#526A85">n </tspan><tspan fill="#526A85">条边（含</tspan><tspan fill="#526A85"> 1 </tspan><tspan fill="#526A85">个环）</tspan></tspan></text>
+    <line x1="410" y1="260" x2="470" y2="260" fill="none" stroke="#E86CA0" stroke-width="3" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="394" y="176" width="92" height="24" rx="12" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="440" y="193.0625" font-size="13.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="440" dy="0"><tspan fill="#BE2E6B" font-weight="bold">banEdge</tspan></tspan></text>
+    <rect x="478" y="212" width="290" height="96" rx="14" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="623" y="252.35" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="623" dy="0"><tspan fill="#BE2E6B" font-weight="bold">屏蔽</tspan><tspan fill="#BE2E6B" font-weight="bold"> (rt1, rt2) </tspan><tspan fill="#BE2E6B" font-weight="bold">双向</tspan></tspan></text>
+    <text x="623" y="285.0125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="623" dy="0"><tspan fill="#526A85">同时拦住</tspan><tspan fill="#526A85"> banEdge </tspan><tspan fill="#526A85">与</tspan><tspan fill="#526A85"> ^1</tspan></tspan></text>
+    <line x1="776" y1="260" x2="836" y2="260" fill="none" stroke="#10B981" stroke-width="3" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <rect x="844" y="212" width="322" height="96" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="1005" y="252.1625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1005" dy="0"><tspan fill="#047857" font-weight="bold">max(dp[rt1][0], dp[rt2][0])</tspan></tspan></text>
+    <text x="1005" y="285.0125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1005" dy="0"><tspan fill="#526A85">覆盖全部</tspan><tspan fill="#526A85"> 3 </tspan><tspan fill="#526A85">种合法选法</tspan></tspan></text>
+    <rect x="112" y="368" width="1054" height="154" rx="14" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.4" />
+    <rect x="112" y="380" width="5" height="130" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="144" y="411.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="144" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="161.6" y="411.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="161.6" dy="0"><tspan fill="#1B3550" font-weight="bold">为什么必须</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">tot = 1</tspan><tspan fill="#1B3550" font-weight="bold">？</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">边从</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">2</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">开始编号，反向边永远是</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18">i ^ 1</tspan><tspan fill="#1B3550">，彻底免疫二元环重边陷阱！</tspan></tspan></text>
+    <text x="144" y="450.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="144" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="161.6" y="450.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="161.6" dy="0"><tspan fill="#1B3550" font-weight="bold">为什么外层循环</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">1..n</tspan><tspan fill="#1B3550" font-weight="bold">？</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">题目给的是基环树</tspan><tspan fill="#1B3550" font-weight="bold">森林</tspan><tspan fill="#1B3550">，必须把每个未访问的连通块答案全部累加！</tspan></tspan></text>
+  </g>
+  <g id="s26v-call" data-pptx-bounds="64 598 1152 56">
+    <rect x="64" y="598" width="1152" height="56" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="40" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="632.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">这一招「</tspan><tspan fill="#6D28D9" font-weight="bold">断</tspan><tspan fill="#6D28D9" font-weight="bold"> 1 </tspan><tspan fill="#6D28D9" font-weight="bold">边</tspan><tspan fill="#6D28D9" font-weight="bold"> + </tspan><tspan fill="#6D28D9" font-weight="bold">强行不选两端取</tspan><tspan fill="#6D28D9" font-weight="bold"> max</tspan><tspan fill="#6D28D9" font-weight="bold">」是所有基环树最大独立集题的终极通用解法！</tspan></tspan></text>
+  </g>
+</svg>

@@ -11,6 +11,7 @@ that strictly follow:
 
 from __future__ import annotations
 
+import math
 import re
 import sys
 from pathlib import Path
@@ -945,6 +946,304 @@ def add_pitfall_row_in(
 
 
 # ---------------------------------------------------------------------------
+# Native OMML Formula, Derivation Prototypes & Zero-Defect Vector Graphs
+# (FORMULA_AND_DIAGRAM_SPEC.md)
+# ---------------------------------------------------------------------------
+def inline_formula_span(
+    latex: str,
+    preview: str,
+    *,
+    size: float = 18.0,
+    color: str = TEXT,
+    bold: bool = False,
+) -> Tuple[str, dict]:
+    """Return a Level-1 inline formula span tuple for g.text(..., spans=...)."""
+    props: dict = {"formula": latex, "size": size, "color": color}
+    if bold:
+        props["weight"] = "bold"
+    return (preview, props)
+
+
+def add_formula(
+    s: Slide,
+    obj_id: str,
+    latex: str,
+    x: float,
+    y: float,
+    w: float,
+    h: float,
+    *,
+    size: float = 24.0,
+    color: str = TEXT,
+    align: str = "center",
+    preview_text: Optional[str] = None,
+) -> None:
+    """Emit a Level-2 native editable OMML block formula on the slide root.
+
+    Call AFTER exiting any enclosing card `with s.group(...)` so the formula
+    paints cleanly on top of the card background in Z-order.
+    """
+    s.formula(
+        obj_id,
+        latex,
+        x,
+        y,
+        w,
+        h,
+        size=size,
+        color=color,
+        align=align,
+        preview_text=preview_text,
+    )
+
+
+def add_derivation_ladder(
+    s: Slide,
+    gid: str,
+    x: float,
+    y: float,
+    w: float,
+    h: float,
+    latex_aligned: str,
+    steps: Sequence[Tuple[str, str, str]],
+    *,
+    formula_size: float = 21.0,
+    left_ratio: float = 0.61,
+    gap: float = 18.0,
+    card_tone: str = "white",
+    accent_top: Optional[str] = PRIMARY,
+    header_title: Optional[str] = None,
+    preview_text: Optional[str] = None,
+) -> None:
+    """Prototype B: Left aligned derivation formula card + right numbered step pills."""
+    lw = round((w - gap) * left_ratio, 1)
+    rw = round(w - gap - lw, 1)
+    rx = x + lw + gap
+    pad_top = 46.0 if header_title else 18.0
+    pad_bot = 18.0
+
+    with s.group(gid, bounds=Rect(x, y, w, h)) as g:
+        add_card_in(g, x, y, lw, h, tone=card_tone, radius=16, accent_top=accent_top)
+        if header_title:
+            add_rich_text_in(
+                g, x + 22, y + 14, lw - 44, header_title,
+                size=19.0, bold=True, color=PRIMARY_DARK, leading=1.0,
+            )
+        n_steps = max(1, len(steps))
+        slot_h = (h - 0.0) / n_steps
+        for idx, (num, label, tone) in enumerate(steps):
+            cy = y + slot_h * (idx + 0.5)
+            card_h = min(slot_h - 14.0, 96.0)
+            cy_top = cy - card_h / 2.0
+            tn = TONES[tone]
+            add_card_in(g, rx, cy_top, rw, card_h, tone="white", radius=14, accent_left=tn["strong"])
+            g.circle(rx + 28, cy, 15.0, fill=tn["fill"], stroke=tn["strong"], stroke_width=1.8)
+            g.text(
+                rx + 28, cy - 15.0, 30.0,
+                spans=_split_cjk_spans(str(num), size=15.5, color=tn["text"], bold=True, latin_font=F_CODE),
+                size=15.5, leading=1.0, valign="middle", box_h=30.0, align="center",
+            )
+            add_rich_text_in(
+                g, rx + 52, cy_top + 6, rw - 66, label,
+                size=17.0, color=TEXT, bold=False, leading=1.28, valign="middle", box_h=card_h - 12.0,
+                code_color=tn["text"],
+            )
+            if idx < n_steps - 1:
+                next_cy_top = y + slot_h * (idx + 1.5) - card_h / 2.0
+                if next_cy_top - (cy_top + card_h) >= 16.0:
+                    add_arrow_in(g, rx + rw / 2.0, cy_top + card_h + 2.0, rx + rw / 2.0, next_cy_top - 4.0, color=PRIMARY, width=2.0)
+
+    add_formula(
+        s,
+        f"{gid}-formula",
+        latex_aligned,
+        x + 22,
+        y + pad_top,
+        lw - 44,
+        h - pad_top - pad_bot,
+        size=formula_size,
+        color=TEXT,
+        align="center",
+        preview_text=preview_text,
+    )
+
+
+def _point_to_seg_dist(px: float, py: float, x1: float, y1: float, x2: float, y2: float) -> float:
+    dx, dy = x2 - x1, y2 - y1
+    len_sq = dx * dx + dy * dy
+    if len_sq < 1e-9:
+        return math.hypot(px - x1, py - y1)
+    t = max(0.0, min(1.0, ((px - x1) * dx + (py - y1) * dy) / len_sq))
+    proj_x, proj_y = x1 + t * dx, y1 + t * dy
+    return math.hypot(px - proj_x, py - proj_y)
+
+
+def _quad_point(p0: Tuple[float, float], p1: Tuple[float, float], p2: Tuple[float, float], t: float) -> Tuple[float, float]:
+    mt = 1.0 - t
+    return (
+        mt * mt * p0[0] + 2 * mt * t * p1[0] + t * t * p2[0],
+        mt * mt * p0[1] + 2 * mt * t * p1[1] + t * t * p2[1],
+    )
+
+
+def add_self_loop_in(
+    g: Group,
+    cx: float,
+    cy: float,
+    r: float,
+    *,
+    angle_deg: float = -90.0,
+    loop_r: float = 34.0,
+    color: str = "#E86CA0",
+    width: float = 2.6,
+    dash: Optional[str] = None,
+    label: Optional[str] = None,
+    label_tone: str = "pink",
+    label_w: float = 156.0,
+    label_h: float = 34.0,
+) -> None:
+    """Draw a clean Bezier self-loop exiting/re-entering outside circle boundary."""
+    theta = math.radians(angle_deg)
+    spread = math.radians(34.0)
+    a1 = theta - spread
+    a2 = theta + spread
+    sx = cx + math.cos(a1) * (r + 3.0)
+    sy = cy + math.sin(a1) * (r + 3.0)
+    ex = cx + math.cos(a2) * (r + 5.0 + width)
+    ey = cy + math.sin(a2) * (r + 5.0 + width)
+    reach = r + loop_r * 2.25
+    c1x = cx + math.cos(a1 - 0.35) * reach
+    c1y = cy + math.sin(a1 - 0.35) * reach
+    c2x = cx + math.cos(a2 + 0.35) * reach
+    c2y = cy + math.sin(a2 + 0.35) * reach
+    d = f"M {sx:.1f} {sy:.1f} C {c1x:.1f} {c1y:.1f} {c2x:.1f} {c2y:.1f} {ex:.1f} {ey:.1f}"
+    msize = "lg" if width >= 2.8 else "med"
+    g.path(d, fill="none", stroke=color, stroke_width=width, dash=dash, marker_end="arrow", marker_size=msize)
+    if label:
+        lx = cx + math.cos(theta) * (r + loop_r * 1.95 + label_h * 0.52)
+        ly = cy + math.sin(theta) * (r + loop_r * 1.95 + label_h * 0.52)
+        add_chip_in(g, lx - label_w / 2.0, ly - label_h / 2.0, label_w, label_h, label, tone=label_tone, size=15.5)
+
+
+def draw_graph_in(
+    g: Group,
+    nodes: dict,
+    edges: Sequence[tuple],
+    *,
+    r: float = 22.0,
+    size: float = 17.0,
+    labels: Optional[dict] = None,
+) -> None:
+    """Zero-defect 3-layer graph renderer (edges -> nodes -> edge-weight pills).
+
+    Supports:
+    - Exact circle-edge trim: start_trim = r + 3.0, end_trim = r + 5.0 + sw
+    - Bidirectional & parallel edge automatic quadratic Bezier separation
+    - Non-endpoint node automatic bypass (dist < r + 10 -> arc detour)
+    - Optional 7th tuple element `(u, v, col, sw, dash, is_arrow, label_text)` or `labels` dict
+    """
+    labels = labels or {}
+    # Count unordered pairs to separate bidirectional / parallel edges
+    pair_list: dict = {}
+    for idx, e in enumerate(edges):
+        u, v = e[0], e[1]
+        key = tuple(sorted((u, v)))
+        pair_list.setdefault(key, []).append(idx)
+
+    pill_items: List[Tuple[float, float, str, str]] = []
+
+    # Layer 1: edges
+    for idx, e in enumerate(edges):
+        u, v, col, sw, dsh, is_arrow = e[:6]
+        lbl = e[6] if len(e) >= 7 else labels.get((u, v))
+        x1, y1, _, _ = nodes[u]
+        x2, y2, _, _ = nodes[v]
+        dx, dy = x2 - x1, y2 - y1
+        dist = max(1e-6, math.hypot(dx, dy))
+        ux, uy = dx / dist, dy / dist
+        nx, ny = -uy, ux  # left normal
+
+        key = tuple(sorted((u, v)))
+        siblings = pair_list[key]
+        offset = 0.0
+        if len(siblings) >= 2:
+            pos = siblings.index(idx)
+            # Each directed edge curves to its own left normal (-uy, ux),
+            # so opposite edges (u->v and v->u) automatically bow to opposite sides!
+            mag = min(38.0, max(24.0, dist * 0.16))
+            if len(siblings) == 2:
+                offset = mag if siblings.index(idx) == 0 or (u, v) != (edges[siblings[0]][0], edges[siblings[0]][1]) else -mag
+            else:
+                step = (pos - (len(siblings) - 1) / 2.0)
+                offset = step * mag
+
+        # Check third-party node piercing if currently straight
+        if abs(offset) < 1e-3:
+            for w_name, (wx, wy, _, _) in nodes.items():
+                if w_name == u or w_name == v:
+                    continue
+                d_to_seg = _point_to_seg_dist(wx, wy, x1, y1, x2, y2)
+                if d_to_seg < r + 10.0:
+                    side = 1.0 if ((wx - x1) * nx + (wy - y1) * ny) <= 0 else -1.0
+                    offset = side * (1.6 * r + 24.0)
+                    break
+
+        start_trim = r + 3.0
+        end_trim = r + (5.0 + sw if is_arrow else 3.0)
+        msize = "lg" if sw >= 2.8 else "med"
+
+        if abs(offset) < 1e-3:
+            sx = x1 + ux * start_trim
+            sy = y1 + uy * start_trim
+            ex = x2 - ux * end_trim
+            ey = y2 - uy * end_trim
+            if is_arrow:
+                g.line(sx, sy, ex, ey, stroke=col, stroke_width=sw, dash=dsh, marker_end="arrow", marker_size=msize)
+            else:
+                g.line(sx, sy, ex, ey, stroke=col, stroke_width=sw, dash=dsh)
+            if lbl:
+                pill_items.append(((sx + ex) / 2.0, (sy + ey) / 2.0, lbl, col))
+        else:
+            mx = (x1 + x2) / 2.0 + nx * offset
+            my = (y1 + y2) / 2.0 + ny * offset
+            # Trim along start/end tangent directions toward control point
+            d_s = max(1e-6, math.hypot(mx - x1, my - y1))
+            d_e = max(1e-6, math.hypot(x2 - mx, y2 - my))
+            sx = x1 + (mx - x1) / d_s * start_trim
+            sy = y1 + (my - y1) / d_s * start_trim
+            ex = x2 - (x2 - mx) / d_e * end_trim
+            ey = y2 - (y2 - my) / d_e * end_trim
+            d_path = f"M {sx:.1f} {sy:.1f} Q {mx:.1f} {my:.1f} {ex:.1f} {ey:.1f}"
+            g.path(
+                d_path,
+                fill="none",
+                stroke=col,
+                stroke_width=sw,
+                dash=dsh,
+                marker_end="arrow" if is_arrow else None,
+                marker_size=msize,
+            )
+            if lbl:
+                px, py = _quad_point((sx, sy), (mx, my), (ex, ey), 0.5)
+                pill_items.append((px, py, lbl, col))
+
+    # Layer 2: nodes
+    for _, (cx, cy, lbl, tn) in nodes.items():
+        add_graph_node_in(g, cx, cy, r, lbl, tone=tn, size=size)
+
+    # Layer 3: edge-weight pills
+    for px, py, lbl, col in pill_items:
+        pw = max(36.0, est_line_width(lbl, 14.5) + 18.0)
+        ph = 26.0
+        g.rect(px - pw / 2.0, py - ph / 2.0, pw, ph, rx=7.0, fill=WHITE, stroke=CARD_BORDER, stroke_width=1.2)
+        g.text(
+            px, py - ph / 2.0, pw - 4.0,
+            spans=parse_spans(lbl, size=14.5, color=col, bold=True),
+            size=14.5, leading=1.0, valign="middle", box_h=ph, align="center",
+        )
+
+
+# ---------------------------------------------------------------------------
 # macOS Office / LibreOffice Zero-Fallback Post-Export OpenXML Normalizer
 # ---------------------------------------------------------------------------
 def _est_run_px(txt: str, sz_px: float, is_code: bool, is_bold: bool, is_sup: bool) -> float:
@@ -981,20 +1280,45 @@ def normalize_macos_pptx(pptx_path: str | Path) -> None:
     A_NS = "http://schemas.openxmlformats.org/drawingml/2006/main"
     P_NS = "http://schemas.openxmlformats.org/presentationml/2006/main"
     R_NS = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
-    NS_MAP = {
-        "a": A_NS,
-        "p": P_NS,
-        "r": R_NS,
-    }
+    M_NS = "http://schemas.openxmlformats.org/officeDocument/2006/math"
+    A14_NS = "http://schemas.microsoft.com/office/drawing/2010/main"
+    MC_NS = "http://schemas.openxmlformats.org/markup-compatibility/2006"
     ET.register_namespace("a", A_NS)
     ET.register_namespace("p", P_NS)
     ET.register_namespace("r", R_NS)
-    ET.register_namespace("mc", "http://schemas.openxmlformats.org/markup-compatibility/2006")
+    ET.register_namespace("m", M_NS)
+    ET.register_namespace("mc", MC_NS)
     ET.register_namespace("p14", "http://schemas.microsoft.com/office/powerpoint/2010/main")
-    ET.register_namespace("a14", "http://schemas.microsoft.com/office/drawing/2010/main")
+    ET.register_namespace("a14", A14_NS)
 
     def q(ns: str, tag: str) -> str:
         return f"{{{ns}}}{tag}"
+
+    def _has_omml(el: ET.Element) -> bool:
+        return (
+            el.find(f".//{q(A14_NS, 'm')}") is not None
+            or el.find(f".//{q(M_NS, 'oMath')}") is not None
+            or el.find(f".//{q(M_NS, 'oMathPara')}") is not None
+        )
+
+    def _fix_omml_subscripts(root_el: ET.Element) -> None:
+        """Replace <m:nor/> inside <m:sub>/<m:sup>/<m:lim> with <m:sty m:val='p'/>.
+
+        PowerPoint renders <m:nor m:val='on'/> at 100% base size instead of shrinking
+        subscripts/superscripts (e.g. a_{\\text{pre}} becomes huge). <m:sty m:val='p'/>
+        keeps upright text properly scaled at ~70% like \\mathrm{pre}.
+        """
+        for container_tag in ("sub", "sup", "lim"):
+            for sub_el in root_el.iter(q(M_NS, container_tag)):
+                for rPr in sub_el.iter(q(M_NS, "rPr")):
+                    nors = list(rPr.findall(q(M_NS, "nor")))
+                    if not nors:
+                        continue
+                    for nor in nors:
+                        rPr.remove(nor)
+                    if rPr.find(q(M_NS, "sty")) is None:
+                        sty = ET.SubElement(rPr, q(M_NS, "sty"))
+                        sty.set(q(M_NS, "val"), "p")
 
     def _set_three_fonts(rPr: ET.Element, fam: str) -> None:
         for tag in ("latin", "ea", "cs"):
@@ -1071,6 +1395,9 @@ def normalize_macos_pptx(pptx_path: str | Path) -> None:
                     hl_bars.append((x, y, cx, cy))
             txBody = sp.find(q(P_NS, "txBody"))
             if txBody is not None:
+                # Protect native OMML formula shapes (preserve Cambria Math & exact bbox)
+                if _has_omml(txBody):
+                    continue
                 tx_sps.append((sp, x, y, cx, cy, off, ext))
                 # 1. Disable spAutoFit -> noAutofit
                 bodyPr = txBody.find(q(A_NS, "bodyPr"))
@@ -1174,6 +1501,11 @@ def normalize_macos_pptx(pptx_path: str | Path) -> None:
                         bodyPr = txBody.find(q(A_NS, "bodyPr")) if txBody is not None else None
                         if bodyPr is not None:
                             bodyPr.set("anchor", "ctr")
+        # 4b. Normalize <mc:Fallback> shapes inside <mc:AlternateContent> (while keeping <mc:Choice> OMML untouched)
+        for ac in container.findall(q(MC_NS, "AlternateContent")):
+            fb = ac.find(q(MC_NS, "Fallback"))
+            if fb is not None:
+                _normalize_container(fb)
         # 5. Recurse into child groups and expand grpSp off/ext/chOff/chExt 1:1 if needed
         for grp in container.findall(q(P_NS, "grpSp")):
             _normalize_container(grp)
@@ -1240,6 +1572,7 @@ def normalize_macos_pptx(pptx_path: str | Path) -> None:
                     data = txt.encode("utf-8")
                 elif re.match(r"ppt/slides/slide\d+\.xml$", item.filename):
                     root = ET.fromstring(data)
+                    _fix_omml_subscripts(root)
                     for t_el in root.iter(q(A_NS, "t")):
                         if t_el.text and "课程 · 作者：" in t_el.text:
                             t_el.text = t_el.text.replace("课程 · 作者：", "课程  ·  作者：")

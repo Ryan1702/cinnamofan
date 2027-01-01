@@ -13,15 +13,15 @@
   <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
     <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
     <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 44 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
-    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">03 / 34</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">03 / 40</tspan></tspan></text>
   </g>
   <g id="s3-diag" data-pptx-bounds="64 152 560 422">
     <rect x="64" y="152" width="560" height="422" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
     <rect x="88" y="174" width="286" height="30" rx="15" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
     <text x="231" y="195" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="231" dy="0"><tspan fill="#2563EB" font-weight="bold">自底向上求子树和，标记自动抵消</tspan></tspan></text>
-    <line x1="344" y1="265" x2="344" y2="301" fill="none" stroke="#E86CA0" stroke-width="2.6" stroke-dasharray="5 4" stroke-opacity="1" />
-    <line x1="324.18440027" y1="341.24276902" x2="233.81559973" y2="410.75723098" fill="none" stroke="#10B981" stroke-width="3.4" stroke-opacity="1" />
-    <line x1="363.81559973" y1="341.24276902" x2="454.18440027" y2="410.75723098" fill="none" stroke="#10B981" stroke-width="3.4" stroke-opacity="1" />
+    <line x1="344" y1="267" x2="344" y2="299" fill="none" stroke="#E86CA0" stroke-width="2.6" stroke-dasharray="5 4" stroke-opacity="1" />
+    <line x1="322.59915229" y1="342.46219054" x2="235.40084771" y2="409.53780946" fill="none" stroke="#10B981" stroke-width="3.4" stroke-opacity="1" />
+    <line x1="365.40084771" y1="342.46219054" x2="452.59915229" y2="409.53780946" fill="none" stroke="#10B981" stroke-width="3.4" stroke-opacity="1" />
     <circle cx="344" cy="240" r="24" fill="#FDF0F6" stroke="#E86CA0" stroke-width="2.2" />
     <text x="344" y="246.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">fa</tspan></tspan></text>
     <circle cx="344" cy="326" r="24" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
@@ -55,7 +55,10 @@
     <text x="680" y="358.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="680" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
     <text x="697.1" y="358.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="697.1" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">fa[w]</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">及更高祖先：再</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">d[fa[w]]--</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550" font-weight="bold">净得</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">0</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
     <rect x="680" y="466" width="512" height="76" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.4" />
-    <text x="936" y="510.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="936" dy="0"><tspan fill="#2563EB" font-weight="bold">前提：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5" font-weight="bold">fa[root][0] = 0</tspan><tspan fill="#2563EB" font-weight="bold">（数组下标</tspan><tspan fill="#2563EB" font-weight="bold"> 0 </tspan><tspan fill="#2563EB" font-weight="bold">合法）！</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="692 470 488 68" data-pptx-x="692" data-pptx-y="470" data-pptx-width="488" data-pptx-height="68" id="s3-sum-f">
+    <metadata type="application/json">{"latex":"\\mathrm{val}(x) = \\sum_{y \\in \\mathrm{sub}(x)} d[y]","display":"block","font_size":21.0,"color":"#2563EB","align":"center"}</metadata>
+    <text x="936" y="509.25" font-size="21" text-anchor="middle" fill="#2563EB">val(x)=∑_(y∈sub(x))d[y]</text>
   </g>
   <g id="s3-call" data-pptx-bounds="64 598 1152 56">
     <rect x="64" y="598" width="1152" height="56" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />

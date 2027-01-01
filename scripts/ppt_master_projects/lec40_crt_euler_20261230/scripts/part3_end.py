@@ -8,7 +8,7 @@ from svg_slide import Rect
 
 
 def slide_22_crt_summary() -> None:
-    s = M.make_slide(22, "09 · 全景对比", "同余工具箱全景选型：遇题 3 秒定方案")
+    s = M.make_slide(36, "09 · 全景对比", "同余工具箱全景选型：遇题 3 秒定方案")
     with s.group("s22-tbl", bounds=Rect(64, 152, 1152, 316)) as g:
         C.add_table_in(
             g, 64, 152, 1152, 316,
@@ -27,13 +27,13 @@ def slide_22_crt_summary() -> None:
         )
     with s.group("s22-tip", bounds=Rect(64, 488, 1152, 92)) as g:
         C.add_card_in(g, 64, 488, 1152, 92, tone="violet", radius=14, accent_left="#8B5CF6")
-        C.add_rich_text_in(g, 90, 488, 1100, "经典进阶组合：**指数塔 `a^(b^{c}) mod m`**（如 P4139《上帝与集合的正确用法》）→ 递归套扩展欧拉定理 `f(m) = qpow(2, f(φ(m)) + φ(m), m)`，仅 **`O(log m)` 层**就收束到 `m = 1`！", size=18.0, color=C.TEXT, valign="middle", box_h=92, leading=1.35)
+        C.add_rich_text_in(g, 90, 488, 1100, "经典进阶组合：**多层幂塔 `mod m`**（如 P4139《上帝与集合的正确用法》）→ 递归套扩展欧拉定理 `f(m) = qpow(2, f(φ(m)) + φ(m), m)`，仅 **`O(log m)` 层**就收束到 `m = 1`！", size=18.0, color=C.TEXT, valign="middle", box_h=92, leading=1.35)
     C.add_callout(s, "s22-call", 64, 598, 1152, 56, "顺手悟透：第 28、29、40 三讲已拼成「数论同余完整体系」，未来第 49 讲 Lucas 与第 71 讲 exLucas 都建立于此！", tone="violet", size=18.5)
-    M.save_slide(s, 22, "crt_summary")
+    M.save_slide(s, 36, "crt_summary")
 
 
 def slide_23_pitfalls1() -> None:
-    s = M.make_slide(23, "10 · 结构化避坑 (1/2)", "四大高频翻车现场：互质误判与乘法爆 ll")
+    s = M.make_slide(37, "10 · 结构化避坑 (1/2)", "四大高频翻车现场：互质误判与乘法爆 ll")
     with s.group("s23-p1", bounds=Rect(64, 152, 1152, 206)) as g:
         C.add_pitfall_row_in(
             g, 64, 152, 1152, 206, "1", "非互质模数强套标准 CRT / 费马小定理",
@@ -55,11 +55,11 @@ def slide_23_pitfalls1() -> None:
             ],
         )
     C.add_callout(s, "s23-call", 64, 598, 1152, 56, "排查神器：若 CRT 输出了一个奇怪的大负数或错了一点点，99% 是中间乘法爆了 `long long`！", tone="pink", size=19.0)
-    M.save_slide(s, 23, "pitfalls1")
+    M.save_slide(s, 37, "pitfalls1")
 
 
 def slide_24_pitfalls2() -> None:
-    s = M.make_slide(24, "10 · 结构化避坑 (2/2)", "四大高频翻车现场：指数降幂与 m = 1 边界")
+    s = M.make_slide(38, "10 · 结构化避坑 (2/2)", "四大高频翻车现场：指数降幂与 m = 1 边界")
     with s.group("s24-p3", bounds=Rect(64, 152, 1152, 206)) as g:
         C.add_pitfall_row_in(
             g, 64, 152, 1152, 206, "3", "扩展欧拉定理 b < φ(m) 时误加 φ(m)",
@@ -81,16 +81,16 @@ def slide_24_pitfalls2() -> None:
             ],
         )
     C.add_callout(s, "s24-call", 64, 598, 1152, 56, "顺手验算：`getPhi(7)` 如果漏掉 `if (m > 1)` 会返回 `7` 而不是正确的 `6`！", tone="amber", size=19.0)
-    M.save_slide(s, 24, "pitfalls2")
+    M.save_slide(s, 38, "pitfalls2")
 
 
 def slide_25_contest_tips() -> None:
-    s = M.make_slide(25, "11 · 赛制实战", "OI / ICPC / CF 三大舞台数论实战策略")
+    s = M.make_slide(39, "11 · 赛制实战", "OI / ICPC / CF 三大舞台数论实战策略")
     with s.group("s25-cols", bounds=Rect(64, 152, 1152, 422)) as g:
         specs = [
             ("tabler-outline/trophy", "OI（NOIP / 省选）", "sky", [
                 "遇到非质数模数求组合数，靠 **CRT/exCRT 拆质因子幂**（第 71 讲 exLucas）",
-                "遇到「`a^(b^{c})` 指数塔」秒写扩展欧拉递归",
+                "遇到「多层幂塔取模」秒写扩展欧拉递归",
                 "谨记 `exgcd` 判无解和 `__int128` 防止丢部分分",
             ]),
             ("tabler-outline/scale", "ICPC / CCPC 区域赛", "violet", [
@@ -111,11 +111,11 @@ def slide_25_contest_tips() -> None:
             by = M.icon_card_header(g, x + 20, 174, cw - 40, ic, tt, tone=tn, title_size=19.5)
             C.add_bullets_in(g, x + 20, by + 16, cw - 40, items, size=18.5, bullet_color=C.TONES[tn]["strong"], space_after=16)
     C.add_callout(s, "s25-call", 64, 596, 1152, 56, "顺手彩蛋：`φ` 迭代衰减极快 — 即使 `m = 10^{9}`，反复套 `φ` 不到 **35 次**就掉到 `1`！", tone="sky", size=19.0)
-    M.save_slide(s, 25, "contest_tips")
+    M.save_slide(s, 39, "contest_tips")
 
 
 def slide_26_hw_stage4_half() -> None:
-    s = M.make_slide(26, "12 · Stage 4 半程碑", "第 31–40 讲成长回顾 & 第 40 讲刷题阶梯")
+    s = M.make_slide(40, "12 · Stage 4 半程碑", "第 31–40 讲成长回顾 & 第 40 讲刷题阶梯")
     with s.group("s26-l", bounds=Rect(64, 152, 560, 326)) as g:
         by = M.card_with_badge(g, 64, 152, 560, 326, "√", "Stage 4 前半程已达成（31–40）", tone="mint", accent_top="#10B981")
         C.add_bullets_in(g, 88, by + 6, 512, [
@@ -149,7 +149,7 @@ def slide_26_hw_stage4_half() -> None:
         C.add_arrow_in(g, 824, 537, 874, 537, color="#8B5CF6", width=2.8)
         C.add_flow_node_in(g, 884, 498, 332, 78, "第 41–50 讲（下半程）", subtitle="构造 · 交互 · 博弈 · 期望", tone="violet")
     C.add_callout(s, "s26-call", 64, 598, 1152, 56, "CinnamoFan · C++ 算法竞赛课程 —— Stage 4 半程达成！下一讲正式破壁：构造、不变量与极端原理！", tone="violet", size=18.5)
-    M.save_slide(s, 26, "hw_stage4_half")
+    M.save_slide(s, 40, "hw_stage4_half")
 
 
 def build_part3() -> None:

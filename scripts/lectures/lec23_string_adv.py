@@ -665,13 +665,13 @@ def slide_09_hash_sub_code(prs, pno):
 
 def slide_10_birthday(prs, pno):
     s = add_blank_slide(prs)
-    add_header(s, "03 · 冲突防范", "哈希碰撞与生日悖论：n ≈ √M 就会撞车！", kicker_size=18, title_size=38)
+    add_header(s, "03 · 冲突防范", "哈希碰撞与生日悖论：n 约 √M 就会撞车！", kicker_size=18, title_size=38)
 
     add_card(s, 64, 152, 1152, 126, tone="sky", radius=16, accent_left=T.PRIMARY)
     add_text(
         s, 96, 168, 1088, 94,
         "**生日悖论直观理解**：班级只要 **23 人**，就有超过 50% 概率两人生日相同（而不是 `365/2`）！\n"
-        "同理，哈希值域为 `M` 时，只要大约 **`n ≈ √M`** 个不同串，**至少撞一对的概率就超过 50%！**",
+        "同理，哈希值域为 `M` 时，只要大约 **`n` 约 `√M`** 个不同串，**至少撞一对的概率就超过 50%！**",
         size=20.5, color=T.PRIMARY_DARK, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.42,
     )
 
@@ -755,7 +755,7 @@ def slide_12_p3370_intro(prs, pno):
         size=20, bullet_color=T.TONES["mint"]["strong"], space_after=14,
     )
 
-    add_callout(s, 64, 514, 1152, 122, "时间复杂度：**`O(∑|s| + n log n)`**（比 `sort` 字符串数组快得多！）。\n细节：取字符写 `(unsigned char)s[i]`，防止高字节 `char` 变成负数导致哈希异常！", tone="sky", size=20.5)
+    add_callout(s, 64, 514, 1152, 122, "时间复杂度：**`O(sum|s| + n log n)`**（比 `sort` 字符串数组快得多！）。\n细节：取字符写 `(unsigned char)s[i]`，防止高字节 `char` 变成负数导致哈希异常！", tone="sky", size=20.5)
     add_footer(s, pno, TOTAL, LABEL, size=15)
 
 
@@ -909,7 +909,7 @@ def slide_18_kmp_brute(prs, pno):
 
     add_text(s, 96, 416, 1088, 30, "每次失配都像“金鱼失忆”：主串指针 **`i`** 退回起点下一格，白白浪费前面已知信息！", size=19.5, color=T.TEXT_SUB, bold=True, align=PP_ALIGN.CENTER)
 
-    add_callout(s, 64, 494, 1152, 138, "最坏代价：当主串 `n = 10^{5}` 个 `'A'`、模式串 `m = 10^{4}` 个 `'A'` 加 `'B'` 时，\n暴力需要约 **`10^{9}` 次比较**（直接 TLE）！而 KMP 只需要 **`n + m ≈ 1.1 × 10^{5}` 次**！", tone="pink", size=20.5)
+    add_callout(s, 64, 494, 1152, 138, "最坏代价：当主串 `n = 10^{5}` 个 `'A'`、模式串 `m = 10^{4}` 个 `'A'` 加 `'B'` 时，\n暴力需要约 **`10^{9}` 次比较**（直接 TLE）！而 KMP 只需要 **`n + m` 约 `1.1 × 10^{5}` 次**！", tone="pink", size=20.5)
     add_footer(s, pno, TOTAL, LABEL, size=15)
 
 
@@ -1271,7 +1271,7 @@ def slide_25_amortized_chart(prs, pno):
     # 底部严谨结论 Callout
     add_callout(
         s, 64, 572, 1152, 76,
-        "势能证明：**`∑ while 次数 ≤ ∑ j 下降量 ≤ ∑ j 上升量 ≤ m`**（建表），匹配阶段同理 **`≤ n`**！\n"
+        "势能证明：**总计 `while` 次数 `≤` 总计 `j` 下降量 `≤` 总计 `j` 上升量 `≤ m`**（建表），匹配阶段同理 **`≤ n`**！\n"
         "整个 KMP 双阶段总操作严格 **`O(n + m)`**，绝无可能退化成 `O(n × m)`！",
         tone="amber", size=19.5,
     )
@@ -1877,7 +1877,7 @@ def slide_36_trie_space(prs, pno):
     add_card(s, 64, 152, 1152, 118, tone="amber", radius=16, accent_left=T.TONES["amber"]["strong"])
     add_text(
         s, 96, 168, 1088, 86,
-        "**最坏节点数 = 所有插入字符串长度之和 `∑|S|`**（当所有串完全没有公共前缀时，每字符新建 1 点）。\n因此第一维必须开 **`Maxn = ∑|S| + 5`**，**绝不能只开字符串个数 `n`！**",
+        "**最坏节点数 = 所有插入字符串长度之和 `总长 |S|`**（当所有串完全没有公共前缀时，每字符新建 1 点）。\n因此第一维必须开 **`Maxn = 总长 |S| + 5`**，**绝不能只开字符串个数 `n`！**",
         size=20.5, color=T.TONES["amber"]["text"], align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.42,
     )
 
@@ -2018,7 +2018,7 @@ def slide_40_p8306_intro(prs, pno):
     add_header(s, "08 · 例题 3 转化", "洛谷 P8306：【模板】字典树（多测防 TLE）", kicker_size=18, title_size=38)
 
     add_card(s, 64, 154, 560, 290, tone="white", radius=16, accent_left=T.PRIMARY)
-    add_text(s, 94, 180, 500, 32, "题目要求（`∑|S| ≤ 3 × 10^{6}`）", size=22, color=T.TEXT, bold=True)
+    add_text(s, 94, 180, 500, 32, "题目要求（总长 `|S| ≤ 3 × 10^{6}`）", size=22, color=T.TEXT, bold=True)
     add_bullets(
         s, 94, 230, 500, 198,
         [
@@ -2041,7 +2041,7 @@ def slide_40_p8306_intro(prs, pno):
         size=20, bullet_color=T.TONES["pink"]["strong"], space_after=14,
     )
 
-    add_callout(s, 64, 482, 1152, 146, "**AC 黄金法则**：每组数据结束时，**只清空本次实际用到的 `0..tot` 号节点**，再把 `tot = 0`！\n所有组 `tot` 总和不超过 `∑|S| = 3 × 10^{6}`，总清空耗时压回线性 **`O(∑|S| × 62)`**！", tone="mint", size=20.5)
+    add_callout(s, 64, 482, 1152, 146, "**AC 黄金法则**：每组数据结束时，**只清空本次实际用到的 `0..tot` 号节点**，再把 `tot = 0`！\n所有组 `tot` 总和不超过总长 `|S| = 3 × 10^{6}`，总清空耗时压回线性 **`O(总长 |S| × 62)`**！", tone="mint", size=20.5)
     add_footer(s, pno, TOTAL, LABEL, size=15)
 
 
@@ -2066,7 +2066,7 @@ def slide_41_p8306_code_1(prs, pno):
             "数字 `52..61`，正好 62 种。",
         ], "mint"),
     )
-    add_callout(s, 64, 578, 1152, 64, "空间核验：`3000005 × 62 × 4 B ≈ 744 MB`（P8306 内存上限 `1 GB`，稳稳够用！）", tone="sky", size=20)
+    add_callout(s, 64, 578, 1152, 64, "空间核验：`3000005 × 62 × 4 B` 约 `744 MB`（P8306 内存上限 `1 GB`，稳稳够用！）", tone="sky", size=20)
     add_footer(s, pno, TOTAL, LABEL, size=15)
 
 
@@ -2167,7 +2167,7 @@ def slide_45_p8306_code_5(prs, pno):
 
     add_card(s, 652, 498, 564, 144, tone="sky", radius=16, accent_left=T.PRIMARY)
     add_text(s, 682, 518, 504, 30, "AC 性能总核验", size=21.5, color=T.PRIMARY_DARK, bold=True)
-    add_text(s, 682, 558, 504, 68, "时间：**`O(∑|S|)`**（实测毫秒级稳过）\n空间：**`≈ 744 MB`**（配 `sync_with_stdio(false)`）", size=19, color=T.TEXT, line_spacing=1.32)
+    add_text(s, 682, 558, 504, 68, "时间：**`O(总长 |S|)`**（实测毫秒级稳过）\n空间：**约 `744 MB`**（配 `sync_with_stdio(false)`）", size=19, color=T.TEXT, line_spacing=1.32)
     add_footer(s, pno, TOTAL, LABEL, size=15)
 
 
@@ -2184,7 +2184,7 @@ def slide_46_compare(prs, pno):
         rows=[
             ["核心能力", "任意子串 O(1) 判相等、去重", "单模式匹配、最小循环节", "多串前缀与完整词频统计"],
             ["时间复杂度", "预处理 O(n) / 查询 O(1)", "严格线性 O(n + m)", "插入 / 查询均为 O(|S|)"],
-            ["空间开销", "极小 O(n)", "极小 O(m)", "较大 O(∑|S| × 字符集)"],
+            ["空间开销", "极小 O(n)", "极小 O(m)", "较大 O(总长 |S| × 字符集)"],
             ["头号风险", "单模数撞哈希或负取模", "下标错位或忘写 j = nx[j]", "数组开小或多测整表清零"],
         ],
         col_widths=[192, 320, 320, 320],
@@ -2288,7 +2288,7 @@ def slide_49_pitfalls_2(prs, pno):
         s, 64, 494, 1152, 154, "6", "Trie 数组开小或多测整表 `memset`",
         "按串数 `n` 开空间，\n每组清整张 `ch[][]`",
         "`ch[n][62]` 越界 RE，\n或清 `744 MB` 超时 TLE",
-        "按 **`∑|S|`** 开空间，\n只清 `i = 0..tot`",
+        "按 **总长 `|S|`** 开空间，\n只清 `i = 0..tot`",
         "空间算总长\n多测清到 tot",
         tone="sky",
     )
@@ -2315,7 +2315,7 @@ def slide_50_summary(prs, pno):
         ("3", "Trie 字典树", "violet", [
             "根为 `0`，边存字符共享前缀。",
             "`pass[u]` 前缀 / `cnt[u]` 词尾。",
-            "空间按总长 **`∑|S|`** 估算。",
+            "空间按总长 **`|S|`** 估算。",
             "多测只清 `0..tot`，再 `tot=0`。",
         ]),
     ]

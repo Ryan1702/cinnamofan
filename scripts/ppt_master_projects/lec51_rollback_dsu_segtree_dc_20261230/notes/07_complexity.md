@@ -1,0 +1,1 @@
+核算时空复杂度：插入阶段挂载边总数 O(m log k)，每条边只被 merge 和 rollback 各一次，总时间 O(m log k log n)，总空间 O(n + m log k)。

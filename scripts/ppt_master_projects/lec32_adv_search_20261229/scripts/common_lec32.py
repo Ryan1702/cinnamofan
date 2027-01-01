@@ -13,7 +13,7 @@ if str(PROJECTS_ROOT) not in sys.path:
 import cinnamo_svg as C  # noqa: E402
 
 OUT = PROJ / "svg_output"
-TOTAL = 50
+TOTAL = 51
 FOOTER_LABEL = "CinnamoFan · C++ 算法竞赛课程 · 第 32 讲"
 
 # 100% verified with g++-15 -std=c++17 -O2 -Wall -Wextra -Werror (0 warnings, 0 errors)

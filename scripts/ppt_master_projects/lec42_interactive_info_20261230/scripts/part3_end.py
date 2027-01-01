@@ -8,34 +8,37 @@ from svg_slide import Rect
 
 
 def slide_20_harness() -> None:
-    s = M.make_slide(20, "05 · 管道联调脚本", "11 行 Python 脚本：macOS / Linux 零死锁联调")
-    with s.group("s20-code", bounds=Rect(64, 152, 1152, 340)) as g:
+    s = M.make_slide(29, "05 · 管道联调脚本", "11 行 Python 脚本：macOS / Linux 零死锁联调")
+    with s.group("s20-code", bounds=Rect(64, 148, 1152, 356)) as g:
         C.add_code_box_in(
-            g, 64, 152, 1152,
+            g, 64, 148, 1152,
             [
                 "from subprocess import Popen, PIPE",
                 "jp = Popen(['./judge'], stdin=PIPE, stdout=PIPE, stderr=PIPE, text=True)",
                 "sp = Popen(['./sol'], stdin=PIPE, stdout=PIPE, text=True)",
-                "sp.stdin.write(jp.stdout.readline()); sp.stdin.flush()",
+                "sp.stdin.write(jp.stdout.readline())",
+                "sp.stdin.flush()",
                 "while True:",
                 "    q = sp.stdout.readline()",
-                "    if not q: break",
-                "    jp.stdin.write(q); jp.stdin.flush()",
-                "    if q.startswith('!'): break",
-                "    sp.stdin.write(jp.stdout.readline()); sp.stdin.flush()",
-                "sp.wait(); jp.wait(); print(jp.stderr.read().strip())",
+                "    if not q or q.startswith('!'):",
+                "        break",
+                "    jp.stdin.write(q)",
+                "    jp.stdin.flush()",
+                "    sp.stdin.write(jp.stdout.readline())",
+                "    sp.stdin.flush()",
+                "print(jp.stderr.read().strip())",
             ],
-            title="run_interactive.py", hl_lines=[4, 8, 10], size_px=16.5, line_h_px=24.0,
+            title="run_interactive.py", hl_lines=[4, 5, 10, 11], size_px=16.5, line_h_px=21.0, head_h=30, pad_y=6,
         )
     with s.group("s20-bot", bounds=Rect(64, 512, 1152, 64)) as g:
         C.add_card_in(g, 64, 512, 1152, 64, tone="mint", radius=12)
         C.add_rich_text_in(g, 88, 512, 1104, "无需清理命名管道文件，且 **macOS / Linux 通用**（Windows 改用 `judge.exe` / `sol.exe`）！", size=18.0, bold=True, color="#047857", align="center", valign="middle", box_h=64, leading=1.0)
     C.add_callout(s, "s20-call", 64, 598, 1152, 56, "顺手提示：把 `judge.cpp` 改成读 `argc / argv` 参数，循环调用即可批量压测 100 组随机排列！", tone="sky", size=18.5)
-    M.save_slide(s, 20, "harness")
+    M.save_slide(s, 29, "harness")
 
 
 def slide_21_patterns() -> None:
-    s = M.make_slide(21, "06 · 常见题型", "交互题四大高频信息切割模式速查")
+    s = M.make_slide(31, "06 · 常见题型", "交互题四大高频信息切割模式速查")
     with s.group("s21-tbl", bounds=Rect(64, 152, 1152, 422)) as g:
         C.add_table_in(
             g, 64, 152, 1152, 422,
@@ -53,11 +56,11 @@ def slide_21_patterns() -> None:
             row_tones=["sky", "violet", "mint", "amber"],
         )
     C.add_callout(s, "s21-call", 64, 598, 1152, 56, "举一反三：每次做交互题前先问——「**我一次提问最多能撬出多少 bit 的信息？**」", tone="violet", size=18.5)
-    M.save_slide(s, 21, "patterns")
+    M.save_slide(s, 31, "patterns")
 
 
 def slide_22_pitfalls1() -> None:
-    s = M.make_slide(22, "07 · 结构化避坑 (1/2)", "四大高频翻车现场：忘记 flush 与流混用")
+    s = M.make_slide(36, "07 · 结构化避坑 (1/2)", "四大高频翻车现场：忘记 flush 与流混用")
     with s.group("s22-p1", bounds=Rect(64, 152, 1152, 206)) as g:
         C.add_pitfall_row_in(
             g, 64, 152, 1152, 206, "1", "输出 '\\n' 忘记 flush 导致 ILE 死锁",
@@ -79,11 +82,11 @@ def slide_22_pitfalls1() -> None:
             ],
         )
     C.add_callout(s, "s22-call", 64, 598, 1152, 56, "顺手提醒：如果评测机返 `-1`（表示你提问超限或非法），你的程序要**立刻 `return 0;`** 防止变 TLE/RE！", tone="pink", size=18.5)
-    M.save_slide(s, 22, "pitfalls1")
+    M.save_slide(s, 36, "pitfalls1")
 
 
 def slide_23_pitfalls2() -> None:
-    s = M.make_slide(23, "07 · 结构化避坑 (2/2)", "四大高频翻车现场：非法区间与二分死循环")
+    s = M.make_slide(37, "07 · 结构化避坑 (2/2)", "四大高频翻车现场：非法区间与二分死循环")
     with s.group("s23-p3", bounds=Rect(64, 152, 1152, 206)) as g:
         C.add_pitfall_row_in(
             g, 64, 152, 1152, 206, "3", "发出非法询问（如 ask(1, 1) 或越界）",
@@ -105,11 +108,11 @@ def slide_23_pitfalls2() -> None:
             ],
         )
     C.add_callout(s, "s23-call", 64, 598, 1152, 56, "考场习惯：提交前盯着自己代码里的每一个 `ask(...)`，问一句：**「有没有可能 `l == r`？」**", tone="amber", size=19.0)
-    M.save_slide(s, 23, "pitfalls2")
+    M.save_slide(s, 37, "pitfalls2")
 
 
 def slide_24_contest() -> None:
-    s = M.make_slide(24, "08 · 赛制实战", "OI / ICPC / CF 三大舞台交互题策略")
+    s = M.make_slide(38, "08 · 赛制实战", "OI / ICPC / CF 三大舞台交互题策略")
     with s.group("s24-cols", bounds=Rect(64, 152, 1152, 422)) as g:
         specs = [
             ("tabler-outline/trophy", "OI（NOI / 省选）", "sky", [
@@ -135,11 +138,11 @@ def slide_24_contest() -> None:
             by = M.icon_card_header(g, x + 20, 174, cw - 40, ic, tt, tone=tn, title_size=19.5)
             C.add_bullets_in(g, x + 20, by + 16, cw - 40, items, size=18.0, bullet_color=C.TONES[tn]["strong"], space_after=16)
     C.add_callout(s, "s24-call", 64, 596, 1152, 56, "顺手彩蛋：IOI 2025《Souvenirs》的核心正是交互式信息论切割与最坏情况分析！", tone="sky", size=18.5)
-    M.save_slide(s, 24, "contest")
+    M.save_slide(s, 38, "contest")
 
 
 def slide_25_hw() -> None:
-    s = M.make_slide(25, "09 · 通关清单", "学完必须掌握 · 课后分层刷题路线")
+    s = M.make_slide(39, "09 · 通关清单", "学完必须掌握 · 课后分层刷题路线")
     with s.group("s25-l", bounds=Rect(64, 152, 520, 422)) as g:
         by = M.card_with_badge(g, 64, 152, 520, 422, "√", "通关自检清单", tone="mint", accent_top="#10B981")
         C.add_bullets_in(g, 88, by + 10, 472, [
@@ -148,6 +151,8 @@ def slide_25_hw() -> None:
             "能脱稿写出 CF 1486C2 双侧固定 `s` 二分",
             "能用 `judge.cpp` + Python 管道完成本地联调",
         ], size=18.5, bullet_color="#10B981", space_after=16)
+        C.add_card_in(g, 88, 446, 472, 102, tone="mint", radius=12)
+        C.add_rich_text_in(g, 108, 446, 432, "建议节奏：每道题先本地跑通 `judge.cpp`，\n再测边界 `s=1, s=n, n=2` 后一次 AC！", size=17.0, bold=True, color="#047857", align="center", valign="middle", box_h=102, leading=1.4)
     with s.group("s25-r", bounds=Rect(604, 152, 612, 422)) as g:
         C.add_card_in(g, 604, 152, 612, 422, tone="white", radius=16, accent_top=C.PRIMARY)
         C.add_badge_title_row_in(g, 628, 166, 564, "练", "课后分层刷题路线", tone="sky", r=17, title_size=21.5)
@@ -167,11 +172,11 @@ def slide_25_hw() -> None:
             row_tones=["mint", "sky", "violet", "amber"],
         )
     C.add_callout(s, "s25-call", 64, 598, 1152, 56, "小挑战：试试把 `judge.cpp` 改造成自适应版本，验证 CF 1486C2 仍然能在 19 次以内必胜！", tone="violet", size=18.5)
-    M.save_slide(s, 25, "hw")
+    M.save_slide(s, 39, "hw")
 
 
 def slide_26_next() -> None:
-    s = M.make_slide(26, "10 · 承上启下", "第 42 讲完美收官 · 下一站：状压 DP 进阶与轮廓线")
+    s = M.make_slide(40, "10 · 承上启下", "第 42 讲完美收官 · 下一站：状压 DP 进阶与轮廓线")
     with s.group("s26-top", bounds=Rect(64, 152, 1152, 260)) as g:
         C.add_card_in(g, 64, 152, 1152, 260, tone="white", radius=16, accent_top="#8B5CF6")
         C.add_rich_text_in(g, 92, 178, 1096, "本讲三大核心金句回顾", size=22.0, bold=True, color="#6D28D9", leading=1.0)
@@ -187,7 +192,7 @@ def slide_26_next() -> None:
         C.add_arrow_in(g, 824, 502, 874, 502, color="#8B5CF6", width=2.8)
         C.add_flow_node_in(g, 884, 456, 332, 92, "第 43 讲（下一站）", subtitle="状压 DP 进阶与轮廓线", tone="violet")
     C.add_callout(s, "s26-call", 64, 596, 1152, 56, "CinnamoFan · C++ 算法竞赛课程 —— 交互题从此零罚时、稳稳收分！", tone="violet", size=19.0)
-    M.save_slide(s, 26, "next")
+    M.save_slide(s, 40, "next")
 
 
 def build_part3() -> None:

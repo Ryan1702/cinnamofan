@@ -77,7 +77,7 @@ def build_s42_st_tiers() -> None:
     tiers = [
         ("第 1 层 · 极限边界（手工必写）", "n = 1、全 0、全负数、最大答案 10^{18}、空串、单斜杠 EOF", "pink", 660.0),
         ("第 2 层 · 退化结构（专门卡优化）", "一条链、菊花图、全相等数组、重边自环、完全图、卡快排有序序列", "amber", 860.0),
-        ("第 3 层 · 随机中小规模（抓逻辑漏网）", "n ∈ [2, 10] 高频跑 1000+ 组，反例短小到 5 秒内人眼手推定位！", "mint", 1060.0),
+        ("第 3 层 · 随机中小规模（抓逻辑漏网）", "n 在 [2, 10] 高频跑 1000+ 组，反例短小到 5 秒内人眼手推定位！", "mint", 1060.0),
     ]
     y0, h, gap = 160.0, 112.0, 26.0
     for i, (head, desc, tone, tw) in enumerate(tiers):
@@ -147,7 +147,9 @@ def build_s44_st_tree() -> None:
         r = 25.0
         for u, v, w in edges:
             mx, my = M.rim_line(g, nodes[u][0], nodes[u][1], r, nodes[v][0], nodes[v][1], r, color=C.PRIMARY, width=2.2, arrow=False)
-            M.pill_in(g, mx, my, w, w=38, h=22, tone="white", border=C.CARD_BORDER, text_color=C.PRIMARY_DARK, size=16.0)
+            offsets = {(1, 2): (-48, -14), (1, 3): (-42, 18), (1, 4): (42, 18), (1, 6): (48, -14), (2, 7): (34, 0), (4, 5): (34, 0)}
+            ox, oy = offsets.get((u, v), (30, 0))
+            M.pill_in(g, mx + ox, my + oy, w, w=42, h=26, tone="white", border=C.CARD_BORDER, text_color=C.PRIMARY_DARK, size=16.0)
         for id_, (cx, cy, tone) in nodes.items():
             C.add_graph_node_in(g, cx, cy, r, str(id_), tone=tone, size=19.0)
 
@@ -155,7 +157,7 @@ def build_s44_st_tree() -> None:
         C.add_card_in(g, 708, 146, 508, 424, tone="white", radius=16, accent_top=C.TONES["mint"]["strong"])
         C.add_badge_title_row_in(g, 730, 168, 464, "√", "为什么 100% 是合法无环连通树？", tone="mint", r=17, title_size=20.0)
         C.add_bullets_in(g, 730, 222, 462, [
-            "**边数恰为 n - 1**：每个点 `i ∈ [2, n]` 只连一条父边。",
+            "**边数恰为 n - 1**：每个点 `i` 在 `[2, n]` 只连一条父边。",
             "**天然无环**：所有父边都满足 `fa < i`，形成严格 DAG 拓扑序，绝不可能成环！",
             "**天然连通**：归纳法可证每个新点都接到已有连通块 `{1..i-1}`。",
         ], size=17.5, bullet_color=C.TONES["mint"]["strong"], line_h=26.0, space_after=11.0)
@@ -195,9 +197,9 @@ def build_s45_st_gen() -> None:
 def build_s46_st_check() -> None:
     s = M.base_content(46, "04 · 对拍脚本", "check.sh 脚本与 WA 现场捕获实录")
     C.add_code_box(
-        s, "chk-sh", 64, 146, 650, M.CHECK_SH,
-        title="check.sh (bash · macOS/Linux 通用)", hl_lines=[6, 7, 8, 9, 14],
-        size_px=16.5, line_h_px=21.5, head_h=32.0, pad_y=8.0, start_ln=1,
+        s, "chk-sh", 64, 146, 650, M.CHECK_SH[1:],
+        title="check.sh (bash · macOS/Linux 通用)", hl_lines=[5, 6, 7, 8, 13],
+        size_px=16.5, line_h_px=22.5, head_h=32.0, pad_y=8.0, start_ln=2,
     )
     with s.group("chk-demo", bounds=C.Rect(738, 146, 478, 422)) as g:
         C.add_card_in(g, 738, 146, 478, 422, tone="white", radius=16, accent_top=C.TONES["pink"]["strong"])

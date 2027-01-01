@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">10 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">常见陷阱</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">有向边权题：</tspan><tspan fill="#1B3550" font-weight="bold">SCC </tspan><tspan fill="#1B3550" font-weight="bold">内部边权别忘了加进去！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 53 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">35 / 40</tspan></tspan></text>
+  </g>
+  <g id="s35-l" data-pptx-bounds="64 166 560 384">
+    <rect x="64" y="166" width="560" height="384" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="166" width="528" height="4" rx="2" fill="#F59E0B" stroke="none" />
+    <circle cx="100.5" cy="196.5" r="16.5" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
+    <text x="100.5" y="202.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan fill="#B45309" font-weight="bold">坑</tspan></tspan></text>
+    <text x="131" y="204.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">点权题</tspan><tspan fill="#1B3550" font-weight="bold"> vs </tspan><tspan fill="#1B3550" font-weight="bold">边权题累加差异</tspan></tspan></text>
+    <text x="88" y="255.28" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#F59E0B" font-weight="bold">•</tspan></tspan></text>
+    <text x="104" y="255.28" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="496"><tspan x="104" dy="0"><tspan fill="#1B3550" font-weight="bold">点权题（</tspan><tspan fill="#1B3550" font-weight="bold">P3387</tspan><tspan fill="#1B3550" font-weight="bold">）</tspan><tspan fill="#1B3550">：弹栈时把点权</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">a[x]</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">累加进</tspan></tspan><tspan x="104" dy="22.8" data-paragraph-join-space="1"><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">val[sccCnt]</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="88" y="314.24" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#F59E0B" font-weight="bold">•</tspan></tspan></text>
+    <text x="104" y="314.24" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="496"><tspan x="104" dy="0"><tspan fill="#1B3550" font-weight="bold">边权题（如</tspan><tspan fill="#1B3550" font-weight="bold"> P3119 / P2656 </tspan><tspan fill="#1B3550" font-weight="bold">采蘑菇）</tspan><tspan fill="#1B3550">：每条边</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">(u, v, w)</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">满</tspan></tspan><tspan x="104" dy="22.8" data-paragraph-join-space="0"><tspan fill="#1B3550">足</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3" font-weight="bold">scc[u] == scc[v]</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">时，说明它在环内部，要把边权收益累</tspan></tspan><tspan x="104" dy="22.8" data-paragraph-join-space="0"><tspan fill="#1B3550">加进</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">val[scc[u]]</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <text x="88" y="396" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#F59E0B" font-weight="bold">•</tspan></tspan></text>
+    <text x="104" y="396" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104" dy="0"><tspan fill="#1B3550">只有</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">scc[u] != scc[v]</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">的边才加入</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">dag[]</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+  </g>
+  <g id="s35-r" data-pptx-bounds="652 166 564 384">
+    <rect x="652" y="166" width="564" height="384" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="668" y="166" width="532" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="688.5" cy="196.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="688.5" y="202.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.5" dy="0"><tspan fill="#2563EB" font-weight="bold">码</tspan></tspan></text>
+    <text x="719" y="204.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="719" dy="0"><tspan fill="#1B3550" font-weight="bold">两行代码区分环内</tspan><tspan fill="#1B3550" font-weight="bold">/</tspan><tspan fill="#1B3550" font-weight="bold">环间边</tspan></tspan></text>
+    <rect x="676" y="239" width="516" height="174" rx="12" fill="#F3F8FF" stroke="#CCE0F7" stroke-width="1.4" />
+    <rect x="676" y="239" width="516" height="34" rx="12" fill="#E5F0FD" stroke="none" />
+    <rect x="676" y="261" width="516" height="12" fill="#E5F0FD" stroke="none" />
+    <rect x="676" y="273" width="516" height="1.2" fill="#CCE0F7" stroke="none" />
+    <circle cx="698" cy="256" r="5.2" fill="#F497BE" stroke="none" />
+    <circle cx="716" cy="256" r="5.2" fill="#FCD34D" stroke="none" />
+    <circle cx="734" cy="256" r="5.2" fill="#6EE7B7" stroke="none" />
+    <text x="1176" y="261.8125" font-size="15.5" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1176" dy="0"><tspan font-family="Menlo" fill="#526A85">scc_edge.cpp</tspan></tspan></text>
+    <text x="694" y="305.6875" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="694" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">if</tspan><tspan font-family="Menlo" fill="#1B3550"> (</tspan><tspan font-family="Menlo" fill="#1B3550">scc</tspan><tspan font-family="Menlo" fill="#1B3550">[</tspan><tspan font-family="Menlo" fill="#1B3550">u</tspan><tspan font-family="Menlo" fill="#1B3550">] == </tspan><tspan font-family="Menlo" fill="#1B3550">scc</tspan><tspan font-family="Menlo" fill="#1B3550">[</tspan><tspan font-family="Menlo" fill="#1B3550">v</tspan><tspan font-family="Menlo" fill="#1B3550">])</tspan></tspan></text>
+    <rect x="682" y="315.07" width="504" height="29" rx="5" fill="#DCEBFF" stroke="none" />
+    <rect x="682" y="317.07" width="3.5" height="25" rx="1.5" fill="#4A90E2" stroke="none" />
+    <text x="694" y="334.6875" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="694" dy="0"><tspan font-family="Menlo" fill="#1B3550">    </tspan><tspan font-family="Menlo" fill="#1B3550">val</tspan><tspan font-family="Menlo" fill="#1B3550">[</tspan><tspan font-family="Menlo" fill="#1B3550">scc</tspan><tspan font-family="Menlo" fill="#1B3550">[</tspan><tspan font-family="Menlo" fill="#1B3550">u</tspan><tspan font-family="Menlo" fill="#1B3550">]] += </tspan><tspan font-family="Menlo" fill="#1B3550">gain</tspan><tspan font-family="Menlo" fill="#1B3550">(</tspan><tspan font-family="Menlo" fill="#1B3550">w</tspan><tspan font-family="Menlo" fill="#1B3550">);</tspan></tspan></text>
+    <text x="694" y="363.6875" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="694" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">else</tspan></tspan></text>
+    <rect x="682" y="373.07" width="504" height="29" rx="5" fill="#DCEBFF" stroke="none" />
+    <rect x="682" y="375.07" width="3.5" height="25" rx="1.5" fill="#4A90E2" stroke="none" />
+    <text x="694" y="392.6875" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="694" dy="0"><tspan font-family="Menlo" fill="#1B3550">    </tspan><tspan font-family="Menlo" fill="#1B3550">dag</tspan><tspan font-family="Menlo" fill="#1B3550">[</tspan><tspan font-family="Menlo" fill="#1B3550">scc</tspan><tspan font-family="Menlo" fill="#1B3550">[</tspan><tspan font-family="Menlo" fill="#1B3550">u</tspan><tspan font-family="Menlo" fill="#1B3550">]].</tspan><tspan font-family="Menlo" fill="#1B3550">push_back</tspan><tspan font-family="Menlo" fill="#1B3550">({</tspan><tspan font-family="Menlo" fill="#1B3550">scc</tspan><tspan font-family="Menlo" fill="#1B3550">[</tspan><tspan font-family="Menlo" fill="#1B3550">v</tspan><tspan font-family="Menlo" fill="#1B3550">], </tspan><tspan font-family="Menlo" fill="#1B3550">w</tspan><tspan font-family="Menlo" fill="#1B3550">});</tspan></tspan></text>
+    <text x="934" y="477.26" font-size="15.6" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan fill="#2563EB" font-weight="bold">记住：</tspan><tspan fill="#2563EB" font-weight="bold">环内边收割成超级点权，环间边保留为</tspan><tspan fill="#2563EB" font-weight="bold"> DAG </tspan><tspan fill="#2563EB" font-weight="bold">有向边！</tspan></tspan></text>
+  </g>
+  <g id="s35-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#F59E0B" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#B45309" font-weight="bold">采蘑菇</tspan><tspan fill="#B45309" font-weight="bold"> P2656 </tspan><tspan fill="#B45309" font-weight="bold">就是用这</tspan><tspan fill="#B45309" font-weight="bold"> 4 </tspan><tspan fill="#B45309" font-weight="bold">行代码，搭配反复采摘衰减公式直接秒杀！</tspan></tspan></text>
+  </g>
+</svg>

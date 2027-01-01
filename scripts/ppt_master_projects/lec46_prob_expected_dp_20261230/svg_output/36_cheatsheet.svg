@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">11 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">速查卡片</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">本讲核心公式一页速查表</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 46 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">36 / 40</tspan></tspan></text>
+  </g>
+  <g id="s31-i0" data-pptx-bounds="64 148 564 102">
+    <rect x="64" y="148" width="564" height="102" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="160" width="5" height="78" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="86" y="172.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="86" dy="0"><tspan fill="#2563EB" font-weight="bold">条件概率</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="86 174 520 72" data-pptx-x="86" data-pptx-y="174" data-pptx-width="520" data-pptx-height="72" id="s31-f0">
+    <metadata type="application/json">{"latex":"P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)}","display":"block","font_size":20.0,"color":"#1B3550","align":"center"}</metadata>
+    <text x="346" y="215" font-size="20" text-anchor="middle" fill="#1B3550">P(A|B) = P(A&amp;B)/P(B)</text>
+  </g>
+  <g id="s31-i1" data-pptx-bounds="652 148 564 102">
+    <rect x="652" y="148" width="564" height="102" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="652" y="160" width="5" height="78" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="674" y="172.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="674" dy="0"><tspan fill="#2563EB" font-weight="bold">全概率公式</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="674 174 520 72" data-pptx-x="674" data-pptx-y="174" data-pptx-width="520" data-pptx-height="72" id="s31-f1">
+    <metadata type="application/json">{"latex":"P(A) = \\sum_{i=1}^{k} P(B_i) \\cdot P(A \\mid B_i)","display":"block","font_size":18.8,"color":"#1B3550","align":"center"}</metadata>
+    <text x="934" y="214.7" font-size="18.8" text-anchor="middle" fill="#1B3550">P(A) = sum P(B_i) P(A|B_i)</text>
+  </g>
+  <g id="s31-i2" data-pptx-bounds="64 262 564 102">
+    <rect x="64" y="262" width="564" height="102" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="274" width="5" height="78" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="86" y="286.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="86" dy="0"><tspan fill="#047857" font-weight="bold">期望线性性</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="86 288 520 72" data-pptx-x="86" data-pptx-y="288" data-pptx-width="520" data-pptx-height="72" id="s31-f2">
+    <metadata type="application/json">{"latex":"E[aX + bY] = a \\cdot E[X] + b \\cdot E[Y]","display":"block","font_size":20.0,"color":"#1B3550","align":"center"}</metadata>
+    <text x="346" y="329" font-size="20" text-anchor="middle" fill="#1B3550">E[aX+bY] = aE[X]+bE[Y]</text>
+  </g>
+  <g id="s31-i3" data-pptx-bounds="652 262 564 102">
+    <rect x="652" y="262" width="564" height="102" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="652" y="274" width="5" height="78" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="674" y="286.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="674" dy="0"><tspan fill="#047857" font-weight="bold">指示变量</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="674 288 520 72" data-pptx-x="674" data-pptx-y="288" data-pptx-width="520" data-pptx-height="72" id="s31-f3">
+    <metadata type="application/json">{"latex":"E[I_A] = P(A),\\quad I_A \\in \\{0, 1\\}","display":"block","font_size":20.0,"color":"#1B3550","align":"center"}</metadata>
+    <text x="934" y="329" font-size="20" text-anchor="middle" fill="#1B3550">E[I_A] = P(A), I_A in {0,1}</text>
+  </g>
+  <g id="s31-i4" data-pptx-bounds="64 376 564 102">
+    <rect x="64" y="376" width="564" height="102" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="388" width="5" height="78" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="86" y="400.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="86" dy="0"><tspan fill="#6D28D9" font-weight="bold">几何分布期望</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="86 402 520 72" data-pptx-x="86" data-pptx-y="402" data-pptx-width="520" data-pptx-height="72" id="s31-f4">
+    <metadata type="application/json">{"latex":"T \\sim \\mathrm{Geom}(p) \\implies E[T] = \\frac{1}{p}","display":"block","font_size":20.0,"color":"#1B3550","align":"center"}</metadata>
+    <text x="346" y="443" font-size="20" text-anchor="middle" fill="#1B3550">E[T] = 1 / p</text>
+  </g>
+  <g id="s31-i5" data-pptx-bounds="652 376 564 102">
+    <rect x="652" y="376" width="564" height="102" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="652" y="388" width="5" height="78" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="674" y="400.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="674" dy="0"><tspan fill="#6D28D9" font-weight="bold">赠券收集期望</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="674 402 520 72" data-pptx-x="674" data-pptx-y="402" data-pptx-width="520" data-pptx-height="72" id="s31-f5">
+    <metadata type="application/json">{"latex":"E[T] = n \\sum_{i=1}^{n} \\frac{1}{i}","display":"block","font_size":20.0,"color":"#1B3550","align":"center"}</metadata>
+    <text x="934" y="443" font-size="20" text-anchor="middle" fill="#1B3550">E[T] = n * H_n</text>
+  </g>
+  <g id="s31-i6" data-pptx-bounds="64 490 564 102">
+    <rect x="64" y="490" width="564" height="102" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="502" width="5" height="78" rx="2.5" fill="#F59E0B" stroke="none" />
+    <text x="86" y="514.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="86" dy="0"><tspan fill="#B45309" font-weight="bold">单选错位</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="86 516 520 72" data-pptx-x="86" data-pptx-y="516" data-pptx-width="520" data-pptx-height="72" id="s31-f6">
+    <metadata type="application/json">{"latex":"E[X] = \\sum_{i=1}^{n} \\frac{1}{\\max(a_i, a_{\\mathrm{pre}})}","display":"block","font_size":20.0,"color":"#1B3550","align":"center"}</metadata>
+    <text x="346" y="557" font-size="20" text-anchor="middle" fill="#1B3550">sum 1 / max(a_i, a_pre)</text>
+  </g>
+  <g id="s31-i7" data-pptx-bounds="652 490 564 102">
+    <rect x="652" y="490" width="564" height="102" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="652" y="502" width="5" height="78" rx="2.5" fill="#F59E0B" stroke="none" />
+    <text x="674" y="514.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="674" dy="0"><tspan fill="#B45309" font-weight="bold">模意义期望</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="674 516 520 72" data-pptx-x="674" data-pptx-y="516" data-pptx-width="520" data-pptx-height="72" id="s31-f7">
+    <metadata type="application/json">{"latex":"\\frac{p}{q} \\equiv p \\cdot q^{M-2} \\pmod{M}","display":"block","font_size":20.0,"color":"#1B3550","align":"center"}</metadata>
+    <text x="934" y="557" font-size="20" text-anchor="middle" fill="#1B3550">p * q^(M-2) mod M</text>
+  </g>
+  <g id="s31-call" data-pptx-bounds="64 604 1152 50">
+    <rect x="64" y="604" width="1152" height="50" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="612" width="5" height="34" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="635.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">收藏这一页：考前</tspan><tspan fill="#2563EB" font-weight="bold"> 3 </tspan><tspan fill="#2563EB" font-weight="bold">分钟扫一遍，</tspan><tspan fill="#2563EB" font-weight="bold">80% </tspan><tspan fill="#2563EB" font-weight="bold">的概率期望基础题公式全在这里！</tspan></tspan></text>
+  </g>
+</svg>

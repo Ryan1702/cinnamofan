@@ -8,7 +8,7 @@ from svg_slide import Rect
 
 
 def slide_20_stress_loop() -> None:
-    s = M.make_slide(20, "07 · 对拍闭环", "构造题自动化对拍流水线：10 秒横扫 1000 组")
+    s = M.make_slide(32, "07 · 对拍闭环", "构造题自动化对拍流水线：10 秒横扫 1000 组")
     with s.group("s20-flow", bounds=Rect(64, 168, 1152, 138)) as g:
         C.add_card_in(g, 64, 168, 1152, 138, tone="white", radius=16)
         nodes = [
@@ -37,11 +37,11 @@ def slide_20_stress_loop() -> None:
         )
         C.add_rich_text_in(g, 88, 536, 1104, "遇到 `NO SOLUTION` 题时，顺手用 `brute`（全排列搜索）只校验「真的无解」而非「误判无解」！", size=18.0, bold=True, color="#6D28D9", align="center", leading=1.0)
     C.add_callout(s, "s20-call", 64, 598, 1152, 56, "考场保命：构造题**只要花 2 分钟写个 `checker` 跑 1000 组随机小数据**，基本能杜绝一切低级 WA！", tone="mint", size=18.5)
-    M.save_slide(s, 20, "stress_loop")
+    M.save_slide(s, 32, "stress_loop")
 
 
 def slide_21_toolkit() -> None:
-    s = M.make_slide(21, "08 · 全景工具箱", "构造题五大高频套路速查表（CF 1400–2200）")
+    s = M.make_slide(33, "08 · 全景工具箱", "构造题五大高频套路速查表（CF 1400–2200）")
     with s.group("s21-tbl", bounds=Rect(64, 152, 1152, 422)) as g:
         C.add_table_in(
             g, 64, 152, 1152, 422,
@@ -60,11 +60,11 @@ def slide_21_toolkit() -> None:
             row_tones=["sky", "pink", "violet", "mint", "amber"],
         )
     C.add_callout(s, "s21-call", 64, 598, 1152, 56, "顺手悟透：第 41 讲是**思维工具箱**，遇到没见过的 CF 构造题直接按这 5 行逐条扫一遍！", tone="sky", size=18.5)
-    M.save_slide(s, 21, "toolkit")
+    M.save_slide(s, 33, "toolkit")
 
 
 def slide_22_pitfalls1() -> None:
-    s = M.make_slide(22, "09 · 结构化避坑 (1/2)", "四大高频翻车现场：漏特判与接缝翻车")
+    s = M.make_slide(36, "09 · 结构化避坑 (1/2)", "四大高频翻车现场：漏特判与接缝翻车")
     with s.group("s22-p1", bounds=Rect(64, 152, 1152, 206)) as g:
         C.add_pitfall_row_in(
             g, 64, 152, 1152, 206, "1", "只推一般情况，漏掉 n = 1, 2, 3 边界",
@@ -86,11 +86,11 @@ def slide_22_pitfalls1() -> None:
             ],
         )
     C.add_callout(s, "s22-call", 64, 598, 1152, 56, "血泪规律：CF 构造题 pretest 常故意放过 `n = 1` 和奇数 `n`，结果终测（Systest）瞬间 Hack！", tone="pink", size=19.0)
-    M.save_slide(s, 22, "pitfalls1")
+    M.save_slide(s, 36, "pitfalls1")
 
 
 def slide_23_pitfalls2() -> None:
-    s = M.make_slide(23, "09 · 结构化避坑 (2/2)", "四大高频翻车现场：不变量不全与无 SPJ")
+    s = M.make_slide(37, "09 · 结构化避坑 (2/2)", "四大高频翻车现场：不变量不全与无 SPJ")
     with s.group("s23-p3", bounds=Rect(64, 152, 1152, 206)) as g:
         C.add_pitfall_row_in(
             g, 64, 152, 1152, 206, "3", "误把必要条件当充要条件（漏判隐藏限制）",
@@ -112,11 +112,11 @@ def slide_23_pitfalls2() -> None:
             ],
         )
     C.add_callout(s, "s23-call", 64, 598, 1152, 56, "记住：如果构造题卡住超过 15 分钟，马上拿笔写 `n = 2, 3, 4` 的**全部分布表**！", tone="amber", size=19.0)
-    M.save_slide(s, 23, "pitfalls2")
+    M.save_slide(s, 37, "pitfalls2")
 
 
 def slide_24_contest() -> None:
-    s = M.make_slide(24, "10 · 赛制实战", "OI / ICPC / CF 三大舞台构造题实战策略")
+    s = M.make_slide(38, "10 · 赛制实战", "OI / ICPC / CF 三大舞台构造题实战策略")
     with s.group("s24-cols", bounds=Rect(64, 152, 1152, 422)) as g:
         specs = [
             ("tabler-outline/trophy", "OI（NOIP / 省选）", "sky", [
@@ -142,11 +142,11 @@ def slide_24_contest() -> None:
             by = M.icon_card_header(g, x + 20, 174, cw - 40, ic, tt, tone=tn, title_size=19.5)
             C.add_bullets_in(g, x + 20, by + 16, cw - 40, items, size=18.5, bullet_color=C.TONES[tn]["strong"], space_after=16)
     C.add_callout(s, "s24-call", 64, 596, 1152, 56, "CF 上分捷径：刷 20 道 1500–1800 分的 Constructive 标签题，手感胜过背 50 个冷门模板！", tone="sky", size=18.5)
-    M.save_slide(s, 24, "contest")
+    M.save_slide(s, 38, "contest")
 
 
 def slide_25_hw() -> None:
-    s = M.make_slide(25, "11 · 通关清单", "学完必须掌握 · 课后分层刷题路线")
+    s = M.make_slide(39, "11 · 通关清单", "学完必须掌握 · 课后分层刷题路线")
     with s.group("s25-l", bounds=Rect(64, 152, 520, 422)) as g:
         by = M.card_with_badge(g, 64, 152, 520, 422, "√", "通关自检清单", tone="mint", accent_top="#10B981")
         C.add_bullets_in(g, 88, by + 10, 472, [
@@ -155,6 +155,8 @@ def slide_25_hw() -> None:
             "掌握极端原理排序双端展开（CF 1339B）",
             "能独立在 3 分钟内写出构造题 `checker.cpp`",
         ], size=18.5, bullet_color="#10B981", space_after=16)
+        C.add_card_in(g, 88, 446, 472, 102, tone="mint", radius=12)
+        C.add_rich_text_in(g, 108, 446, 432, "建议节奏：每道题先推不变量判无解，\n再手测 `n=1..5` 配 `checker` 对拍！", size=17.0, bold=True, color="#047857", align="center", valign="middle", box_h=102, leading=1.4)
     with s.group("s25-r", bounds=Rect(604, 152, 612, 422)) as g:
         C.add_card_in(g, 604, 152, 612, 422, tone="white", radius=16, accent_top=C.PRIMARY)
         C.add_badge_title_row_in(g, 628, 166, 564, "练", "课后分层刷题路线", tone="sky", r=17, title_size=21.5)
@@ -174,11 +176,11 @@ def slide_25_hw() -> None:
             row_tones=["mint", "sky", "violet", "amber"],
         )
     C.add_callout(s, "s25-call", 64, 598, 1152, 56, "小挑战：试试构造一个 `1..n` 排列，使所有相邻元素之和都不是 4 的倍数！", tone="violet", size=18.5)
-    M.save_slide(s, 25, "hw")
+    M.save_slide(s, 39, "hw")
 
 
 def slide_26_next() -> None:
-    s = M.make_slide(26, "12 · 承上启下", "第 41 讲完美收官 · 下一站：交互题与信息论下界")
+    s = M.make_slide(40, "12 · 承上启下", "第 41 讲完美收官 · 下一站：交互题与信息论下界")
     with s.group("s26-top", bounds=Rect(64, 152, 1152, 260)) as g:
         C.add_card_in(g, 64, 152, 1152, 260, tone="white", radius=16, accent_top="#8B5CF6")
         C.add_rich_text_in(g, 92, 178, 1096, "本讲三大核心金句回顾", size=22.0, bold=True, color="#6D28D9", leading=1.0)
@@ -194,7 +196,7 @@ def slide_26_next() -> None:
         C.add_arrow_in(g, 824, 502, 874, 502, color="#8B5CF6", width=2.8)
         C.add_flow_node_in(g, 884, 456, 332, 92, "第 42 讲（下一站）", subtitle="交互题与信息论下界", tone="violet")
     C.add_callout(s, "s26-call", 64, 596, 1152, 56, "CinnamoFan · C++ 算法竞赛课程 —— Stage 4 第 11 讲圆满通关，继续冲刺 NOIP / CM！", tone="violet", size=19.0)
-    M.save_slide(s, 26, "next")
+    M.save_slide(s, 40, "next")
 
 
 def build_part3() -> None:

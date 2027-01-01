@@ -124,16 +124,16 @@ def slide_03_why_pos_fails() -> None:
 
 def slide_04_bucket_to_tree() -> None:
     s = M.make_slide(4, "02 · 破局直觉", "从「值域桶」升级为「权值线段树」")
-    with s.group("s4-top", bounds=Rect(64, 146, 1152, 134)) as g:
-        C.add_card_in(g, 64, 146, 1152, 134, tone="white", radius=16, accent_left=C.PRIMARY)
+    with s.group("s4-top", bounds=Rect(64, 146, 1152, 142)) as g:
+        C.add_card_in(g, 64, 146, 1152, 142, tone="white", radius=16, accent_left=C.PRIMARY)
         C.add_rich_text_in(g, 90, 160, 1080, "示例集合 S = {1, 3, 3, 4}（共 4 个数，值域为 1..4）", size=20.0, bold=True, color=C.TEXT, leading=1.0)
-        C.add_array_strip_in(g, 110, 214, ["1", "0", "2", "1"], indices=["v=1", "v=2", "v=3", "v=4"], tones=["sky", "white", "violet", "mint"], cell_w=108, cell_h=48, gap=24, center_in=(90, 520))
-        C.add_arrow_in(g, 650, 238, 720, 238, color=C.PRIMARY, width=3.0)
-        C.add_rich_text_in(g, 740, 206, 444, "桶数组只能 `O(V)` 扫前缀求第 `k` 小\n加一层线段树：单点改 / 区间查 / 第 `k` 小全为 **`O(log V)`**！", size=18.5, color=C.TEXT_SUB, leading=1.4)
-    with s.group("s4-tree", bounds=Rect(64, 298, 1152, 286)) as g:
-        C.add_card_in(g, 64, 298, 1152, 286, tone="white", radius=16)
-        C.add_chip_in(g, 88, 314, 194, 32, "对应的权值线段树", tone="sky", size=16.0)
-        nodes, edges = _weight_nodes_sample(220, 326, 840, gap_y=76.0, nw=92.0, nh=48.0)
+        C.add_array_strip_in(g, 110, 216, ["1", "0", "2", "1"], indices=["v=1", "v=2", "v=3", "v=4"], tones=["sky", "white", "violet", "mint"], cell_w=108, cell_h=48, gap=24, center_in=(90, 520))
+        C.add_arrow_in(g, 650, 240, 720, 240, color=C.PRIMARY, width=3.0)
+        C.add_rich_text_in(g, 740, 200, 444, "桶数组只能 `O(V)` 扫前缀求第 `k` 小\n加一层线段树：单点改 / 区间查 / 第 `k` 小全为 **`O(log V)`**！", size=17.5, color=C.TEXT_SUB, leading=1.32)
+    with s.group("s4-tree", bounds=Rect(64, 304, 1152, 280)) as g:
+        C.add_card_in(g, 64, 304, 1152, 280, tone="white", radius=16)
+        C.add_chip_in(g, 88, 318, 194, 32, "对应的权值线段树", tone="sky", size=16.0)
+        nodes, edges = _weight_nodes_sample(220, 330, 840, gap_y=74.0, nw=92.0, nh=46.0)
         M.draw_tree_nodes(g, nodes, edges, val_size=17.5, sub_size=16.0)
         C.add_rich_text_in(g, 90, 544, 1100, "每个父节点都满足：`cnt[u] = cnt[u << 1] + cnt[u << 1 | 1]`（区间内总元素个数）", size=18.0, color=C.TEXT_SUB, align="center", leading=1.0)
     C.add_callout(s, "s4-call", 64, 600, 1152, 56, "小技巧：若需「插入一个数 x」→ 对位置 `x` 加 `1`；「删除一个数 x」→ 对位置 `x` 减 `1`。", tone="sky", size=19.0)
@@ -147,7 +147,7 @@ def slide_05_pos_vs_weight() -> None:
             g, 64, 150, 1152, 310,
             headers=["对比维度", "位置线段树（第 16 讲）", "权值线段树（本讲）"],
             rows=[
-                ["数组下标含义", "元素在序列里的位置 `i ∈ [1, n]`", "元素自身的数值 `v ∈ [1, V]`"],
+                ["数组下标含义", "元素在序列里的位置 `i 在 [1, n]`", "元素自身的数值 `v 在 [1, V]`"],
                 ["叶子节点存什么", "原数组的值 `a[i]`", "数值 `v` 在当前集合的出现次数 `cnt[v]`"],
                 ["区间 `[l, r]` 含义", "序列下标区间 `l..r` 的聚合值", "数值落在 `[l, r]` 内的元素总个数"],
                 ["最拿手的查询", "区间和、区间最值、区间修改", "排名、第 `k` 小、前驱、后继"],
@@ -220,7 +220,8 @@ def slide_07_update_and_rank() -> None:
                 "void upd(int u, int l, int r, int p, int v)",
                 "{",
                 "    cnt[u] += v; // v = +1 插入, -1 删除",
-                "    if (l == r) return;",
+                "    if (l == r)",
+                "        return;",
                 "    int mid = (l + r) >> 1;",
                 "    if (p <= mid)",
                 "        upd(u << 1, l, mid, p, v);",
@@ -228,7 +229,7 @@ def slide_07_update_and_rank() -> None:
                 "        upd(u << 1 | 1, mid + 1, r, p, v);",
                 "}",
             ],
-            title="update.cpp", hl_lines=[3], size_px=17.5, line_h_px=24.0, head_h=34, pad_y=8,
+            title="update.cpp", hl_lines=[3], size_px=17.0, line_h_px=22.5, head_h=34, pad_y=8,
         )
         C.add_rich_text_in(g, 84, 524, 576, "经过的每个祖先直接 `cnt[u] += v`，连 `pushup` 都可省掉！", size=17.5, color=C.TEXT_SUB, align="center", leading=1.0)
     with s.group("s7-r", bounds=Rect(700, 150, 516, 424)) as g:
@@ -254,8 +255,8 @@ def slide_08_kth_intuition() -> None:
         # Branches
         C.add_arrow_in(g, 560, 242, 340, 294, color="#10B981", width=2.8)
         C.add_arrow_in(g, 720, 242, 940, 294, color="#8B5CF6", width=2.8)
-        M.pill_tag(g, 412, 264, 146, 30, "k ≤ leftCnt", tone="mint", size=16.0)
-        M.pill_tag(g, 868, 264, 146, 30, "k > leftCnt", tone="violet", size=16.0)
+        M.pill_tag(g, 286, 260, 146, 30, "k ≤ leftCnt", tone="mint", size=16.0)
+        M.pill_tag(g, 994, 260, 146, 30, "k > leftCnt", tone="violet", size=16.0)
         C.add_flow_node_in(g, 112, 298, 456, 94, "答案一定在左子树 [l, mid]", subtitle="递归 kth(ls, l, mid, k)  —  k 保持不变", tone="mint", title_size=19.5, sub_size=16.5)
         C.add_flow_node_in(g, 712, 298, 456, 94, "跳过左边 leftCnt 个数，去右子树", subtitle="递归 kth(rs, mid + 1, r, k - leftCnt)", tone="violet", title_size=19.5, sub_size=16.5)
     with s.group("s8-code", bounds=Rect(64, 434, 680, 152)) as g:
@@ -272,7 +273,7 @@ def slide_08_kth_intuition() -> None:
     with s.group("s8-why", bounds=Rect(764, 434, 452, 152)) as g:
         C.add_card_in(g, 764, 434, 452, 152, tone="amber", radius=14)
         C.add_rich_text_in(g, 788, 452, 404, "为什么只需 O(log V)？", size=20.0, bold=True, color="#B45309", leading=1.0)
-        C.add_rich_text_in(g, 788, 488, 404, "每层**只进一个儿子**，绝不双边递归！\n路径长度严格等于树高 `⌈log_{2} V⌉`。", size=18.0, color=C.TEXT, leading=1.42)
+        C.add_rich_text_in(g, 788, 488, 404, "每层**只进一个儿子**，绝不双边递归！\n路径长度严格等于树高 `ceil(log_{2} V)`。", size=18.0, color=C.TEXT, leading=1.42)
     C.add_callout(s, "s8-call", 64, 602, 1152, 54, "新手必记：往右子树钻时，**千万别忘了减去左儿子的个数** `k - cnt[ls]`！", tone="pink", size=19.0)
     M.save_slide(s, 8, "kth_intuition")
 
@@ -405,7 +406,7 @@ def slide_13_p1168_code1() -> None:
         C.add_rich_text_in(g, 788, 412, 404, "空间账本核对", size=20.5, bold=True, color=C.PRIMARY_DARK, leading=1.0)
         C.add_bullets_in(g, 788, 452, 404, [
             "去重后值域长度 `m ≤ n ≤ 10^{5}`",
-            "`cnt[]` 开 `4 × 10^{5}` 个 `int` ≈ **1.6 MB**",
+            "`cnt[]` 开 `4 × 10^{5}` 个 `int` 约 **1.6 MB**",
             "极度省内存，零指针开销",
         ], size=18.0, bullet_color=C.PRIMARY_DARK, space_after=10)
     C.add_callout(s, "s13-call", 64, 600, 1152, 54, "对齐 `CPP_STYLE_SPEC.md`：Allman 大括号 + 函数间零空行 + `Maxn << 2` 四倍空间。", tone="sky", size=18.5)

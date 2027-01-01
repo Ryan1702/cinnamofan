@@ -1434,7 +1434,7 @@ def slide_23_build_complexity(prs):
 
     add_card(s, 64, 444, 560, 198, tone="sky", radius=16, accent_left=T.PRIMARY)
     add_badge_title_row(s, 92, 468, 504, "=", "等比数列求和", tone="sky", r=19, num_size=17, title_size=23)
-    add_text(s, 92, 526, 504, 50, "**`1 + 2 + 4 + ... + n ≈ 2n`**", size=24, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+    add_text(s, 92, 526, 504, 50, "**`1 + 2 + 4 + ... + n` 约 `2n`**", size=24, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
     add_text(s, 92, 582, 504, 40, "总节点数最多不超过 `4n`，每个节点只做 `O(1)` 合并。", size=19, color=T.TEXT_SUB, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
 
     add_card(s, 656, 444, 560, 198, tone="mint", radius=16, accent_left=T.TONES["mint"]["strong"])
@@ -1933,7 +1933,7 @@ def slide_p3373_code3(prs):
             "复杂度仍为严格 **`O(n)`**。",
         ], "mint", 19.5),
         code_w=626, size_px=18.5, line_h_px=29.0, head_h=36, pad_y=14, code_y=154, card1_h=232,
-        bottom_left=("**溢出演算**：当 `mod = 10^{9}+7` 时，`sum × m + len × d ≈ 10^{18} < LLONG_MAX`（`9.22 × 10^{18}`），安全！", "sky", 18.0),
+        bottom_left=("**溢出演算**：当 `mod = 10^{9}+7` 时，`sum × m + len × d` 约 `10^{18} < LLONG_MAX`（`9.22 × 10^{18}`），安全！", "sky", 18.0),
     )
 
 

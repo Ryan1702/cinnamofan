@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">09 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">三赛制实战</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">OI / ICPC / CF </tspan><tspan fill="#1B3550" font-weight="bold">差异化实战要点</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 54 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">34 / 45</tspan></tspan></text>
+  </g>
+  <g id="s31-c0" data-pptx-bounds="64 180 368 356">
+    <rect x="64" y="180" width="368" height="356" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="180" width="336" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="210.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="216.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="218.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">OI / </tspan><tspan fill="#1B3550" font-weight="bold">省选</tspan></tspan></text>
+    <text x="86" y="267.28" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="86" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="102" y="267.28" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="308"><tspan x="102" dy="0"><tspan fill="#1B3550">圆方树是省选</tspan><tspan fill="#1B3550">/NOI </tspan><tspan fill="#1B3550">常客，务必在学完</tspan></tspan><tspan x="102" dy="22.8" data-paragraph-join-space="0"><tspan fill="#1B3550">本讲后补做</tspan><tspan fill="#1B3550"> P4630</tspan><tspan fill="#1B3550">《铁人两项》。</tspan></tspan></text>
+    <text x="86" y="326.24" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="86" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="102" y="326.24" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="308"><tspan x="102" dy="0"><tspan fill="#1B3550">2-SAT </tspan><tspan fill="#1B3550">常结合</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550" font-weight="bold">二分答案</tspan><tspan fill="#1B3550" font-weight="bold"> + </tspan><tspan fill="#1B3550" font-weight="bold">前缀优化建</tspan></tspan><tspan x="102" dy="22.8" data-paragraph-join-space="0"><tspan fill="#1B3550" font-weight="bold">图</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">压轴出场。</tspan></tspan></text>
+    <text x="86" y="385.2" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="86" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="102" y="385.2" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="308"><tspan x="102" dy="0"><tspan fill="#1B3550">多测务必清空</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">head[]</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">与重置</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">tot =</tspan></tspan><tspan x="102" dy="22.8" data-paragraph-join-space="1"><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">1</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+  </g>
+  <g id="s31-c1" data-pptx-bounds="456 180 368 356">
+    <rect x="456" y="180" width="368" height="356" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="472" y="180" width="336" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="492.5" cy="210.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="492.5" y="216.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="492.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <text x="523" y="218.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="523" dy="0"><tspan fill="#1B3550" font-weight="bold">ICPC </tspan><tspan fill="#1B3550" font-weight="bold">区域赛</tspan></tspan></text>
+    <text x="478" y="267.28" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="478" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="494" y="267.28" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="308"><tspan x="494" dy="0"><tspan fill="#1B3550">遇到“每项决策只有</tspan><tspan fill="#1B3550"> 2 </tspan><tspan fill="#1B3550">种选法”的限</tspan></tspan><tspan x="494" dy="22.8" data-paragraph-join-space="0"><tspan fill="#1B3550">制题，</tspan><tspan fill="#1B3550" font-weight="bold">立刻检查能不能写成</tspan><tspan fill="#1B3550" font-weight="bold"> 2-SAT</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <text x="478" y="326.24" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="478" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="494" y="326.24" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="308"><tspan x="494" dy="0"><tspan fill="#1B3550">P8436 </tspan><tspan fill="#1B3550">边双缩点树适合与树上</tspan><tspan fill="#1B3550"> LCA /</tspan></tspan><tspan x="494" dy="22.8" data-paragraph-join-space="1"><tspan fill="#1B3550">差分结合。</tspan></tspan></text>
+    <text x="478" y="385.2" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="478" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="494" y="385.2" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="308"><tspan x="494" dy="0"><tspan fill="#1B3550">模板精简，建议两人赛前互相核对</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">^1</tspan></tspan><tspan x="494" dy="22.8" data-paragraph-join-space="1"><tspan fill="#1B3550">与</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">2n</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+  </g>
+  <g id="s31-c2" data-pptx-bounds="848 180 368 356">
+    <rect x="848" y="180" width="368" height="356" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="864" y="180" width="336" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="884.5" cy="210.5" r="16.5" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="884.5" y="216.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="884.5" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">3</tspan></tspan></text>
+    <text x="915" y="218.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="915" dy="0"><tspan fill="#1B3550" font-weight="bold">CF / AtCoder</tspan></tspan></text>
+    <text x="870" y="267.28" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="870" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="886" y="267.28" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="308"><tspan x="886" dy="0"><tspan fill="#1B3550">CF 1438C / 1215F / 568C </tspan><tspan fill="#1B3550">都是经典</tspan></tspan><tspan x="886" dy="22.8" data-paragraph-join-space="1"><tspan fill="#1B3550">2-SAT </tspan><tspan fill="#1B3550">变形。</tspan></tspan></text>
+    <text x="870" y="326.24" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="870" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="886" y="326.24" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="308"><tspan x="886" dy="0"><tspan fill="#1B3550">无向边定向成强连通图构造题，</tspan></tspan><tspan x="886" dy="22.8" data-paragraph-join-space="0"><tspan fill="#1B3550">必用</tspan><tspan fill="#1B3550"> Robbins </tspan><tspan fill="#1B3550">桥判定！</tspan></tspan></text>
+    <text x="870" y="385.2" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="870" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="886" y="385.2" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="308"><tspan x="886" dy="0"><tspan fill="#1B3550">遇“删边连通度”优先想到边双缩点</tspan></tspan><tspan x="886" dy="22.8" data-paragraph-join-space="0"><tspan fill="#1B3550">树叶子公式。</tspan></tspan></text>
+  </g>
+  <g id="s31-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">定理速记：</tspan><tspan fill="#2563EB" font-weight="bold">无向连通图能定向为强连通有向图，当且仅当图中没有任何桥！</tspan><tspan fill="#2563EB" font-weight="bold">（</tspan><tspan fill="#2563EB" font-weight="bold">Robbins </tspan><tspan fill="#2563EB" font-weight="bold">定理）</tspan></tspan></text>
+  </g>
+</svg>

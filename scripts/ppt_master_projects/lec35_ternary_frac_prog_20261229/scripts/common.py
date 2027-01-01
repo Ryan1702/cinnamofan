@@ -408,11 +408,11 @@ def draw_p3199_graph(
     edges = [(1, 2), (2, 3), (3, 1), (2, 4), (4, 1)]
     # Label offsets (dx, dy) from midpoint
     lbl_pos = [
-        (ox + w * 0.50, oy + h * 0.52),  # 1->2 middle
-        (ox + w * 0.73, oy + h * 0.27),  # 2->3 upper right
-        (ox + w * 0.27, oy + h * 0.27),  # 3->1 upper left
-        (ox + w * 0.73, oy + h * 0.75),  # 2->4 lower right
-        (ox + w * 0.27, oy + h * 0.75),  # 4->1 lower left
+        (ox + w * 0.50, oy + h * 0.52 - 22),  # 1->2 middle (above)
+        (ox + w * 0.73 + 24, oy + h * 0.27 - 16),  # 2->3 upper right
+        (ox + w * 0.27 - 24, oy + h * 0.27 - 16),  # 3->1 upper left
+        (ox + w * 0.73 + 24, oy + h * 0.75 + 16),  # 2->4 lower right
+        (ox + w * 0.27 - 24, oy + h * 0.75 + 16),  # 4->1 lower left
     ]
     # Layer 1: arrows
     for idx, (u, v) in enumerate(edges):

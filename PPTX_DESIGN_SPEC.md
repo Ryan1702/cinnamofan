@@ -257,6 +257,9 @@ shape.adjustments[0] = adj
 
 ## 6. 原生数学公式、上下标与行内富文本规范
 
+> [!IMPORTANT]
+> **强制配套规范**：凡涉及分式、根号、求和/连乘、取整符号（`⌈ ⌉ ⌊ ⌋`）、逻辑/集合符号（`¬ ∨ ∧ ⊕ ∈`）、分段函数（`cases`）、多行等号对齐推导（`aligned`）或复杂数学公式排版时，**必须同时严格遵守 [FORMULA_AND_DIAGRAM_SPEC.md](FORMULA_AND_DIAGRAM_SPEC.md)**，使用 `ppt-master` 内置原生 LaTeX → OMML（`s.formula()` / `data-pptx-inline-formula`）+ 离线 KaTeX 双端渲染方案与五大推导版式原型。
+
 ### 6.1 行内标记语法
 
 | 语法 | 渲染规则 | 注意事项 |
@@ -351,6 +354,9 @@ _SCRIPT_RE = re.compile(
 ---
 
 ## 8. 作图、箭头与信息可视化铁律
+
+> [!IMPORTANT]
+> **强制配套规范**：所有有向图/流程图箭头回退裁剪、最小箭杆长度、双向边/重边弧线分离、非相邻边绕行防穿刺、边权胶囊避让及 4 项自动化几何体检标准，**必须同时严格遵守 [FORMULA_AND_DIAGRAM_SPEC.md](FORMULA_AND_DIAGRAM_SPEC.md) 第三部分**，杜绝箭头重叠、穿透节点或“只剩线段看不见箭头”。
 
 1. **严格 Z 序（先背景后前景）**：
    - 第 1 层：底层分组框、辅助虚线、网格底板、坐标系；

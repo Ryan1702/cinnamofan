@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">10 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">随堂快问</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">3 </tspan><tspan fill="#1B3550" font-weight="bold">道灵魂快问检验是否真懂</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 54 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">36 / 45</tspan></tspan></text>
+  </g>
+  <g id="s33-c0" data-pptx-bounds="64 224 368 250">
+    <rect x="64" y="224" width="368" height="250" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="224" width="336" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="254.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="260.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="262" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">边双缩点后是什么图？</tspan></tspan></text>
+    <text x="86" y="318.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="324"><tspan x="86" dy="0"><tspan fill="#1B3550">一定是</tspan><tspan fill="#1B3550" font-weight="bold">一棵树（或森林）</tspan><tspan fill="#1B3550">，</tspan></tspan><tspan x="86" dy="26.28" data-paragraph-join-space="0"><tspan fill="#1B3550">每条树边恰好对应原图中的一条桥！</tspan></tspan><tspan x="86" dy="26.28" data-paragraph-join-space="0"><tspan fill="#1B3550">删任意一条树边都会断连。</tspan></tspan></text>
+  </g>
+  <g id="s33-c1" data-pptx-bounds="456 224 368 250">
+    <rect x="456" y="224" width="368" height="250" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="472" y="224" width="336" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <circle cx="492.5" cy="254.5" r="16.5" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="492.5" y="260.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="492.5" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">2</tspan></tspan></text>
+    <text x="523" y="262" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="523" dy="0"><tspan fill="#1B3550" font-weight="bold">2-SAT </tspan><tspan fill="#1B3550" font-weight="bold">为什么用</tspan><tspan fill="#1B3550" font-weight="bold"> SCC</tspan><tspan fill="#1B3550" font-weight="bold">？</tspan></tspan></text>
+    <text x="478" y="318.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="324"><tspan x="478" dy="0"><tspan fill="#1B3550">因为存在环时</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">x</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">与</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">!x</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">的相互可达关系</tspan></tspan><tspan x="478" dy="26.28" data-paragraph-join-space="0"><tspan fill="#1B3550">需要强连通等价类判断，</tspan><tspan fill="#1B3550" font-weight="bold">SCC </tspan><tspan fill="#1B3550" font-weight="bold">是唯一</tspan></tspan><tspan x="478" dy="26.28" data-paragraph-join-space="0"><tspan fill="#1B3550" font-weight="bold">线性正解</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+  </g>
+  <g id="s33-c2" data-pptx-bounds="848 224 368 250">
+    <rect x="848" y="224" width="368" height="250" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="864" y="224" width="336" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="884.5" cy="254.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="884.5" y="260.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="884.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">3</tspan></tspan></text>
+    <text x="915" y="262" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="915" dy="0"><tspan fill="#1B3550" font-weight="bold">割点可在几个点双？</tspan></tspan></text>
+    <text x="870" y="318.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="324"><tspan x="870" dy="0"><tspan fill="#1B3550">任意多个！只要删掉</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">u</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">能分成多个连</tspan></tspan><tspan x="870" dy="26.28" data-paragraph-join-space="0"><tspan fill="#1B3550">通块，它就同时连接了对应数量的多</tspan></tspan><tspan x="870" dy="26.28" data-paragraph-join-space="0"><tspan fill="#1B3550">个点双分量。</tspan></tspan></text>
+  </g>
+  <g id="s33-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">三题全秒答</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">→</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">立刻动手刷</tspan><tspan fill="#047857" font-weight="bold"> P3388 / P8436 / P4782 </tspan><tspan fill="#047857" font-weight="bold">三模板！</tspan></tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">02 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">两帧动画</tspan><tspan fill="#2563EB" font-weight="bold"> (2/2)</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">第</tspan><tspan fill="#1B3550" font-weight="bold"> 2 </tspan><tspan fill="#1B3550" font-weight="bold">帧：</tspan><tspan fill="#1B3550" font-weight="bold">rollback(snap) </tspan><tspan fill="#1B3550" font-weight="bold">倒序弹栈，一键</tspan><tspan fill="#1B3550" font-weight="bold"> Ctrl+Z</tspan><tspan fill="#1B3550" font-weight="bold">！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 51 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">05 / 45</tspan></tspan></text>
+  </g>
+  <g id="s5-l" data-pptx-bounds="64 156 560 412">
+    <rect x="64" y="156" width="560" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="156" width="528" height="4" rx="2" fill="#10B981" stroke="none" />
+    <text x="344" y="188.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#047857" font-weight="bold">恢复现场：切断</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16" font-weight="bold">1 </tspan><tspan fill="#2563EB" font-size="16" font-weight="bold">→</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16" font-weight="bold"> 3</tspan><tspan fill="#047857" font-weight="bold">，两棵树完好如初！</tspan></tspan></text>
+    <line x1="400.95238805" y1="281.30610875" x2="367.04761195" y2="346.69389125" fill="none" stroke="#10B981" stroke-width="3.2" stroke-opacity="1" />
+    <line x1="423.04761195" y1="281.30610875" x2="456.95238805" y2="346.69389125" fill="none" stroke="#10B981" stroke-width="3.2" stroke-opacity="1" />
+    <line x1="212" y1="338" x2="212" y2="400" fill="none" stroke="#4A90E2" stroke-width="3.2" stroke-opacity="1" />
+    <circle cx="412" cy="260" r="21" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="412" y="266.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="412" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">3</tspan></tspan></text>
+    <circle cx="356" cy="368" r="21" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="356" y="374.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="356" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">4</tspan></tspan></text>
+    <circle cx="468" cy="368" r="21" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="468" y="374.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="468" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">5</tspan></tspan></text>
+    <circle cx="212" cy="314" r="21" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="212" y="320.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="212" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="212" cy="424" r="21" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="212" y="430.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="212" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">2</tspan></tspan></text>
+    <text x="344" y="505.09" font-size="15.4" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#047857" font-weight="bold">执行</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="14.9" font-weight="bold">siz[3] -= siz[1]</tspan><tspan fill="#047857" font-weight="bold"> (</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="14.9" font-weight="bold">5</tspan><tspan fill="#2563EB" font-size="14.9" font-weight="bold">→</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="14.9" font-weight="bold">3</tspan><tspan fill="#047857" font-weight="bold">) </tspan><tspan fill="#047857" font-weight="bold">与</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="14.9" font-weight="bold">fa[1] = 1</tspan><tspan fill="#047857" font-weight="bold">！</tspan></tspan></text>
+  </g>
+  <g id="s5-r" data-pptx-bounds="652 156 564 412">
+    <rect x="652" y="156" width="564" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="668" y="156" width="532" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="688.5" cy="186.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="688.5" y="192.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.5" dy="0"><tspan fill="#047857" font-weight="bold">撤</tspan></tspan></text>
+    <text x="719" y="194.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="719" dy="0"><tspan fill="#1B3550" font-weight="bold">注意：撤销必须严格「后进先出</tspan><tspan fill="#1B3550" font-weight="bold"> LIFO</tspan><tspan fill="#1B3550" font-weight="bold">」！</tspan></tspan></text>
+    <rect x="676" y="227" width="516" height="318" rx="12" fill="#F3F8FF" stroke="#CCE0F7" stroke-width="1.4" />
+    <rect x="676" y="227" width="516" height="34" rx="12" fill="#E5F0FD" stroke="none" />
+    <rect x="676" y="249" width="516" height="12" fill="#E5F0FD" stroke="none" />
+    <rect x="676" y="261" width="516" height="1.2" fill="#CCE0F7" stroke="none" />
+    <circle cx="698" cy="244" r="5.2" fill="#F497BE" stroke="none" />
+    <circle cx="716" cy="244" r="5.2" fill="#FCD34D" stroke="none" />
+    <circle cx="734" cy="244" r="5.2" fill="#6EE7B7" stroke="none" />
+    <text x="1176" y="249.8125" font-size="15.5" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1176" dy="0"><tspan font-family="Menlo" fill="#526A85">rollback.cpp</tspan></tspan></text>
+    <text x="694" y="289" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="694" dy="0"><tspan font-family="Menlo" fill="#7C3AED">void</tspan><tspan font-family="Menlo" fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#1B3550">rollback</tspan><tspan font-family="Menlo" fill="#1B3550">(</tspan><tspan font-family="Menlo" fill="#7C3AED">int</tspan><tspan font-family="Menlo" fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#1B3550">snap</tspan><tspan font-family="Menlo" fill="#1B3550">)</tspan></tspan></text>
+    <text x="694" y="313" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="694" dy="0"><tspan font-family="Menlo" fill="#1B3550">{</tspan></tspan></text>
+    <rect x="682" y="320.04" width="504" height="24" rx="5" fill="#DCEBFF" stroke="none" />
+    <rect x="682" y="322.04" width="3.5" height="20" rx="1.5" fill="#4A90E2" stroke="none" />
+    <text x="694" y="337" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="694" dy="0"><tspan font-family="Menlo" fill="#1B3550">    </tspan><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">while</tspan><tspan font-family="Menlo" fill="#1B3550"> (</tspan><tspan font-family="Menlo" fill="#1B3550">top</tspan><tspan font-family="Menlo" fill="#1B3550"> &gt; </tspan><tspan font-family="Menlo" fill="#1B3550">snap</tspan><tspan font-family="Menlo" fill="#1B3550">)</tspan></tspan></text>
+    <text x="694" y="361" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="694" dy="0"><tspan font-family="Menlo" fill="#1B3550">    {</tspan></tspan></text>
+    <text x="694" y="385" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="694" dy="0"><tspan font-family="Menlo" fill="#1B3550">        </tspan><tspan font-family="Menlo" fill="#7C3AED">int</tspan><tspan font-family="Menlo" fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#1B3550">u</tspan><tspan font-family="Menlo" fill="#1B3550"> = </tspan><tspan font-family="Menlo" fill="#1B3550">stk</tspan><tspan font-family="Menlo" fill="#1B3550">[</tspan><tspan font-family="Menlo" fill="#1B3550">top</tspan><tspan font-family="Menlo" fill="#1B3550">].</tspan><tspan font-family="Menlo" fill="#1B3550">first</tspan><tspan font-family="Menlo" fill="#1B3550">;</tspan></tspan></text>
+    <text x="694" y="409" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="694" dy="0"><tspan font-family="Menlo" fill="#1B3550">        </tspan><tspan font-family="Menlo" fill="#7C3AED">int</tspan><tspan font-family="Menlo" fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#1B3550">v</tspan><tspan font-family="Menlo" fill="#1B3550"> = </tspan><tspan font-family="Menlo" fill="#1B3550">stk</tspan><tspan font-family="Menlo" fill="#1B3550">[</tspan><tspan font-family="Menlo" fill="#1B3550">top</tspan><tspan font-family="Menlo" fill="#1B3550">].</tspan><tspan font-family="Menlo" fill="#1B3550">second</tspan><tspan font-family="Menlo" fill="#1B3550">;</tspan></tspan></text>
+    <text x="694" y="433" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="694" dy="0"><tspan font-family="Menlo" fill="#1B3550">        </tspan><tspan font-family="Menlo" fill="#1B3550">top</tspan><tspan font-family="Menlo" fill="#1B3550">--;</tspan></tspan></text>
+    <rect x="682" y="440.04" width="504" height="24" rx="5" fill="#DCEBFF" stroke="none" />
+    <rect x="682" y="442.04" width="3.5" height="20" rx="1.5" fill="#4A90E2" stroke="none" />
+    <text x="694" y="457" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="694" dy="0"><tspan font-family="Menlo" fill="#1B3550">        </tspan><tspan font-family="Menlo" fill="#1B3550">siz</tspan><tspan font-family="Menlo" fill="#1B3550">[</tspan><tspan font-family="Menlo" fill="#1B3550">v</tspan><tspan font-family="Menlo" fill="#1B3550">] -= </tspan><tspan font-family="Menlo" fill="#1B3550">siz</tspan><tspan font-family="Menlo" fill="#1B3550">[</tspan><tspan font-family="Menlo" fill="#1B3550">u</tspan><tspan font-family="Menlo" fill="#1B3550">];</tspan></tspan></text>
+    <rect x="682" y="464.04" width="504" height="24" rx="5" fill="#DCEBFF" stroke="none" />
+    <rect x="682" y="466.04" width="3.5" height="20" rx="1.5" fill="#4A90E2" stroke="none" />
+    <text x="694" y="481" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="694" dy="0"><tspan font-family="Menlo" fill="#1B3550">        </tspan><tspan font-family="Menlo" fill="#1B3550">fa</tspan><tspan font-family="Menlo" fill="#1B3550">[</tspan><tspan font-family="Menlo" fill="#1B3550">u</tspan><tspan font-family="Menlo" fill="#1B3550">] = </tspan><tspan font-family="Menlo" fill="#1B3550">u</tspan><tspan font-family="Menlo" fill="#1B3550">;</tspan></tspan></text>
+    <text x="694" y="505" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="694" dy="0"><tspan font-family="Menlo" fill="#1B3550">    }</tspan></tspan></text>
+    <text x="694" y="529" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="694" dy="0"><tspan font-family="Menlo" fill="#1B3550">}</tspan></tspan></text>
+  </g>
+  <g id="s5-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">若同时维护</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="17.5" font-weight="bold">comps</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">连通块数：合并成功</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="17.5" font-weight="bold">comps--</tspan><tspan fill="#047857" font-weight="bold">，</tspan><tspan fill="#047857" font-weight="bold">撤销时同步</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="17.5" font-weight="bold">comps++</tspan><tspan fill="#047857" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

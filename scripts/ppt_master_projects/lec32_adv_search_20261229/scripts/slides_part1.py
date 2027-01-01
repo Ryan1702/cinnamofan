@@ -29,7 +29,7 @@ def slide_01_cover():
     pv.text(772, 286, 260, spans=C.parse_spans("折半搜索 `2 × 2^{20}`", size=17.0, color="#047857", bold=True), size=17.0, leading=1.0)
     pv.rect(772, 316, 408, 30, rx=8, fill="#ECFDF5", stroke="#10B981", stroke_width=1.4)
     pv.rect(772, 316, 36, 30, rx=8, fill="#10B981", stroke="none")
-    pv.text(818, 316, 340, spans=C.parse_spans("≈ 2.1 × 10^{6}  瞬间通过！", size=16.5, color="#047857", bold=True), size=16.5, leading=1.0, valign="middle", box_h=30, align="start")
+    pv.text(818, 316, 340, spans=C.parse_spans("约 2.1 × 10^{6}  瞬间通过！", size=16.5, color="#047857", bold=True), size=16.5, leading=1.0, valign="middle", box_h=30, align="start")
 
     # Three mini badges for the 3 methods
     C.add_flow_node_in(pv, 768, 376, 130, 82, "折半", subtitle="劈半枚举", tone="sky", title_size=19, sub_size=16)
@@ -71,7 +71,7 @@ def slide_03_exp_explosion():
     C.add_header(s, "01 · 破局直觉", "为什么 n = 40 是暴力搜索与折半搜索的分水岭？")
     with s.group("exp-chart", bounds=C.Rect(64, 152, 1152, 318)) as g:
         C.add_card_in(g, 64, 152, 1152, 318, tone="white", radius=16, accent_top=C.PRIMARY)
-        g.text(92, 170, 620, spans=C.parse_spans("状态规模对比（按对数刻度绘制，`10^{8}` ≈ 1 秒估算线）", size=20.0, color=C.TEXT, bold=True), size=20.0, leading=1.0)
+        g.text(92, 170, 620, spans=C.parse_spans("状态规模对比（按对数刻度绘制，`10^{8}` 约 1 秒估算线）", size=20.0, color=C.TEXT, bold=True), size=20.0, leading=1.0)
         # Log scale x: 10^0 -> 286, 10^13 -> 910 (width 624 => 48.0 px per decade)
         base_x, span_w = 286.0, 624.0
         def lx(exp10: float) -> float:
@@ -79,12 +79,12 @@ def slide_03_exp_explosion():
         # TLE reference line at 10^8 (drawn behind white-backed pills)
         tx = lx(8.0)
         g.line(tx, 210, tx, 424, stroke="#E86CA0", stroke_width=2.2, dash="6,4")
-        C.add_chip_in(g, tx - 86, 426, 172, 32, "≈ 1 秒红线 10^{8}", tone="pink", size=16.0)
+        C.add_chip_in(g, tx - 86, 426, 172, 32, "约 1 秒红线 10^{8}", tone="pink", size=16.0)
         rows = [
-            ("暴力 `2^{20}`", 6.02, "≈ 1.0 × 10^{6}", "mint", "稳过"),
-            ("暴力 `2^{30}`", 9.03, "≈ 1.1 × 10^{9}", "amber", "超时边缘"),
-            ("暴力 `2^{40}`", 12.04, "≈ 1.1 × 10^{12}", "pink", "运行数小时！"),
-            ("折半 `2 × 2^{20}`", 6.32, "≈ 2.1 × 10^{6}", "sky", "毫秒级秒过！"),
+            ("暴力 `2^{20}`", 6.02, "约 1.0 × 10^{6}", "mint", "稳过"),
+            ("暴力 `2^{30}`", 9.03, "约 1.1 × 10^{9}", "amber", "超时边缘"),
+            ("暴力 `2^{40}`", 12.04, "约 1.1 × 10^{12}", "pink", "运行数小时！"),
+            ("折半 `2 × 2^{20}`", 6.32, "约 2.1 × 10^{6}", "sky", "毫秒级秒过！"),
         ]
         for idx, (label, exp10, num_txt, tone, tag) in enumerate(rows):
             ry = 216.0 + idx * 52.0
@@ -93,10 +93,11 @@ def slide_03_exp_explosion():
             tn = C.TONES[tone]
             g.rect(base_x, ry + 3, bw, 28, rx=8, fill=tn["strong"], stroke="none")
             lbl_s = f"{num_txt}（{tag}）"
+            lbl_x = base_x + bw + 14.0
             lw = min(296.0, max(130.0, C.est_line_width(lbl_s, 16.5) + 18.0))
-            if base_x + bw + 10 < tx + 4 and base_x + bw + 10 + lw > tx - 4:
-                g.rect(base_x + bw + 8, ry + 2, lw, 30, rx=6, fill="#FFFFFF", stroke="none")
-            g.text(base_x + bw + 14, ry, 286, spans=C.parse_spans(lbl_s, size=16.5, color=tn["text"], bold=True), size=16.5, leading=1.0, valign="middle", box_h=34, align="start")
+            if base_x + bw + 10 < tx + 4 and lbl_x + lw > tx - 4:
+                lbl_x = tx + 14.0
+            g.text(lbl_x, ry, 286, spans=C.parse_spans(lbl_s, size=16.5, color=tn["text"], bold=True), size=16.5, leading=1.0, valign="middle", box_h=34, align="start")
     with s.group("exp-l", bounds=C.Rect(64, 492, 564, 152)) as g:
         C.add_card_in(g, 64, 492, 564, 152, tone="white", radius=14, accent_left=C.PRIMARY)
         C.add_badge_title_row_in(g, 88, 508, 516, "A", "指数减半 = 规模直接开根号", tone="sky", r=17, title_size=21.0)
@@ -128,7 +129,7 @@ def slide_04_mitm_idea():
     steps = [
         ("1", "sky", "Step 1 · 对半切分", "取 `mid = n >> 1`，两半互不影响，\n各自包含最多 `20` 个元素。"),
         ("2", "violet", "Step 2 · 独立收集", "分别 DFS 出左半合法和 `A`\n与右半合法和 `B`，超限直接剪枝。"),
-        ("3", "mint", "Step 3 · 排序统计", "把 `B` 排序后，枚举 `a ∈ A`，\n二分或双指针统计 `b <= M - a`。"),
+        ("3", "mint", "Step 3 · 排序统计", "把 `B` 排序后，枚举 `a` 在 `A` 中，\n二分或双指针统计 `b <= M - a`。"),
     ]
     cw = 368.0
     for i, (num, tone, head, body) in enumerate(steps):
@@ -255,7 +256,7 @@ def slide_08_p4799_match():
     C.add_header(s, "02 · 母题一 P4799", "小样例手推（2/3）：排序后用 `upper_bound` 配对")
     with s.group("match-card", bounds=C.Rect(64, 152, 1152, 422)) as g:
         C.add_card_in(g, 64, 152, 1152, 422, tone="white", radius=16, accent_top="#10B981")
-        g.text(92, 172, 1080, spans=C.parse_spans("将右半排序得 **`B = [0, 5, 7]`**，依次枚举 `a ∈ A = [0, 2, 3, 5]`，统计 `b <= M - a` 的个数：", size=20.0, color=C.TEXT), size=20.0, leading=1.0)
+        g.text(92, 172, 1080, spans=C.parse_spans("将右半排序得 **`B = [0, 5, 7]`**，依次枚举 `A = [0, 2, 3, 5]` 中的 `a`，统计 `b <= M - a` 的个数：", size=20.0, color=C.TEXT), size=20.0, leading=1.0)
         # Header badges
         g.text(170, 224, 120, spans=C.parse_spans("左半 `a`", size=18.0, color=C.PRIMARY_DARK, bold=True), size=18.0, leading=1.0, align="center")
         g.text(350, 224, 140, spans=C.parse_spans("剩余 `M - a`", size=18.0, color=C.TEXT_SUB, bold=True), size=18.0, leading=1.0, align="center")
@@ -290,14 +291,14 @@ def slide_09_p4799_twoptr():
         # Array A
         g.text(184, 246, 98, spans=C.parse_spans("`A` 升序", size=18.5, color=C.PRIMARY_DARK, bold=True), size=18.5, leading=1.0, valign="middle", box_h=48, align="end")
         C.add_array_strip_in(g, 196, 246, ["0", "2", "3", "5"], cell_w=88, cell_h=48, gap=10, tones=["sky", "sky", "sky", "amber"], val_size=19.0)
-        g.text(240, 214, 80, spans=C.parse_spans("`i` →", size=17.5, color=C.PRIMARY_DARK, bold=True), size=17.5, leading=1.0, align="center")
-        C.add_arrow_in(g, 240, 234, 240, 244, color=C.PRIMARY, width=2.2)
+        g.text(240, 206, 80, spans=C.parse_spans("`i` →", size=17.5, color=C.PRIMARY_DARK, bold=True), size=17.5, leading=1.0, align="center")
+        C.add_arrow_in(g, 240, 226, 240, 244, color=C.PRIMARY, width=2.2)
 
         # Array B
         g.text(792, 246, 98, spans=C.parse_spans("`B` 升序", size=18.5, color="#6D28D9", bold=True), size=18.5, leading=1.0, valign="middle", box_h=48, align="end")
         C.add_array_strip_in(g, 804, 246, ["0", "5", "7"], cell_w=88, cell_h=48, gap=10, tones=["mint", "mint", "slate"], val_size=19.0)
-        g.text(944, 214, 80, spans=C.parse_spans("← `j`", size=17.5, color="#BE2E6B", bold=True), size=17.5, leading=1.0, align="center")
-        C.add_arrow_in(g, 944, 234, 944, 244, color="#E86CA0", width=2.2)
+        g.text(944, 206, 80, spans=C.parse_spans("← `j`", size=17.5, color="#BE2E6B", bold=True), size=17.5, leading=1.0, align="center")
+        C.add_arrow_in(g, 944, 226, 944, 244, color="#E86CA0", width=2.2)
 
         C.add_callout_in(g, 108, 316, 1064, 54, "单调性：当 `i` 右移使 `A[i]` 变大时，最大的合法 `j` 只会**单调左移** → `ans += j + 1`（总步数 `O(|A| + |B|)`）", tone="violet", size=18.0)
 
@@ -321,11 +322,12 @@ def slide_10_p4799_overflow():
         C.add_card_in(g, 64, 156, 564, 396, tone="white", radius=16, accent_left="#E86CA0")
         C.add_badge_title_row_in(g, 88, 176, 516, "!", "易错写法：先加再判会爆 `ll`", tone="pink", r=18, title_size=21.5)
         C.add_code_box_in(g, 88, 232, 516, [
-            "if (sum > m) return;",
+            "if (sum > m)",
+            "    return;",
             "dfs(l + 1, r, sum, v);",
             "// 危险: sum + a[l] 可能溢出",
             "dfs(l + 1, r, sum + a[l], v);",
-        ], title="risky.cpp", hl_lines=[4], size_px=17.5, line_h_px=27.0)
+        ], title="risky.cpp", hl_lines=[5], size_px=17.0, line_h_px=24.0)
         C.add_bullets_in(g, 88, 412, 512, [
             "若题目允许 `a_{i} <= 10^{18}` 且 `m <= 10^{18}`，",
             "`sum + a[l]` 最坏可超 `9.22 × 10^{18}` 变负数！",
@@ -335,11 +337,12 @@ def slide_10_p4799_overflow():
         C.add_card_in(g, 652, 156, 564, 396, tone="white", radius=16, accent_left="#10B981")
         C.add_badge_title_row_in(g, 676, 176, 516, "√", "安全写法：移项减法 + 提前剪枝", tone="mint", r=18, title_size=21.5)
         C.add_code_box_in(g, 676, 232, 516, [
-            "if (sum > m) return;",
+            "if (sum > m)",
+            "    return;",
             "dfs(l + 1, r, sum, v);",
             "if (a[l] <= m - sum)",
             "    dfs(l + 1, r, sum + a[l], v);",
-        ], title="safe.cpp", hl_lines=[3, 4], size_px=17.5, line_h_px=27.0)
+        ], title="safe.cpp", hl_lines=[4, 5], size_px=17.0, line_h_px=24.0)
         C.add_bullets_in(g, 676, 412, 512, [
             "已知 `sum <= m`，则 `m - sum >= 0` 永不溢出！",
             "先比较再递归，还省下大量无效叶子调用。",
@@ -486,7 +489,7 @@ def slide_16_bibfs_idea():
         g.circle(346, 368, 78, fill="#FCE4F0", stroke="#F5B7D2", stroke_width=1.4)
         C.add_graph_node_in(g, 346, 368, 22, "S", tone="pink", size=19.0)
         C.add_graph_node_in(g, 474, 368, 20, "T", tone="mint", size=18.0)
-        g.text(346, 514, 480, spans=C.parse_spans("搜索量 ≈ **`O(b^{d})`**（覆盖整片巨圆）", size=19.0, color="#BE2E6B", bold=True), size=19.0, leading=1.0, valign="middle", box_h=30, align="center")
+        g.text(346, 514, 480, spans=C.parse_spans("搜索量约 **`O(b^{d})`**（覆盖整片巨圆）", size=19.0, color="#BE2E6B", bold=True), size=19.0, leading=1.0, valign="middle", box_h=30, align="center")
 
     # Right card: bidirectional BFS two small circles
     with s.group("bi-r", bounds=C.Rect(652, 154, 564, 412)) as g:
@@ -500,9 +503,9 @@ def slide_16_bibfs_idea():
         C.add_graph_node_in(g, 816, 368, 22, "S", tone="sky", size=19.0)
         C.add_graph_node_in(g, 1052, 368, 22, "T", tone="pink", size=19.0)
         g.text(934, 456, 480, spans=C.parse_spans("蓝区（正向 `vis=1`） + 粉区（反向 `vis=2`）", size=16.5, color=C.TEXT_SUB), size=16.5, leading=1.0, align="center")
-        g.text(934, 514, 480, spans=C.parse_spans("搜索量 ≈ **`2 × O(b^{d/2})`**（体积骤降！）", size=19.0, color="#047857", bold=True), size=19.0, leading=1.0, valign="middle", box_h=30, align="center")
+        g.text(934, 514, 480, spans=C.parse_spans("搜索量约 **`2 × O(b^{d/2})`**（体积骤降！）", size=19.0, color="#047857", bold=True), size=19.0, leading=1.0, valign="middle", box_h=30, align="center")
 
-    C.add_callout(s, "bi-co", 64, 592, 1152, 58, "几何直觉：假设分支因子 `b = 3, d = 14`，单向要扩 `3^{14} ≈ 478 万`，双向只需 `2 × 3^{7} ≈ 4374` —— **快 1000 倍！**", tone="mint", size=19.0)
+    C.add_callout(s, "bi-co", 64, 592, 1152, 58, "几何直觉：假设分支因子 `b = 3, d = 14`，单向要扩 `3^{14}` 约 `478 万`，双向只需 `2 × 3^{7}` 约 `4374` —— **快 1000 倍！**", tone="mint", size=19.0)
     C.add_footer(s, 16, TOTAL, FOOTER_LABEL)
     s.save(OUT / "16_bibfs_idea.svg", force=True)
 

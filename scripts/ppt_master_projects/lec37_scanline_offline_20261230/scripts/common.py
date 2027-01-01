@@ -343,8 +343,8 @@ def draw_p5490_plane(
         g.line(sx(xv), oy, sx(xv), oy + ph, stroke="#EBF2FA", stroke_width=1.0)
     for yv in (100, 150, 200, 255):
         g.line(ox, sy(yv), ox + pw, sy(yv), stroke="#EBF2FA", stroke_width=1.0)
-    g.line(ox, oy + ph, ox + pw + 8, oy + ph, stroke=C.TEXT_SUB, stroke_width=1.8, marker_end="arrow", marker_size="sm")
-    g.line(ox, oy + ph, ox, oy - 8, stroke=C.TEXT_SUB, stroke_width=1.8, marker_end="arrow", marker_size="sm")
+    g.line(ox, oy + ph, ox + pw + 8, oy + ph, stroke=C.TEXT_SUB, stroke_width=1.8, marker_end="arrow", marker_size="med")
+    g.line(ox, oy + ph, ox, oy - 8, stroke=C.TEXT_SUB, stroke_width=1.8, marker_end="arrow", marker_size="med")
 
     # Optional shaded area strip
     if shade_strip is not None:

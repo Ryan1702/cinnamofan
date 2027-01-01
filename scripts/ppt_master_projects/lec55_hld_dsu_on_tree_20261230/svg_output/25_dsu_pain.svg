@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">05 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> DSU on Tree</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">离线子树统计：为什么暴力重扫一棵链树会</tspan><tspan fill="#1B3550" font-weight="bold"> TLE</tspan><tspan fill="#1B3550" font-weight="bold">？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 55 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">25 / 46</tspan></tspan></text>
+  </g>
+  <g id="s24-l" data-pptx-bounds="64 156 560 412">
+    <rect x="64" y="156" width="560" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="156" width="528" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <circle cx="100.5" cy="186.5" r="16.5" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="100.5" y="192.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan fill="#BE2E6B" font-weight="bold">痛</tspan></tspan></text>
+    <text x="131" y="194.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">最坏情况：一条长链被重复扫描</tspan><tspan fill="#1B3550" font-weight="bold"> n </tspan><tspan fill="#1B3550" font-weight="bold">次！</tspan></tspan></text>
+    <line x1="156" y1="260" x2="210" y2="260" fill="none" stroke="#E86CA0" stroke-width="3.2" stroke-opacity="1" />
+    <line x1="258" y1="260" x2="312" y2="260" fill="none" stroke="#E86CA0" stroke-width="3.2" stroke-opacity="1" />
+    <line x1="360" y1="260" x2="414" y2="260" fill="none" stroke="#E86CA0" stroke-width="3.2" stroke-opacity="1" />
+    <line x1="462" y1="260" x2="516" y2="260" fill="none" stroke="#E86CA0" stroke-width="3.2" stroke-dasharray="5 4" stroke-opacity="1" />
+    <circle cx="132" cy="260" r="21" fill="#FDF0F6" stroke="#E86CA0" stroke-width="2.2" />
+    <text x="132" y="266.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="132" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="234" cy="260" r="21" fill="#FDF0F6" stroke="#E86CA0" stroke-width="2.2" />
+    <text x="234" y="266.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="234" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">2</tspan></tspan></text>
+    <circle cx="336" cy="260" r="21" fill="#FDF0F6" stroke="#E86CA0" stroke-width="2.2" />
+    <text x="336" y="266.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="336" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">3</tspan></tspan></text>
+    <circle cx="438" cy="260" r="21" fill="#FDF0F6" stroke="#E86CA0" stroke-width="2.2" />
+    <text x="438" y="266.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="438" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">4</tspan></tspan></text>
+    <circle cx="540" cy="260" r="21" fill="#FDF0F6" stroke="#E86CA0" stroke-width="2.2" />
+    <text x="540" y="266.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="540" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">n</tspan></tspan></text>
+    <text x="340" y="315.09" font-size="15.4" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="340" dy="0"><tspan fill="#526A85">算</tspan><tspan fill="#526A85"> 5 </tspan><tspan fill="#526A85">扫</tspan><tspan fill="#526A85"> 1 </tspan><tspan fill="#526A85">个点</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">→</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">算</tspan><tspan fill="#526A85"> 4 </tspan><tspan fill="#526A85">扫</tspan><tspan fill="#526A85"> 2 </tspan><tspan fill="#526A85">个点</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">→</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">…</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">→</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">算</tspan><tspan fill="#526A85"> 1 </tspan><tspan fill="#526A85">扫</tspan><tspan fill="#526A85"> n </tspan><tspan fill="#526A85">个点！</tspan></tspan></text>
+    <rect x="92" y="360" width="504" height="114" rx="14" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.4" />
+    <text x="344" y="507.77" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-size="15.7" font-weight="bold">n = 10</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.7" font-weight="bold" baseline-shift="super">5</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">时操作次数高达</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.7" font-weight="bold">5 </tspan><tspan fill="#2563EB" font-size="15.7" font-weight="bold">×</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.7" font-weight="bold"> 10</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.7" font-weight="bold" baseline-shift="super">9</tspan><tspan fill="#BE2E6B" font-weight="bold">，稳稳</tspan><tspan fill="#BE2E6B" font-weight="bold"> TLE</tspan><tspan fill="#BE2E6B" font-weight="bold">！</tspan></tspan></text>
+  </g>
+  <g id="s24-r" data-pptx-bounds="648 156 568 412">
+    <rect x="648" y="156" width="568" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="664" y="156" width="536" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="684.5" cy="186.5" r="16.5" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="684.5" y="192.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="684.5" dy="0"><tspan fill="#6D28D9" font-weight="bold">题</tspan></tspan></text>
+    <text x="715" y="194.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="715" dy="0"><tspan fill="#1B3550" font-weight="bold">母题：</tspan><tspan fill="#1B3550" font-weight="bold">CF 600E</tspan><tspan fill="#1B3550" font-weight="bold">《</tspan><tspan fill="#1B3550" font-weight="bold">Lomsat gelral</tspan><tspan fill="#1B3550" font-weight="bold">》</tspan></tspan></text>
+    <text x="674" y="245.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="674" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="690.1" y="245.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="499.9"><tspan x="690.1" dy="0"><tspan fill="#1B3550">给定一棵</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">n &lt;= 10</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5" baseline-shift="super">5</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">个节点的有根树（根为</tspan><tspan fill="#1B3550"> 1</tspan><tspan fill="#1B3550">），</tspan></tspan><tspan x="690.1" dy="23.1" data-paragraph-join-space="0"><tspan fill="#1B3550">每个节点有一个颜色</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">c[u]</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="674" y="306.95" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="674" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="690.1" y="306.95" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="499.9"><tspan x="690.1" dy="0"><tspan fill="#1B3550" font-weight="bold">任务</tspan><tspan fill="#1B3550">：对</tspan><tspan fill="#1B3550" font-weight="bold">每一个节点</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5" font-weight="bold">u</tspan><tspan fill="#1B3550">，求其子树内</tspan><tspan fill="#1B3550" font-weight="bold">出现次数最多的颜色编号</tspan></tspan><tspan x="690.1" dy="23.1" data-paragraph-join-space="0"><tspan fill="#1B3550" font-weight="bold">之和</tspan><tspan fill="#1B3550">（若并列第一则全部累加）。</tspan></tspan></text>
+    <text x="674" y="368.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="674" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="690.1" y="368.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="690.1" dy="0"><tspan fill="#1B3550" font-weight="bold">关键特征</tspan><tspan fill="#1B3550">：</tspan><tspan fill="#1B3550" font-weight="bold">无修改、纯离线、只问子树信息</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <rect x="698" y="482" width="468" height="44" rx="22" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="932" y="510" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="932" dy="0"><tspan fill="#047857" font-weight="bold">提示：能直接把「最大儿子」的数据留下来复用吗？</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="106 376 476 82" data-pptx-x="106" data-pptx-y="376" data-pptx-width="476" data-pptx-height="82" id="s24-sum-f">
+    <metadata type="application/json">{"latex":"\\sum_{i=1}^{n} i = \\frac{n(n+1)}{2} = O(n^2)","display":"block","font_size":22.0,"color":"#BE2E6B","align":"center"}</metadata>
+    <text x="344" y="422.5" font-size="22" text-anchor="middle" fill="#BE2E6B">sum_{i=1}^{n} i = n(n+1)/2 = O(n^2)</text>
+  </g>
+  <g id="s24-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">记住：只要一个问题满足「</tspan><tspan fill="#6D28D9" font-weight="bold">无修改</tspan><tspan fill="#6D28D9" font-weight="bold"> + </tspan><tspan fill="#6D28D9" font-weight="bold">离线</tspan><tspan fill="#6D28D9" font-weight="bold"> + </tspan><tspan fill="#6D28D9" font-weight="bold">问每棵子树统计量</tspan><tspan fill="#6D28D9" font-weight="bold">」，</tspan><tspan fill="#6D28D9" font-weight="bold">DSU on Tree </tspan><tspan fill="#6D28D9" font-weight="bold">就是第一直觉！</tspan></tspan></text>
+  </g>
+</svg>

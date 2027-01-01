@@ -240,14 +240,14 @@ def build_s23_rd_code_2() -> None:
 def build_s24_rd_code_3() -> None:
     s = M.base_content(24, "02 · 表达式求值", "源码 (3/5)：parseFactor 负号与括号")
     C.add_code_box(
-        s, "rd-c3-l", 64, 146, 520, M.RD_CODE[21:31],
-        title="rd_eval.cpp (L22-L31)", hl_lines=[25, 28, 30],
+        s, "rd-c3-l", 64, 146, 520, M.RD_CODE[21:30],
+        title="rd_eval.cpp (L22-L30)", hl_lines=[25, 28],
         size_px=17.0, line_h_px=28.5, head_h=34.0, pad_y=12.0, start_ln=22,
     )
     C.add_code_box(
-        s, "rd-c3-r", 608, 146, 608, M.RD_CODE[31:40],
-        title="rd_eval.cpp (L32-L40)", hl_lines=[33, 35, 36, 39],
-        size_px=17.0, line_h_px=28.5, head_h=34.0, pad_y=12.0, start_ln=32,
+        s, "rd-c3-r", 608, 146, 608, M.RD_CODE[30:40],
+        title="rd_eval.cpp (L31-L40)", hl_lines=[33, 35, 36, 39],
+        size_px=17.0, line_h_px=28.5, head_h=34.0, pad_y=12.0, start_ln=31,
     )
     with s.group("rd-c3-n", bounds=C.Rect(64, 514, 1152, 134)) as g:
         C.add_card_in(g, 64, 514, 560, 134, tone="violet", radius=14, accent_left=C.TONES["violet"]["strong"])
@@ -283,9 +283,14 @@ def build_s25_rd_code_4() -> None:
 def build_s26_rd_code_5() -> None:
     s = M.base_content(26, "02 · 表达式求值", "源码 (5/5)：parseExpr 与主函数")
     C.add_code_box(
-        s, "rd-c5-l", 64, 144, 560, M.RD_CODE[60:80],
-        title="rd_eval.cpp (L61-L80)", hl_lines=[63, 73, 75, 77],
-        size_px=17.0, line_h_px=20.2, head_h=30.0, pad_y=8.0, start_ln=61,
+        s, "rd-c5-l1", 64, 144, 560, M.RD_CODE[60:71],
+        title="rd_eval.cpp (L61-L71)", hl_lines=[63, 68, 71],
+        size_px=16.5, line_h_px=19.2, head_h=26.0, pad_y=6.0, start_ln=61,
+    )
+    C.add_code_box(
+        s, "rd-c5-l2", 64, 398, 560, M.RD_CODE[71:80],
+        title="rd_eval.cpp (L72-L80)", hl_lines=[73, 75, 77],
+        size_px=16.5, line_h_px=18.2, head_h=26.0, pad_y=6.0, start_ln=72,
     )
     C.add_code_box(
         s, "rd-c5-r", 656, 144, 560, M.RD_CODE[80:93],

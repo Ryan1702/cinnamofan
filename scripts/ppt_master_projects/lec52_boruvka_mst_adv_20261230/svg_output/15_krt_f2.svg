@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">04 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">两帧动画</tspan><tspan fill="#2563EB" font-weight="bold"> (2/2)</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">第</tspan><tspan fill="#1B3550" font-weight="bold"> 2 </tspan><tspan fill="#1B3550" font-weight="bold">帧：查询水位</tspan><tspan fill="#1B3550" font-weight="bold"> p = 5 </tspan><tspan fill="#1B3550" font-weight="bold">从点</tspan><tspan fill="#1B3550" font-weight="bold"> 1 </tspan><tspan fill="#1B3550" font-weight="bold">出发能到哪些点？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 52 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">15 / 42</tspan></tspan></text>
+  </g>
+  <g id="s14-l" data-pptx-bounds="64 156 560 412">
+    <rect x="64" y="156" width="560" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="156" width="528" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <text x="344" y="188.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#6D28D9" font-weight="bold">Kruskal </tspan><tspan fill="#6D28D9" font-weight="bold">重构树（圈内</tspan><tspan fill="#6D28D9" font-weight="bold"> = </tspan><tspan fill="#6D28D9" font-weight="bold">虚点权值</tspan><tspan fill="#6D28D9" font-weight="bold"> val / </tspan><tspan fill="#6D28D9" font-weight="bold">叶节点号）</tspan></tspan></text>
+    <line x1="327.31992568" y1="254.34486391" x2="260.68007432" y2="311.65513609" fill="none" stroke="#8FA3B8" stroke-width="2.4" stroke-dasharray="6 4" stroke-opacity="1" />
+    <line x1="360.68007432" y1="254.34486391" x2="427.31992568" y2="311.65513609" fill="none" stroke="#8FA3B8" stroke-width="2.4" stroke-dasharray="6 4" stroke-opacity="1" />
+    <line x1="231.41200489" y1="344.04279299" x2="196.58799511" y2="393.95720701" fill="none" stroke="#10B981" stroke-width="3.4" stroke-opacity="1" />
+    <line x1="256.58799511" y1="344.04279299" x2="291.41200489" y2="393.95720701" fill="none" stroke="#10B981" stroke-width="3.4" stroke-opacity="1" />
+    <line x1="172.34002332" y1="430.65596269" x2="145.65997668" y2="473.34403731" fill="none" stroke="#10B981" stroke-width="3.4" stroke-opacity="1" />
+    <line x1="195.65997668" y1="430.65596269" x2="222.34002332" y2="473.34403731" fill="none" stroke="#10B981" stroke-width="3.4" stroke-opacity="1" />
+    <circle cx="344" cy="240" r="19" fill="#F1F5F9" stroke="#64748B" stroke-width="2.2" />
+    <text x="344" y="245.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">3</tspan></tspan></text>
+    <circle cx="244" cy="326" r="19" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="244" y="331.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="244" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">6</tspan></tspan></text>
+    <circle cx="444" cy="326" r="19" fill="#F1F5F9" stroke="#64748B" stroke-width="2.2" />
+    <text x="444" y="331.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="444" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">4</tspan></tspan></text>
+    <circle cx="184" cy="412" r="19" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="184" y="417.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="184" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">10</tspan></tspan></text>
+    <circle cx="304" cy="412" r="19" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="304" y="417.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="304" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">3</tspan></tspan></text>
+    <circle cx="134" cy="492" r="19" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="134" y="497.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="134" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="234" cy="492" r="19" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="234" y="497.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="234" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <text x="344" y="540.58" font-size="14.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#047857" font-weight="bold">绿色子树</tspan><tspan fill="#047857" font-weight="bold"> = </tspan><tspan fill="#047857" font-weight="bold">从点</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="14.3" font-weight="bold">1</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">只走</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="14.3" font-weight="bold">a &gt; 5</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">可到达的全部点</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="14.3" font-weight="bold">{1, 2, 3}</tspan><tspan fill="#047857" font-weight="bold">！</tspan></tspan></text>
+  </g>
+  <g id="s14-r" data-pptx-bounds="652 156 564 412">
+    <rect x="652" y="156" width="564" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="668" y="156" width="532" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="688.5" cy="186.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="688.5" y="192.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.5" dy="0"><tspan fill="#047857" font-weight="bold">跳</tspan></tspan></text>
+    <text x="719" y="194.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="719" dy="0"><tspan fill="#1B3550" font-weight="bold">倍增往上跳到最高满足</tspan><tspan fill="#1B3550" font-weight="bold"> val &gt; p </tspan><tspan fill="#1B3550" font-weight="bold">的祖先！</tspan></tspan></text>
+    <text x="676" y="245.11" font-size="16.6" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="691.8" y="245.11" font-size="16.6" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="691.8" dy="0"><tspan fill="#1B3550">从叶点</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1">1</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">往上倍增：看父虚点</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1">5</tspan><tspan fill="#1B3550">（</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1">val=10 &gt; 5</tspan><tspan fill="#1B3550">）→</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">可跳！</tspan></tspan></text>
+    <text x="676" y="281.71" font-size="16.6" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="691.8" y="281.71" font-size="16.6" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="691.8" dy="0"><tspan fill="#1B3550">再看父虚点</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1">6</tspan><tspan fill="#1B3550">（</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1">val=6 &gt; 5</tspan><tspan fill="#1B3550">）→</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">可跳！</tspan></tspan></text>
+    <text x="676" y="318.31" font-size="16.6" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="691.8" y="318.31" font-size="16.6" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="691.8" dy="0"><tspan fill="#1B3550">再看根虚点</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1">7</tspan><tspan fill="#1B3550">（</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1">val=3 &lt;= 5</tspan><tspan fill="#1B3550">）→</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550" font-weight="bold">停在点</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1" font-weight="bold">6</tspan><tspan fill="#1B3550" font-weight="bold">！</tspan></tspan></text>
+    <text x="676" y="354.91" font-size="16.6" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="691.8" y="354.91" font-size="16.6" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="691.8" dy="0"><tspan fill="#1B3550">最终答案直接返回预处理好的</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1" font-weight="bold">minDis[6]</tspan><tspan fill="#1B3550">（</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1">O(log n)</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">回答！）</tspan></tspan></text>
+    <rect x="702" y="472" width="464" height="40" rx="20" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="934" y="497.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan fill="#047857" font-weight="bold">关键：倍增从高位</tspan><tspan fill="#047857" font-weight="bold"> j = 19 </tspan><tspan fill="#047857" font-weight="bold">往下枚举尝试上跳！</tspan></tspan></text>
+  </g>
+  <g id="s14-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">这就是</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">NOI 2018</tspan><tspan fill="#047857" font-weight="bold">《归程》</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">的全部核心！只需</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="17.5" font-weight="bold">Dijkstra + buildKRT + </tspan><tspan fill="#047857" font-size="17.5" font-weight="bold">倍增</tspan><tspan fill="#047857" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

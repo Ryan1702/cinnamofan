@@ -312,7 +312,7 @@ def slide_01_cover(prs):
     add_rect(s, 774, 396, 406, 94, fill=T.SKY_TINT, border=T.CARD_BORDER, border_w=1.4, radius=14)
     add_text(
         s, 788, 408, 378, 70,
-        "异或消消乐：`a ^ a = 0`，`a ^ 0 = a`\n子集压缩：`mask ∈ [0, 2^{n} - 1]`",
+        "异或消消乐：`a ^ a = 0`，`a ^ 0 = a`\n子集压缩：`mask` 在 `[0, 2^{n} - 1]`",
         size=18.5, color=T.PRIMARY_DARK, bold=True,
         align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.48,
     )
@@ -1317,7 +1317,7 @@ def slide_21_xor_contrib_matrix(prs):
 
     add_callout(
         s, 64, 144, T.CONTENT_W, 66,
-        "经典题：给 `n` 个非负整数 `a[1..n]`（`n ≤ 10^{5}`，`0 ≤ a[i] < 2^{30}`），求无序数对异或之和：**`∑ (a[i] ^ a[j])`（`i < j`）**",
+        "经典题：给 `n` 个非负整数 `a[1..n]`（`n ≤ 10^{5}`，`0 ≤ a[i] < 2^{30}`），求无序数对异或之和：**`sum(a[i] ^ a[j])`（`i < j`）**",
         tone="sky", size=19.0,
     )
 
@@ -1481,8 +1481,8 @@ def slide_22_xor_contrib_pair(prs):
         s, 668, 206, 524, 118,
         ["解法", "时间复杂度", "n = 10^{5} 估算"],
         [
-            ["暴力双循环 (i < j)", "O(n^{2})", "≈ 5×10^{9} (TLE)"],
-            ["按位独立拆贡献", "O(30n)", "≈ 3×10^{6} (AC)"],
+            ["暴力双循环 (i < j)", "O(n^{2})", "约 5×10^{9} (TLE)"],
+            ["按位独立拆贡献", "O(30n)", "约 3×10^{6} (AC)"],
         ],
         col_widths=[184, 128, 212],
         aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
@@ -1958,7 +1958,7 @@ def slide_24_subset_code_1(prs):
         s, 824, 200, 370, 156,
         [
             "数组 **`a[Maxn+5]`**（`Maxn=20`，`100B`）",
-            "`1 << 20 = 1,048,576 ≈ 10^{6}` 个子集。",
+            "`1 << 20 = 1,048,576` 约 `10^{6}` 个子集。",
             "外层 `mask` 从 `0` 遍历到 `2^{n} - 1`。",
         ],
         size=18.5, space_after=10, line_spacing=1.36,
@@ -1969,9 +1969,9 @@ def slide_24_subset_code_1(prs):
         s, 824, 434, 370, 144,
         ["n", "n × 2^{n}", "状态"],
         [
-            ["18", "≈ 4.7 × 10^{6}", "瞬过 AC"],
-            ["20", "≈ 2.1 × 10^{7}", "稳过 AC"],
-            ["25", "≈ 8.4 × 10^{8}", "超时 TLE"],
+            ["18", "约 4.7 × 10^{6}", "瞬过 AC"],
+            ["20", "约 2.1 × 10^{7}", "稳过 AC"],
+            ["25", "约 8.4 × 10^{8}", "超时 TLE"],
         ],
         col_widths=[64, 174, 132],
         aligns=[PP_ALIGN.CENTER, PP_ALIGN.CENTER, PP_ALIGN.CENTER],
@@ -2175,7 +2175,7 @@ def slide_29_summary(prs):
     takeaways = [
         ("01", "补码与四件套", "理解 `-x = ~x + 1`，位运算**一律加括号**。", "sky"),
         ("02", "`lowbit` 与异或", "`x & (-x)` 取最低位 1；前缀异或与按位拆贡献。", "mint"),
-        ("03", "二进制枚举子集", "`mask ∈ [0, 2^{n}-1]`，衔接状压 DP。", "violet"),
+        ("03", "二进制枚举子集", "`mask` 在 `[0, 2^{n}-1]`，衔接状压 DP。", "violet"),
     ]
     for idx, (num, tit, desc, tone) in enumerate(takeaways):
         yy = 212 + idx * 112

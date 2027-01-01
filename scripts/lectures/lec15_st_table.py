@@ -637,7 +637,7 @@ def slide_06_rmq_problem(prs):
     add_badge_title_row(s, 88, 348, 512, "×", "方案 1：每次暴力扫 `[l, r]`", tone="pink", r=18, num_size=18, title_size=22.5)
     add_bullets(s, 92, 404, 504, 118, [
         "单次查询最坏 **`O(n)`**，代码虽短。",
-        "`n × m ≈ 2 × 10^{11}` 次比较，**必 TLE！**",
+        "`n × m` 约 `2 × 10^{11}` 次比较，**必 TLE！**",
     ], size=20, bullet_color=T.TONES["pink"]["strong"], space_after=12)
 
     add_card(s, 656, 326, 560, 212, tone="amber", radius=16, accent_top=T.TONES["amber"]["strong"])
@@ -853,7 +853,7 @@ def slide_11_state_bounds(prs):
 
     add_callout(
         s, 64, 540, 1152, 102,
-        "空间核算：P3865 开 `st[100005][20]` 共约 `2 × 10^{6}` 个 `int` ≈ **`8 MB`**，\n远低于常见 128 MB / 512 MB 内存限制，开多 1~2 层完全没压力！",
+        "空间核算：P3865 开 `st[100005][20]` 共约 `2 × 10^{6}` 个 `int` 约 **`8 MB`**，\n远低于常见 128 MB / 512 MB 内存限制，开多 1~2 层完全没压力！",
         tone="mint", size=20.5,
     )
     add_footer(s, 12, TOTAL, LABEL, size=15)

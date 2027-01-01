@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">02 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">直观类比</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">Boruvka = </tspan><tspan fill="#1B3550" font-weight="bold">群岛“每轮同时建最短跨岛桥”！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 52 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">03 / 42</tspan></tspan></text>
+  </g>
+  <g id="s3-l" data-pptx-bounds="64 156 560 412">
+    <rect x="64" y="156" width="560" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="156" width="528" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <circle cx="100.5" cy="186.5" r="16.5" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="100.5" y="192.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan fill="#BE2E6B" font-weight="bold">痛</tspan></tspan></text>
+    <text x="131" y="194.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">Kruskal </tspan><tspan fill="#1B3550" font-weight="bold">与</tspan><tspan fill="#1B3550" font-weight="bold"> Prim </tspan><tspan fill="#1B3550" font-weight="bold">在隐式完全图面前吃瘪</tspan></tspan></text>
+    <text x="88" y="241.28" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="104" y="241.28" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="496"><tspan x="104" dy="0"><tspan fill="#1B3550">假如题目给你</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">n = 2 </tspan><tspan fill="#2563EB" font-size="16.3">×</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3"> 10</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3" baseline-shift="super">5</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">个点，任意两点</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">(i, j)</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">之间都有</tspan></tspan><tspan x="104" dy="22.8" data-paragraph-join-space="0"><tspan fill="#1B3550">边，边权</tspan><tspan fill="#1B3550"> = </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">a[i] ^ a[j]</tspan><tspan fill="#1B3550">（或</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">|x[i] - x[j]|</tspan><tspan fill="#1B3550">）。</tspan></tspan></text>
+    <text x="88" y="299.24" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="104" y="299.24" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104" dy="0"><tspan fill="#1B3550">总边数高达</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3" font-weight="bold">n(n-1)/2</tspan><tspan fill="#1B3550" font-weight="bold"> ~ </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3" font-weight="bold">2 </tspan><tspan fill="#2563EB" font-size="16.3" font-weight="bold">×</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3" font-weight="bold"> 10</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3" font-weight="bold" baseline-shift="super">10</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <text x="88" y="337.04" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="104" y="337.04" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104" dy="0"><tspan fill="#1B3550">连边表都存不下，</tspan><tspan fill="#1B3550">Kruskal / Prim </tspan><tspan fill="#1B3550" font-weight="bold">直接</tspan><tspan fill="#1B3550" font-weight="bold"> MLE + TLE</tspan><tspan fill="#1B3550" font-weight="bold">！</tspan></tspan></text>
+    <rect x="134" y="476" width="420" height="40" rx="20" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="344" y="501.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#BE2E6B" font-weight="bold">破局：绝不枚举全部边，只查「每个块的最小出边」！</tspan></tspan></text>
+  </g>
+  <g id="s3-r" data-pptx-bounds="652 156 564 412">
+    <rect x="652" y="156" width="564" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="668" y="156" width="532" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="688.5" cy="186.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="688.5" y="192.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.5" dy="0"><tspan fill="#047857" font-weight="bold">巧</tspan></tspan></text>
+    <text x="719" y="194.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="719" dy="0"><tspan fill="#1B3550" font-weight="bold">Boruvka </tspan><tspan fill="#1B3550" font-weight="bold">两步循环（天然并行！）</tspan></tspan></text>
+    <rect x="696" y="250" width="476" height="66" rx="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="934" y="279.175" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan fill="#2563EB" font-weight="bold">① </tspan><tspan fill="#2563EB" font-weight="bold">为每个连通块找最便宜的跨块边</tspan></tspan></text>
+    <text x="934" y="301.45" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan fill="#526A85">用</tspan><tspan fill="#526A85"> Trie / </tspan><tspan fill="#526A85">线段树</tspan><tspan fill="#526A85"> / </tspan><tspan fill="#526A85">排序快速查询</tspan></tspan></text>
+    <line x1="934" y1="318" x2="934" y2="350" fill="none" stroke="#4A90E2" stroke-width="2.6" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="696" y="354" width="476" height="66" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="934" y="383.175" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan fill="#047857" font-weight="bold">② </tspan><tspan fill="#047857" font-weight="bold">并查集批量合并所有选中边</tspan></tspan></text>
+    <text x="934" y="405.45" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan fill="#526A85">连通块数量至少砍半！</tspan></tspan></text>
+    <rect x="718" y="456" width="432" height="74" rx="14" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.4" />
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="730 466 408 54" data-pptx-x="730" data-pptx-y="466" data-pptx-width="408" data-pptx-height="54" id="s3-round-f">
+    <metadata type="application/json">{"latex":"\\mathrm{rounds} \\le \\lceil \\log_2 n \\rceil \\approx 18","display":"block","font_size":20.0,"color":"#047857","align":"center"}</metadata>
+    <text x="934" y="498" font-size="20" text-anchor="middle" fill="#047857">rounds &lt;= ceil(log2 n) ~ 18</text>
+  </g>
+  <g id="s3-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">牢记：</tspan><tspan fill="#047857" font-weight="bold">只要能用数据结构快速查「块外最小边」，</tspan><tspan fill="#047857" font-weight="bold">Boruvka </tspan><tspan fill="#047857" font-weight="bold">就能把</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="17.5" font-weight="bold">O(n</tspan><tspan font-family="Menlo" fill="#047857" font-size="17.5" font-weight="bold" baseline-shift="super">2</tspan><tspan font-family="Menlo" fill="#047857" font-size="17.5" font-weight="bold">)</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">降成</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="17.5" font-weight="bold">O(n log</tspan><tspan font-family="Menlo" fill="#047857" font-size="17.5" font-weight="bold" baseline-shift="super">2</tspan><tspan font-family="Menlo" fill="#047857" font-size="17.5" font-weight="bold"> n)</tspan><tspan fill="#047857" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">02 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">分步演练</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">dfs2 </tspan><tspan fill="#1B3550" font-weight="bold">奇迹：树上的重链与子树在</tspan><tspan fill="#1B3550" font-weight="bold"> dfn </tspan><tspan fill="#1B3550" font-weight="bold">数组里双双连续！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 55 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">07 / 46</tspan></tspan></text>
+  </g>
+  <g id="s7-l" data-pptx-bounds="64 154 492 416">
+    <rect x="64" y="154" width="492" height="416" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="154" width="460" height="4" rx="2" fill="#10B981" stroke="none" />
+    <text x="310" y="182.28" font-size="16.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="310" dy="0"><tspan fill="#047857" font-weight="bold">圆内</tspan><tspan fill="#047857" font-weight="bold"> = </tspan><tspan fill="#2563EB" font-size="16.3" font-weight="bold">节点号</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">·</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">旁标</tspan><tspan fill="#047857" font-weight="bold"> = </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3" font-weight="bold">dfn </tspan><tspan fill="#2563EB" font-size="16.3" font-weight="bold">序号</tspan></tspan></text>
+    <line x1="286.95730012" y1="239.44494677" x2="241.04269988" y2="281.05505323" fill="none" stroke="#4A90E2" stroke-width="4.4" stroke-opacity="1" />
+    <line x1="240.20708401" y1="312.8196332" x2="279.79291599" y2="352.6803668" fill="none" stroke="#4A90E2" stroke-width="4.4" stroke-opacity="1" />
+    <line x1="296" y1="392" x2="296" y2="418.5" fill="none" stroke="#4A90E2" stroke-width="4.4" stroke-opacity="1" />
+    <line x1="296" y1="464.5" x2="296" y2="491" fill="none" stroke="#4A90E2" stroke-width="4.4" stroke-opacity="1" />
+    <line x1="144" y1="392" x2="144" y2="418.5" fill="none" stroke="#10B981" stroke-width="4.2" stroke-opacity="1" />
+    <line x1="432" y1="319.5" x2="432" y2="346" fill="none" stroke="#8B5CF6" stroke-width="4.2" stroke-opacity="1" />
+    <line x1="324.01274533" y1="235.33534403" x2="411.98725467" y2="285.16465597" fill="none" stroke="#8FA3B8" stroke-width="2.2" stroke-dasharray="6 4" stroke-opacity="1" />
+    <line x1="206.95730012" y1="311.94494677" x2="161.04269988" y2="353.55505323" fill="none" stroke="#8FA3B8" stroke-width="2.2" stroke-dasharray="6 4" stroke-opacity="1" />
+    <circle cx="304" cy="224" r="20" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="304" y="230.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="304" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="224" cy="296.5" r="20" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="224" y="302.6875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="224" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">2</tspan></tspan></text>
+    <circle cx="432" cy="296.5" r="20" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="432" y="302.6875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="432" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">3</tspan></tspan></text>
+    <circle cx="144" cy="369" r="20" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="144" y="375.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="144" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">4</tspan></tspan></text>
+    <circle cx="296" cy="369" r="20" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="296" y="375.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="296" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">5</tspan></tspan></text>
+    <circle cx="432" cy="369" r="20" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="432" y="375.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="432" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">6</tspan></tspan></text>
+    <circle cx="144" cy="441.5" r="20" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="144" y="447.6875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="144" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">7</tspan></tspan></text>
+    <circle cx="296" cy="441.5" r="20" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="296" y="447.6875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="296" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">8</tspan></tspan></text>
+    <circle cx="296" cy="514" r="20" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="296" y="520.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="296" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">9</tspan></tspan></text>
+    <text x="328" y="223.9" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="328" dy="0"><tspan fill="#2563EB" font-weight="bold">dfn=1</tspan></tspan></text>
+    <text x="150" y="297.9" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="150" dy="0"><tspan fill="#2563EB" font-weight="bold">dfn=2</tspan></tspan></text>
+    <text x="456" y="297.9" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="456" dy="0"><tspan fill="#6D28D9" font-weight="bold">dfn=8</tspan></tspan></text>
+    <text x="78" y="369.9" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#047857" font-weight="bold">d=6</tspan></tspan></text>
+    <text x="320" y="369.9" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="320" dy="0"><tspan fill="#2563EB" font-weight="bold">dfn=3</tspan></tspan></text>
+    <text x="456" y="369.9" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="456" dy="0"><tspan fill="#6D28D9" font-weight="bold">dfn=9</tspan></tspan></text>
+    <text x="78" y="441.9" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#047857" font-weight="bold">d=7</tspan></tspan></text>
+    <text x="320" y="441.9" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="320" dy="0"><tspan fill="#2563EB" font-weight="bold">dfn=4</tspan></tspan></text>
+    <text x="320" y="515.9" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="320" dy="0"><tspan fill="#2563EB" font-weight="bold">dfn=5</tspan></tspan></text>
+  </g>
+  <g id="s7-r" data-pptx-bounds="578 154 638 416">
+    <rect x="578" y="154" width="638" height="416" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="594" y="154" width="606" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <text x="897" y="189.47" font-size="18.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="897" dy="0"><tspan fill="#2563EB" font-weight="bold">重儿子优先展开后的</tspan><tspan fill="#2563EB" font-weight="bold"> 1D </tspan><tspan fill="#2563EB" font-weight="bold">数组（下标</tspan><tspan fill="#2563EB" font-weight="bold"> = dfn</tspan><tspan fill="#2563EB" font-weight="bold">）</tspan></tspan></text>
+    <text x="637" y="238.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="637" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">1</tspan></tspan></text>
+    <rect x="608" y="248" width="58" height="54" rx="9" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.6" />
+    <text x="637" y="281.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="637" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="702" y="238.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="702" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">2</tspan></tspan></text>
+    <rect x="673" y="248" width="58" height="54" rx="9" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.6" />
+    <text x="702" y="281.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="702" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">2</tspan></tspan></text>
+    <text x="767" y="238.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="767" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">3</tspan></tspan></text>
+    <rect x="738" y="248" width="58" height="54" rx="9" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.6" />
+    <text x="767" y="281.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="767" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">5</tspan></tspan></text>
+    <text x="832" y="238.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="832" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">4</tspan></tspan></text>
+    <rect x="803" y="248" width="58" height="54" rx="9" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.6" />
+    <text x="832" y="281.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="832" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">8</tspan></tspan></text>
+    <text x="897" y="238.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="897" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">5</tspan></tspan></text>
+    <rect x="868" y="248" width="58" height="54" rx="9" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.6" />
+    <text x="897" y="281.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="897" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">9</tspan></tspan></text>
+    <text x="962" y="238.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="962" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">6</tspan></tspan></text>
+    <rect x="933" y="248" width="58" height="54" rx="9" fill="#ECFDF5" stroke="#10B981" stroke-width="1.6" />
+    <text x="962" y="281.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="962" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">4</tspan></tspan></text>
+    <text x="1027" y="238.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1027" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">7</tspan></tspan></text>
+    <rect x="998" y="248" width="58" height="54" rx="9" fill="#ECFDF5" stroke="#10B981" stroke-width="1.6" />
+    <text x="1027" y="281.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1027" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">7</tspan></tspan></text>
+    <text x="1092" y="238.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1092" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">8</tspan></tspan></text>
+    <rect x="1063" y="248" width="58" height="54" rx="9" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.6" />
+    <text x="1092" y="281.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1092" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">3</tspan></tspan></text>
+    <text x="1157" y="238.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1157" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">9</tspan></tspan></text>
+    <rect x="1128" y="248" width="58" height="54" rx="9" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.6" />
+    <text x="1157" y="281.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1157" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">6</tspan></tspan></text>
+    <rect x="606" y="320" width="318" height="10" rx="5" fill="#4A90E2" stroke="none" />
+    <text x="765" y="348.325" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="765" dy="0"><tspan fill="#2563EB" font-weight="bold">重链</tspan><tspan fill="#2563EB" font-weight="bold"> 1</tspan><tspan fill="#2563EB" font-weight="bold">：</tspan><tspan fill="#2563EB" font-weight="bold">[1..5] (top=1)</tspan></tspan></text>
+    <rect x="931" y="320" width="123" height="10" rx="5" fill="#10B981" stroke="none" />
+    <text x="992" y="348.325" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="992" dy="0"><tspan fill="#047857" font-weight="bold">重链</tspan><tspan fill="#047857" font-weight="bold"> 2</tspan><tspan fill="#047857" font-weight="bold">：</tspan><tspan fill="#047857" font-weight="bold">[6..7]</tspan></tspan></text>
+    <rect x="1061" y="320" width="123" height="10" rx="5" fill="#8B5CF6" stroke="none" />
+    <text x="1123" y="348.325" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1123" dy="0"><tspan fill="#6D28D9" font-weight="bold">重链</tspan><tspan fill="#6D28D9" font-weight="bold"> 3</tspan><tspan fill="#6D28D9" font-weight="bold">：</tspan><tspan fill="#6D28D9" font-weight="bold">[8..9]</tspan></tspan></text>
+    <rect x="671" y="382" width="383" height="10" rx="5" fill="#F59E0B" stroke="none" />
+    <text x="862.5" y="410.75" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="862.5" dy="0"><tspan fill="#B45309" font-weight="bold">Subtree(2) = {2,5,8,9,4,7} </tspan><tspan fill="#B45309" font-weight="bold">→</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan fill="#B45309" font-weight="bold">连续区间</tspan><tspan fill="#B45309" font-weight="bold"> [2..7] !</tspan></tspan></text>
+    <rect x="627" y="452" width="540" height="44" rx="22" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="897" y="480.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="897" dy="0"><tspan fill="#047857" font-weight="bold">公式：</tspan><tspan fill="#047857" font-weight="bold">Subtree(x) = [dfn[x], dfn[x] + siz[x] - 1]</tspan></tspan></text>
+    <text x="897" y="527.175" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="897" dy="0"><tspan fill="#526A85" font-weight="bold">1 </tspan><tspan fill="#526A85" font-weight="bold">份</tspan><tspan fill="#526A85" font-weight="bold"> DFS </tspan><tspan fill="#526A85" font-weight="bold">序</tspan><tspan fill="#526A85" font-weight="bold"> </tspan><tspan fill="#526A85" font-weight="bold">→</tspan><tspan fill="#526A85" font-weight="bold"> </tspan><tspan fill="#526A85" font-weight="bold">同时支持</tspan><tspan fill="#526A85" font-weight="bold"> </tspan><tspan fill="#526A85" font-weight="bold">重链路径查询</tspan><tspan fill="#526A85" font-weight="bold"> + </tspan><tspan fill="#526A85" font-weight="bold">子树查询</tspan><tspan fill="#526A85" font-weight="bold">！</tspan></tspan></text>
+  </g>
+  <g id="s7-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">牢记：</tspan><tspan font-family="Menlo" fill="#047857" font-size="17.5" font-weight="bold">dfn</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">的本质是重新给节点编号</tspan><tspan fill="#047857" font-weight="bold">，重链与子树双双变成线段树最爱的连续闭区间！</tspan></tspan></text>
+  </g>
+</svg>

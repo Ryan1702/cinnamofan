@@ -554,7 +554,7 @@ def slide_02_roadmap(prs):
     add_header(s, "01 · 学习地图", "这一讲学完，你能掌握哪四大核心？", kicker_size=18, title_size=38)
 
     cards = [
-        ("01", "图论基础与握手定理", "理解无向/有向/带权图、重边自环、\n连通分量与 `Σ deg = 2m` 证明。", "sky", 64, 152),
+        ("01", "图论基础与握手定理", "理解无向/有向/带权图、重边自环、\n连通分量与 `sum deg = 2m` 证明。", "sky", 64, 152),
         ("02", "三大存图方式大比拼", "手推邻接矩阵、`vector` 邻接表与\n竞赛高频神器 **链式前向星**。", "violet", 656, 152),
         ("03", "图遍历与 P5318 实战", "掌握 `vis[]` 防环 DFS / BFS 遍历，\nAC 洛谷 P5318《查找文献》。", "mint", 64, 358),
         ("04", "二分图判定与 P1330", "吃透奇环等价定理与 DFS/BFS 染色，\n拿下洛谷 P1330《封锁阳光大学》。", "pink", 656, 358),
@@ -765,7 +765,7 @@ def slide_06_degrees(prs):
 
 def slide_07_handshaking_lemma(prs):
     s = add_blank_slide(prs)
-    add_header(s, "02 · 度数与握手定理 (2/2)", "握手定理 `Σ deg = 2m`：为什么总和一定是偶数？", kicker_size=18, title_size=38)
+    add_header(s, "02 · 度数与握手定理 (2/2)", "握手定理 `sum deg = 2m`：为什么总和一定是偶数？", kicker_size=18, title_size=38)
 
     # 左卡：直观证明图
     add_card(s, 64, 152, 560, 386, tone="sky", radius=16, accent_top=T.PRIMARY)
@@ -786,8 +786,8 @@ def slide_07_handshaking_lemma(prs):
     _add_dual_cards(
         s, 656, 152, 560, 386, 20,
         ("1", "两条核心守恒式", [
-            "无向图：**`Σ deg[u] = 2m`**。",
-            "有向图：**`Σ ind[u] = Σ out[u] = m`**。",
+            "无向图：**`sum deg[u] = 2m`**。",
+            "有向图：**`sum ind[u] = sum out[u] = m`**。",
             "（有自环 `(u, u)` 时 `deg[u]` 加 2！）",
         ], "violet"),
         ("2", "竞赛秒杀推论", [
@@ -1702,7 +1702,7 @@ def slide_31_bipartite_def(prs):
 
     add_callout(
         s, 64, 566, 1152, 78,
-        "形式化定义：存在划分 `V = A ∪ B` 且 `A ∩ B = ∅`，使得图上**每条边恰好一端在 `A`、一端在 `B`**！",
+        "形式化定义：存在划分 `V = A 并 B` 且 `A 交 B 为空`，使得图上**每条边恰好一端在 `A`、一端在 `B`**！",
         tone="sky", size=20.5,
     )
     add_footer(s, 31, TOTAL, LABEL, size=15)
@@ -2280,7 +2280,7 @@ def slide_50_summary(prs):
     add_card(s, 64, 152, 560, 412, tone="white", radius=16, accent_top=T.PRIMARY)
     add_text(s, 92, 178, 504, 32, "核心知识卡片速览", size=23, color=T.PRIMARY_DARK, bold=True)
     add_bullets(s, 92, 228, 504, 316, [
-        "**握手定理**：`Σ deg = 2m`；奇度点必偶数个。",
+        "**握手定理**：`sum deg = 2m`；奇度点必偶数个。",
         "**三大存图**：矩阵 / `vector` / 链式前向星。",
         "**前向星**：`to[++cnt]=v; nex[cnt]=head[u];`\n`head[u]=cnt;`（无向图数组开 **`2m`**！）",
         "**防环遍历**：DFS 进门标；BFS **入队标**。",

@@ -411,7 +411,7 @@ def slide_05_tree_check(prs):
     add_header(s, "02 · 概念快检", "树的 3 个高频推论，做题一眼看穿", kicker_size=18, title_size=38)
 
     items = [
-        ("1", "所有节点的度数之和", "每条边连 2 点，贡献 **2 度**。\n因此树的总度数必为：\n**`Σ deg(u) = 2 × (n - 1)`**", "sky", 64),
+        ("1", "所有节点的度数之和", "每条边连 2 点，贡献 **2 度**。\n因此树的总度数必为：\n**`sum deg(u) = 2 × (n - 1)`**", "sky", 64),
         ("2", "有根树为何不用 `vis[]`？", "每个节点有且只有 **1 个父亲**。\n从根向下只走儿子 `lc / rc`，\n**绝对不会回头**，也不会遇到环。", "mint", 456),
         ("3", "无根树 DFS 防回头", "每条无向边存 `u-v` 与 `v-u`。\n遍历邻居时只须加一句拦截：\n**`if (v == fa) continue;`**", "violet", 848),
     ]
@@ -1077,7 +1077,7 @@ def slide_24_general_tree_dfs(prs):
 
 def slide_25_subtree_size(prs):
     s = add_blank_slide(prs)
-    add_header(s, "07 · 子树大小 `sz[]`", "回溯汇总：`sz[u] = 1 + Σ sz[child]`", kicker_size=18, title_size=38)
+    add_header(s, "07 · 子树大小 `sz[]`", "回溯汇总：`sz[u] = 1 + sum sz[child]`", kicker_size=18, title_size=38)
 
     add_card(s, 64, 150, 580, 420, tone="white", radius=16, accent_top=T.TONES["mint"]["strong"])
     gp = {
@@ -1519,7 +1519,7 @@ def slide_34_build_up_code(prs):
         ], "mint"),
         ("2", "内存估算", [
             "`5 × 10^{5} × 20 × 4` 字节",
-            "≈ **`40 MB`**，远低于 `512 MB`！",
+            "约 **`40 MB`**，远低于 `512 MB`！",
         ], "sky"),
     )
 
@@ -1865,7 +1865,7 @@ def slide_46_summary(prs):
     add_bullets(s, 92, 228, 504, 316, [
         "**存储遍历**：`2u/2u+1` vs `lc/rc`；四遍历。",
         "**还原树形**：中序劈左右；前 + 后不唯一。",
-        "**子树大小**：`sz[u] = 1 + Σ sz[v]`（防 `v==f`）。",
+        "**子树大小**：`sz[u] = 1 + sum sz[v]`（防 `v==f`）。",
         "**直径重心**：非负两次 DFS；`maxPart<=n/2`。",
         "**倍增 LCA**：`up[u][k]=up[up[u][k-1]][k-1]`。",
     ], size=19.0, bullet_color=T.PRIMARY, space_after=14, line_spacing=1.34)

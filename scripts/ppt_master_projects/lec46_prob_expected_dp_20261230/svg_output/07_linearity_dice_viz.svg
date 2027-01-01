@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">03 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">线性性图解</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">直观验证：相关变量也能直接拆！</tspan><tspan fill="#1B3550" font-weight="bold">E[X + Y] = E[X] + E[Y]</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 46 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">07 / 40</tspan></tspan></text>
+  </g>
+  <g id="s7v-l" data-pptx-bounds="64 156 560 412">
+    <rect x="64" y="156" width="560" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="156" width="528" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="186.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="192.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan fill="#2563EB" font-weight="bold">例</tspan></tspan></text>
+    <text x="131" y="194.5625" font-size="21.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">抛</tspan><tspan fill="#1B3550" font-weight="bold"> 1 </tspan><tspan fill="#1B3550" font-weight="bold">枚骰子：</tspan><tspan fill="#1B3550" font-weight="bold">X = </tspan><tspan fill="#1B3550" font-weight="bold">点数奇偶，</tspan><tspan fill="#1B3550" font-weight="bold">Y = </tspan><tspan fill="#1B3550" font-weight="bold">点数</tspan><tspan fill="#1B3550" font-weight="bold">&gt;=4</tspan></tspan></text>
+    <rect x="88" y="227" width="512" height="48" fill="#EBF4FF" stroke="none" />
+    <rect x="88" y="227" width="512" height="1.8" fill="#4A90E2" stroke="none" />
+    <rect x="88" y="273.4" width="512" height="1.6" fill="#4A90E2" stroke="none" />
+    <text x="149" y="257" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="149" dy="0"><tspan fill="#2563EB" font-weight="bold">点数</tspan></tspan></text>
+    <text x="242.5" y="257" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="242.5" dy="0"><tspan fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="307.5" y="257" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="307.5" dy="0"><tspan fill="#2563EB" font-weight="bold">2</tspan></tspan></text>
+    <text x="372.5" y="257" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="372.5" dy="0"><tspan fill="#2563EB" font-weight="bold">3</tspan></tspan></text>
+    <text x="437.5" y="257" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="437.5" dy="0"><tspan fill="#2563EB" font-weight="bold">4</tspan></tspan></text>
+    <text x="502.5" y="257" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="502.5" dy="0"><tspan fill="#2563EB" font-weight="bold">5</tspan></tspan></text>
+    <text x="567.5" y="257" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="567.5" dy="0"><tspan fill="#2563EB" font-weight="bold">6</tspan></tspan></text>
+    <rect x="88" y="275" width="512" height="61.33333333" fill="#EBF4FF" stroke="none" />
+    <rect x="88" y="335.33333333" width="512" height="1" fill="#DFECFB" stroke="none" />
+    <text x="149" y="311.96666667" font-size="16.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="149" dy="0"><tspan fill="#2563EB" font-weight="bold">X (</tspan><tspan fill="#2563EB" font-weight="bold">奇数</tspan><tspan fill="#2563EB" font-weight="bold">)</tspan></tspan></text>
+    <text x="242.5" y="311.96666667" font-size="16.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="242.5" dy="0"><tspan fill="#1B3550">1</tspan></tspan></text>
+    <text x="307.5" y="311.96666667" font-size="16.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="307.5" dy="0"><tspan fill="#1B3550">0</tspan></tspan></text>
+    <text x="372.5" y="311.96666667" font-size="16.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="372.5" dy="0"><tspan fill="#1B3550">1</tspan></tspan></text>
+    <text x="437.5" y="311.96666667" font-size="16.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="437.5" dy="0"><tspan fill="#1B3550">0</tspan></tspan></text>
+    <text x="502.5" y="311.96666667" font-size="16.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="502.5" dy="0"><tspan fill="#1B3550">1</tspan></tspan></text>
+    <text x="567.5" y="311.96666667" font-size="16.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="567.5" dy="0"><tspan fill="#1B3550">0</tspan></tspan></text>
+    <rect x="88" y="336.33333333" width="512" height="61.33333333" fill="#ECFDF5" stroke="none" />
+    <rect x="88" y="396.66666667" width="512" height="1" fill="#DFECFB" stroke="none" />
+    <text x="149" y="373.3" font-size="16.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="149" dy="0"><tspan fill="#047857" font-weight="bold">Y (&gt;=4)</tspan></tspan></text>
+    <text x="242.5" y="373.3" font-size="16.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="242.5" dy="0"><tspan fill="#1B3550">0</tspan></tspan></text>
+    <text x="307.5" y="373.3" font-size="16.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="307.5" dy="0"><tspan fill="#1B3550">0</tspan></tspan></text>
+    <text x="372.5" y="373.3" font-size="16.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="372.5" dy="0"><tspan fill="#1B3550">0</tspan></tspan></text>
+    <text x="437.5" y="373.3" font-size="16.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="437.5" dy="0"><tspan fill="#1B3550">1</tspan></tspan></text>
+    <text x="502.5" y="373.3" font-size="16.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="502.5" dy="0"><tspan fill="#1B3550">1</tspan></tspan></text>
+    <text x="567.5" y="373.3" font-size="16.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="567.5" dy="0"><tspan fill="#1B3550">1</tspan></tspan></text>
+    <rect x="88" y="397.66666667" width="512" height="61.33333333" fill="#F5F3FF" stroke="none" />
+    <rect x="88" y="458" width="512" height="1" fill="#DFECFB" stroke="none" />
+    <text x="149" y="434.63333333" font-size="16.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="149" dy="0"><tspan fill="#6D28D9" font-weight="bold">X + Y</tspan></tspan></text>
+    <text x="242.5" y="434.63333333" font-size="16.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="242.5" dy="0"><tspan fill="#1B3550">1</tspan></tspan></text>
+    <text x="307.5" y="434.63333333" font-size="16.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="307.5" dy="0"><tspan fill="#1B3550">0</tspan></tspan></text>
+    <text x="372.5" y="434.63333333" font-size="16.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="372.5" dy="0"><tspan fill="#1B3550">1</tspan></tspan></text>
+    <text x="437.5" y="434.63333333" font-size="16.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="437.5" dy="0"><tspan fill="#1B3550">1</tspan></tspan></text>
+    <text x="502.5" y="434.63333333" font-size="16.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="502.5" dy="0"><tspan fill="#1B3550">2</tspan></tspan></text>
+    <text x="567.5" y="434.63333333" font-size="16.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="567.5" dy="0"><tspan fill="#1B3550">1</tspan></tspan></text>
+    <text x="344" y="510.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#2563EB" font-weight="bold">分别算：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16" font-weight="bold">E[X] = 3/6 = 0.5</tspan><tspan fill="#2563EB" font-weight="bold">，</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16" font-weight="bold">E[Y] = 3/6 = 0.5</tspan></tspan></text>
+  </g>
+  <g id="s7v-r" data-pptx-bounds="652 156 564 412">
+    <rect x="652" y="156" width="564" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="668" y="156" width="532" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="688.5" cy="186.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="688.5" y="192.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.5" dy="0"><tspan fill="#047857" font-weight="bold">神</tspan></tspan></text>
+    <text x="719" y="194.5625" font-size="21.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="719" dy="0"><tspan fill="#1B3550" font-weight="bold">不用管</tspan><tspan fill="#1B3550" font-weight="bold"> X </tspan><tspan fill="#1B3550" font-weight="bold">和</tspan><tspan fill="#1B3550" font-weight="bold"> Y </tspan><tspan fill="#1B3550" font-weight="bold">是否独立！</tspan></tspan></text>
+    <rect x="696" y="238" width="476" height="66" rx="14" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="934" y="267.34" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan fill="#6D28D9" font-weight="bold">直接按结果算：</tspan><tspan fill="#6D28D9" font-weight="bold">E[X + Y]</tspan></tspan></text>
+    <text x="934" y="289.6375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan fill="#526A85">(1+0+1+1+2+1) / 6 = 6 / 6 = 1.0</tspan></tspan></text>
+    <line x1="934" y1="306" x2="934" y2="336" fill="none" stroke="#10B981" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="696" y="338" width="476" height="66" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="934" y="367.34" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan fill="#047857" font-weight="bold">拆开分别算：</tspan><tspan fill="#047857" font-weight="bold">E[X] + E[Y]</tspan></tspan></text>
+    <text x="934" y="389.6375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan fill="#526A85">0.5 + 0.5 = 1.0</tspan><tspan fill="#526A85">（分毫不差！）</tspan></tspan></text>
+    <rect x="696" y="434" width="476" height="96" rx="14" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.4" />
+    <text x="934" y="466.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan fill="#BE2E6B" font-weight="bold">警告：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16" font-weight="bold">E[X </tspan><tspan fill="#2563EB" font-size="16" font-weight="bold">×</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16" font-weight="bold"> Y] = E[X] </tspan><tspan fill="#2563EB" font-size="16" font-weight="bold">×</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16" font-weight="bold"> E[Y]</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">必须独立！</tspan></tspan><tspan x="934" dy="22.77" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan font-family="Menlo" fill="#2563EB" font-size="16" font-weight="bold">E[X + Y] = E[X] + E[Y]</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">永远成立！</tspan></tspan></text>
+  </g>
+  <g id="s7v-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">牢记竞赛第一神技：</tspan><tspan fill="#047857" font-weight="bold">求和期望拆成单个指示变量期望之和，永远不用管它们是否相关！</tspan></tspan></text>
+  </g>
+</svg>

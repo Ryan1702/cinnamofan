@@ -79,6 +79,8 @@ def slide_03_protocol() -> None:
             "③ 评测机根本没收到你的提问，也在**原地傻等你发问**！",
             "→ 双方互相干等直到超时，判 **ILE**（Idleness Limit）！",
         ], size=18.5, bullet_color="#E86CA0", space_after=16)
+        C.add_card_in(g, 88, 458, 512, 86, tone="pink", radius=12)
+        C.add_rich_text_in(g, 108, 458, 472, "本质：操作系统管道默认**行缓冲/全缓冲**，\n不主动 flush，数据根本不会离开你的进程！", size=17.0, bold=True, color="#BE2E6B", align="center", valign="middle", box_h=86, leading=1.38)
     with s.group("s3-r", bounds=Rect(656, 152, 560, 422)) as g:
         by = M.card_with_badge(g, 656, 152, 560, 422, "解", "三种安全刷缓冲写法", tone="mint", accent_top="#10B981")
         C.add_table_in(
@@ -102,7 +104,7 @@ def slide_03_protocol() -> None:
 
 
 def slide_04_adaptive() -> None:
-    s = M.make_slide(4, "02 · 评测机分类", "固定评测机 vs 自适应（Adaptive）评测机")
+    s = M.make_slide(5, "02 · 评测机分类", "固定评测机 vs 自适应（Adaptive）评测机")
     with s.group("s4-cols", bounds=Rect(64, 152, 1152, 316)) as g:
         C.add_card_in(g, 64, 152, 560, 316, tone="white", radius=16, accent_top=C.PRIMARY)
         C.add_chip_in(g, 88, 174, 260, 32, "离线固定评测机（Fixed）", tone="sky", size=16.0)
@@ -124,17 +126,17 @@ def slide_04_adaptive() -> None:
         C.add_card_in(g, 64, 488, 1152, 86, tone="violet", radius=14, accent_left="#8B5CF6")
         C.add_rich_text_in(g, 90, 488, 1100, "破局思维：即使遇到**最狠心的自适应评测机**，只要每次提问都能保证最坏分支把候选空间 `|Ω|` **严格切半**，它也拿你毫无办法！", size=18.5, color=C.TEXT, valign="middle", box_h=86, leading=1.35)
     C.add_callout(s, "s4-call", 64, 598, 1152, 56, "题面若标明「The interactor is adaptive」，先画**决策树**算最坏深度，别赌运气！", tone="violet", size=18.5)
-    M.save_slide(s, 4, "adaptive")
+    M.save_slide(s, 5, "adaptive")
 
 
 def slide_05_info_bound() -> None:
-    s = M.make_slide(5, "02 · 信息论下界", "信息论标尺：至少要问几次才可能猜中答案？")
+    s = M.make_slide(7, "02 · 信息论下界", "信息论标尺：至少要问几次才可能猜中答案？")
     with s.group("s5-top", bounds=Rect(64, 152, 1152, 232)) as g:
         C.add_card_in(g, 64, 152, 1152, 232, tone="white", radius=16, accent_top="#8B5CF6")
         C.add_chip_in(g, 88, 174, 246, 30, "核心定理（香农 / 鸽巢原理）", tone="violet", size=16.0)
         C.add_rich_text_in(g, 88, 224, 1104, "若答案宇宙有 `|Ω|` 种可能，每次提问最多返回 **`K` 种不同结果**，则提问 `Q` 次最多区分 `K^{Q}` 种状态：", size=18.5, color=C.TEXT, leading=1.35)
         C.add_card_in(g, 200, 276, 880, 82, tone="violet", radius=12)
-        C.add_rich_text_in(g, 220, 276, 840, "K^{Q} ≥ |Ω|   →   Q ≥ ceil(log_{K}(|Ω|))", size=24.0, bold=True, color="#6D28D9", latin_font=C.F_CODE, align="center", valign="middle", box_h=82, leading=1.0)
+    C.add_formula(s, "s5-info-f", r"K^Q \ge |\Omega| \implies Q \ge \lceil \log_K |\Omega| \rceil", 220, 282, 840, 70, size=24.0, color="#6D28D9")
     with s.group("s5-tbl", bounds=Rect(64, 404, 1152, 172)) as g:
         C.add_table_in(
             g, 64, 404, 1152, 172,
@@ -150,16 +152,16 @@ def slide_05_info_bound() -> None:
             aligns=["center", "center", "center", "center", "center"],
             row_tones=["sky", "mint", "amber"],
         )
-    C.add_callout(s, "s5-call", 64, 598, 1152, 56, "考场神技：看到题目限制 **`Q ≤ 20` 且 `n ≤ 10^{5}`**（`2^{17} ≈ 1.3×10^{5}`），直接锁死「**二分**」路线！", tone="mint", size=18.5)
-    M.save_slide(s, 5, "info_bound")
+    C.add_callout(s, "s5-call", 64, 598, 1152, 56, "考场神技：看到题目限制 **`Q ≤ 20` 且 `n ≤ 10^{5}`**（`2^{17}` 约 `1.3 × 10^{5}`），直接锁死「**二分**」路线！", tone="mint", size=18.5)
+    M.save_slide(s, 7, "info_bound")
 
 
 def slide_06_guess_stmt() -> None:
-    s = M.make_slide(6, "03 · 母题一图解", "CF《Guess the Number》：1..10^{6} 最多 25 次")
+    s = M.make_slide(9, "03 · 母题一图解", "CF《Guess the Number》：1..10^{6} 最多 25 次")
     with s.group("s6-l", bounds=Rect(64, 152, 560, 422)) as g:
         by = M.card_with_badge(g, 64, 152, 560, 422, "题", "交互协议说明", tone="sky", accent_top=C.PRIMARY)
         C.add_bullets_in(g, 88, by + 10, 512, [
-            "隐藏整数 `x ∈ [1, 10^{6}]`",
+            "隐藏整数 `x` 在区间 `[1, 10^{6}]` 内",
             "输出整数 `g` 后评测机返回 `<`（`x < g`）或 `>=`（`x ≥ g`）",
             "最多提问 **25 次**（二分只需 `20` 次！）",
             "确定答案后输出 **`! x`** 并立即退出",
@@ -173,7 +175,7 @@ def slide_06_guess_stmt() -> None:
         C.add_card_in(g, 680, by + 148, 512, 118, tone="mint", radius=12, accent_left="#10B981")
         C.add_rich_text_in(g, 704, by + 162, 464, "正确：`mid = (l + r + 1) >> 1;`\n当 `l = 4, r = 5` 时 `mid = 5`，无论 `<`（`r=4`）还是 `>=`（`l=5`），区间**严格缩小 1！**", size=17.5, color=C.TEXT, leading=1.35)
     C.add_callout(s, "s6-call", 64, 598, 1152, 56, "口诀：**「`l = mid` 配 `mid = (l + r + 1) >> 1`；`r = mid` 配 `mid = (l + r) >> 1`！」**", tone="amber", size=19.0)
-    M.save_slide(s, 6, "guess_stmt")
+    M.save_slide(s, 9, "guess_stmt")
 
 
 def build_part1() -> None:
@@ -184,15 +186,15 @@ def build_part1() -> None:
     slide_05_info_bound()
     slide_06_guess_stmt()
     M.add_code_slide(
-        7, "03 · 母题一代码 (1/2)", "二分猜数源码：ask() 封装与刷缓冲", "guess_code1",
-        M.GUESS_CODE, "guess_bin.cpp", 1, 12, [3, 5, 8],
+        10, "03 · 母题一代码 (1/2)", "二分猜数源码：ask() 封装与刷缓冲", "guess_code1",
+        M.GUESS_CODE, "guess_bin.cpp", 1, 11, [3, 5, 8],
         "封装 ask() 好习惯", ["把打印、flush、读回写进同一函数", "第 5 行：`endl` 立即刷新输出缓冲区", "把协议字符串转成清晰整数返回值"],
         "为何不写 ios::sync_with_stdio(false)？", "本题最多问 25 次，I/O 耗时不到 0.1ms，保留默认安全同步零隐患！",
         "写交互题第一件事：**永远先把 `ask(...)` 单独封装成纯函数！**", "sky",
     )
     M.add_code_slide(
-        8, "03 · 母题一代码 (2/2)", "二分猜数源码：主循环与实测验收", "guess_code2",
-        M.GUESS_CODE, "guess_bin.cpp", 13, 25, [17, 19, 21, 23],
+        11, "03 · 母题一代码 (2/2)", "二分猜数源码：主循环与实测验收", "guess_code2",
+        M.GUESS_CODE, "guess_bin.cpp", 12, 25, [17, 19, 21, 23],
         "经典左闭合二分", ["第 17 行：`+ 1` 向上取整防死循环", "返回 `-1`（`x < mid`）→ `r = mid - 1`", "第 23 行：输出 `! ` + 答案 + `endl`"],
         "实测验收结果", "管道模拟隐藏数 `73219`：\n**`AC in 20 queries -> 73219`** √\n`-Wall -Wextra -Werror` 零警告！",
         "25 行满分交互模板！接着挑战 CF 1486C2 次大值二分。", "mint",

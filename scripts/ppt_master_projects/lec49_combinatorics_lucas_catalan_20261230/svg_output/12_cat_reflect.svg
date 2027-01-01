@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">03 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">卡特兰数</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">几何神证：网格折线翻折法（</tspan><tspan fill="#1B3550" font-weight="bold">Reflection Principle</tspan><tspan fill="#1B3550" font-weight="bold">）</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 49 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">12 / 41</tspan></tspan></text>
+  </g>
+  <g id="s11-viz" data-pptx-bounds="64 152 620 424">
+    <rect x="64" y="152" width="620" height="424" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="588" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <text x="84" y="188.025" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="84" dy="0"><tspan fill="#2563EB" font-weight="bold">(0,0) </tspan><tspan fill="#2563EB" font-weight="bold">→</tspan><tspan fill="#2563EB" font-weight="bold"> (n,n)</tspan><tspan fill="#2563EB" font-weight="bold">，向右</tspan><tspan fill="#2563EB" font-weight="bold">(+1,0) / </tspan><tspan fill="#2563EB" font-weight="bold">向上</tspan><tspan fill="#2563EB" font-weight="bold">(0,+1)</tspan><tspan fill="#2563EB" font-weight="bold">，禁触</tspan><tspan fill="#2563EB" font-weight="bold"> y = x + 1</tspan></tspan></text>
+    <line x1="148" y1="224" x2="148" y2="524" fill="none" stroke="#DFECFB" stroke-width="1.4" stroke-opacity="1" />
+    <line x1="208" y1="224" x2="208" y2="524" fill="none" stroke="#DFECFB" stroke-width="1.4" stroke-opacity="1" />
+    <line x1="268" y1="224" x2="268" y2="524" fill="none" stroke="#DFECFB" stroke-width="1.4" stroke-opacity="1" />
+    <line x1="328" y1="224" x2="328" y2="524" fill="none" stroke="#DFECFB" stroke-width="1.4" stroke-opacity="1" />
+    <line x1="388" y1="224" x2="388" y2="524" fill="none" stroke="#DFECFB" stroke-width="1.4" stroke-opacity="1" />
+    <line x1="448" y1="224" x2="448" y2="524" fill="none" stroke="#DFECFB" stroke-width="1.4" stroke-opacity="1" />
+    <line x1="148" y1="224" x2="448" y2="224" fill="none" stroke="#DFECFB" stroke-width="1.4" stroke-opacity="1" />
+    <line x1="148" y1="284" x2="448" y2="284" fill="none" stroke="#DFECFB" stroke-width="1.4" stroke-opacity="1" />
+    <line x1="148" y1="344" x2="448" y2="344" fill="none" stroke="#DFECFB" stroke-width="1.4" stroke-opacity="1" />
+    <line x1="148" y1="404" x2="448" y2="404" fill="none" stroke="#DFECFB" stroke-width="1.4" stroke-opacity="1" />
+    <line x1="148" y1="464" x2="448" y2="464" fill="none" stroke="#DFECFB" stroke-width="1.4" stroke-opacity="1" />
+    <line x1="148" y1="524" x2="448" y2="524" fill="none" stroke="#DFECFB" stroke-width="1.4" stroke-opacity="1" />
+    <line x1="148" y1="524" x2="388" y2="284" fill="none" stroke="#4A90E2" stroke-width="2" stroke-dasharray="5 4" stroke-opacity="1" />
+    <line x1="148" y1="464" x2="388" y2="224" fill="none" stroke="#E86CA0" stroke-width="2.5" stroke-opacity="1" />
+    <line x1="148" y1="524" x2="208" y2="524" fill="none" stroke="#E86CA0" stroke-width="3.2" stroke-opacity="1" />
+    <line x1="208" y1="524" x2="208" y2="464" fill="none" stroke="#E86CA0" stroke-width="3.2" stroke-opacity="1" />
+    <line x1="208" y1="464" x2="208" y2="404" fill="none" stroke="#E86CA0" stroke-width="3.2" stroke-opacity="1" />
+    <line x1="208" y1="404" x2="268" y2="404" fill="none" stroke="#F59E0B" stroke-width="2.6" stroke-dasharray="6 4" stroke-opacity="1" />
+    <line x1="268" y1="404" x2="328" y2="404" fill="none" stroke="#F59E0B" stroke-width="2.6" stroke-dasharray="6 4" stroke-opacity="1" />
+    <line x1="328" y1="404" x2="328" y2="344" fill="none" stroke="#F59E0B" stroke-width="2.6" stroke-dasharray="6 4" stroke-opacity="1" />
+    <line x1="328" y1="344" x2="328" y2="284" fill="none" stroke="#F59E0B" stroke-width="2.6" stroke-dasharray="6 4" stroke-opacity="1" />
+    <line x1="328" y1="284" x2="388" y2="284" fill="none" stroke="#F59E0B" stroke-width="2.6" stroke-dasharray="6 4" stroke-opacity="1" />
+    <line x1="208" y1="404" x2="208" y2="344" fill="none" stroke="#10B981" stroke-width="3.2" stroke-opacity="1" />
+    <line x1="208" y1="344" x2="208" y2="284" fill="none" stroke="#10B981" stroke-width="3.2" stroke-opacity="1" />
+    <line x1="208" y1="284" x2="268" y2="284" fill="none" stroke="#10B981" stroke-width="3.2" stroke-opacity="1" />
+    <line x1="268" y1="284" x2="328" y2="284" fill="none" stroke="#10B981" stroke-width="3.2" stroke-opacity="1" />
+    <line x1="328" y1="284" x2="328" y2="224" fill="none" stroke="#10B981" stroke-width="3.2" stroke-opacity="1" />
+    <circle cx="148" cy="524" r="5.5" fill="#4A90E2" stroke="#FFFFFF" stroke-width="1.5" />
+    <circle cx="208" cy="404" r="7" fill="#E86CA0" stroke="#FFFFFF" stroke-width="2" />
+    <circle cx="388" cy="284" r="5.5" fill="#F59E0B" stroke="#FFFFFF" stroke-width="1.5" />
+    <circle cx="328" cy="224" r="5.5" fill="#10B981" stroke="#FFFFFF" stroke-width="1.5" />
+    <rect x="402" y="269" width="88" height="30" rx="15" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="446" y="289.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="446" dy="0"><tspan fill="#2563EB" font-weight="bold">(n, n)</tspan></tspan></text>
+    <rect x="374" y="215" width="124" height="30" rx="15" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="436" y="235.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="436" dy="0"><tspan fill="#047857" font-weight="bold">(n-1, n+1)</tspan></tspan></text>
+    <rect x="78" y="438" width="84" height="28" rx="14" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="120" y="457.0625" font-size="13.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="120" dy="0"><tspan fill="#BE2E6B" font-weight="bold">y=x+1</tspan></tspan></text>
+    <text x="282" y="423.9" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="282" dy="0"><tspan fill="#2563EB" font-weight="bold">y = x</tspan></tspan></text>
+  </g>
+  <g id="s11-rhs" data-pptx-bounds="708 152 508 424">
+    <rect x="708" y="152" width="508" height="424" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="724" y="152" width="476" height="4" rx="2" fill="#10B981" stroke="none" />
+    <text x="734" y="191" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="734" dy="0"><tspan fill="#047857" font-weight="bold">完美的一一双射（</tspan><tspan fill="#047857" font-weight="bold">3 </tspan><tspan fill="#047857" font-weight="bold">句话秒懂）</tspan></tspan></text>
+    <text x="734" y="238.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="734" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="750.1" y="238.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="750.1" dy="0"><tspan fill="#1B3550" font-weight="bold">总路径数</tspan><tspan fill="#1B3550">：共</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">2n</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">步选</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">n</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">步向上</tspan><tspan fill="#1B3550"> = </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5" font-weight="bold">C(2n, n)</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="734" y="274.55" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="734" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="750.1" y="274.55" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="439.9"><tspan x="750.1" dy="0"><tspan fill="#1B3550" font-weight="bold">非法路径</tspan><tspan fill="#1B3550">：必至少</tspan><tspan fill="#1B3550" font-weight="bold">第一次</tspan><tspan fill="#1B3550">触碰红线</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">y = x + 1</tspan><tspan fill="#1B3550">（图</tspan></tspan><tspan x="750.1" dy="23.1" data-paragraph-join-space="0"><tspan fill="#1B3550">中红点）。</tspan></tspan></text>
+    <text x="734" y="331.05" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="734" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="750.1" y="331.05" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="439.9"><tspan x="750.1" dy="0"><tspan fill="#1B3550" font-weight="bold">镜像翻折</tspan><tspan fill="#1B3550">：把红点之后的</tspan><tspan fill="#1B3550" font-weight="bold">尾巴</tspan><tspan fill="#1B3550">（黄虚线）沿</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">y = x + 1</tspan></tspan><tspan x="750.1" dy="23.1" data-paragraph-join-space="1"><tspan fill="#1B3550">翻折（向右与向上互换），终点必精确落到</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5" font-weight="bold">(n - 1, n</tspan></tspan><tspan x="750.1" dy="23.1" data-paragraph-join-space="1"><tspan font-family="Menlo" fill="#2563EB" font-size="16.5" font-weight="bold">+ 1)</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <text x="734" y="410.65" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="734" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="750.1" y="410.65" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="439.9"><tspan x="750.1" dy="0"><tspan fill="#1B3550" font-weight="bold">反过来</tspan><tspan fill="#1B3550">：任何到</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">(n-1, n+1)</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">的路径必穿过红线，</tspan></tspan><tspan x="750.1" dy="23.1" data-paragraph-join-space="0"><tspan fill="#1B3550">翻回即得非法路径！</tspan></tspan></text>
+    <rect x="734" y="476" width="456" height="78" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.4" />
+    <text x="962" y="506.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="962" dy="0"><tspan fill="#047857" font-weight="bold">非法数</tspan><tspan fill="#047857" font-weight="bold"> = </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5" font-weight="bold">C(2n, n + 1) = C(2n, n - 1)</tspan></tspan><tspan x="962" dy="22.95" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#047857" font-weight="bold">合法数</tspan><tspan fill="#047857" font-weight="bold"> = </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5" font-weight="bold">C(2n, n) - C(2n, n - 1)</tspan><tspan fill="#047857" font-weight="bold">！</tspan></tspan></text>
+  </g>
+  <g id="s11-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="629.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">验证</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="18" font-weight="bold">n = 4</tspan><tspan fill="#047857" font-weight="bold">：</tspan><tspan font-family="Menlo" fill="#047857" font-size="18" font-weight="bold">C(8, 4) - C(8, 3) = 70 - 56 = 14</tspan><tspan fill="#047857" font-weight="bold">，与卡特兰表</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="18" font-weight="bold">C</tspan><tspan font-family="Menlo" fill="#047857" font-size="18" font-weight="bold" baseline-shift="sub">4</tspan><tspan font-family="Menlo" fill="#047857" font-size="18" font-weight="bold"> = 14</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">分毫不差！</tspan></tspan></text>
+  </g>
+</svg>

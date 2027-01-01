@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#F59E0B" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">03 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">进阶技巧</tspan></tspan></text>
+    <text x="64" y="99.5" font-size="36" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">不可交换信息（染色</tspan><tspan fill="#1B3550" font-weight="bold"> / </tspan><tspan fill="#1B3550" font-weight="bold">矩阵）：</tspan><tspan fill="#1B3550" font-weight="bold">resX </tspan><tspan fill="#1B3550" font-weight="bold">与</tspan><tspan fill="#1B3550" font-weight="bold"> resY </tspan><tspan fill="#1B3550" font-weight="bold">分治拼接！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 55 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">15 / 46</tspan></tspan></text>
+  </g>
+  <g id="s15-l" data-pptx-bounds="64 156 616 412">
+    <rect x="64" y="156" width="616" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="156" width="584" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="100.5" cy="186.5" r="16.5" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="100.5" y="192.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan fill="#6D28D9" font-weight="bold">图</tspan></tspan></text>
+    <text x="131" y="194.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">分开积攒</tspan><tspan fill="#1B3550" font-weight="bold"> x </tspan><tspan fill="#1B3550" font-weight="bold">侧与</tspan><tspan fill="#1B3550" font-weight="bold"> y </tspan><tspan fill="#1B3550" font-weight="bold">侧，绝不能乱</tspan><tspan fill="#1B3550" font-weight="bold"> swap</tspan><tspan fill="#1B3550" font-weight="bold">！</tspan></tspan></text>
+    <line x1="193.31280471" y1="420.03079294" x2="227.35899411" y2="368.96150883" fill="none" stroke="#4A90E2" stroke-width="4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="263.2" y1="329.6" x2="348" y2="266" fill="none" stroke="#4A90E2" stroke-width="4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="550.68719529" y1="420.03079294" x2="516.64100589" y2="368.96150883" fill="none" stroke="#F59E0B" stroke-width="4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <line x1="480.8" y1="329.6" x2="396" y2="266" fill="none" stroke="#F59E0B" stroke-width="4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <circle cx="180" cy="440" r="21" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="180" y="446.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="180" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">x</tspan></tspan></text>
+    <circle cx="244" cy="344" r="21" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="244" y="350.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="244" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">u</tspan></tspan></text>
+    <circle cx="372" cy="248" r="21" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="372" y="254.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="372" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">L</tspan></tspan></text>
+    <circle cx="500" cy="344" r="21" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="500" y="350.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="500" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">v</tspan></tspan></text>
+    <circle cx="564" cy="440" r="21" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="564" y="446.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="564" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">y</tspan></tspan></text>
+    <rect x="92" y="352" width="128" height="28" rx="14" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="156" y="371.0625" font-size="13.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="156" dy="0"><tspan fill="#2563EB" font-weight="bold">resX </tspan><tspan fill="#2563EB" font-weight="bold">向上积攒</tspan></tspan></text>
+    <rect x="524" y="352" width="128" height="28" rx="14" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.2" />
+    <text x="588" y="371.0625" font-size="13.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="588" dy="0"><tspan fill="#B45309" font-weight="bold">resY </tspan><tspan fill="#B45309" font-weight="bold">向上积攒</tspan></tspan></text>
+    <rect x="132" y="467" width="480" height="42" rx="21" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="372" y="493.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="372" dy="0"><tspan fill="#047857" font-weight="bold">最终合并顺序：</tspan><tspan fill="#047857" font-weight="bold">reverse(resX) + mid(x..y) + resY</tspan></tspan></text>
+  </g>
+  <g id="s15-r" data-pptx-bounds="704 156 512 412">
+    <rect x="704" y="156" width="512" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="720" y="156" width="480" height="4" rx="2" fill="#F59E0B" stroke="none" />
+    <circle cx="740.5" cy="186.5" r="16.5" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
+    <text x="740.5" y="192.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="740.5" dy="0"><tspan fill="#B45309" font-weight="bold">例</tspan></tspan></text>
+    <text x="771" y="194.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="771" dy="0"><tspan fill="#1B3550" font-weight="bold">洛谷</tspan><tspan fill="#1B3550" font-weight="bold"> P2486</tspan><tspan fill="#1B3550" font-weight="bold">《染色》接缝去重</tspan></tspan></text>
+    <text x="728" y="236.94" font-size="16.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="728" dy="0"><tspan font-family="Menlo" fill="#F59E0B" font-weight="bold">•</tspan></tspan></text>
+    <text x="743.6" y="236.94" font-size="16.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="448.4"><tspan x="743.6" dy="0"><tspan fill="#1B3550">每个线段树节点维护</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.9" font-weight="bold">lc</tspan><tspan fill="#1B3550" font-weight="bold">（左端色）</tspan><tspan fill="#1B3550">、</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.9" font-weight="bold">rc</tspan><tspan fill="#1B3550" font-weight="bold">（右端色）</tspan><tspan fill="#1B3550">、</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.9" font-weight="bold">cnt</tspan></tspan><tspan x="743.6" dy="22.3" data-paragraph-join-space="0"><tspan fill="#1B3550" font-weight="bold">（颜色段数）</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="728" y="293.92" font-size="16.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="728" dy="0"><tspan font-family="Menlo" fill="#F59E0B" font-weight="bold">•</tspan></tspan></text>
+    <text x="743.6" y="293.92" font-size="16.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="448.4"><tspan x="743.6" dy="0"><tspan fill="#1B3550">合并相邻两段</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.9">A + B</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">时：如果</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.9" font-weight="bold">A.rc == B.lc</tspan><tspan fill="#1B3550">，</tspan></tspan><tspan x="743.6" dy="22.3" data-paragraph-join-space="0"><tspan fill="#1B3550">中间接缝合并，</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.9">cnt = A.cnt + B.cnt - 1</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <text x="728" y="350.9" font-size="16.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="728" dy="0"><tspan font-family="Menlo" fill="#F59E0B" font-weight="bold">•</tspan></tspan></text>
+    <text x="743.6" y="350.9" font-size="16.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="448.4"><tspan x="743.6" dy="0"><tspan fill="#1B3550">向上跳链头时，记录上一条链头颜色</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.9">lastX</tspan><tspan fill="#1B3550"> / </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.9">lastY</tspan><tspan fill="#1B3550">；</tspan></tspan><tspan x="743.6" dy="22.3" data-paragraph-join-space="0"><tspan fill="#1B3550">若</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.9" font-weight="bold">lastX == cur.rc</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">则总段数减</tspan><tspan fill="#1B3550"> 1</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <rect x="753" y="486" width="64" height="44" rx="9" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.6" />
+    <text x="785" y="514" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="785" dy="0"><tspan fill="#BE2E6B" font-weight="bold">红</tspan></tspan></text>
+    <rect x="823" y="486" width="64" height="44" rx="9" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.6" />
+    <text x="855" y="514" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="855" dy="0"><tspan fill="#BE2E6B" font-weight="bold">红</tspan></tspan></text>
+    <rect x="893" y="486" width="64" height="44" rx="9" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.6" />
+    <text x="925" y="514" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="925" dy="0"><tspan fill="#2563EB" font-weight="bold">蓝</tspan></tspan></text>
+    <rect x="963" y="486" width="64" height="44" rx="9" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.6" />
+    <text x="995" y="514" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="995" dy="0"><tspan fill="#2563EB" font-weight="bold">蓝</tspan></tspan></text>
+    <rect x="1033" y="486" width="64" height="44" rx="9" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.6" />
+    <text x="1065" y="514" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1065" dy="0"><tspan fill="#2563EB" font-weight="bold">蓝</tspan></tspan></text>
+    <rect x="1103" y="486" width="64" height="44" rx="9" fill="#ECFDF5" stroke="#10B981" stroke-width="1.6" />
+    <text x="1135" y="514" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1135" dy="0"><tspan fill="#047857" font-weight="bold">绿</tspan></tspan></text>
+    <text x="960" y="548.41" font-size="14.6" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="960" dy="0"><tspan fill="#B45309" font-weight="bold">接缝同色（红</tspan><tspan fill="#B45309" font-weight="bold">=</tspan><tspan fill="#B45309" font-weight="bold">红</tspan><tspan fill="#B45309" font-weight="bold"> / </tspan><tspan fill="#B45309" font-weight="bold">蓝</tspan><tspan fill="#B45309" font-weight="bold">=</tspan><tspan fill="#B45309" font-weight="bold">蓝）→</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan fill="#B45309" font-weight="bold">合并为</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan fill="#B45309" font-weight="bold">3 </tspan><tspan fill="#B45309" font-weight="bold">段</tspan><tspan fill="#B45309" font-weight="bold">！</tspan></tspan></text>
+  </g>
+  <g id="s15-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">记住：只多维护</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#6D28D9" font-size="17.5" font-weight="bold">resX / resY</tspan><tspan fill="#6D28D9" font-weight="bold">（或</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#6D28D9" font-size="17.5" font-weight="bold">lastX / lastY</tspan><tspan fill="#6D28D9" font-weight="bold">），就能让</tspan><tspan fill="#6D28D9" font-weight="bold"> HLD </tspan><tspan fill="#6D28D9" font-weight="bold">通杀染色、字符串拼接与动态</tspan><tspan fill="#6D28D9" font-weight="bold"> DP</tspan><tspan fill="#6D28D9" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

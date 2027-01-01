@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">02 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">重链剖分</tspan><tspan fill="#2563EB" font-weight="bold"> HLD</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">跳链代码与决策流程图：谁的链头更深，就跳谁！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 55 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">11 / 46</tspan></tspan></text>
+  </g>
+  <g id="s11-l" data-pptx-bounds="64 156 616 412">
+    <rect x="64" y="156" width="616" height="329" rx="12" fill="#F3F8FF" stroke="#CCE0F7" stroke-width="1.4" />
+    <rect x="64" y="156" width="616" height="34" rx="12" fill="#E5F0FD" stroke="none" />
+    <rect x="64" y="178" width="616" height="12" fill="#E5F0FD" stroke="none" />
+    <rect x="64" y="190" width="616" height="1.2" fill="#CCE0F7" stroke="none" />
+    <circle cx="86" cy="173" r="5.2" fill="#F497BE" stroke="none" />
+    <circle cx="104" cy="173" r="5.2" fill="#FCD34D" stroke="none" />
+    <circle cx="122" cy="173" r="5.2" fill="#6EE7B7" stroke="none" />
+    <text x="664" y="178.8125" font-size="15.5" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="664" dy="0"><tspan font-family="Menlo" fill="#526A85">hld_jump.cpp</tspan></tspan></text>
+    <text x="82" y="218.8" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="82" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">while</tspan><tspan font-family="Menlo" fill="#1B3550"> (</tspan><tspan font-family="Menlo" fill="#1B3550">top</tspan><tspan font-family="Menlo" fill="#1B3550">[</tspan><tspan font-family="Menlo" fill="#1B3550">x</tspan><tspan font-family="Menlo" fill="#1B3550">] != </tspan><tspan font-family="Menlo" fill="#1B3550">top</tspan><tspan font-family="Menlo" fill="#1B3550">[</tspan><tspan font-family="Menlo" fill="#1B3550">y</tspan><tspan font-family="Menlo" fill="#1B3550">])</tspan></tspan></text>
+    <text x="82" y="243.8" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="82" dy="0"><tspan font-family="Menlo" fill="#1B3550">{</tspan></tspan></text>
+    <rect x="70" y="251.09" width="604" height="25" rx="5" fill="#DCEBFF" stroke="none" />
+    <rect x="70" y="253.09" width="3.5" height="21" rx="1.5" fill="#4A90E2" stroke="none" />
+    <text x="82" y="268.8" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="82" dy="0"><tspan font-family="Menlo" fill="#1B3550">    </tspan><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">if</tspan><tspan font-family="Menlo" fill="#1B3550"> (</tspan><tspan font-family="Menlo" fill="#1B3550">dep</tspan><tspan font-family="Menlo" fill="#1B3550">[</tspan><tspan font-family="Menlo" fill="#1B3550">top</tspan><tspan font-family="Menlo" fill="#1B3550">[</tspan><tspan font-family="Menlo" fill="#1B3550">x</tspan><tspan font-family="Menlo" fill="#1B3550">]] &lt; </tspan><tspan font-family="Menlo" fill="#1B3550">dep</tspan><tspan font-family="Menlo" fill="#1B3550">[</tspan><tspan font-family="Menlo" fill="#1B3550">top</tspan><tspan font-family="Menlo" fill="#1B3550">[</tspan><tspan font-family="Menlo" fill="#1B3550">y</tspan><tspan font-family="Menlo" fill="#1B3550">]])</tspan></tspan></text>
+    <text x="82" y="293.8" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="82" dy="0"><tspan font-family="Menlo" fill="#1B3550">        </tspan><tspan font-family="Menlo" fill="#1B3550">swap</tspan><tspan font-family="Menlo" fill="#1B3550">(</tspan><tspan font-family="Menlo" fill="#1B3550">x</tspan><tspan font-family="Menlo" fill="#1B3550">, </tspan><tspan font-family="Menlo" fill="#1B3550">y</tspan><tspan font-family="Menlo" fill="#1B3550">);</tspan></tspan></text>
+    <text x="122.45776" y="318.6125" font-size="16.3" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="122.45776" dy="0"><tspan font-family="Menlo" fill="#0F766E">    // </tspan><tspan fill="#0F766E">处理重链段</tspan><tspan font-family="Menlo" fill="#0F766E"> [dfn[top[x]], dfn[x]]</tspan></tspan></text>
+    <rect x="70" y="326.09" width="604" height="25" rx="5" fill="#DCEBFF" stroke="none" />
+    <rect x="70" y="328.09" width="3.5" height="21" rx="1.5" fill="#4A90E2" stroke="none" />
+    <text x="82" y="343.8" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="82" dy="0"><tspan font-family="Menlo" fill="#1B3550">    </tspan><tspan font-family="Menlo" fill="#1B3550">update</tspan><tspan font-family="Menlo" fill="#1B3550">(</tspan><tspan font-family="Menlo" fill="#BE2E6B">1</tspan><tspan font-family="Menlo" fill="#1B3550">, </tspan><tspan font-family="Menlo" fill="#1B3550">dfn</tspan><tspan font-family="Menlo" fill="#1B3550">[</tspan><tspan font-family="Menlo" fill="#1B3550">top</tspan><tspan font-family="Menlo" fill="#1B3550">[</tspan><tspan font-family="Menlo" fill="#1B3550">x</tspan><tspan font-family="Menlo" fill="#1B3550">]], </tspan><tspan font-family="Menlo" fill="#1B3550">dfn</tspan><tspan font-family="Menlo" fill="#1B3550">[</tspan><tspan font-family="Menlo" fill="#1B3550">x</tspan><tspan font-family="Menlo" fill="#1B3550">], </tspan><tspan font-family="Menlo" fill="#1B3550">v</tspan><tspan font-family="Menlo" fill="#1B3550">);</tspan></tspan></text>
+    <rect x="70" y="351.09" width="604" height="25" rx="5" fill="#DCEBFF" stroke="none" />
+    <rect x="70" y="353.09" width="3.5" height="21" rx="1.5" fill="#4A90E2" stroke="none" />
+    <text x="82" y="368.8" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="82" dy="0"><tspan font-family="Menlo" fill="#1B3550">    </tspan><tspan font-family="Menlo" fill="#1B3550">x</tspan><tspan font-family="Menlo" fill="#1B3550"> = </tspan><tspan font-family="Menlo" fill="#1B3550">fa</tspan><tspan font-family="Menlo" fill="#1B3550">[</tspan><tspan font-family="Menlo" fill="#1B3550">top</tspan><tspan font-family="Menlo" fill="#1B3550">[</tspan><tspan font-family="Menlo" fill="#1B3550">x</tspan><tspan font-family="Menlo" fill="#1B3550">]];</tspan></tspan></text>
+    <text x="82" y="393.8" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="82" dy="0"><tspan font-family="Menlo" fill="#1B3550">}</tspan></tspan></text>
+    <text x="82" y="418.8" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="82" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">if</tspan><tspan font-family="Menlo" fill="#1B3550"> (</tspan><tspan font-family="Menlo" fill="#1B3550">dep</tspan><tspan font-family="Menlo" fill="#1B3550">[</tspan><tspan font-family="Menlo" fill="#1B3550">x</tspan><tspan font-family="Menlo" fill="#1B3550">] &gt; </tspan><tspan font-family="Menlo" fill="#1B3550">dep</tspan><tspan font-family="Menlo" fill="#1B3550">[</tspan><tspan font-family="Menlo" fill="#1B3550">y</tspan><tspan font-family="Menlo" fill="#1B3550">])</tspan></tspan></text>
+    <text x="82" y="443.8" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="82" dy="0"><tspan font-family="Menlo" fill="#1B3550">    </tspan><tspan font-family="Menlo" fill="#1B3550">swap</tspan><tspan font-family="Menlo" fill="#1B3550">(</tspan><tspan font-family="Menlo" fill="#1B3550">x</tspan><tspan font-family="Menlo" fill="#1B3550">, </tspan><tspan font-family="Menlo" fill="#1B3550">y</tspan><tspan font-family="Menlo" fill="#1B3550">);</tspan></tspan></text>
+    <rect x="70" y="451.09" width="604" height="25" rx="5" fill="#DCEBFF" stroke="none" />
+    <rect x="70" y="453.09" width="3.5" height="21" rx="1.5" fill="#4A90E2" stroke="none" />
+    <text x="82" y="468.8" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#1A1917"><tspan x="82" dy="0"><tspan font-family="Menlo" fill="#1B3550">update</tspan><tspan font-family="Menlo" fill="#1B3550">(</tspan><tspan font-family="Menlo" fill="#BE2E6B">1</tspan><tspan font-family="Menlo" fill="#1B3550">, </tspan><tspan font-family="Menlo" fill="#1B3550">dfn</tspan><tspan font-family="Menlo" fill="#1B3550">[</tspan><tspan font-family="Menlo" fill="#1B3550">x</tspan><tspan font-family="Menlo" fill="#1B3550">], </tspan><tspan font-family="Menlo" fill="#1B3550">dfn</tspan><tspan font-family="Menlo" fill="#1B3550">[</tspan><tspan font-family="Menlo" fill="#1B3550">y</tspan><tspan font-family="Menlo" fill="#1B3550">], </tspan><tspan font-family="Menlo" fill="#1B3550">v</tspan><tspan font-family="Menlo" fill="#1B3550">);</tspan></tspan></text>
+  </g>
+  <g id="s11-r" data-pptx-bounds="704 156 512 412">
+    <rect x="704" y="156" width="512" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="720" y="156" width="480" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <text x="960" y="187.725" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="960" dy="0"><tspan fill="#2563EB" font-weight="bold">四步循环状态机</tspan></tspan></text>
+    <rect x="756" y="210" width="408" height="60" rx="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="960" y="236.625" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="960" dy="0"><tspan fill="#2563EB" font-weight="bold">① </tspan><tspan fill="#2563EB" font-weight="bold">判同链：</tspan><tspan fill="#2563EB" font-weight="bold">top[x] != top[y] ?</tspan></tspan></text>
+    <text x="960" y="256.875" font-size="13.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="960" dy="0"><tspan fill="#526A85">不同链就必须继续换乘</tspan></tspan></text>
+    <line x1="960" y1="272" x2="960" y2="294" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="756" y="296" width="408" height="60" rx="14" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
+    <text x="960" y="322.625" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="960" dy="0"><tspan fill="#B45309" font-weight="bold">② </tspan><tspan fill="#B45309" font-weight="bold">保证</tspan><tspan fill="#B45309" font-weight="bold"> x </tspan><tspan fill="#B45309" font-weight="bold">链头更深</tspan></tspan></text>
+    <text x="960" y="342.875" font-size="13.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="960" dy="0"><tspan fill="#526A85">比</tspan><tspan fill="#526A85"> dep[top[x]] </tspan><tspan fill="#526A85">与</tspan><tspan fill="#526A85"> dep[top[y]]</tspan></tspan></text>
+    <line x1="960" y1="358" x2="960" y2="380" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="756" y="382" width="408" height="60" rx="14" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="960" y="408.625" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="960" dy="0"><tspan fill="#6D28D9" font-weight="bold">③ </tspan><tspan fill="#6D28D9" font-weight="bold">维护</tspan><tspan fill="#6D28D9" font-weight="bold"> [dfn[top[x]], dfn[x]]</tspan></tspan></text>
+    <text x="960" y="428.875" font-size="13.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="960" dy="0"><tspan fill="#526A85">再执行</tspan><tspan fill="#526A85"> x = fa[top[x]] </tspan><tspan fill="#526A85">上跳</tspan></tspan></text>
+    <line x1="960" y1="444" x2="960" y2="466" fill="none" stroke="#10B981" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <rect x="756" y="468" width="408" height="60" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="960" y="494.625" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="960" dy="0"><tspan fill="#047857" font-weight="bold">④ </tspan><tspan fill="#047857" font-weight="bold">同链收尾</tspan><tspan fill="#047857" font-weight="bold"> [dfn[x], dfn[y]]</tspan></tspan></text>
+    <text x="960" y="514.875" font-size="13.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="960" dy="0"><tspan fill="#526A85">按</tspan><tspan fill="#526A85"> dep[x] &lt;= dep[y] </tspan><tspan fill="#526A85">排序</tspan></tspan></text>
+  </g>
+  <g id="s11-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#F59E0B" stroke="none" />
+    <text x="642" y="629.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#B45309" font-weight="bold">牢记：</tspan><tspan fill="#B45309" font-weight="bold">while </tspan><tspan fill="#B45309" font-weight="bold">内比</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#B45309" font-size="18" font-weight="bold">dep[top]</tspan><tspan fill="#B45309" font-weight="bold">，</tspan><tspan fill="#B45309" font-weight="bold">while </tspan><tspan fill="#B45309" font-weight="bold">外同链收尾比</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#B45309" font-size="18" font-weight="bold">dep</tspan><tspan fill="#B45309" font-weight="bold">——这两处绝对不能混！</tspan></tspan></text>
+  </g>
+</svg>

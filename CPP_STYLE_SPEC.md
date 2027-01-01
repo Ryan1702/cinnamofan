@@ -345,7 +345,7 @@ int main()
 
 ---
 
-## 10. 十条严格红线（出现任意一条即判违规）
+## 10. 十一条严格红线（出现任意一条即判违规）
 
 | # | 禁止写法（红线） | 必须改为 |
 | :---: | --- | --- |
@@ -359,10 +359,11 @@ int main()
 | 8 | 硬编码魔法数 `int a[100005];` | `#define Maxn 100000` + `int a[Maxn + 5];` |
 | 9 | 全局命名 `find`、`next`、`fmin`、`fmax`、`y1`、`hash` | `Find`、`nex`/`nx`、`dpMin`/`dpMax`、`yy1`、`hs` |
 | 10 | `main()` 末尾省略 `return 0;` | 显式写出 `return 0;` |
+| 11 | **任何形式的代码压行**：单行函数（`int findFa(int x) { while (...) ...; return x; }`）、同行多语句（`u = findFa(u); v = findFa(v);`）、`if/else/while/for` 与语句体挤在同一行（`if (u == v) return;`） | 一条语句独占一行，Allman 多行展开；PPT 展示代码宁可拆页也不压行，单页代码框严格控制 `<= 16` 行 |
 
 ---
 
-## 11. AI 输出前 10 项自检清单与编译验收
+## 11. AI 输出前 11 项自检清单与编译验收
 
 每次输出 C++ 代码前必须逐条核对：
 - [ ] 是否使用 `#include <bits/stdc++.h>` + `#define Maxn ...` + `using namespace std;` + `typedef long long ll;`？
@@ -372,6 +373,7 @@ int main()
 - [ ] 是否所有变量/数组/函数名贴合第 4 节词典，且零 `std` 撞名？
 - [ ] 是否无 `endl`、无解绑后混用 `cin`/`scanf`？
 - [ ] 是否零 lambda、零结构化绑定、零过度炫技语法？
+- [ ] 是否 **零代码压行**（无单行函数、无同行多语句、无 `if/else/while/for` 同行语句体；PPT 单页代码框 `<= 16` 行）？
 - [ ] 循环增量是否统一使用 `i++` / `j++`？
 - [ ] `main()` 末尾是否显式写了 `return 0;`？
 - [ ] 是否经过 `g++ -std=c++17 -O2 -Wall -Wextra` 严格编译且 **0 警告、0 错误**并通过样例与边界测试？

@@ -1,6 +1,6 @@
 # 课程 PPT 课件
 
-全新重制的 **CinnamoFan · C++ 算法竞赛课程** 配套课件（目前已上线 **55 讲，共 2,265 页**，含先导篇 `Pre-01`–`Pre-05` 与正课 `01`–`50`），统一采用天空浅蓝白主题、统一眉注角标、macOS 零回落双字体（`Hiragino Sans GB` + `Menlo`）、Vim `=` 规范排版与通过 C++17 零警告编译验证的完整代码。
+全新重制的 **CinnamoFan · C++ 算法竞赛课程** 配套课件（目前已上线 **60 讲，共 2,424 页**，含先导篇 `Pre-01`–`Pre-05` 与正课 `01`–`55`），统一采用天空浅蓝白主题、统一眉注角标、macOS 零回落双字体（`Hiragino Sans GB` + `Menlo`）、Vim `=` 规范排版与通过 C++17 零警告编译验证的完整代码。
 
 !!! tip "浏览与下载说明"
     每讲均同时提供两种格式：点击 **在线浏览** 可直接在新标签页打开高清矢量 PDF（无需下载，支持翻页与选中复制代码）；点击 **PPTX** 可下载可编辑源文件，用于课堂放映或二次修改。
@@ -99,3 +99,13 @@
 | 第 48 讲 | 数位 DP 与状态记忆化模板 | 36 页 | 洛谷 P2602《数字计数》、P2657《windy 数》、P4124《手机号码》 | [:material-file-pdf-box: 在线浏览](48-数位DP与状态记忆化模板.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](48-数位DP与状态记忆化模板.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
 | 第 49 讲 | Lucas 定理、卡特兰与斯特林数 | 37 页 | 洛谷 P3807《Lucas 模板》、P1641《生成字符串》、二类斯特林容斥 | [:material-file-pdf-box: 在线浏览](49-Lucas定理、卡特兰与斯特林数.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](49-Lucas定理、卡特兰与斯特林数.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
 | 第 50 讲 | 贡献法、等价转化与正难则反 | 40 页 | 洛谷 P1197《星球大战》、CF 817D《Imbalanced Array》、CF 1486D《Max Median》 | [:material-file-pdf-box: 在线浏览](50-贡献法、等价转化与正难则反.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](50-贡献法、等价转化与正难则反.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+
+## 模块八：省选与 ICPC 区域赛金奖武器库（第 51–55 讲）
+
+| 讲次 | 主题 | 页数 | 配套例题 / 核心实战 | 在线浏览 / 下载 |
+| :---: | :--- | :---: | :--- | :---: |
+| 第 51 讲 | 可撤销并查集与离线线段树分治 | 33 页 | 洛谷 P5787《二分图 / 线段树分治》、P5227《连通图》 | [:material-file-pdf-box: 在线浏览](51-可撤销并查集与离线线段树分治.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](51-可撤销并查集与离线线段树分治.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 52 讲 | Boruvka 算法与 MST 高级变形 | 30 页 | CF 888G《Xor-MST》、洛谷 P4768《归程》重构树核心模型 | [:material-file-pdf-box: 在线浏览](52-Boruvka算法与MST高级变形.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](52-Boruvka算法与MST高级变形.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 53 讲 | 强连通分量（Tarjan SCC）与缩点 DAG | 30 页 | 洛谷 P3387《【模板】缩点》、P2341《受欢迎的牛 G》 | [:material-file-pdf-box: 在线浏览](53-强连通分量与缩点DAG.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](53-强连通分量与缩点DAG.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 54 讲 | 割点、割边、双连通分量与 2-SAT | 34 页 | 洛谷 P3388《割点》、P8436《边双连通分量》、P4782《2-SAT》 | [:material-file-pdf-box: 在线浏览](54-割点、割边、双连通分量与2-SAT.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](54-割点、割边、双连通分量与2-SAT.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 55 讲 | 树链剖分（HLD）与 DSU on Tree | 32 页 | 洛谷 P3384《【模板】重链剖分》、CF 600E《Lomsat gelral》 | [:material-file-pdf-box: 在线浏览](55-树链剖分与DSUonTree.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](55-树链剖分与DSUonTree.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |

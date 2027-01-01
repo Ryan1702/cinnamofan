@@ -86,12 +86,18 @@ def _slide_03_fubini() -> None:
     with s.group("s3-rhs", bounds=Rect(688, 152, 528, 424)) as g:
         C.add_card_in(g, 688, 152, 528, 424, tone="white", radius=16, accent_top=C.TONES["mint"]["strong"])
         C.add_rich_text_in(g, 714, 174, 476, "交换求和顺序（Fubini 原理）", size=21.0, bold=True, color=C.TONES["mint"]["text"], leading=1.0)
-        M.pill_tag(g, 952, 250, 464, 50, "Σ (S) Σ (e 含于 S) w(e) = Σ (e) w(e) × count(e)", tone="mint", size=16.2)
-        C.add_bullets_in(g, 714, 304, 476, [
-            "**本质**：同一张表格里的 1，先按行相加和先按列相加，**总和永远绝对相等！**",
-            "**为什么能降维？**：区间有 `O(n^{2})` 个，而元素只有 **`n` 个**！",
-            "**套路**：只要总分是“若干局部对象之和”，就立刻反问：“**第 `e` 个对象能躺进多少个区间里？**”",
+        C.add_card_in(g, 712, 212, 480, 86, tone="mint", radius=14)
+        C.add_bullets_in(g, 714, 316, 476, [
+            "**本质**：同一张表格里的 1，先按行加与先按列加，**总和永远相等！**",
+            "**降维原因**：区间有 `O(n^{2})` 个，而元素只有 **`n` 个**！",
+            "**套路**：反问“**第 `e` 个对象能躺进多少个区间里？**”",
         ], size=17.4, bullet_color=C.TONES["mint"]["strong"], space_after=14)
+    C.add_formula(
+        s, "s3-fubini-f",
+        r"\sum_{S} \sum_{e \in S} w(e) = \sum_{e} w(e) \cdot \mathrm{cnt}(e)",
+        720, 220, 464, 70, size=19.8, color=C.TONES["mint"]["text"], align="center",
+        preview_text="sum_S sum_{e in S} w(e) = sum_e w(e) * cnt(e)",
+    )
     C.add_callout(s, "s3-call", 64, 594, 1152, 58, "别盯着“**每个区间里有什么**”，倒过来问“**每个元素能统治多少个区间**”——这就是拆贡献！", tone="mint", size=18.5)
     M.save_slide(s, 3, "fubini")
 
@@ -121,11 +127,11 @@ def _slide_05_cf817d_stmt() -> None:
         by = M.card_with_badge(g, 64, 152, 580, 424, "题", "题目描述", tone="sky", accent_top=C.PRIMARY)
         C.add_bullets_in(g, 88, by + 10, 532, [
             "给定长度 `n` 的数组 `a[1..n]`（`n <= 10^{6}, a[i] <= 10^{6}`）。",
-            "求**所有非空连续子数组** `a[l..r]` 的极差总和：\n`Σ (1 <= l <= r <= n) (max(a[l..r]) - min(a[l..r]))`。",
+            "求**所有非空连续子数组** `a[l..r]` 的极差总和。",
             "提示：答案最大约 `5 × 10^{17}`，**必须用 `long long`！**",
         ], size=18.0, space_after=16)
         C.add_card_in(g, 88, 434, 532, 118, tone="mint", radius=12)
-        C.add_rich_text_in(g, 110, 452, 488, "**第一步线性拆开（不需独立！）**\n`Σ (max - min)` = **`Σ max(a[l..r])  -  Σ min(a[l..r])`**！\n分别独立计算最大值贡献与最小值贡献再相减。", size=17.0, bold=True, color=C.TONES["mint"]["text"], leading=1.38)
+        C.add_rich_text_in(g, 110, 444, 488, "**第一步线性拆开（分别独立计算再相减！）**", size=17.0, bold=True, color=C.TONES["mint"]["text"], leading=1.0)
 
     with s.group("s5-r", bounds=Rect(668, 152, 548, 424)) as g:
         C.add_card_in(g, 668, 152, 548, 424, tone="white", radius=16, accent_top=C.TONES["violet"]["strong"])
@@ -145,7 +151,13 @@ def _slide_05_cf817d_stmt() -> None:
             aligns=["center", "center", "center", "center"],
             row_tones=["white", "sky", "sky", "sky", "mint"],
         )
-        C.add_rich_text_in(g, 694, 462, 496, "看第 2 个元素 **`4`**：左边选法 `2`（l∈{1,2}），右边选法 `2`（r∈{2,3}）→ 作为 max 出现 **`2 × 2 = 4`** 次，单独贡献 `4 × 4 = 16`！", size=16.5, color=C.TEXT_SUB, leading=1.38)
+        C.add_rich_text_in(g, 694, 462, 496, "看第 2 个元素 **`4`**：左边选法 `2`（l = 1, 2），右边选法 `2`（r = 2, 3）→ 作为 max 出现 **`2 × 2 = 4`** 次，单独贡献 `4 × 4 = 16`！", size=16.5, color=C.TEXT_SUB, leading=1.38)
+    C.add_formula(
+        s, "s5-range-f",
+        r"\sum_{l \le r} \bigl(\max a[l..r] - \min a[l..r]\bigr)",
+        98, 466, 512, 74, size=20.0, color=C.TONES["mint"]["text"], align="center",
+        preview_text="sum (max - min) = sum max - sum min",
+    )
     C.add_callout(s, "s5-call", 64, 594, 1152, 58, "核心公式：元素 `a[i]` 的最大贡献 = **`a[i] × (i - L[i]) × (R[i] - i)`**（单调栈 `O(n)` 求 `L, R`！）。", tone="sky", size=18.0)
     M.save_slide(s, 5, "cf817d_stmt")
 
@@ -209,7 +221,7 @@ def _slide_07_tie_break() -> None:
 def _slide_08_cf817d_c1() -> None:
     M.add_code_slide(
         8, "03 · 母题一：CF 817D", "CF 817D 完整代码：sumMax 单调栈（续 1/2）", "cf817d_c1_p1",
-        M.CF817D_CODE, "cf817d.cpp", 1, 14, [11, 13],
+        M.CF817D_CODE, "cf817d.cpp", 1, 15, [11, 13],
         "核心要点",
         [
             "求 `L[i]` 时弹出 `<= a[i]`（找**严格大于**）。",
@@ -223,7 +235,7 @@ def _slide_08_cf817d_c1() -> None:
     )
     M.add_code_slide(
         9, "03 · 母题一：CF 817D", "CF 817D 完整代码：sumMax 单调栈（续 2/2）", "cf817d_c1_p2",
-        M.CF817D_CODE, "cf817d.cpp", 15, 28, [19, 21, 26],
+        M.CF817D_CODE, "cf817d.cpp", 16, 28, [19, 21, 26],
         "核心要点",
         [
             "求 `L[i]` 时弹出 `<= a[i]`（找**严格大于**）。",
@@ -254,7 +266,7 @@ def _slide_09_cf817d_c2() -> None:
     )
     M.add_code_slide(
         11, "03 · 母题一：CF 817D", "CF 817D 完整代码：sumMin 与主函数（续 2/3）", "cf817d_c2_p2",
-        M.CF817D_CODE, "cf817d.cpp", 40, 50, [42, 49],
+        M.CF817D_CODE, "cf817d.cpp", 40, 51, [42, 49],
         "核心要点",
         [
             "`sumMin()` 完全对称：左 `>=`，右 `>`。",
@@ -268,7 +280,7 @@ def _slide_09_cf817d_c2() -> None:
     )
     M.add_code_slide(
         12, "03 · 母题一：CF 817D", "CF 817D 完整代码：sumMin 与主函数（续 3/3）", "cf817d_c2_p3",
-        M.CF817D_CODE, "cf817d.cpp", 51, 61, [59],
+        M.CF817D_CODE, "cf817d.cpp", 52, 61, [59],
         "核心要点",
         [
             "`sumMin()` 完全对称：左 `>=`，右 `>`。",
@@ -309,7 +321,7 @@ def _slide_11_bitwise() -> None:
     s = M.make_slide(14, "04 · 正难则反", "按位拆贡献：彻底消灭 XOR / AND / OR 的耦合")
     with s.group("s14-l", bounds=Rect(64, 152, 560, 424)) as g:
         by = M.card_with_badge(g, 64, 152, 560, 424, "位", "经典模板：所有数对 XOR 之和", tone="violet", accent_top=C.TONES["violet"]["strong"])
-        C.add_rich_text_in(g, 88, by + 6, 512, "求 `Σ (1 <= i < j <= n) (a[i] ^ a[j])`（`n <= 10^{5}`）", size=18.0, bold=True, color=C.TEXT, leading=1.2)
+        C.add_rich_text_in(g, 88, by + 6, 512, "求所有点对 `(i < j)` 的 `a[i] ^ a[j]` 总和（`n <= 10^{5}`）", size=18.0, bold=True, color=C.TEXT, leading=1.2)
         C.add_bullets_in(g, 88, by + 60, 512, [
             "位运算**不同比特之间绝对互不进位**！",
             "枚举第 `k = 0..30` 位：统计有多少个数第 `k` 位为 `1`（记 **`c1`**），为 `0`（记 **`c0 = n - c1`**）。",
@@ -350,11 +362,11 @@ def _slide_12_contrib_wrap() -> None:
     cw, gap = 368.0, 24.0
     for idx, (num, ttl, tn, body) in enumerate(steps):
         x = 64.0 + idx * (cw + gap)
-        with s.group(f"s15-s{idx}", bounds=Rect(x, 168, cw, 316)) as g:
-            by = M.card_with_badge(g, x, 168, cw, 316, num, ttl, tone=tn, accent_top=C.TONES[tn]["strong"], title_size=21.0)
-            C.add_rich_text_in(g, x + 22, by + 20, cw - 44, body, size=18.0, color=C.TEXT, leading=1.48)
+        with s.group(f"s15-s{idx}", bounds=Rect(x, 212, cw, 224)) as g:
+            by = M.card_with_badge(g, x, 212, cw, 224, num, ttl, tone=tn, accent_top=C.TONES[tn]["strong"], title_size=21.0)
+            C.add_rich_text_in(g, x + 22, by + 16, cw - 44, body, size=18.2, color=C.TEXT, leading=1.46)
             if idx < 2:
-                C.add_arrow_in(g, x + cw + 2, 326, x + cw + gap - 2, 326, color=C.PRIMARY, width=2.6)
+                C.add_arrow_in(g, x + cw + 2, 324, x + cw + gap - 2, 324, color=C.PRIMARY, width=2.6)
     with s.group("s15-mid", bounds=Rect(64, 504, 1152, 72)) as g:
         C.add_card_in(g, 64, 504, 1152, 72, tone="violet", radius=14, accent_left=C.TONES["violet"]["strong"])
         C.add_rich_text_in(g, 92, 504, 1096, "下半程预告：当“时间方向”或“值域形态”卡死我们时，祭出 **时间倒流（P1197）** 与 **值域 0/1 化（CF 1486D）**！", size=18.0, bold=True, color=C.TONES["violet"]["text"], valign="middle", box_h=72, leading=1.0)

@@ -12,6 +12,7 @@ from pptx.oxml import parse_xml
 from pptx.oxml.ns import nsdecls, qn
 from ppt_kit import theme as T
 from ppt_kit.components import (
+    add_formula,
     add_array_strip,
     add_arrow,
     add_badge_title_row,
@@ -760,7 +761,7 @@ def slide_08_sieve_idea(prs):
     add_badge_title_row(s, 90, 180, 508, "!", "痛点：重复调用 `isPrime(x)`", tone="pink", r=19, num_size=17, title_size=23)
     add_bullets(s, 90, 232, 508, 178, [
         "若要判断 `1..10^{6}` 每个数是不是素数：",
-        "总运算量 ≈ `10^{6} × √(10^{6}) =` **`10^{9}`**！",
+        "总运算量约 `10^{6} × √(10^{6}) =` **`10^{9}`**！",
         "1 秒时限内极易 **TLE 超时**。",
     ], size=20, bullet_color=T.TONES["pink"]["strong"], space_after=12)
 
@@ -874,10 +875,10 @@ def slide_11_eratos_complexity(prs):
     ], size=19.5, bullet_color=T.TONES["pink"]["strong"], space_after=12)
 
     add_card(s, 656, 152, 560, 274, tone="sky", radius=16, accent_top=T.PRIMARY)
-    add_badge_title_row(s, 682, 178, 508, "∑", "总操作数为什么是 `O(n log log n)`？", tone="sky", r=19, num_size=17, title_size=22.5)
+    add_badge_title_row(s, 682, 178, 508, "式", "总操作数为什么是 `O(n log log n)`？", tone="sky", r=19, num_size=17, title_size=22.5)
     add_bullets(s, 682, 232, 508, 172, [
         "每个素数 `p` 约标记 `n / p` 次。",
-        "总次数 ≈ `n × (1/2 + 1/3 + 1/5 + ...)`。",
+        "总次数约 `n × (1/2 + 1/3 + 1/5 + ...)`。",
         "素数倒数和增长极慢，约 **`log log n`**！",
     ], size=19.5, bullet_color=T.PRIMARY, space_after=12)
 
@@ -885,7 +886,7 @@ def slide_11_eratos_complexity(prs):
     add_text(s, 94, 480, 1092, 32, "`n = 10^{8}` 时，多出来的重复标记会拖慢缓存与运行时间", size=21.5, color=T.TONES["amber"]["text"], bold=True)
     add_text(
         s, 94, 526, 1092, 92,
-        "虽然 `log log(10^{8}) ≈ 2.9` 看着不大，但在竞赛 `1s` 时限和 `10^{8}` 规模下，\n我们更想追求一个**理论最优、每个合数只被筛掉唯一一次**的严格线性算法 —— **欧拉线性筛**！",
+        "虽然 `log log(10^{8})` 约 `2.9` 看着不大，但在竞赛 `1s` 时限和 `10^{8}` 规模下，\n我们更想追求一个**理论最优、每个合数只被筛掉唯一一次**的严格线性算法 —— **欧拉线性筛**！",
         size=19.5, color=T.TEXT_SUB, line_spacing=1.45,
     )
     add_footer(s, 12, TOTAL, LABEL, size=15)
@@ -1273,10 +1274,10 @@ def slide_18_p3383_intro(prs):
     add_card(s, 656, 154, 560, 386, tone="amber", radius=16, accent_top=T.TONES["amber"]["strong"])
     add_badge_title_row(s, 680, 180, 512, "2", "精算内存账本（防 MLE！）", tone="amber", r=19, num_size=17, title_size=23)
     add_bullets(s, 682, 236, 508, 280, [
-        "`bool vis[10^{8} + 5]` ≈ **`100 MB`**（若用 `int` 需 400 MB 险爆！）。",
+        "`bool vis[10^{8} + 5]` 约 **`100 MB`**（若用 `int` 需 400 MB 险爆！）。",
         "`10^{8}` 内素数共 **`5,761,455` 个**。",
-        "`int primes[6000005]` ≈ **`24 MB`**！",
-        "总内存 ≈ `124 MB`，远低于 `512 MB`。",
+        "`int primes[6000005]` 约 **`24 MB`**！",
+        "总内存约 `124 MB`，远低于 `512 MB`。",
     ], size=19.5, bullet_color=T.TONES["amber"]["strong"], space_after=12)
 
     add_callout(s, 64, 568, 1152, 74, "速度账本：`q ≤ 10^{6}` 务必写 **`ios::sync_with_stdio(false); cin.tie(0);`** 且输出用 **`'\\n'`**！", tone="mint", size=20.5)
@@ -1616,11 +1617,11 @@ def slide_26_divisor_count_sum(prs):
 
     add_card(s, 64, 260, 560, 286, tone="white", radius=16, accent_top=T.TONES["mint"]["strong"])
     add_badge_title_row(s, 88, 284, 512, "1", "约数个数定理", tone="mint", r=19, num_size=17, title_size=23)
-    add_rect(s, 90, 342, 508, 58, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["border"], radius=10)
-    add_text(
-        s, 98, 346, 492, 50,
-        "`d(n) = ∏(c_{i}+1) = (c1+1)(c2+1)...(ck+1)`",
-        size=18.5, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+    add_rect(s, 90, 336, 508, 70, fill=T.TONES["mint"]["fill"], border=T.TONES["mint"]["border"], radius=10)
+    add_formula(
+        s, 98, 338, 492, 66,
+        r"d(n) = \prod_{i=1}^{k} (c_i + 1)",
+        size=21.0, color=T.TONES["mint"]["text"], preview_text="d(n) = prod (c_i + 1)",
     )
     add_bullets(s, 90, 418, 508, 114, [
         "组合原理：每个质因子 `p_{i}` 可取 **`0..c_{i}`** 次。",
@@ -1629,11 +1630,11 @@ def slide_26_divisor_count_sum(prs):
 
     add_card(s, 656, 260, 560, 286, tone="white", radius=16, accent_top=T.TONES["violet"]["strong"])
     add_badge_title_row(s, 680, 284, 512, "2", "约数和公式", tone="violet", r=19, num_size=17, title_size=23)
-    add_rect(s, 682, 342, 508, 58, fill=T.TONES["violet"]["fill"], border=T.TONES["violet"]["border"], radius=10)
-    add_text(
-        s, 690, 346, 492, 50,
-        "`σ(n) = ∏(1 + p + p^{2} + ... + p^{c})`（逐个素数幂 `p^{c}`）",
-        size=18.0, color=T.TONES["violet"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
+    add_rect(s, 682, 336, 508, 70, fill=T.TONES["violet"]["fill"], border=T.TONES["violet"]["border"], radius=10)
+    add_formula(
+        s, 690, 338, 492, 66,
+        r"\sigma(n) = \prod_{i=1}^{k} (1 + p_i + \dots + p_i^{c_i})",
+        size=19.5, color=T.TONES["violet"]["text"], preview_text="sigma(n) = prod (1 + p_i + ... + p_i^c_i)",
     )
     add_bullets(s, 682, 418, 508, 114, [
         "分配律展开后，每一项恰好对应**唯一一个约数**！",
@@ -1650,7 +1651,7 @@ def slide_27_divisor_formula_trace(prs):
 
     add_table(
         s, 64, 158, 1152, 338,
-        headers=["`n`", "质因数分解", "约数个数 `∏(c_{i} + 1)`", "约数和 `∏(1 + ... + p^{c})`"],
+        headers=["`n`", "质因数分解", "约数个数 `连乘 (c_{i} + 1)`", "约数和 `连乘 (1 + ... + p^{c})`"],
         rows=[
             ["`12`", "`2^{2} × 3^{1}`", "`(2+1)(1+1) = 6`", "`(1+2+4)(1+3) = 7×4 = 28`"],
             ["`36`", "`2^{2} × 3^{2}`", "`(2+1)(2+1) = 9`", "`(1+2+4)(1+3+9) = 7×13 = 91`"],
@@ -1786,7 +1787,7 @@ def slide_31_euclid_complexity(prs):
     add_text(s, 94, 490, 1092, 34, "跑得有多快？最坏情况是相邻斐波那契数！", size=22, color=T.TONES["amber"]["text"], bold=True)
     add_text(
         s, 94, 536, 1092, 82,
-        "即使 `a, b ≤ 10^{18}`（`long long` 极限），最多也只要约 **`2 × log_{2}(10^{18}) ≈ 120` 步**！\n比试除法快了整整十亿倍 —— 写进程序里几乎等同于 `O(1)` 瞬间返回！",
+        "即使 `a, b ≤ 10^{18}`（`long long` 极限），最多也只要约 **`2 × log_{2}(10^{18})` 约 `120` 步**！\n比试除法快了整整十亿倍 —— 写进程序里几乎等同于 `O(1)` 瞬间返回！",
         size=19.5, color=T.TEXT, line_spacing=1.42,
     )
     add_footer(s, 35, TOTAL, LABEL, size=15)
@@ -2128,7 +2129,7 @@ def slide_39_congruence_rules(prs):
     add_card(s, 64, 152, 1152, 86, tone="sky", radius=14, accent_left=T.PRIMARY)
     add_text(
         s, 96, 166, 1088, 58,
-        "**定义**：若 `a` 和 `b` 除以正整数 `m` 的余数相同，记作 **`a ≡ b (mod m)`**（等价于 `m` 整除 `a - b`）。",
+        "**定义**：若 `a` 和 `b` 除以正整数 `m` 的余数相同，记作 **`a mod m = b mod m`**（等价于 `m` 整除 `a - b`）。",
         size=21, color=T.PRIMARY_DARK, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE,
     )
 
@@ -2149,7 +2150,7 @@ def slide_39_congruence_rules(prs):
 
     add_callout(
         s, 64, 566, 1152, 74,
-        "日常直觉：12 小时制时钟就是 **`mod 12`** —— `10 点 + 5 小时 ≡ 3 点 (mod 12)`！",
+        "日常直觉：12 小时制时钟就是 **`mod 12`** —— `10 点 + 5 小时` 同余 `3 点 (mod 12)`！",
         tone="sky", size=20.5,
     )
     add_footer(s, 44, TOTAL, LABEL, size=15)
@@ -2179,7 +2180,7 @@ def slide_40_congruence_no_div(prs):
     add_text(s, 96, 502, 1088, 34, "那模意义下的除法到底怎么算？—— 预告第 29 讲「乘法逆元」！", size=22.5, color=T.TONES["violet"]["text"], bold=True)
     add_text(
         s, 96, 548, 1088, 72,
-        "除以 `b` 等价于乘上 `b` 的**乘法逆元** `b^{-1}`（满足 `b × b^{-1} ≡ 1 (mod m)`）！\n例如 `mod 7` 下 `2 × 4 = 8 ≡ 1`，所以 **`10 / 2 ≡ 10 × 4 = 40 ≡ 5 (mod 7)`**，完美对齐！",
+        "除以 `b` 等价于乘上 `b` 的**乘法逆元** `b^{-1}`（满足 `b × b^{-1} mod m = 1`）！\n例如 `mod 7` 下 `2 × 4 = 8 mod 7 = 1`，所以 **`10 / 2` 同余 `10 × 4 = 40` 同余 `5 (mod 7)`**，完美对齐！",
         size=19.5, color=T.TEXT, line_spacing=1.38,
     )
     add_footer(s, 45, TOTAL, LABEL, size=15)

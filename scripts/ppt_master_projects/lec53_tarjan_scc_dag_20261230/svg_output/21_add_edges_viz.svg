@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">07 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">经典结论图解</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">最少加几条边把</tspan><tspan fill="#1B3550" font-weight="bold"> DAG </tspan><tspan fill="#1B3550" font-weight="bold">变成强连通？（</tspan><tspan fill="#1B3550" font-weight="bold">max(in0, out0)</tspan><tspan fill="#1B3550" font-weight="bold">）</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 53 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">21 / 40</tspan></tspan></text>
+  </g>
+  <g id="s21-l" data-pptx-bounds="64 166 560 384">
+    <rect x="64" y="166" width="560" height="384" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="166" width="528" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="100.5" cy="196.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="100.5" y="202.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan fill="#047857" font-weight="bold">图</tspan></tspan></text>
+    <text x="131" y="204.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">把每个汇点连回一个源点形成大闭环！</tspan></tspan></text>
+    <line x1="220" y1="286" x2="463" y2="286" fill="none" stroke="#4A90E2" stroke-width="3" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <path fill="none" stroke="#4A90E2" stroke-width="3" marker-end="url(#marker-1)" d="M 215.6 299.8 Q 329.9 380.3 463.3 399.8" />
+    <line x1="218.64304335" y1="411.95566388" x2="316.63965595" y2="446.38690614" fill="none" stroke="#4A90E2" stroke-width="3" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="469.70618601" y1="294.88739882" x2="223.30992214" y2="393.11293645" fill="none" stroke="#10B981" stroke-width="3.4" stroke-dasharray="6 4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <path fill="none" stroke="#10B981" stroke-width="3.4" stroke-dasharray="6 4" marker-end="url(#marker-2)" d="M 472.4 390.2 Q 358.1 309.7 225.1 290.3" />
+    <line x1="328.24116881" y1="437.89863985" x2="215.30456821" y2="308.17416619" fill="none" stroke="#10B981" stroke-width="3.4" stroke-dasharray="6 4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <circle cx="196" cy="286" r="21" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="196" y="292.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="196" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="196" cy="404" r="21" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="196" y="410.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="196" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">2</tspan></tspan></text>
+    <circle cx="492" cy="286" r="21" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="492" y="292.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="492" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">3</tspan></tspan></text>
+    <circle cx="492" cy="404" r="21" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="492" y="410.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="492" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">4</tspan></tspan></text>
+    <circle cx="344" cy="456" r="21" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="344" y="462.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">5</tspan></tspan></text>
+    <text x="344" y="514.58" font-size="14.8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#526A85" font-weight="bold">底色：蓝</tspan><tspan fill="#526A85" font-weight="bold">=</tspan><tspan fill="#526A85" font-weight="bold">零入度源点</tspan><tspan fill="#526A85" font-weight="bold">(</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="14.3" font-weight="bold">in0=2</tspan><tspan fill="#526A85" font-weight="bold">) </tspan><tspan fill="#526A85" font-weight="bold">·</tspan><tspan fill="#526A85" font-weight="bold"> </tspan><tspan fill="#526A85" font-weight="bold">橙</tspan><tspan fill="#526A85" font-weight="bold">=</tspan><tspan fill="#526A85" font-weight="bold">零出度汇点</tspan><tspan fill="#526A85" font-weight="bold">(</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="14.3" font-weight="bold">out0=3</tspan><tspan fill="#526A85" font-weight="bold">)</tspan></tspan></text>
+  </g>
+  <g id="s21-r" data-pptx-bounds="652 166 564 384">
+    <rect x="652" y="166" width="564" height="384" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="668" y="166" width="532" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="688.5" cy="196.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="688.5" y="202.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.5" dy="0"><tspan fill="#2563EB" font-weight="bold">证</tspan></tspan></text>
+    <text x="719" y="204.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="719" dy="0"><tspan fill="#1B3550" font-weight="bold">上下界夹逼一步证明</tspan></tspan></text>
+    <text x="676" y="251.11" font-size="16.6" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="691.8" y="251.11" font-size="16.6" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="500.2"><tspan x="691.8" dy="0"><tspan fill="#1B3550">每个零入度源点至少需</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550" font-weight="bold">1 </tspan><tspan fill="#1B3550" font-weight="bold">条新入边</tspan><tspan fill="#1B3550">；每个零出度汇点至少需</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550" font-weight="bold">1 </tspan><tspan fill="#1B3550" font-weight="bold">条</tspan></tspan><tspan x="691.8" dy="22.6" data-paragraph-join-space="0"><tspan fill="#1B3550" font-weight="bold">新出边</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="676" y="308.63" font-size="16.6" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="691.8" y="308.63" font-size="16.6" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="691.8" dy="0"><tspan fill="#1B3550">因此下界至少为</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1">max(in0, out0)</tspan><tspan fill="#1B3550">（</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1">sccCnt &gt;= 2</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">时）。</tspan></tspan></text>
+    <text x="676" y="346.23" font-size="16.6" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="691.8" y="346.23" font-size="16.6" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="691.8" dy="0"><tspan fill="#1B3550">把</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1">T[i]</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">交叉连回</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.1">S[i]</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">可恰好达到该下界！</tspan></tspan></text>
+    <rect x="696" y="434" width="476" height="102" rx="14" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.4" />
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="708 437 452 96" data-pptx-x="708" data-pptx-y="437" data-pptx-width="452" data-pptx-height="96" id="s21-dag-f">
+    <metadata type="application/json">{"latex":"\\mathrm{ans} = \\begin{cases} 0 &amp; (\\mathrm{sccCnt} = 1) \\\\ \\max(\\mathrm{in}_0,\\; \\mathrm{out}_0) &amp; (\\mathrm{sccCnt} \\ge 2) \\end{cases}","display":"block","font_size":17.2,"color":"#047857","align":"center"}</metadata>
+    <text x="934" y="489.3" font-size="17.2" text-anchor="middle" fill="#047857">ans = 0 (sccCnt=1) else max(in0, out0)</text>
+  </g>
+  <g id="s21-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">经典原题：洛谷</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">P2746</tspan><tspan fill="#047857" font-weight="bold">《校园网</tspan><tspan fill="#047857" font-weight="bold"> Network of Schools</tspan><tspan fill="#047857" font-weight="bold">》</tspan><tspan fill="#047857" font-weight="bold">，第一问输出</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="17.5" font-weight="bold">in0</tspan><tspan fill="#047857" font-weight="bold">，第二问输出本公式！</tspan></tspan></text>
+  </g>
+</svg>

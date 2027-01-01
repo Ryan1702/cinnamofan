@@ -76,7 +76,7 @@ def slide_02_map() -> None:
 
 
 def slide_03_subset_proof() -> None:
-    s = M.make_slide(3, "02 · 枚举子集技巧", "为什么枚举所有 mask 的所有子集严格是 O(3^{n})？")
+    s = M.make_slide(4, "02 · 枚举子集技巧", "为什么枚举所有 mask 的所有子集严格是 O(3^{n})？")
     with s.group("s3-l", bounds=Rect(64, 152, 580, 422)) as g:
         by = M.card_with_badge(g, 64, 152, 580, 422, "码", "黄金模板：降序枚举非空子集", tone="sky", accent_top=C.PRIMARY)
         C.add_code_box_in(
@@ -95,16 +95,18 @@ def slide_03_subset_proof() -> None:
         C.add_rich_text_in(g, 88, 460, 532, "为什么 **`(s - 1) & m`** 绝不漏子集？\n`s - 1` 把最低位 `1` 翻成 `0`、低位全变 `1`；再 `& m` 只保留原集合位，正好得到**严格小于 `s` 的最大子集**！", size=17.5, color=C.TEXT, leading=1.35)
     with s.group("s3-r", bounds=Rect(664, 152, 552, 422)) as g:
         by = M.card_with_badge(g, 664, 152, 552, 422, "证", "两种一行证明 O(3^{n})", tone="mint", accent_top="#10B981")
-        C.add_card_in(g, 688, by + 8, 504, 134, tone="mint", radius=12, accent_left="#10B981")
-        C.add_rich_text_in(g, 710, by + 24, 460, "证法一 · 每位独立 3 选 1\n对任意第 `i` 位，只有 3 种归属：\n• 不在 `m`  • 在 `m` 不在 `s`  • 同时在两者！\n`n` 位总组合数 = **`3 × 3 × ... × 3 = 3^{n}`**！", size=17.0, color=C.TEXT, leading=1.34)
-        C.add_card_in(g, 688, by + 160, 504, 118, tone="violet", radius=12, accent_left="#8B5CF6")
-        C.add_rich_text_in(g, 710, by + 178, 460, "证法二 · 二项式展开（k = 0..n）\n∑ C(n, k) × 2^{k} = (1 + 2)^{n} = 3^{n}！\n当 `n = 15` 时：`3^{15} ≈ 1.43 × 10^{7}`，稳过 1 秒！", size=17.0, color=C.TEXT, leading=1.38)
+        C.add_card_in(g, 688, by + 8, 504, 126, tone="mint", radius=12, accent_left="#10B981")
+        C.add_rich_text_in(g, 710, by + 20, 460, "证法一 · 每位独立 3 选 1\n对任意第 `i` 位，只有 3 种归属：\n• 不在 `m`  • 在 `m` 不在 `s`  • 同时在两者！\n`n` 位总组合数 = **`3 × 3 × ... × 3 = 3^{n}`**！", size=17.0, color=C.TEXT, leading=1.32)
+        C.add_card_in(g, 688, by + 150, 504, 134, tone="violet", radius=12, accent_left="#8B5CF6")
+        C.add_rich_text_in(g, 710, by + 158, 460, "证法二 · 二项式展开", size=17.0, bold=True, color="#6D28D9", leading=1.0)
+        C.add_rich_text_in(g, 710, by + 254, 460, "当 `n = 15` 时 `3^{15}` 约 `1.43 × 10^{7}`，稳过 1 秒！", size=16.5, color=C.TEXT, leading=1.0)
+    C.add_formula(s, "s3-binom-f", r"\sum_{k=0}^{n} \binom{n}{k} 2^k = (1 + 2)^n = 3^n", 700, by + 180, 480, 68, size=18.0, color="#6D28D9")
     C.add_callout(s, "s3-call", 64, 598, 1152, 56, "小提醒：上述循环会跳过空集 `s == 0`；若需要空集，请在循环外单独处理一次 `s = 0`！", tone="amber", size=18.5)
-    M.save_slide(s, 3, "subset_proof")
+    M.save_slide(s, 4, "subset_proof")
 
 
 def slide_04_valid_states() -> None:
-    s = M.make_slide(4, "02 · 合法状态预处理", "状态瘦身奇迹：把 4096 压到仅 377 或 60 个！")
+    s = M.make_slide(6, "02 · 合法状态预处理", "状态瘦身奇迹：把 4096 压到仅 377 或 60 个！")
     with s.group("s4-tbl", bounds=Rect(64, 152, 1152, 266)) as g:
         C.add_table_in(
             g, 64, 152, 1152, 266,
@@ -124,11 +126,11 @@ def slide_04_valid_states() -> None:
         C.add_card_in(g, 64, 442, 1152, 132, tone="violet", radius=14, accent_left="#8B5CF6")
         C.add_rich_text_in(g, 90, 442, 1100, "单行自检只需**一行位运算**：\n• 相邻不冲突：**`(s & (s << 1)) == 0`**（P1879《玉米田》）\n• 距 2 格内不冲突：**`(s & (s << 1)) == 0 && (s & (s << 2)) == 0`**（P2704《炮兵阵地》）", size=18.0, color=C.TEXT, valign="middle", box_h=132, leading=1.42)
     C.add_callout(s, "s4-call", 64, 598, 1152, 56, "顺手悟透：以后只要看到棋盘状压题，第一步永远是**先把单行合法状态筛进 `st[1..cnt]`**！", tone="mint", size=18.5)
-    M.save_slide(s, 4, "valid_states")
+    M.save_slide(s, 6, "valid_states")
 
 
 def slide_05_p1879_stmt() -> None:
-    s = M.make_slide(5, "03 · 母题一 P1879", "洛谷 P1879《玉米田》：位掩码检验土地肥沃")
+    s = M.make_slide(7, "03 · 母题一 P1879", "洛谷 P1879《玉米田》：位掩码检验土地肥沃")
     with s.group("s5-l", bounds=Rect(64, 152, 560, 422)) as g:
         by = M.card_with_badge(g, 64, 152, 560, 422, "题", "题目描述与规模", tone="sky", accent_top=C.PRIMARY)
         C.add_bullets_in(g, 88, by + 10, 512, [
@@ -152,11 +154,11 @@ def slide_05_p1879_stmt() -> None:
             C.add_rich_text_in(g, 886, cy, 288, t2, size=17.0, bold=True, color=C.TEXT, align="end", valign="middle", box_h=68, leading=1.0)
         C.add_rich_text_in(g, 680, 496, 512, "注意：`g[i]` 用 `1` 表示肥沃，所以 **`st[j]` 必须是 `g[i]` 的子集**！", size=17.0, bold=True, color="#BE2E6B", align="center", leading=1.0)
     C.add_callout(s, "s5-call", 64, 598, 1152, 56, "特别陷阱：本题模数是 **`10^{8}`（8 个 0）**，千万别手滑写成 `10^{9} + 7`！", tone="pink", size=19.0)
-    M.save_slide(s, 5, "p1879_stmt")
+    M.save_slide(s, 7, "p1879_stmt")
 
 
 def slide_09_p1879_check() -> None:
-    s = M.make_slide(9, "03 · 位运算核对", "P1879 边界细查：初值 dp[0][1] = 1 的含义")
+    s = M.make_slide(11, "03 · 位运算核对", "P1879 边界细查：初值 dp[0][1] = 1 的含义")
     with s.group("s9-cols", bounds=Rect(64, 152, 1152, 314)) as g:
         C.add_card_in(g, 64, 152, 560, 314, tone="white", radius=16, accent_top="#10B981")
         C.add_chip_in(g, 88, 174, 240, 32, "为什么是 dp[0][1] = 1？", tone="mint", size=16.0)
@@ -176,9 +178,9 @@ def slide_09_p1879_check() -> None:
         ], size=18.0, bullet_color="#E86CA0", space_after=14)
     with s.group("s9-bot", bounds=Rect(64, 488, 1152, 86)) as g:
         C.add_card_in(g, 64, 488, 1152, 86, tone="sky", radius=14, accent_left=C.PRIMARY)
-        C.add_rich_text_in(g, 90, 488, 1100, "复杂度账本：`m ≤ 12`、`cnt ≤ 377` → `12 × 377^{2} ≈ 1.7 × 10^{6}` 次简单位运算，**耗时 < 2 ms**！", size=18.5, color=C.TEXT, valign="middle", box_h=86, leading=1.0)
+        C.add_rich_text_in(g, 90, 488, 1100, "复杂度账本：`m ≤ 12`、`cnt ≤ 377` → `12 × 377^{2}` 约 `1.7 × 10^{6}` 次简单位运算，**耗时 < 2 ms**！", size=18.5, color=C.TEXT, valign="middle", box_h=86, leading=1.0)
     C.add_callout(s, "s9-call", 64, 598, 1152, 56, "顺手验收：官方样例 `2 3` / `1 1 1` / `0 1 0` 实测输出 **`9`** √！", tone="mint", size=19.0)
-    M.save_slide(s, 9, "p1879_check")
+    M.save_slide(s, 11, "p1879_check")
 
 
 def build_part1() -> None:
@@ -188,23 +190,23 @@ def build_part1() -> None:
     slide_04_valid_states()
     slide_05_p1879_stmt()
     M.add_code_slide(
-        6, "03 · 母题一代码 (1/3)", "P1879 源码：常量 Mod 与土地掩码压缩", "p1879_code1",
-        M.P1879_CODE, "p1879_corn.cpp", 1, 16, [3, 5, 6],
+        8, "03 · 母题一代码 (1/3)", "P1879 源码：常量 Mod 与读入土地掩码", "p1879_code1",
+        M.P1879_CODE, "p1879_corn.cpp", 1, 12, [3, 5, 6],
         "极简全局数组", ["`#define Mod 100000000`（8 个 0）", "`g[i]` 用二进制位存第 `i` 行地形", "`st[4096]` 存所有合法单行状态"],
         "为何用 g[i] << 1 | x？", "顺次把 `n` 个 `0/1` 塞进整数位中，后面只需一条 `&` 就能整行批量检查！",
         "记住：读入时 `1` 代表肥沃，后续判合法就是 `(st[j] & g[i]) == st[j]`。", "sky",
     )
     M.add_code_slide(
-        7, "03 · 母题一代码 (2/3)", "P1879 源码：预处理合法单行状态", "p1879_code2",
-        M.P1879_CODE, "p1879_corn.cpp", 17, 32, [25, 26, 28],
-        "瘦身三行代码", ["第 25 行：`(s & (s << 1)) == 0`", "第 26 行：合法状态存入 `st[++cnt]`", "第 28 行：`dp[0][1] = 1`（全空基准）"],
+        9, "03 · 母题一代码 (2/3)", "P1879 源码：压缩地形与预处理合法单行", "p1879_code2",
+        M.P1879_CODE, "p1879_corn.cpp", 13, 27, [19, 25, 26],
+        "瘦身三行代码", ["第 19 行：`g[i] = (g[i] << 1) | x`", "第 25 行：`(s & (s << 1)) == 0`", "第 26 行：合法状态存入 `st[++cnt]`"],
         "下标从 1 开始的优点", "避开 `0` 下标混淆，且 `st[1]` 天然对应空行 `0`，转移逻辑极度清爽。",
         "写完检查：`s & (s << 1)` 外层必须有括号再比 `== 0`！", "violet",
     )
     M.add_code_slide(
-        8, "03 · 母题一代码 (3/3)", "P1879 源码：行间转移与实测验收", "p1879_code3",
-        M.P1879_CODE, "p1879_corn.cpp", 33, 47, [33, 37, 38, 44],
-        "核心转移 3 行", ["第 33 行：过滤贫瘠格", "第 37 行：`(st[j] & st[k]) == 0`", "第 38 行：累加并实时取模 `Mod`"],
+        10, "03 · 母题一代码 (3/3)", "P1879 源码：行间转移与实测验收", "p1879_code3",
+        M.P1879_CODE, "p1879_corn.cpp", 28, 41, [28, 33, 37, 38],
+        "核心转移 3 行", ["第 28 行：`dp[0][1] = 1`（全空基准）", "第 33 行：过滤贫瘠格", "第 37–38 行：不相交则累加取模"],
         "实测验收结果", "官方样例 `2 3` / `1 1 1` / `0 1 0` → **`9`** √\n`-Wall -Wextra -Werror` 零警告！",
         "47 行满分通关 P1879！下面挑战需要同时看前两行的 P2704。", "mint",
     )

@@ -19,15 +19,15 @@ def slide_01_cover() -> None:
         title_size=54.0,
     )
     C.add_chip_in(pv, 764, 154, 180, 32, "核心模型预览", tone="sky", size=16.0)
-    C.add_card_in(pv, 764, 198, 424, 246, tone="white", radius=14, border_w=1.2)
-    M.draw_p5490_plane(pv, 822, 220, 340, 182, sweep_x=150, shade_strip=(150, 200), show_cover_bar=True, cover_y=(100, 255))
+    C.add_card_in(pv, 764, 198, 424, 240, tone="white", radius=14, border_w=1.2)
+    M.draw_p5490_plane(pv, 822, 218, 340, 180, sweep_x=150, shade_strip=(150, 200), show_cover_bar=True, cover_y=(100, 255))
     M.pill_tag(pv, 1006, 232, 138, 28, "len = 155", tone="mint", size=16.0)
-    C.add_card_in(pv, 764, 460, 424, 48, tone="sky", radius=12, border_w=1.2)
-    C.add_rich_text_in(pv, 780, 460, 392, "面积 = ∑ len[1] × (x_{i+1} - x_{i})", size=17.5, color=C.PRIMARY_DARK, bold=True, align="center", valign="middle", box_h=48, leading=1.0)
+    C.add_card_in(pv, 764, 448, 424, 68, tone="sky", radius=12, border_w=1.2)
     for i, (lbl, tn) in enumerate([("P5490 面积", "sky"), ("P1856 周长", "violet"), ("P2163 数点", "mint")]):
         C.add_chip_in(pv, 764 + i * 145, 524, 134, 38, lbl, tone=tn, size=16.0)
     C.add_rich_text_in(pv, 764, 568, 424, "3 份完整 C++17 源码已通过 g++-15 零警告编译验证", size=16.0, color=C.TEXT_MUTED, align="center", leading=1.0)
     pv.__exit__(None, None, None)
+    C.add_formula(s, "s1-area-f", r"S = \sum_{i} \mathrm{len}[1] \cdot (x_{i+1} - x_i)", 772, 450, 408, 64, size=17.5, color=C.PRIMARY_DARK)
     M.save_slide(s, 1, "cover")
 
 
@@ -345,7 +345,7 @@ def _p5490_code_slide(page: int, part: str, title: str, start: int, end: int, hl
     sz = 16.0 if wide else 17.5
     C.add_code_box(
         s, f"s{page}-code", 64, 150, cw, M.P5490_CODE[start - 1:end],
-        title=f"P5490_area.cpp (L{start}-{end})", hl_lines=hl, size_px=sz, line_h_px=24.5, head_h=34, pad_y=10, start_ln=start,
+        title=f"P5490_area.cpp (L{start}-{end})", hl_lines=hl, size_px=sz, line_h_px=22.5, head_h=34, pad_y=10, start_ln=start,
     )
     with s.group(f"s{page}-r", bounds=Rect(rx, 150, rw, 434)) as g:
         C.add_card_in(g, rx, 150, rw, 224, tone="white", radius=16, accent_top=C.TONES[tone]["strong"])
@@ -371,32 +371,32 @@ def build_part1() -> None:
     slide_10_pushup_walk()
     slide_11_p5490_stmt()
     _p5490_code_slide(
-        12, "1/5", "P5490 源码：事件结构体与排序规则", 1, 15, [2, 8, 12, 14, 15],
-        "关键结构解析", ["第 2 行：`Maxn = 200000` 存 `2n` 边", "第 6–9 行：`x, y1, y2, tag`", "第 13–15 行：按 `x` 升序排列"],
+        12, "1/5", "P5490 源码：事件结构体与全局变量", 1, 12, [2, 7, 10, 12],
+        "关键结构解析", ["第 2 行：`Maxn = 200000` 存 `2n` 边", "第 6–9 行：`x, y1, y2, tag`", "第 10–12 行：`raw / cnt / len`"],
         "为何同 x 让 +1 排前面？", "面积并中同 `x` 的 `dx = 0` 其实影响不大；但在下一章「周长并」中，**`+1` 优先是决定 AC/WA 的生死线！**",
         "统一养成 `a.tag > b.tag` 排序习惯，无缝衔接周长并模板！", "sky",
     )
     _p5490_code_slide(
-        13, "2/5", "P5490 源码：无 pushdown 的 pushup", 16, 30, [21, 22, 23, 24, 26],
+        13, "2/5", "P5490 源码：排序与无 pushdown 的 pushup", 13, 27, [15, 16, 21, 22, 26],
         "pushup 三分支", ["`cnt[u] > 0`：满覆盖直取跨度", "`l == r`：叶子归零防越界", "其余：左右儿子长度相加"],
         "线段树范围核对", "由于只建在 `m - 1` 个原子段上，节点 `u` 若是 `[l, r]`，覆盖几何长度必为 **`raw[r + 1] - raw[l]`**。",
         "记住：整个扫描线文件里绝对没有一行 `pushdown` 函数！", "violet",
     )
     _p5490_code_slide(
-        14, "3/5", "P5490 源码：update 区间覆盖计数", 31, 44, [33, 34, 41],
+        14, "3/5", "P5490 源码：update 区间覆盖计数", 28, 42, [32, 33, 41],
         "update() 要点", ["完全覆盖直接 `cnt[u] += val`", "立刻调 `pushup(u, l, r)`", "回溯前再次 `pushup(u, l, r)`"],
         "为何回溯也要 pushup？", "如果本节点 `cnt[u] == 0`，它必须靠儿子的新 `len` 汇总更新；即使 `cnt[u] > 0` 也不亏。",
         "因为成对 `+1 / -1`，完全覆盖节点不用管孩子里是谁。", "mint",
     )
     _p5490_code_slide(
-        15, "4/5", "P5490 源码：main 读入与 y 坐标离散化", 45, 58, [50, 52, 53, 57, 58],
+        15, "4/5", "P5490 源码：main 读入与 y 坐标离散化", 43, 57, [52, 53, 54, 55, 56],
         "防撞名与双数组", ["第 51 行：使用 `yy1` 避撞 `<cmath>`", "每条矩形插 `+1` 和 `-1` 两条边", "第 58–59 行：去重后共 `m` 个点"],
         "数组空间再检查", "`ec = 2n, yc = 2n`，所以 `e[]` 与 `raw[]` 均开 `Maxn+5`（`200005`），稳妥不越界。",
         "若 `n = 1` 且面积为 0，特判 `l <= r` 避免空区间异常更新。", "sky",
     )
     _p5490_code_slide(
-        16, "5/5", "P5490 源码：扫线主循环与编译验收", 59, 72, [61, 63, 64, 66, 67],
-        "最后 10 行灵魂", ["第 65 行：右端点 **`- 1`** 转段号", "第 67 行：更新 `[1, m - 1]` 树", "第 68 行：`len[1] × (x_{i+1} - x_{i})`"],
+        16, "5/5", "P5490 源码：扫线主循环与编译验收", 58, 72, [59, 64, 65, 67, 68],
+        "最后 15 行灵魂", ["第 65 行：右端点 **`- 1`** 转段号", "第 67 行：更新 `[1, m - 1]` 树", "第 68 行：`len[1] × (x_{i+1} - x_{i})`"],
         "实测验收结果", "样例 `2` 个矩形 `[100,100,200,200]` 与 `[150,150,250,255]` → 输出 **`18000`** √\n`g++-15 -Wall -Wextra -Werror` 零警告！",
         "面积并完整 72 行通关！下一章挑战更精妙的「矩形周长并」。", "mint",
     )

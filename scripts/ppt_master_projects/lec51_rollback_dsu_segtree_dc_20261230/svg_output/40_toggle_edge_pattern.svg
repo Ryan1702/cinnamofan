@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">10 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">常见变体</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">CF 813F </tspan><tspan fill="#1B3550" font-weight="bold">技巧：如何把「</tspan><tspan fill="#1B3550" font-weight="bold">toggle </tspan><tspan fill="#1B3550" font-weight="bold">加</tspan><tspan fill="#1B3550" font-weight="bold">/</tspan><tspan fill="#1B3550" font-weight="bold">删边」转成存活区间？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 51 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">40 / 45</tspan></tspan></text>
+  </g>
+  <g id="s37-l" data-pptx-bounds="64 156 560 412">
+    <rect x="64" y="156" width="560" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="156" width="528" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="100.5" cy="186.5" r="16.5" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="100.5" y="192.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="194.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">用</tspan><tspan fill="#1B3550" font-weight="bold"> map </tspan><tspan fill="#1B3550" font-weight="bold">记录每条边的「出现时刻」</tspan></tspan></text>
+    <text x="134" y="230.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="134" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">1</tspan></tspan></text>
+    <rect x="103" y="240" width="62" height="48" rx="9" fill="#F1F5F9" stroke="#64748B" stroke-width="1.6" />
+    <text x="134" y="270" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="134" dy="0"><tspan fill="#475569" font-weight="bold">—</tspan></tspan></text>
+    <text x="204" y="230.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="204" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">2</tspan></tspan></text>
+    <rect x="173" y="240" width="62" height="48" rx="9" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.6" />
+    <text x="204" y="270" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="204" dy="0"><tspan fill="#2563EB" font-weight="bold">加</tspan></tspan></text>
+    <text x="274" y="230.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="274" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">3</tspan></tspan></text>
+    <rect x="243" y="240" width="62" height="48" rx="9" fill="#ECFDF5" stroke="#10B981" stroke-width="1.6" />
+    <text x="274" y="270" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="274" dy="0"><tspan fill="#047857" font-weight="bold">活</tspan></tspan></text>
+    <text x="344" y="230.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">4</tspan></tspan></text>
+    <rect x="313" y="240" width="62" height="48" rx="9" fill="#ECFDF5" stroke="#10B981" stroke-width="1.6" />
+    <text x="344" y="270" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#047857" font-weight="bold">活</tspan></tspan></text>
+    <text x="414" y="230.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="414" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">5</tspan></tspan></text>
+    <rect x="383" y="240" width="62" height="48" rx="9" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.6" />
+    <text x="414" y="270" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="414" dy="0"><tspan fill="#BE2E6B" font-weight="bold">删</tspan></tspan></text>
+    <text x="484" y="230.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="484" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">6</tspan></tspan></text>
+    <rect x="453" y="240" width="62" height="48" rx="9" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.6" />
+    <text x="484" y="270" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="484" dy="0"><tspan fill="#2563EB" font-weight="bold">加</tspan></tspan></text>
+    <text x="554" y="230.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="554" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">7</tspan></tspan></text>
+    <rect x="523" y="240" width="62" height="48" rx="9" fill="#ECFDF5" stroke="#10B981" stroke-width="1.6" />
+    <text x="554" y="270" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="554" dy="0"><tspan fill="#047857" font-weight="bold">活</tspan></tspan></text>
+    <text x="344" y="339.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#6D28D9" font-weight="bold">边</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.5" font-weight="bold">(u, v)</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">生成两段存活期：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.5" font-weight="bold">[2, 4]</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">与</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.5" font-weight="bold">[6, q]</tspan><tspan fill="#6D28D9" font-weight="bold">！</tspan></tspan></text>
+    <text x="88" y="385.77" font-size="16.2" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="103.4" y="385.77" font-size="16.2" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="103.4" dy="0"><tspan fill="#1B3550">不在</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.7">map</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">中：记</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.7">mp[{u, v}] = i</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="88" y="421.77" font-size="16.2" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="103.4" y="421.77" font-size="16.2" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="103.4" dy="0"><tspan fill="#1B3550">已在</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.7">map</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">中：取</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.7">l = mp[{u, v}]</tspan><tspan fill="#1B3550">，挂入</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.7" font-weight="bold">[l, i - 1]</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">并</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.7">erase</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <rect x="134" y="477" width="420" height="38" rx="19" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="344" y="501.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#6D28D9" font-weight="bold">规范化端点：</tspan><tspan fill="#6D28D9" font-weight="bold">if (u &gt; v) swap(u, v);</tspan></tspan></text>
+  </g>
+  <g id="s37-r" data-pptx-bounds="652 156 564 412">
+    <rect x="652" y="156" width="564" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="668" y="156" width="532" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="688.5" cy="186.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="688.5" y="192.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <text x="719" y="194.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="719" dy="0"><tspan fill="#1B3550" font-weight="bold">最后收尾：处理仍留在</tspan><tspan fill="#1B3550" font-weight="bold"> map </tspan><tspan fill="#1B3550" font-weight="bold">里的边</tspan></tspan></text>
+    <text x="676" y="247.28" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="692" y="247.28" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="692" dy="0"><tspan fill="#1B3550">所有</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">q</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">次操作处理完后，仍在</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">map</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">里的边一直活到了最后！</tspan></tspan></text>
+    <text x="676" y="288.08" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="692" y="288.08" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="692" dy="0"><tspan fill="#1B3550">如左图第</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">6</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">时刻再次加入后从未删除，统一挂入</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3" font-weight="bold">[6, q]</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="676" y="328.88" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="692" y="328.88" font-size="16.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="692" dy="0"><tspan fill="#1B3550">最后调用一次</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.3">solve(1, 1, q)</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">即可得出全部时刻答案！</tspan></tspan></text>
+    <rect x="724" y="477" width="420" height="38" rx="19" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="934" y="501.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="934" dy="0"><tspan fill="#047857" font-weight="bold">8 </tspan><tspan fill="#047857" font-weight="bold">行</tspan><tspan fill="#047857" font-weight="bold"> map </tspan><tspan fill="#047857" font-weight="bold">转换直接套用</tspan><tspan fill="#047857" font-weight="bold"> P5787 </tspan><tspan fill="#047857" font-weight="bold">模板</tspan><tspan fill="#047857" font-weight="bold"> AC</tspan><tspan fill="#047857" font-weight="bold">！</tspan></tspan></text>
+  </g>
+  <g id="s37-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">牢记：</tspan><tspan fill="#6D28D9" font-weight="bold">「出现一次加，再出现一次删」</tspan><tspan fill="#6D28D9" font-weight="bold">= </tspan><tspan fill="#6D28D9" font-weight="bold">最典型的</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#6D28D9" font-size="17.5" font-weight="bold">map</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">配对转区间！</tspan></tspan></text>
+  </g>
+</svg>

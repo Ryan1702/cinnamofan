@@ -62,8 +62,7 @@
     <circle cx="1128" cy="314" r="21" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
     <text x="1128" y="320.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1128" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">8</tspan></tspan></text>
     <text x="976" y="417.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="976" dy="0"><tspan fill="#2563EB" font-weight="bold">2</tspan><tspan fill="#2563EB" font-weight="bold" baseline-shift="super">k</tspan><tspan fill="#2563EB" font-weight="bold"> mod 12</tspan><tspan fill="#2563EB" font-weight="bold">：柄</tspan><tspan fill="#2563EB" font-weight="bold"> 1</tspan><tspan fill="#2563EB" font-weight="bold">→</tspan><tspan fill="#2563EB" font-weight="bold">2</tspan><tspan fill="#2563EB" font-weight="bold">，环</tspan><tspan fill="#2563EB" font-weight="bold"> 4</tspan><tspan fill="#2563EB" font-weight="bold">→</tspan><tspan fill="#2563EB" font-weight="bold">8</tspan><tspan fill="#2563EB" font-weight="bold">→</tspan><tspan fill="#2563EB" font-weight="bold">4 </tspan><tspan fill="#2563EB" font-weight="bold">永循环</tspan></tspan></text>
-    <rect x="764" y="454" width="424" height="52" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.4" />
-    <text x="976" y="486.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="976" dy="0"><tspan fill="#6D28D9" font-weight="bold">a</tspan><tspan fill="#6D28D9" font-weight="bold" baseline-shift="super">b</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">≡</tspan><tspan fill="#6D28D9" font-weight="bold"> a</tspan><tspan fill="#6D28D9" font-weight="bold" baseline-shift="super">b mod φ(m) + φ(m)</tspan><tspan fill="#6D28D9" font-weight="bold"> (b </tspan><tspan fill="#6D28D9" font-weight="bold">≥</tspan><tspan fill="#6D28D9" font-weight="bold"> φ(m))</tspan></tspan></text>
+    <rect x="764" y="452" width="424" height="58" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.4" />
     <rect x="764" y="524" width="134" height="38" rx="19" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
     <text x="831" y="549" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="831" dy="0"><tspan fill="#2563EB" font-weight="bold">P1495 CRT</tspan></tspan></text>
     <rect x="909" y="524" width="134" height="38" rx="19" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
@@ -71,5 +70,9 @@
     <rect x="1054" y="524" width="134" height="38" rx="19" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
     <text x="1121" y="549" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1121" dy="0"><tspan fill="#047857" font-weight="bold">P5091 </tspan><tspan fill="#047857" font-weight="bold">降幂</tspan></tspan></text>
     <text x="976" y="581.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="976" dy="0"><tspan fill="#8FA3B8">3 </tspan><tspan fill="#8FA3B8">份完整</tspan><tspan fill="#8FA3B8"> C++17 </tspan><tspan fill="#8FA3B8">源码均已通过</tspan><tspan fill="#8FA3B8"> g++-15 </tspan><tspan fill="#8FA3B8">零警告编译</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="772 454 408 54" data-pptx-x="772" data-pptx-y="454" data-pptx-width="408" data-pptx-height="54" id="s1-euler-f">
+    <metadata type="application/json">{"latex":"a^b \\equiv a^{b \\bmod \\varphi(m) + \\varphi(m)} \\pmod m","display":"block","font_size":17.5,"color":"#6D28D9","align":"center"}</metadata>
+    <text x="976" y="485.375" font-size="17.5" text-anchor="middle" fill="#6D28D9">a^(b)≡a^(bmod φ(m)+φ(m))(mod m)</text>
   </g>
 </svg>

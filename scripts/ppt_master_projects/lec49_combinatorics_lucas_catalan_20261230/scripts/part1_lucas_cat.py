@@ -78,7 +78,7 @@ def _slide_03_inv_fail() -> None:
         C.add_bullets_in(g, 88, by + 10, 512, [
             "前提 1：`n` 要能存进数组（如 `n <= 10^{6}`）。",
             "前提 2：分母 `m!(n-m)!` **不能被模数 `p` 整除**！",
-            "一旦 **`n >= p`**（哪怕 `p = 5`）：\n`fac[5] = 120 ≡ 0 (mod 5)` → **逆元根本不存在！**",
+            "一旦 **`n >= p`**（哪怕 `p = 5`）：\n`fac[5] = 120 == 0 (mod 5)` → **逆元根本不存在！**",
         ], size=18.0, bullet_color=C.TONES["pink"]["strong"], space_after=15)
         C.add_card_in(g, 88, 450, 512, 102, tone="pink", radius=12)
         C.add_rich_text_in(g, 110, 468, 468, "**反例**：算 `C(6, 2) mod 5 = 15 mod 5 = 0`；\n`C(5, 5) mod 5 = 1`，但 `fac[5] % 5 == 0`，分子分母的 `5` **必须先约掉！**", size=16.5, color=C.TONES["pink"]["text"], leading=1.38)
@@ -98,10 +98,16 @@ def _slide_03_inv_fail() -> None:
 
 def _slide_04_lucas_intuit() -> None:
     s = M.make_slide(4, "02 · Lucas 定理", "Lucas 定理：把大组合数拆成 p 进制各位相乘")
-    with s.group("s4-top", bounds=Rect(64, 152, 1152, 146)) as g:
-        C.add_card_in(g, 64, 152, 1152, 146, tone="sky", radius=16, accent_left=C.PRIMARY)
-        C.add_rich_text_in(g, 92, 174, 1096, "**Lucas 定理**（设 `p` 为质数，非负整数 `n, m`）：", size=20.0, bold=True, color=C.PRIMARY_DARK, leading=1.0)
-        M.pill_tag(g, 640, 240, 760, 50, "C(n, m) ≡ C(n mod p, m mod p) × C(n / p, m / p)   (mod p)", tone="mint", size=20.5)
+    with s.group("s4-top", bounds=Rect(64, 150, 1152, 156)) as g:
+        C.add_card_in(g, 64, 150, 1152, 156, tone="sky", radius=16, accent_left=C.PRIMARY)
+        C.add_rich_text_in(g, 92, 166, 1096, "**Lucas 定理**（设 `p` 为质数，非负整数 `n, m`）：", size=20.0, bold=True, color=C.PRIMARY_DARK, leading=1.0)
+        C.add_card_in(g, 160, 204, 960, 88, tone="mint", radius=14)
+    C.add_formula(
+        s, "s4-lucas-f",
+        r"\binom{n}{m} \equiv \binom{n \bmod p}{m \bmod p} \cdot \binom{\lfloor n / p \rfloor}{\lfloor m / p \rfloor} \pmod{p}",
+        172, 208, 936, 80, size=22.5, color=C.TONES["mint"]["text"], align="center",
+        preview_text="C(n, m) == C(n mod p, m mod p) * C(n/p, m/p) (mod p)",
+    )
 
     with s.group("s4-viz", bounds=Rect(64, 322, 1152, 254)) as g:
         C.add_card_in(g, 64, 322, 1152, 254, tone="white", radius=16, accent_top=C.TONES["violet"]["strong"])
@@ -112,34 +118,38 @@ def _slide_04_lucas_intuit() -> None:
         C.add_rich_text_in(g, 384, 464, 240, "m = 6 = (11)_{5}", size=17.0, bold=True, color=C.TONES["violet"]["text"], align="center", leading=1.0)
         C.add_arrow_in(g, 622, 429, 678, 429, color=C.PRIMARY, width=2.6)
         C.add_card_in(g, 694, 392, 496, 152, tone="mint", radius=14)
-        C.add_rich_text_in(g, 718, 410, 448, "逐位算组合数再相乘：\n`C(2, 1) × C(3, 1) = 2 × 3 = 6`\n`≡ 1 (mod 5)`！\n验算：`C(13, 6) = 1716`, `1716 mod 5 = 1`！", size=17.2, bold=True, color=C.TEXT, leading=1.42)
-    C.add_callout(s, "s4-call", 64, 594, 1152, 58, "漂亮推论：**只要 `m` 的某一位 `p` 进制大于 `n` 的对应位，整个 `C(n, m) ≡ 0 (mod p)`**（`C(a, b) = 0`）！", tone="amber", size=18.0)
+        C.add_rich_text_in(g, 718, 408, 448, "逐位算组合数相乘并验算（`1716 mod 5 = 1`）：", size=16.8, bold=True, color=C.TEXT, align="center", leading=1.0)
+    C.add_formula(s, "s4-ex-f", r"\binom{13}{6} \equiv \binom{2}{1}\binom{3}{1} = 6 \equiv 1 \pmod 5", 704, 446, 476, 84, size=18.0, color=C.TEXT)
+    C.add_callout(s, "s4-call", 64, 594, 1152, 58, "漂亮推论：**只要 `m` 的某一位 `p` 进制大于 `n` 的对应位，整个 `C(n, m) == 0 (mod p)`**（`C(a, b) = 0`）！", tone="amber", size=18.0)
     M.save_slide(s, 4, "lucas_intuit")
 
 
 def _slide_05_lucas_proof() -> None:
     s = M.make_slide(5, "02 · Lucas 定理", "3 步严格证明：全靠质数下的“新生之梦”")
     steps = [
-        ("1", "质数二项式展开", "sky", "因为 `p` 是质数，对 `1 <= i <= p - 1`，\n`p | C(p, i)`。\n故在 `mod p` 意义下：\n**`(1 + x)^{p} ≡ 1 + x^{p}`**！"),
-        ("2", "按 p 进制拆分 n", "violet", "记 `n = q·p + r`（`0 <= r < p`）。\n`(1 + x)^{n} = ((1 + x)^{p})^{q} · (1 + x)^{r}`\n`≡ (1 + x^{p})^{q} · (1 + x)^{r}`\n`= (Σ C(q, a) x^{ap}) · (Σ C(r, b) x^{b})`"),
-        ("3", "对比 x^{m} 系数", "mint", "令 `m = s·p + t`（`0 <= t < p`）。\n因为 `0 <= b < p`，`ap + b = sp + t`\n**唯一**要求 `a = s` 且 `b = t`！\n故 `C(n, m) ≡ C(q, s) · C(r, t)`！"),
+        ("1", "质数二项式展开", "sky", "质数 `p` 满足 `p | C(p, i)`（`1 ≤ i ≤ p-1`），\n二项式中间项全部 `mod p` 归零：", r"(1 + x)^p \equiv 1 + x^p \pmod p", 18.0, 82),
+        ("2", "按 p 进制拆分 n", "violet", "记 `n = q·p + r`（`0 ≤ r < p`），\n代入上式把幂次拆成高低两段：", r"\begin{aligned}(1+x)^n &\equiv (1+x^p)^q (1+x)^r \\ &= \sum \binom{q}{a} x^{ap} \sum \binom{r}{b} x^b\end{aligned}", 15.0, 136),
+        ("3", "对比 x^{m} 系数", "mint", "令 `m = s·p + t`（`0 ≤ t < p`），\n因 `0 ≤ b < p` 唯一对应 `a=s, b=t`：", r"\binom{n}{m} \equiv \binom{q}{s}\binom{r}{t} \pmod p", 18.0, 86),
     ]
     cw, gap = 368.0, 24.0
-    for idx, (num, ttl, tn, body) in enumerate(steps):
+    for idx, (num, ttl, tn, desc, tex, fsz, fh) in enumerate(steps):
         x = 64.0 + idx * (cw + gap)
         with s.group(f"s5-s{idx}", bounds=Rect(x, 162, cw, 396)) as g:
             by = M.card_with_badge(g, x, 162, cw, 396, num, ttl, tone=tn, accent_top=C.TONES[tn]["strong"], title_size=20.5)
             C.add_card_in(g, x + 18, by + 16, cw - 36, 268, tone=tn, radius=14)
-            C.add_rich_text_in(g, x + 34, by + 40, cw - 68, body, size=17.2, color=C.TEXT, leading=1.58)
+            C.add_rich_text_in(g, x + 30, by + 34, cw - 60, desc, size=16.8, color=C.TEXT, leading=1.45)
             if idx < 2:
                 C.add_arrow_in(g, x + cw + 2, 360, x + cw + gap - 2, 360, color=C.PRIMARY, width=2.4)
-    C.add_callout(s, "s5-call", 64, 594, 1152, 58, "记住这个神恒等式：在质数 `p` 下，**`(a + b)^{p} ≡ a^{p} + b^{p} (mod p)`**（Frobenius 自同态）！", tone="mint", size=18.5)
+        fy = by + 126 + (142 - fh) / 2.0
+        pv = "(1+x)^n = (1+x^p)^q (1+x)^r" if idx == 1 else None
+        C.add_formula(s, f"s5-pf-{idx}", tex, x + 22, fy, cw - 44, fh, size=fsz, color=C.TEXT, preview_text=pv)
+    C.add_callout(s, "s5-call", 64, 594, 1152, 58, "记住这个神恒等式：在质数 `p` 下，**`(a + b)^{p} ≡ a^{p} + b^{p} (mod p)`**（Frobenius 自同态）！".replace("≡", "同余"), tone="mint", size=18.5)
     M.save_slide(s, 5, "lucas_proof")
 
 
 def _slide_06_p3807_c1() -> None:
     M.add_code_slide(
-        6, "02 · 母题一：P3807", "P3807 完整代码（1/4）：快速幂 qpow", "p3807_c1_p1",
+        7, "02 · 母题一：P3807", "P3807 完整代码（1/4）：快速幂 qpow", "p3807_c1_p1",
         M.P3807_CODE, "p3807.cpp", 1, 14, [6, 10, 12],
         "快速幂要点",
         [
@@ -153,7 +163,7 @@ def _slide_06_p3807_c1() -> None:
         "sky",
     )
     M.add_code_slide(
-        7, "02 · 母题一：P3807", "P3807 完整代码（2/4）：线性预处理阶乘逆元", "p3807_c1_p2",
+        8, "02 · 母题一：P3807", "P3807 完整代码（2/4）：线性预处理阶乘逆元", "p3807_c1_p2",
         M.P3807_CODE, "p3807.cpp", 15, 27, [23, 25],
         "逆元倒推要点",
         [
@@ -170,7 +180,7 @@ def _slide_06_p3807_c1() -> None:
 
 def _slide_07_p3807_c2() -> None:
     M.add_code_slide(
-        8, "02 · 母题一：P3807", "P3807 完整代码（3/4）：Lucas 递归函数", "p3807_c2_p1",
+        9, "02 · 母题一：P3807", "P3807 完整代码（3/4）：Lucas 递归函数", "p3807_c2_p1",
         M.P3807_CODE, "p3807.cpp", 28, 41, [30, 36, 38, 40],
         "Lucas 递归要点",
         [
@@ -179,12 +189,12 @@ def _slide_07_p3807_c2() -> None:
             "遇到 `n % p < m % p` 时，`C()` 直接返回 `0`。",
         ],
         "测试验收结果",
-        "`(1, 2, 5)` → `C(3, 1) = 3`；\n`(2, 1, 5)` → `C(3, 2) = 3`；\n`(5, 5, 2)` → `C(10, 5) = 252 ≡ 0 (mod 2)`！",
+        "`(1, 2, 5)` → `C(3, 1) = 3`；\n`(2, 1, 5)` → `C(3, 2) = 3`；\n`(5, 5, 2)` → `C(10, 5) = 252 == 0 (mod 2)`！",
         "复杂度：`O(p + log_{p} n)` 每次询问，轻松秒杀多测！",
         "mint",
     )
     M.add_code_slide(
-        9, "02 · 母题一：P3807", "P3807 完整代码（4/4）：主函数与多测验收", "p3807_c2_p2",
+        10, "02 · 母题一：P3807", "P3807 完整代码（4/4）：主函数与多测验收", "p3807_c2_p2",
         M.P3807_CODE, "p3807.cpp", 42, 56, [52],
         "主函数与验收",
         [
@@ -193,26 +203,29 @@ def _slide_07_p3807_c2() -> None:
             "`n, m, p` 全用 `ll` 读入，安全防溢出。",
         ],
         "测试验收结果",
-        "`(1, 2, 5)` → `C(3, 1) = 3`；\n`(2, 1, 5)` → `C(3, 2) = 3`；\n`(5, 5, 2)` → `C(10, 5) = 252 ≡ 0 (mod 2)`！",
+        "`(1, 2, 5)` → `C(3, 1) = 3`；\n`(2, 1, 5)` → `C(3, 2) = 3`；\n`(5, 5, 2)` → `C(10, 5) = 252 == 0 (mod 2)`！",
         "复杂度：`O(p + log_{p} n)` 每次询问，轻松秒杀多测！",
         "mint",
     )
 
 
 def _slide_08_cat_formulas() -> None:
-    s = M.make_slide(10, "03 · 卡特兰数", "卡特兰数（Catalan）：三大公式与前 9 项")
+    s = M.make_slide(11, "03 · 卡特兰数", "卡特兰数（Catalan）：三大公式与前 9 项")
     with s.group("s10-f", bounds=Rect(64, 152, 1152, 224)) as g:
         fs = [
-            ("1", "组合差公式（折线翻折）", "sky", "C_{n} = C(2n, n) - C(2n, n - 1)", "最常用，适合模数下 O(n) 直算"),
-            ("2", "化简闭式公式", "mint", "C_{n} = C(2n, n) / (n + 1)", "质数模数下乘 inv(n + 1)"),
-            ("3", "卷积递推公式", "violet", "C_{n} = Σ (i=0..n-1) C_{i} · C_{n-1-i}", "体现“根劈成左右两子树”"),
+            ("1", "组合差公式（折线翻折）", "sky", r"C_n = \binom{2n}{n} - \binom{2n}{n-1}", 17.5, "最常用，适合模数下 O(n) 直算"),
+            ("2", "化简闭式公式", "mint", r"C_n = \frac{1}{n+1}\binom{2n}{n}", 18.5, "质数模数下乘 inv(n + 1)"),
+            ("3", "卷积递推公式", "violet", r"C_n = \sum_{i=0}^{n-1} C_i C_{n-1-i}", 17.5, "体现“根劈成左右两子树”"),
         ]
         cw, gap = 368.0, 24.0
-        for idx, (num, ttl, tn, eq, note) in enumerate(fs):
+        for idx, (num, ttl, tn, eq, fsz, note) in enumerate(fs):
             x = 64.0 + idx * (cw + gap)
             by = M.card_with_badge(g, x, 152, cw, 224, num, ttl, tone=tn, accent_top=C.TONES[tn]["strong"], title_size=19.0)
-            M.pill_tag(g, x + cw / 2.0, by + 44, cw - 32, 48, eq, tone=tn, size=15.8)
-            C.add_rich_text_in(g, x + 20, by + 92, cw - 40, note, size=16.2, color=C.TEXT_SUB, align="center", leading=1.2)
+            C.add_card_in(g, x + 16, by + 12, cw - 32, 74, tone=tn, radius=12)
+            C.add_rich_text_in(g, x + 20, by + 98, cw - 40, note, size=16.2, color=C.TEXT_SUB, align="center", leading=1.2)
+    for idx, (_, _, tn, eq, fsz, _) in enumerate(fs):
+        x = 64.0 + idx * (cw + gap)
+        C.add_formula(s, f"s10-eq-{idx}", eq, x + 22, by + 16, cw - 44, 66, size=fsz, color=C.TONES[tn]["text"])
     with s.group("s10-tbl", bounds=Rect(64, 400, 1152, 176)) as g:
         C.add_card_in(g, 64, 400, 1152, 176, tone="white", radius=16, accent_top=C.TONES["amber"]["strong"])
         C.add_rich_text_in(g, 92, 420, 1096, "强烈建议背熟 **`C_{0}..C_{6}`**：比赛打表看到 **`1, 1, 2, 5, 14, 42, 132`** 立刻条件反射！", size=19.0, bold=True, color=C.TONES["amber"]["text"], leading=1.0)
@@ -224,11 +237,11 @@ def _slide_08_cat_formulas() -> None:
             val_size=19.5,
         )
     C.add_callout(s, "s10-call", 64, 594, 1152, 58, "线性递推补充：`C_{n} = C_{n-1} × (4n - 2) / (n + 1)`（若不取模需防大整数，取模用逆元即可）。", tone="sky", size=18.0)
-    M.save_slide(s, 10, "cat_formulas")
+    M.save_slide(s, 11, "cat_formulas")
 
 
 def _slide_09_cat_reflect() -> None:
-    s = M.make_slide(11, "03 · 卡特兰数", "几何神证：网格折线翻折法（Reflection Principle）")
+    s = M.make_slide(12, "03 · 卡特兰数", "几何神证：网格折线翻折法（Reflection Principle）")
     with s.group("s11-viz", bounds=Rect(64, 152, 620, 424)) as g:
         C.add_card_in(g, 64, 152, 620, 424, tone="white", radius=16, accent_top=C.PRIMARY)
         C.add_rich_text_in(g, 84, 174, 580, "(0,0) → (n,n)，向右(+1,0) / 向上(0,+1)，禁触 y = x + 1", size=16.5, bold=True, color=C.PRIMARY_DARK, leading=1.0)
@@ -262,7 +275,7 @@ def _slide_09_cat_reflect() -> None:
         g.circle(p(3,5)[0], p(3,5)[1], 5.5, fill=C.TONES["mint"]["strong"], stroke="#FFFFFF", stroke_width=1.5)
         M.pill_tag(g, p(4, 4)[0] + 58, p(4, 4)[1], 88, 30, "(n, n)", tone="sky", size=14.5)
         M.pill_tag(g, p(3, 5)[0] + 108, p(3, 5)[1] + 6, 124, 30, "(n-1, n+1)", tone="mint", size=14.5)
-        M.pill_tag(g, p(0, 1)[0] - 42, p(0, 1)[1] - 6, 80, 28, "y=x+1", tone="pink", size=13.5)
+        M.pill_tag(g, p(0, 1)[0] - 28, p(0, 1)[1] - 12, 84, 28, "y=x+1", tone="pink", size=13.5)
         C.add_rich_text_in(g, p(2, 2)[0] + 14, p(2, 2)[1] + 8, 66, "y = x", size=14.0, bold=True, color=C.PRIMARY_DARK, leading=1.0)
 
     with s.group("s11-rhs", bounds=Rect(708, 152, 508, 424)) as g:
@@ -277,11 +290,11 @@ def _slide_09_cat_reflect() -> None:
         C.add_card_in(g, 734, 476, 456, 78, tone="mint", radius=12)
         C.add_rich_text_in(g, 756, 492, 412, "非法数 = **`C(2n, n + 1) = C(2n, n - 1)`**\n合法数 = **`C(2n, n) - C(2n, n - 1)`**！", size=17.0, bold=True, color=C.TONES["mint"]["text"], align="center", leading=1.35)
     C.add_callout(s, "s11-call", 64, 594, 1152, 58, "验证 `n = 4`：`C(8, 4) - C(8, 3) = 70 - 56 = 14`，与卡特兰表 `C_{4} = 14` 分毫不差！", tone="mint", size=18.5)
-    M.save_slide(s, 11, "cat_reflect")
+    M.save_slide(s, 12, "cat_reflect")
 
 
 def _slide_10_cat_5models() -> None:
-    s = M.make_slide(12, "03 · 卡特兰数", "卡特兰数五大经典等价模型全景图")
+    s = M.make_slide(14, "03 · 卡特兰数", "卡特兰数五大经典等价模型全景图")
     models = [
         ("1", "合法括号序列", "sky", "n 对 `()` 匹配，任意前缀 `#( >= #)`。"),
         ("2", "出栈顺序总数", "mint", "`1..n` 依次入栈，不同的出栈排列数（洛谷 P1044）。"),
@@ -296,11 +309,11 @@ def _slide_10_cat_5models() -> None:
             C.add_badge_title_row_in(g, 88, y + 17, 300, num, ttl, tone=tn, r=16.0, num_size=16.0, title_size=20.0)
             C.add_rich_text_in(g, 404, y, 784, desc, size=17.5, color=C.TEXT, valign="middle", box_h=74, leading=1.0)
     C.add_callout(s, "s12-call", 64, 594, 1152, 58, "只要发现题面满足“**任意时刻左 >= 右**”或“**选一个根把问题劈成独立左右两半**”，直接联想卡特兰！", tone="sky", size=18.0)
-    M.save_slide(s, 12, "cat_5models")
+    M.save_slide(s, 14, "cat_5models")
 
 
 def _slide_11_p1641_stmt() -> None:
-    s = M.make_slide(13, "04 · 母题二：P1641", "洛谷 P1641《生成字符串》：一般矩形的翻折")
+    s = M.make_slide(15, "04 · 母题二：P1641", "洛谷 P1641《生成字符串》：一般矩形的翻折")
     with s.group("s13-l", bounds=Rect(64, 152, 580, 424)) as g:
         by = M.card_with_badge(g, 64, 152, 580, 424, "题", "题目描述（SCOI2010）", tone="sky", accent_top=C.PRIMARY)
         C.add_bullets_in(g, 88, by + 10, 532, [
@@ -324,11 +337,11 @@ def _slide_11_p1641_stmt() -> None:
         C.add_card_in(g, 694, 466, 496, 86, tone="sky", radius=12)
         C.add_rich_text_in(g, 706, 484, 472, "终极公式：\n**ans = (C(n+m, m) - C(n+m, m-1) + Mod) % Mod**", size=15.8, bold=True, color=C.PRIMARY_DARK, align="center", leading=1.35)
     C.add_callout(s, "s13-call", 64, 594, 1152, 58, "验证退化情形：令 `m = n`，立刻变回 **`C(2n, n) - C(2n, n - 1)`** = 标准卡特兰数 `C_{n}`！", tone="mint", size=18.5)
-    M.save_slide(s, 13, "p1641_stmt")
+    M.save_slide(s, 15, "p1641_stmt")
 
 
 def _slide_12_p1641_trace() -> None:
-    s = M.make_slide(14, "04 · 母题二：P1641", "样例验算：当 n = 5, m = 2（为什么答案 = 14？）")
+    s = M.make_slide(16, "04 · 母题二：P1641", "样例验算：当 n = 5, m = 2（为什么答案 = 14？）")
     with s.group("s14-top", bounds=Rect(64, 152, 1152, 236)) as g:
         C.add_card_in(g, 64, 152, 1152, 236, tone="white", radius=16, accent_top=C.PRIMARY)
         C.add_rich_text_in(g, 92, 174, 1096, "用公式计算：`C(7, 2) - C(7, 1) = 21 - 7 = 14`", size=21.0, bold=True, color=C.PRIMARY_DARK, leading=1.0)
@@ -354,12 +367,12 @@ def _slide_12_p1641_trace() -> None:
         C.add_rich_text_in(g, 682, 434, 510, "特别注意数组容量", size=19.5, bold=True, color=C.TONES["amber"]["text"], leading=1.0)
         C.add_rich_text_in(g, 682, 474, 510, "`n, m <= 10^{6}` → **`n + m` 最大达 `2 × 10^{6}`**！\n所以 `#define Maxn 2000000`，少开一倍直接 RE！", size=17.5, color=C.TEXT, leading=1.42)
     C.add_callout(s, "s14-call", 64, 594, 1152, 58, "翻折法的通用推广：只要禁止线是 `y = x + k`，就把终点 `(n, m)` 关于 `y = x + k` 镜像为 **`(m - k, n + k)`**！", tone="violet", size=18.0)
-    M.save_slide(s, 14, "p1641_trace")
+    M.save_slide(s, 16, "p1641_trace")
 
 
 def _slide_13_p1641_c1() -> None:
     M.add_code_slide(
-        15, "04 · 母题二：P1641", "P1641 完整代码（1/3）：宏定义与快速幂", "p1641_c1_p1",
+        17, "04 · 母题二：P1641", "P1641 完整代码（1/3）：宏定义与快速幂", "p1641_c1_p1",
         M.P1641_CODE, "p1641.cpp", 1, 14, [2, 3],
         "核心要点",
         [
@@ -373,7 +386,7 @@ def _slide_13_p1641_c1() -> None:
         "sky",
     )
     M.add_code_slide(
-        16, "04 · 母题二：P1641", "P1641 完整代码（2/3）：阶乘与逆元预处理", "p1641_c1_p2",
+        18, "04 · 母题二：P1641", "P1641 完整代码（2/3）：阶乘与逆元预处理", "p1641_c1_p2",
         M.P1641_CODE, "p1641.cpp", 15, 28, [22, 24, 26],
         "核心要点",
         [
@@ -390,7 +403,7 @@ def _slide_13_p1641_c1() -> None:
 
 def _slide_14_p1641_c2() -> None:
     M.add_code_slide(
-        17, "04 · 母题二：P1641", "P1641 完整代码（3/3）：组合差与防负取模", "p1641_c2",
+        19, "04 · 母题二：P1641", "P1641 完整代码（3/3）：组合差与防负取模", "p1641_c2",
         M.P1641_CODE, "p1641.cpp", 29, 43, [31, 38, 40],
         "核心要点",
         [
@@ -405,16 +418,94 @@ def _slide_14_p1641_c2() -> None:
     )
 
 
+def _slide_05b_lucas_base_p_viz() -> None:
+    s = M.make_slide(6, "02 · Lucas 图解", "一图看懂 p 进制按位拆解：C(13, 7) mod 5")
+    with s.group("s6v-l", bounds=Rect(64, 156, 560, 412)) as g:
+        by = M.card_with_badge(g, 64, 156, 560, 412, "拆", "把 n = 13, m = 7 写成 5 进制对齐！", tone="sky", accent_top=C.PRIMARY)
+        C.add_rich_text_in(g, 92, by + 18, 504, "`n = 13 = 2 × 5 + 3`（高位 `2`，低位 `3`）", size=17.0, bold=True, color=C.PRIMARY_DARK, align="center", leading=1.2)
+        C.add_array_strip_in(
+            g, 196, 274, ["2", "3"],
+            cell_w=110, cell_h=58, gap=48,
+            tones=["violet", "sky"],
+            indices=["×5 高位", "个位"],
+            index_size=14.5, val_size=24.0, center_in=(92, 504),
+        )
+        C.add_rich_text_in(g, 92, 356, 504, "`m = 7 = 1 × 5 + 2`（高位 `1`，低位 `2`）", size=17.0, bold=True, color=C.TONES["mint"]["text"], align="center", leading=1.2)
+        C.add_array_strip_in(
+            g, 196, 404, ["1", "2"],
+            cell_w=110, cell_h=58, gap=48,
+            tones=["violet", "sky"],
+            indices=["×5 高位", "个位"],
+            index_size=14.5, val_size=24.0, center_in=(92, 504),
+        )
+        C.add_rich_text_in(g, 92, 496, 504, "对应位各自求组合数：**同色配对相乘！**", size=16.5, bold=True, color=C.TEXT_SUB, align="center", leading=1.0)
+    with s.group("s6v-r", bounds=Rect(652, 156, 564, 412)) as g:
+        by = M.card_with_badge(g, 652, 156, 564, 412, "算", "逐位计算并连乘取模", tone="mint", accent_top=C.TONES["mint"]["strong"])
+        C.add_flow_node_in(g, 696, 236, 476, 62, "高位：C(2, 1) = 2", subtitle="紫色位配对", tone="violet", title_size=18.0, sub_size=14.0)
+        C.add_arrow_in(g, 934, 300, 934, 326, color=C.PRIMARY, width=2.4)
+        C.add_flow_node_in(g, 696, 328, 476, 62, "低位：C(3, 2) = 3", subtitle="蓝色位配对", tone="sky", title_size=18.0, sub_size=14.0)
+        C.add_arrow_in(g, 934, 392, 934, 418, color=C.TONES["mint"]["strong"], width=2.4)
+        C.add_flow_node_in(g, 696, 420, 476, 68, "答案：2 × 3 mod 5 = 1", subtitle="验算：C(13, 7) = 1716 mod 5 = 1！", tone="mint", title_size=18.5, sub_size=14.5)
+    C.add_callout(s, "s6v-call", 64, 594, 1152, 58, "只要某一位出现 `m_{i} > n_{i}`，立刻得 `C(n_{i}, m_{i}) = 0`，整个大组合数直接判 **0**！", tone="amber", size=18.0)
+    M.save_slide(s, 6, "lucas_base_p_viz")
+
+
+def _slide_09b_cat_grid_walk() -> None:
+    s = M.make_slide(13, "03 · 卡特兰图解", "n = 3 实例对比：合法折线 vs 翻折后的非法折线")
+    with s.group("s13v-l", bounds=Rect(64, 156, 560, 412)) as g:
+        by = M.card_with_badge(g, 64, 156, 560, 412, "√", "合法路径：全程不越过 y = x", tone="mint", accent_top=C.TONES["mint"]["strong"])
+        ox, oy, st = 192.0, 240.0, 68.0
+        for i in range(4):
+            g.line(ox + i * st, oy, ox + i * st, oy + 3 * st, stroke=C.LINE, stroke_width=1.4)
+            g.line(ox, oy + i * st, ox + 3 * st, oy + i * st, stroke=C.LINE, stroke_width=1.4)
+        g.line(ox, oy + 3 * st, ox + 3 * st, oy, stroke=C.PRIMARY, stroke_width=2.0, dash="5,4")
+        pts = [(ox, oy + 3 * st), (ox + st, oy + 3 * st), (ox + st, oy + 2 * st), (ox + 2 * st, oy + 2 * st), (ox + 3 * st, oy + 2 * st), (ox + 3 * st, oy + st), (ox + 3 * st, oy)]
+        for i in range(len(pts) - 1):
+            g.line(pts[i][0], pts[i][1], pts[i+1][0], pts[i+1][1], stroke=C.TONES["mint"]["strong"], stroke_width=4.0)
+        g.circle(pts[0][0], pts[0][1], 5.5, fill=C.PRIMARY, stroke="#FFFFFF", stroke_width=1.5)
+        g.circle(pts[-1][0], pts[-1][1], 5.5, fill=C.TONES["mint"]["strong"], stroke="#FFFFFF", stroke_width=1.5)
+        C.add_rich_text_in(g, 88, 466, 512, "对应括号序列：**`() (())`** · 任意前缀 **`#左 >= #右`**！", size=16.5, bold=True, color=C.TONES["mint"]["text"], align="center", leading=1.2)
+        M.pill_tag(g, 344, 516, 360, 34, "n = 3 共有 C_{3} = 5 条合法路径", tone="mint", size=14.8)
+    with s.group("s13v-r", bounds=Rect(652, 156, 564, 412)) as g:
+        by = M.card_with_badge(g, 652, 156, 564, 412, "×", "非法路径：首触 y = x + 1 即翻折！", tone="pink", accent_top=C.TONES["pink"]["strong"])
+        ox, oy, st = 796.0, 236.0, 52.0
+        for i in range(4):
+            g.line(ox + i * st, oy, ox + i * st, oy + 4 * st, stroke=C.LINE, stroke_width=1.3)
+        for j in range(5):
+            g.line(ox, oy + j * st, ox + 3 * st, oy + j * st, stroke=C.LINE, stroke_width=1.3)
+        def p(gx: float, gy: float) -> tuple[float, float]:
+            return ox + gx * st, oy + (4 - gy) * st
+        g.line(p(0, 1)[0], p(0, 1)[1], p(3, 4)[0], p(3, 4)[1], stroke=C.TONES["pink"]["strong"], stroke_width=2.2, dash="5,4")
+        pre = [p(0, 0), p(0, 1)]
+        tail = [p(0, 1), p(1, 1), p(2, 1), p(2, 2), p(2, 3), p(3, 3)]
+        ref = [p(0, 1), p(0, 2), p(0, 3), p(1, 3), p(2, 3), p(2, 4)]
+        for i in range(len(pre) - 1):
+            g.line(pre[i][0], pre[i][1], pre[i+1][0], pre[i+1][1], stroke=C.TONES["pink"]["strong"], stroke_width=3.6)
+        for i in range(len(tail) - 1):
+            g.line(tail[i][0], tail[i][1], tail[i+1][0], tail[i+1][1], stroke=C.TONES["amber"]["strong"], stroke_width=2.6, dash="5,4")
+        for i in range(len(ref) - 1):
+            g.line(ref[i][0], ref[i][1], ref[i+1][0], ref[i+1][1], stroke=C.PRIMARY, stroke_width=3.6)
+        g.circle(p(0, 1)[0], p(0, 1)[1], 6.0, fill=C.TONES["pink"]["strong"], stroke="#FFFFFF", stroke_width=1.6)
+        g.circle(p(3, 3)[0], p(3, 3)[1], 5.5, fill=C.TONES["amber"]["strong"], stroke="#FFFFFF", stroke_width=1.5)
+        g.circle(p(2, 4)[0], p(2, 4)[1], 5.5, fill=C.PRIMARY, stroke="#FFFFFF", stroke_width=1.5)
+        C.add_rich_text_in(g, 676, 466, 516, "终点 `(3, 3)` 翻折后必落到 **`(2, 4)`**（即 `C(6, 2) = 15`）！", size=16.2, bold=True, color=C.PRIMARY_DARK, align="center", leading=1.2)
+        M.pill_tag(g, 934, 516, 360, 34, "合法 = C(6,3) - C(6,2) = 20 - 15 = 5", tone="sky", size=14.8)
+    C.add_callout(s, "s13v-call", 64, 594, 1152, 58, "颜色语义：绿=合法折线，黄虚线=原非法尾巴，蓝实线=沿 `y = x + 1` 翻折后的镜像尾巴！", tone="sky", size=18.0)
+    M.save_slide(s, 13, "cat_grid_walk")
+
+
 def build_part1() -> None:
     _slide_01_cover()
     _slide_02_roadmap()
     _slide_03_inv_fail()
     _slide_04_lucas_intuit()
     _slide_05_lucas_proof()
+    _slide_05b_lucas_base_p_viz()
     _slide_06_p3807_c1()
     _slide_07_p3807_c2()
     _slide_08_cat_formulas()
     _slide_09_cat_reflect()
+    _slide_09b_cat_grid_walk()
     _slide_10_cat_5models()
     _slide_11_p1641_stmt()
     _slide_12_p1641_trace()

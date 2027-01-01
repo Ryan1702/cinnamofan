@@ -24,8 +24,8 @@ def slide_01_cover() -> None:
         "1": (976, 232, "1", "sky"),
         "2": (886, 304, "2", "mint"),
         "3": (1066, 304, "3", "violet"),
-        "4": (836, 378, "4", "mint"),
-        "5": (936, 378, "5", "mint"),
+        "4": (836, 368, "4", "mint"),
+        "5": (936, 368, "5", "mint"),
     }
     edges = [
         ("1", "2", "#4A90E2", 2.4, None, False),
@@ -34,13 +34,13 @@ def slide_01_cover() -> None:
         ("2", "5", "#10B981", 2.4, None, False),
     ]
     M.draw_graph(pv, nodes, edges, r=20.0, size=17.0)
-    M.pill_tag(pv, 976, 428, 276, 26, "子树(2) = 区间 [dfn 2 .. out 4]", tone="mint", size=16.0)
-    C.add_card_in(pv, 764, 454, 424, 52, tone="violet", radius=12)
-    C.add_rich_text_in(pv, 780, 454, 392, "d[u]++  d[v]++  d[lca]--  d[fa[lca]]--", size=16.0, bold=True, color="#6D28D9", latin_font=C.F_CODE, align="center", valign="middle", box_h=52, leading=1.0)
+    M.pill_tag(pv, 976, 416, 276, 26, "子树(2) = 区间 [dfn 2 .. out 4]", tone="mint", size=16.0)
+    C.add_card_in(pv, 764, 452, 424, 58, tone="violet", radius=12)
     for i, (lbl, tn) in enumerate([("P3128 差分", "sky"), ("Tarjan LCA", "violet"), ("DFS 序 BIT", "mint")]):
         C.add_chip_in(pv, 764 + i * 145, 524, 134, 38, lbl, tone=tn, size=16.0)
     C.add_rich_text_in(pv, 764, 568, 424, "3 份完整 C++17 源码均已通过 g++-15 零警告编译", size=16.0, color=C.TEXT_MUTED, align="center", leading=1.0)
     pv.__exit__(None, None, None)
+    C.add_formula(s, "s1-diff-f", r"\Delta_u = +1,\ \Delta_v = +1,\ \Delta_w = -1,\ \Delta_{\mathrm{fa}[w]} = -1", 772, 454, 408, 54, size=17.5, color="#6D28D9")
     M.save_slide(s, 1, "cover")
 
 
@@ -108,13 +108,13 @@ def slide_03_diff_intuition() -> None:
             "`fa[w]` 及更高祖先：再 `d[fa[w]]--` → **净得 `0`**！",
         ], size=18.0, bullet_color="#10B981", space_after=15)
         C.add_card_in(g, 680, 466, 512, 76, tone="sky", radius=12)
-        C.add_rich_text_in(g, 696, 466, 480, "前提：`fa[root][0] = 0`（数组下标 0 合法）！", size=17.0, bold=True, color=C.PRIMARY_DARK, align="center", valign="middle", box_h=76, leading=1.0)
+    C.add_formula(s, "s3-sum-f", r"\mathrm{val}(x) = \sum_{y \in \mathrm{sub}(x)} d[y]", 692, 470, 488, 68, size=21.0, color=C.PRIMARY_DARK)
     C.add_callout(s, "s3-call", 64, 598, 1152, 56, "口诀：**「点差分 4 笔：`u+1, v+1, lca-1, fa[lca]-1`，最后一遍 DFS 自底向上加！」**", tone="mint", size=18.5)
     M.save_slide(s, 3, "diff_intuition")
 
 
 def slide_04_point_vs_edge() -> None:
-    s = M.make_slide(4, "02 · 点差分 vs 边差分", "一字之差极易写错：边差分必须把边权下放给儿子！")
+    s = M.make_slide(5, "02 · 点差分 vs 边差分", "一字之差极易写错：边差分必须把边权下放给儿子！")
     with s.group("s4-tbl", bounds=Rect(64, 152, 1152, 316)) as g:
         C.add_table_in(
             g, 64, 152, 1152, 316,
@@ -136,11 +136,11 @@ def slide_04_point_vs_edge() -> None:
         C.add_card_in(g, 64, 488, 1152, 86, tone="amber", radius=14, accent_left="#F59E0B")
         C.add_rich_text_in(g, 90, 488, 1100, "记忆窍门：边差分时，**节点 `u` 代表「`u` 到 `fa[u]` 的那条头顶边」**，所以 `lca` 头顶的边根本不在路径内 → 直接减 2 彻底归零！", size=18.0, color=C.TEXT, valign="middle", box_h=86, leading=1.0)
     C.add_callout(s, "s4-call", 64, 598, 1152, 56, "顺手核对：求完边差分后，根节点 `1` 的 `d[1]` 恒为 `0`（因为根节点没有头顶边）！", tone="amber", size=18.5)
-    M.save_slide(s, 4, "point_vs_edge")
+    M.save_slide(s, 5, "point_vs_edge")
 
 
 def slide_05_p3128_stmt() -> None:
-    s = M.make_slide(5, "03 · 母题一 P3128", "洛谷 P3128《Max Flow P》：树上点差分模板")
+    s = M.make_slide(7, "03 · 母题一 P3128", "洛谷 P3128《Max Flow P》：树上点差分模板")
     with s.group("s5-l", bounds=Rect(64, 152, 560, 422)) as g:
         by = M.card_with_badge(g, 64, 152, 560, 422, "题", "题目描述与规模", tone="sky", accent_top=C.PRIMARY)
         C.add_bullets_in(g, 88, by + 10, 512, [
@@ -164,7 +164,7 @@ def slide_05_p3128_stmt() -> None:
             C.add_rich_text_in(g, 700, cy + 12, 472, t1, size=18.0, bold=True, color=C.TONES[tn]["text"], leading=1.0)
             C.add_rich_text_in(g, 700, cy + 40, 472, t2, size=16.5, color=C.TEXT, leading=1.0)
     C.add_callout(s, "s5-call", 64, 598, 1152, 56, "复杂度：`O((n + m) log n)`，相比暴力跳路径 `O(n m)` 快了整整**几千倍**！", tone="sky", size=19.0)
-    M.save_slide(s, 5, "p3128_stmt")
+    M.save_slide(s, 7, "p3128_stmt")
 
 
 def build_part1() -> None:
@@ -174,35 +174,35 @@ def build_part1() -> None:
     slide_04_point_vs_edge()
     slide_05_p3128_stmt()
     M.add_code_slide(
-        6, "03 · 母题一代码 (1/5)", "P3128 源码：链式前向星与倍增数组", "p3128_code1",
+        8, "03 · 母题一代码 (1/5)", "P3128 源码：链式前向星与倍增数组", "p3128_code1",
         M.P3128_CODE, "p3128_diff.cpp", 1, 15, [4, 5, 14, 15],
         "极简存图", ["无向树边数组开 `Maxn * 2 + 5`", "`fa[Maxn+5][17]`（`2^{16} = 65536 > 50000`）", "`d[]` 全局默认 `0` 免清空"],
         "为何用 fa[u][0] = f？", "第 `15` 行存直接父亲，后面 `d[fa[w][0]]--` 遇到 `w = 1` 时刚好访问 `d[0]` 安全无越界！",
         "记住：`n = 50000` 时倍增上界 `16` 足够，省内存又快。", "sky",
     )
     M.add_code_slide(
-        7, "03 · 母题一代码 (2/5)", "P3128 源码：dfs1 预处理倍增与 lca()", "p3128_code2",
+        9, "03 · 母题一代码 (2/5)", "P3128 源码：dfs1 预处理倍增与 lca()", "p3128_code2",
         M.P3128_CODE, "p3128_diff.cpp", 16, 30, [17, 26, 27, 28, 29, 30],
         "倍增 LCA 上半", ["第 17 行：`fa[u][k] = fa[fa[u][k-1]][k-1]`", "第 26–28 行：深点 `u` 上跳至同深度", "第 29–30 行：若 `u == v` 直接返回"],
         "为何先跳 depth？", "因为只有两人站到同一层后，同步按 `2^{k}` 往上跳才不会错过公共祖先！",
         "复习第 19 讲：`dep[0] == 0`，跳出根会停在 `0` 绝不会过头！", "violet",
     )
     M.add_code_slide(
-        8, "03 · 母题一代码 (3/5)", "P3128 源码：lca() 结尾与 dfs2() 还原", "p3128_code3",
+        10, "03 · 母题一代码 (3/5)", "P3128 源码：lca() 结尾与 dfs2() 还原", "p3128_code3",
         M.P3128_CODE, "p3128_diff.cpp", 31, 45, [32, 33, 43, 44],
         "后序累加是关键", ["第 32–33 行：不相等就一起跳", "第 43 行：**先递归完所有儿子** `dfs2(v, u)`", "第 44 行：再执行 `d[u] += d[v]`"],
         "千万别写反顺序！", "如果把 `d[u] += d[v]` 写在递归前面，儿子还没算完子树和，父亲就会全漏加！",
         "口诀：**「先深挖儿子，再收割汇总！」**", "mint",
     )
     M.add_code_slide(
-        9, "03 · 母题一代码 (4/5)", "P3128 源码：读树与初始化", "p3128_code4",
+        11, "03 · 母题一代码 (4/5)", "P3128 源码：读树与初始化", "p3128_code4",
         M.P3128_CODE, "p3128_diff.cpp", 46, 60, [46, 54, 58, 59],
         "标准建树框架", ["第 46 行：回溯完儿子立即更新 `ans`", "第 54 行：读入 `n - 1` 条无向边", "第 58–59 行：双向 `add(u,v)` 与 `add(v,u)`"],
         "为什么不用 memset(head, -1)？", "边编号 `tot` 从 `1` 开始（`++tot`），所以 `0` 天然就是空指针，循环写 `for (i = head[u]; i; i = nex[i])`！",
         "这种 `0` 作空指针的链式前向星写法更短、更不易忘 `init()`！", "sky",
     )
     M.add_code_slide(
-        10, "03 · 母题一代码 (5/5)", "P3128 源码：四笔差分标记与实测验收", "p3128_code5",
+        12, "03 · 母题一代码 (5/5)", "P3128 源码：四笔差分标记与实测验收", "p3128_code5",
         M.P3128_CODE, "p3128_diff.cpp", 61, 75, [66, 67, 68, 69, 70],
         "灵魂 5 行", ["第 66 行：`int w = lca(u, v);`", "第 67–68 行：`d[u]++; d[v]++;`", "第 69–70 行：`d[w]--; d[fa[w][0]]--;`"],
         "实测验收结果", "测试样例（`5 10`）→ **`9`** √\n`-Wall -Wextra -Werror` 零警告！",

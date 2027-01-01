@@ -776,7 +776,7 @@ def slide_12_p2249_intro(prs):
         "结束必须核验 **`best != -1 && a[best] == q`**！",
     ], size=19.5, bullet_color=T.TONES["mint"]["strong"], space_after=14)
     add_rect(s, 684, 444, 504, 70, fill=T.WHITE, border=T.TONES["mint"]["border"], border_w=1.2, radius=10)
-    add_text(s, 700, 452, 472, 54, "时间复杂度：`O(m log n)` ≈ **`2 × 10^6`** 次操作\n（暴力 `O(nm)` 高达 `10^{11}`，必 TLE！）", size=18.0, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.35)
+    add_text(s, 700, 452, 472, 54, "时间复杂度：`O(m log n)` 约 **`2 × 10^6`** 次操作\n（暴力 `O(nm)` 高达 `10^{11}`，必 TLE！）", size=18.0, color=T.TONES["mint"]["text"], bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.35)
 
     add_callout(
         s, 64, 568, T.CONTENT_W, 70,
@@ -1083,7 +1083,7 @@ def slide_22_p1873_code2(prs):
     )
     add_callout(
         s, 64, 146 + code_h + 22, 680, 648 - (146 + code_h + 22),
-        "时间复杂度：`n` 棵树只读一遍，二分最多 `log_{2}(10^9) ≈ 30` 轮，\n总计约 **`3 × 10^7`** 次运算，轻松 100ms 内 AC！",
+        "时间复杂度：`n` 棵树只读一遍，二分最多 `log_{2}(10^9)` 约 `30` 轮，\n总计约 **`3 × 10^7`** 次运算，轻松 100ms 内 AC！",
         tone="sky", size=19.2,
     )
     _draw_side_cards(
@@ -1315,7 +1315,7 @@ def slide_28_real_bs(prs):
 
     add_callout(
         s, 64, 524, T.CONTENT_W, 114,
-        "算一笔账：每循环 1 次区间缩小一半；循环 **100 次** 后区间宽度缩为原来的 **`1 / 2^{100} ≈ 10^{-30}`**！\n比任何题目的精度要求都高一万倍，而且 **100% 不会死循环**（无 `best`，结束时 `l ≈ r`）！",
+        "算一笔账：每循环 1 次区间缩小一半；循环 **100 次** 后区间宽度缩为原来的 **`1 / 2^{100}` 约 `10^{-30}`**！\n比任何题目的精度要求都高一万倍，而且 **100% 不会死循环**（无 `best`，结束时 `l` 约等于 `r`）！",
         tone="sky", size=20.0,
     )
     _ftr(s, 28)
@@ -1436,7 +1436,7 @@ def slide_32_rope_code3(prs):
         ],
         "样例核对",
         [
-            "`4 11` 样例 → `l ≈ 2.005` → 截断 **`2.00`**。",
+            "`4 11` 样例 → `l` 约 `2.005` → 截断 **`2.00`**。",
             "若题面要求**四舍五入**，直接输出 `fixed << setprecision(2) << l`。",
         ],
         top_tone="sky", bot_tone="mint", body_sz=18.2,

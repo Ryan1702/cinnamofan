@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">03 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> O(1) </tspan><tspan fill="#2563EB" font-weight="bold">折叠流</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">n </tspan><tspan fill="#1B3550" font-weight="bold">条方程怎么滚动合并？只需维持一对变量</tspan><tspan fill="#1B3550" font-weight="bold"> (ans, mod)</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 40 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">12 / 40</tspan></tspan></text>
+  </g>
+  <g id="s12v-main" data-pptx-bounds="64 150 1152 424">
+    <rect x="64" y="150" width="1152" height="424" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="150" width="1120" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <rect x="88" y="224" width="240" height="84" rx="14" fill="#F1F5F9" stroke="#64748B" stroke-width="1.8" />
+    <text x="208" y="260.525" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="208" dy="0"><tspan fill="#475569" font-weight="bold">初值</tspan></tspan></text>
+    <text x="208" y="288.8" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="208" dy="0"><tspan fill="#526A85">ans=0, mod=1</tspan></tspan></text>
+    <line x1="332" y1="266" x2="360" y2="266" fill="none" stroke="#4A90E2" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="364" y="224" width="240" height="84" rx="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="484" y="260.525" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="484" dy="0"><tspan fill="#2563EB" font-weight="bold">读</tspan><tspan fill="#2563EB" font-weight="bold"> eq1</tspan></tspan></text>
+    <text x="484" y="288.8" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="484" dy="0"><tspan fill="#526A85">合成为</tspan><tspan fill="#526A85"> (r1, m1)</tspan></tspan></text>
+    <line x1="608" y1="266" x2="636" y2="266" fill="none" stroke="#4A90E2" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="640" y="224" width="240" height="84" rx="14" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="760" y="260.525" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="760" dy="0"><tspan fill="#6D28D9" font-weight="bold">读</tspan><tspan fill="#6D28D9" font-weight="bold"> eq2</tspan></tspan></text>
+    <text x="760" y="288.8" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="760" dy="0"><tspan fill="#526A85">合成为</tspan><tspan fill="#526A85"> (ans2, lcm)</tspan></tspan></text>
+    <line x1="884" y1="266" x2="912" y2="266" fill="none" stroke="#4A90E2" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="916" y="224" width="240" height="84" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="1036" y="260.525" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1036" dy="0"><tspan fill="#047857" font-weight="bold">读</tspan><tspan fill="#047857" font-weight="bold"> eqN</tspan></tspan></text>
+    <text x="1036" y="288.8" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1036" dy="0"><tspan fill="#526A85">输出最终</tspan><tspan fill="#526A85"> ans</tspan></tspan></text>
+    <rect x="88" y="362" width="1072" height="166" rx="14" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.4" />
+    <rect x="88" y="374" width="5" height="142" rx="2.5" fill="#F59E0B" stroke="none" />
+    <text x="118" y="401.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="118" dy="0"><tspan font-family="Menlo" fill="#F59E0B" font-weight="bold">•</tspan></tspan></text>
+    <text x="135.1" y="401.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="135.1" dy="0"><tspan fill="#1B3550" font-weight="bold">第</tspan><tspan fill="#1B3550" font-weight="bold"> 1 </tspan><tspan fill="#1B3550" font-weight="bold">步</tspan><tspan fill="#1B3550">：先判</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">c % g != 0</tspan><tspan fill="#1B3550">（无解立即</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">cout &lt;&lt; -1; return 0;</tspan><tspan fill="#1B3550">），</tspan><tspan fill="#1B3550" font-weight="bold">绝不先做除法</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <text x="118" y="437.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="118" dy="0"><tspan font-family="Menlo" fill="#F59E0B" font-weight="bold">•</tspan></tspan></text>
+    <text x="135.1" y="437.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="135.1" dy="0"><tspan fill="#1B3550" font-weight="bold">第</tspan><tspan fill="#1B3550" font-weight="bold"> 2 </tspan><tspan fill="#1B3550" font-weight="bold">步</tspan><tspan fill="#1B3550">：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">k1 = (ll)((__int128)k1 * (c / g) % step)</tspan><tspan fill="#1B3550">，并转正</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">(k1 % step + step) % step</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="118" y="474.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="118" dy="0"><tspan font-family="Menlo" fill="#F59E0B" font-weight="bold">•</tspan></tspan></text>
+    <text x="135.1" y="474.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="135.1" dy="0"><tspan fill="#1B3550" font-weight="bold">第</tspan><tspan fill="#1B3550" font-weight="bold"> 3 </tspan><tspan fill="#1B3550" font-weight="bold">步</tspan><tspan fill="#1B3550">：更新</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5">ans += k1 * mod; mod = mod / g * m; ans = (ans % mod + mod) % mod;</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+  </g>
+  <g id="s12v-call" data-pptx-bounds="64 598 1152 56">
+    <rect x="64" y="598" width="1152" height="56" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="40" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="632.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">优势：不需要开方程组数组，空间</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18" font-weight="bold">O(1)</tspan><tspan fill="#2563EB" font-weight="bold">，且同时兼容互质与非互质模数！</tspan></tspan></text>
+  </g>
+</svg>

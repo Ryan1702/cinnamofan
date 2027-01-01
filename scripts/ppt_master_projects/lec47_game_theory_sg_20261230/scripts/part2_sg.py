@@ -8,7 +8,7 @@ from svg_slide import Rect
 
 
 def _slide_13_mex_sg() -> None:
-    s = M.make_slide(15, "06 · SG 函数与定理", "mex 运算与 SG 函数：给每个状态贴一个等效石子数")
+    s = M.make_slide(18, "06 · SG 函数与定理", "mex 运算与 SG 函数：给每个状态贴一个等效石子数")
     with s.group("s15-top", bounds=Rect(64, 152, 560, 424)) as g:
         by = M.card_with_badge(g, 64, 152, 560, 424, "1", "mex 定义（Minimum Excluded）", tone="sky", accent_top=C.PRIMARY)
         C.add_rich_text_in(g, 88, by + 6, 512, "`mex(S)` = **不属于集合 S 的最小非负整数**（从 0 开始数）。", size=18.5, color=C.TEXT, leading=1.35)
@@ -36,11 +36,11 @@ def _slide_13_mex_sg() -> None:
             "惊人直觉：状态 `u` 等价于**一堆 `SG(u)` 颗石子**！",
         ], size=17.6, bullet_color=C.TONES["violet"]["strong"], space_after=14)
     C.add_callout(s, "s15-call", 64, 594, 1152, 58, "特别注意：`mex` 里必须包含**从 0 开始**的非负整数，且只看**一步可达**的直接后继！", tone="amber", size=18.5)
-    M.save_slide(s, 15, "mex_sg")
+    M.save_slide(s, 18, "mex_sg")
 
 
 def _slide_14_sg_dag() -> None:
-    s = M.make_slide(16, "06 · SG 函数与定理", "图解 SG 标号过程：在 DAG 上逐点求 mex")
+    s = M.make_slide(19, "06 · SG 函数与定理", "图解 SG 标号过程：在 DAG 上逐点求 mex")
     with s.group("s16-viz", bounds=Rect(64, 152, 1152, 286)) as g:
         C.add_card_in(g, 64, 152, 1152, 286, tone="white", radius=16, accent_top=C.TONES["violet"]["strong"])
         C.add_rich_text_in(g, 92, 174, 1096, "给定有向无环游戏图，从右向左按拓扑逆序计算每个结点的 SG 值：", size=19.5, bold=True, color=C.TONES["violet"]["text"], leading=1.0)
@@ -63,7 +63,10 @@ def _slide_14_sg_dag() -> None:
             x1, y1, _, _ = nodes[u]
             x2, y2, _, _ = nodes[v]
             if (u, v) == ("B", "E"):
-                C.add_arrow_in(g, x1 + 33, y1 + 8, x2 - 33, y2 - 18, color=col, width=sw, dash=dsh)
+                g.path(
+                    f"M {x1 + 31:.1f} {y1 - 12:.1f} Q 766.0 198.0 {x2 - 31:.1f} {y2 - 20:.1f}",
+                    fill="none", stroke=col, stroke_width=sw, dash=dsh, marker_end="arrow", marker_size="med",
+                )
             else:
                 import math
                 d = math.hypot(x2 - x1, y2 - y1)
@@ -88,11 +91,11 @@ def _slide_14_sg_dag() -> None:
             C.add_rich_text_in(g, x + 10, 478, cw - 20, t, size=17.0, bold=True, color=C.TONES[tn]["text"], align="center", leading=1.0)
             C.add_rich_text_in(g, x + 10, 518, cw - 20, m, size=18.0, bold=True, color=C.TEXT, align="center", leading=1.0)
     C.add_callout(s, "s16-call", 64, 594, 1152, 58, "验证：**D→E(0)→1，C→D(1)→0，B→{D(1),E(0)}→2，A→{B(2),C(0)}→1** —— 拓扑序决不能错！", tone="sky", size=18.0)
-    M.save_slide(s, 16, "sg_dag")
+    M.save_slide(s, 19, "sg_dag")
 
 
 def _slide_15_sg_theorem() -> None:
-    s = M.make_slide(17, "06 · SG 函数与定理", "Sprague-Grundy 定理：组合游戏的终极武器")
+    s = M.make_slide(21, "06 · SG 函数与定理", "Sprague-Grundy 定理：组合游戏的终极武器")
     with s.group("s17-thm", bounds=Rect(64, 150, 1152, 114)) as g:
         C.add_card_in(g, 64, 150, 1152, 114, tone="sky", radius=16, accent_left=C.PRIMARY)
         C.add_rich_text_in(g, 92, 170, 710, "**SG 定理（和游戏分解）**：若总游戏 `G = G_{1} + G_{2} + ... + G_{k}` 由 `k` 个\n**相互独立**的公平子游戏组成，每次操作只走其中**恰好一个**子游戏，则：", size=17.8, color=C.TEXT, leading=1.38)
@@ -116,11 +119,11 @@ def _slide_15_sg_theorem() -> None:
             "这就是 **Multi-SG**（如分裂游戏、下面母题 `E&D`）！",
         ], size=17.0, bullet_color=C.TONES["amber"]["strong"], space_after=12)
     C.add_callout(s, "s17-call", 64, 594, 1152, 58, "记住这两句话：**独立并联（加）就异或，一步分裂（拆）也异或！** SG 定理就是博弈界的“傅里叶变换”。", tone="violet", size=18.0)
-    M.save_slide(s, 17, "sg_theorem")
+    M.save_slide(s, 21, "sg_theorem")
 
 
 def _slide_16_sg_memo() -> None:
-    s = M.make_slide(18, "06 · SG 函数与定理", "通用记忆化 SG 模板：先写暴力表，再找规律")
+    s = M.make_slide(23, "06 · SG 函数与定理", "通用记忆化 SG 模板：先写暴力表，再找规律")
     code = [
         'int sg[Maxn + 5];',
         'int getSg(int x)',
@@ -152,11 +155,11 @@ def _slide_16_sg_memo() -> None:
         C.add_rich_text_in(g, 732, 418, 460, "为什么 CF 博弈题离不开它？", size=19.5, bold=True, color=C.TONES["amber"]["text"], leading=1.0)
         C.add_rich_text_in(g, 732, 458, 460, "当 `n <= 10^{9}` 或 `10^{18}` 时无法直接 DP。\n用这份 15 行代码打印 `x = 0..40` 的 `sg[x]`，\n**周期、二进制规律、模规律往往秒现！**", size=16.8, color=C.TEXT, leading=1.38)
     C.add_callout(s, "s18-call", 64, 594, 1152, 58, "禁忌：**局部 `vis` 绝不能改成全局不清空的 `vis`**——递归子调用会直接把父层的标记冲乱！", tone="pink", size=18.0)
-    M.save_slide(s, 18, "sg_memo")
+    M.save_slide(s, 23, "sg_memo")
 
 
 def _slide_17_p2148_stmt() -> None:
-    s = M.make_slide(19, "07 · 母题三：P2148", "洛谷 P2148《E&D》：配对拆堆的独立子游戏")
+    s = M.make_slide(24, "07 · 母题三：P2148", "洛谷 P2148《E&D》：配对拆堆的独立子游戏")
     with s.group("s19-left", bounds=Rect(64, 152, 580, 424)) as g:
         by = M.card_with_badge(g, 64, 152, 580, 424, "题", "题目描述", tone="sky", accent_top=C.PRIMARY)
         C.add_bullets_in(g, 88, by + 10, 532, [
@@ -181,11 +184,11 @@ def _slide_17_p2148_stmt() -> None:
         C.add_card_in(g, 694, 424, 496, 128, tone="amber", radius=12)
         C.add_rich_text_in(g, 716, 442, 452, "数据高达 **`2 × 10^{9}`**，不可能真的写二维 DP！\n怎么办？**立刻写暴力打 8×8 的 `SG(a, b)` 表找规律！**", size=17.5, color=C.TEXT, leading=1.42)
     C.add_callout(s, "s19-call", 64, 594, 1152, 58, "记住：本题**每一步都不会改变组的总数**，所以每一组 `(a, b)` 都是完全独立的子游戏！", tone="sky", size=18.5)
-    M.save_slide(s, 19, "p2148_stmt")
+    M.save_slide(s, 24, "p2148_stmt")
 
 
 def _slide_18_p2148_table() -> None:
-    s = M.make_slide(20, "07 · 母题三：P2148", "实测打表：8×8 的 SG(a, b) 藏着惊天规律！")
+    s = M.make_slide(25, "07 · 母题三：P2148", "实测打表：8×8 的 SG(a, b) 藏着惊天规律！")
     with s.group("s20-tbl", bounds=Rect(64, 152, 680, 424)) as g:
         C.add_card_in(g, 64, 152, 680, 424, tone="white", radius=16, accent_top=C.PRIMARY)
         C.add_rich_text_in(g, 90, 172, 628, "暴力 `mex` 实测 SG(a, b) 矩阵（已 Python 全格验证）", size=18.5, bold=True, color=C.PRIMARY_DARK, leading=1.0)
@@ -225,11 +228,11 @@ def _slide_18_p2148_table() -> None:
         C.add_card_in(g, 792, 442, 400, 110, tone="amber", radius=12)
         C.add_rich_text_in(g, 808, 462, 368, "终极猜想：**SG(a, b)**\n= `(a-1) | (b-1)` 末尾连 1 个数！", size=17.2, bold=True, color=C.TEXT, leading=1.42, align="center")
     C.add_callout(s, "s20-call", 64, 594, 1152, 58, "先减 1 转 0-indexed，**`SG(a, b) = 0` 恰好对应 `(a-1) | (b-1)` 最低位是 0**！下一页给出严谨证明。", tone="sky", size=18.0)
-    M.save_slide(s, 20, "p2148_table")
+    M.save_slide(s, 25, "p2148_table")
 
 
 def _slide_19_p2148_proof() -> None:
-    s = M.make_slide(21, "07 · 母题三：P2148", "公式证明：SG(a, b) = 末尾连续 1 的个数")
+    s = M.make_slide(26, "07 · 母题三：P2148", "公式证明：SG(a, b) = 末尾连续 1 的个数")
     with s.group("s21-top", bounds=Rect(64, 152, 1152, 146)) as g:
         C.add_card_in(g, 64, 152, 1152, 146, tone="sky", radius=16, accent_left=C.PRIMARY)
         C.add_rich_text_in(g, 92, 172, 1096, "令 `x = a - 1, y = b - 1`（范围 `>= 0`）。则操作变为：丢掉一个数，把另一个数 `z` 拆成 **`u + v = z - 1`**。", size=19.0, color=C.TEXT, leading=1.2)
@@ -240,25 +243,25 @@ def _slide_19_p2148_proof() -> None:
         C.add_rich_text_in(g, 90, 342, 510, "① 证明：走不到同值 k（无自环）", size=20.0, bold=True, color=C.TONES["pink"]["text"], leading=1.0)
         C.add_bullets_in(g, 90, 384, 510, [
             "`f(x, y) = k` 意味着最低 `k` 位（`0..k-1`）在 `x | y` 中全是 `1`，第 `k` 位全是 `0`。",
-            "任选 `z ∈ {x, y}` 拆成 `u + v = z - 1`，**`u, v` 必均 `< z`**。",
+            "任选 `z`（`x` 或 `y`）拆成 `u + v = z - 1`，**`u, v` 必均 `< z`**。",
             "反证：若 `f(u, v) = k`，则 `u, v mod 2^{k+1}` 均在 `[0, 2^{k} - 1]` 且 `u | v = 2^{k} - 1`；则 `z = u + v + 1 = (u | v) + (u & v) + 1` 第 `k` 位必为 `1`，矛盾！",
         ], size=16.5, bullet_color=C.TONES["pink"]["strong"], space_after=9)
 
         C.add_card_in(g, 656, 320, 560, 256, tone="white", radius=16, accent_top=C.TONES["mint"]["strong"])
-        C.add_rich_text_in(g, 682, 342, 510, "② 证明：能走到任意 t ∈ [0, k - 1]", size=20.0, bold=True, color=C.TONES["mint"]["text"], leading=1.0)
+        C.add_rich_text_in(g, 682, 342, 510, "② 证明：能走到任意 t（0 <= t <= k - 1）", size=20.0, bold=True, color=C.TONES["mint"]["text"], leading=1.0)
         C.add_bullets_in(g, 682, 384, 510, [
             "因为 `x | y` 第 `t` 位为 `1`，必有某堆 `z` 第 `t` 位是 `1`。",
             "目标让 `u | v` 的**最低 `t` 位全 1、第 `t` 位为 0**。",
             "取 `v = 2^{t} - 1`（低 `t` 位全 1），则 `u = (z - 1) - (2^{t} - 1) = z - 2^{t}`（恰好把 `z` 的第 `t` 位从 1 清 0）！",
         ], size=16.5, bullet_color=C.TONES["mint"]["strong"], space_after=9)
     C.add_callout(s, "s21-call", 64, 594, 1152, 58, "简直是艺术品！**`u = z - 2^{t}`，`v = 2^{t} - 1`** 一行构造秒杀整个证明，单次查询仅 **`O(log V)`**！", tone="mint", size=18.0)
-    M.save_slide(s, 21, "p2148_proof")
+    M.save_slide(s, 26, "p2148_proof")
 
 
 def _slide_20_p2148_code1() -> None:
     M.add_code_slide(
-        22, "07 · 母题三：P2148", "P2148 完整代码（1/3）：计算单个 SG 函数", "p2148_code1",
-        M.P2148_CODE, "p2148.cpp", 1, 16, [4, 6, 8, 10, 11],
+        27, "07 · 母题三：P2148", "P2148 完整代码（1/3）：计算单个 SG 函数", "p2148_code1",
+        M.P2148_CODE, "p2148.cpp", 1, 14, [4, 6, 8, 10, 11],
         "核心要点",
         [
             "使用 `typedef long long ll;` 防止 `a, b = 2 × 10^{9}` 边界溢出。",
@@ -274,8 +277,8 @@ def _slide_20_p2148_code1() -> None:
 
 def _slide_21_p2148_code2() -> None:
     M.add_code_slide(
-        23, "07 · 母题三：P2148", "P2148 完整代码（2/3）：多测读入与配对异或", "p2148_code2_p1",
-        M.P2148_CODE, "p2148.cpp", 17, 27, [25],
+        28, "07 · 母题三：P2148", "P2148 完整代码（2/3）：多测读入与配对异或", "p2148_code2_p1",
+        M.P2148_CODE, "p2148.cpp", 15, 27, [23, 25],
         "读入与配对",
         [
             "每组测试重置 `int xs = 0;` 防跨组污染。",
@@ -283,12 +286,12 @@ def _slide_21_p2148_code2() -> None:
             "数据高达 `2 × 10^{9}`，用 `ll a, b;` 读入。",
         ],
         "小技巧",
-        "题目保证 `n` 为偶数，\n步长 `+= 2` 恰读取 `n / 2` 组独立子游戏！",
+        "题目保证 `n` 为偶数，步长 `+= 2` 恰读取 `n / 2` 组独立子游戏；每组之间完全互不影响，直接累加异或！",
         "每组 `(a, b)` 的 `SG` 相互独立，直接全部异或即可。",
         "sky",
     )
     M.add_code_slide(
-        24, "07 · 母题三：P2148", "P2148 完整代码（3/3）：汇总 SG 并输出", "p2148_code2_p2",
+        29, "07 · 母题三：P2148", "P2148 完整代码（3/3）：汇总 SG 并输出", "p2148_code2_p2",
         M.P2148_CODE, "p2148.cpp", 28, 37, [29, 31, 34],
         "输出与验收",
         [
@@ -304,7 +307,7 @@ def _slide_21_p2148_code2() -> None:
 
 
 def _slide_22_cf_method() -> None:
-    s = M.make_slide(25, "08 · CF 实战与变体", "CF 博弈题通关四步法：打表找规律标准化流程")
+    s = M.make_slide(30, "08 · CF 实战与变体", "CF 博弈题通关四步法：打表找规律标准化流程")
     steps = [
         ("1", "确认 ICG 写暴力", "sky", "10 分钟内写出记忆化 `dfs/getSg`，不考虑复杂度，只求 100% 符合题意。"),
         ("2", "打印小表观察特征", "violet", "打印 `n = 0..40`（二维打 `8×8`）。重点看：**① 是否周期循环 ② 0 出现在哪 ③ 是否与二进制有关**。"),
@@ -314,20 +317,20 @@ def _slide_22_cf_method() -> None:
     cw, gap = 270.0, 24.0
     for idx, (num, ttl, tn, desc) in enumerate(steps):
         x = 64.0 + idx * (cw + gap)
-        with s.group(f"s25-s{idx}", bounds=Rect(x, 162, cw, 316)) as g:
-            by = M.card_with_badge(g, x, 162, cw, 316, num, ttl, tone=tn, accent_top=C.TONES[tn]["strong"], title_size=19.0)
-            C.add_rich_text_in(g, x + 20, by + 12, cw - 40, desc, size=17.0, color=C.TEXT, leading=1.42)
+        with s.group(f"s25-s{idx}", bounds=Rect(x, 184, cw, 256)) as g:
+            by = M.card_with_badge(g, x, 184, cw, 256, num, ttl, tone=tn, accent_top=C.TONES[tn]["strong"], title_size=19.0)
+            C.add_rich_text_in(g, x + 20, by + 16, cw - 40, desc, size=17.0, color=C.TEXT, leading=1.44)
             if idx < 3:
-                C.add_arrow_in(g, x + cw + 2, 320, x + cw + gap - 2, 320, color=C.PRIMARY, width=2.4)
+                C.add_arrow_in(g, x + cw + 2, 312, x + cw + gap - 2, 312, color=C.PRIMARY, width=2.4)
     with s.group("s25-tip", bounds=Rect(64, 502, 1152, 74)) as g:
         C.add_card_in(g, 64, 502, 1152, 74, tone="slate", radius=14, accent_left=C.PRIMARY)
         C.add_rich_text_in(g, 90, 502, 1100, "**常见规律清单**：取模周期（Bash/CF 取石子）、`n` 的二进制 `ctz`/`popcount`、质因子指数和（变成 Nim 堆！）、黄金分割。", size=17.5, color=C.TEXT, valign="middle", box_h=74, leading=1.0)
     C.add_callout(s, "s25-call", 64, 594, 1152, 58, "特别提醒：**打表绝不是瞎蒙**——猜中规律后只需验证“0→非0”和“非0→0”，省去想复杂 `mex` 的痛苦！", tone="sky", size=18.0)
-    M.save_slide(s, 25, "cf_method")
+    M.save_slide(s, 30, "cf_method")
 
 
 def _slide_23_variants() -> None:
-    s = M.make_slide(26, "08 · CF 实战与变体", "两大高频变形：Anti-Nim 与阶梯博弈")
+    s = M.make_slide(32, "08 · CF 实战与变体", "两大高频变形：Anti-Nim 与阶梯博弈")
     with s.group("s26-left", bounds=Rect(64, 152, 560, 424)) as g:
         by = M.card_with_badge(g, 64, 152, 560, 424, "反", "Anti-Nim（取走最后一颗反而输）", tone="pink", accent_top=C.TONES["pink"]["strong"])
         C.add_rich_text_in(g, 88, by + 4, 512, "**SJ 定理**（记 `xs = XOR(a[i])`，`all1` = 全堆均为 1）：", size=17.5, bold=True, color=C.TONES["pink"]["text"], leading=1.2)
@@ -351,13 +354,66 @@ def _slide_23_variants() -> None:
         C.add_card_in(g, 680, 434, 512, 114, tone="mint", radius=14)
         C.add_rich_text_in(g, 702, 452, 468, "**神结论：只看奇数阶做普通 Nim！**\n原因：对手若动偶数阶 `2k → 2k-1`，我原样把这批石子从 `2k-1 → 2k-2`，奇数阶异或和**分毫不差**！", size=16.5, color=C.TEXT, leading=1.38)
     C.add_callout(s, "s26-call", 64, 594, 1152, 58, "牢记：**Anti-Nim 绝不能直接用 SG 异或判胜负**（因为终局从必败翻成了必胜），必须特判全 1！", tone="amber", size=18.0)
-    M.save_slide(s, 26, "variants")
+    M.save_slide(s, 32, "variants")
+
+
+def _slide_14b_sg_mex_trace_viz() -> None:
+    s = M.make_slide(20, "06 · SG 表手推", "每次只能取 {1, 2, 4} 个石子：SG[0..7] 完整计算表")
+    with s.group("s20v-t", bounds=Rect(64, 160, 1152, 232)) as g:
+        C.add_card_in(g, 64, 160, 1152, 232, tone="white", radius=16, accent_top=C.TONES["violet"]["strong"])
+        C.add_rich_text_in(g, 92, 182, 1096, "规则：`SG[x] = mex { SG[x - 1], SG[x - 2], SG[x - 4] }`（未出现的最小非负整数）", size=18.0, bold=True, color=C.TONES["violet"]["text"], align="center", leading=1.0)
+        C.add_array_strip_in(g, 116, 242, ["0", "1", "2", "0", "1", "2", "0", "1"], cell_w=112, cell_h=64, gap=18, tones=["pink", "mint", "sky", "pink", "mint", "sky", "pink", "mint"], indices=["x=0", "x=1", "x=2", "x=3", "x=4", "x=5", "x=6", "x=7"], index_size=15.0, val_size=24.0, center_in=(92, 1096))
+        C.add_rich_text_in(g, 92, 342, 1096, "瞬间发现规律：**`SG[x] = x % 3`**！（红=必败态 `SG = 0`）", size=17.5, bold=True, color=C.PRIMARY_DARK, align="center", leading=1.0)
+    with s.group("s20v-b", bounds=Rect(64, 418, 1152, 152)) as g:
+        C.add_card_in(g, 64, 418, 1152, 152, tone="sky", radius=16, accent_left=C.PRIMARY)
+        C.add_rich_text_in(g, 92, 438, 1096, "以 `x = 5` 为例验证一步：`5 - 1 = 4 (SG=1)`，`5 - 2 = 3 (SG=0)`，`5 - 4 = 1 (SG=1)`\n后继集合 = **`{0, 1}`** → 最小缺失非负整数 **`mex{0, 1} = 2`！**", size=18.0, color=C.TEXT, leading=1.45, align="center")
+    C.add_callout(s, "s20v-call", 64, 594, 1152, 58, "先用暴力打小表 `0..7`，3 秒就能看穿周期规律，再口头验证充要性即可稳 AC！", tone="violet", size=18.0)
+    M.save_slide(s, 20, "sg_mex_trace_viz")
+
+
+def _slide_15b_sg_subgame_xor_viz() -> None:
+    s = M.make_slide(22, "06 · SG 定理图解", "Sprague-Grundy 定理：把任意子游戏和变成 Nim 异或！")
+    with s.group("s22v-g", bounds=Rect(64, 166, 1152, 396)) as g:
+        C.add_card_in(g, 64, 166, 1152, 396, tone="white", radius=16, accent_top=C.PRIMARY)
+        C.add_flow_node_in(g, 112, 224, 240, 72, "子游戏 G1", subtitle="如：Bash 取石子", tone="sky", title_size=18.5, sub_size=14.5)
+        C.add_flow_node_in(g, 112, 326, 240, 72, "子游戏 G2", subtitle="如：树上删边", tone="mint", title_size=18.5, sub_size=14.5)
+        C.add_flow_node_in(g, 112, 428, 240, 72, "子游戏 G3", subtitle="如：翻硬币", tone="violet", title_size=18.5, sub_size=14.5)
+        C.add_arrow_in(g, 358, 260, 444, 260, color=C.PRIMARY, width=2.8)
+        C.add_arrow_in(g, 358, 362, 444, 362, color=C.TONES["mint"]["strong"], width=2.8)
+        C.add_arrow_in(g, 358, 464, 444, 464, color=C.TONES["violet"]["strong"], width=2.8)
+        C.add_flow_node_in(g, 450, 224, 210, 72, "等价 Nim 堆", subtitle="SG(G1) 颗石子", tone="sky", title_size=17.5, sub_size=14.5)
+        C.add_flow_node_in(g, 450, 326, 210, 72, "等价 Nim 堆", subtitle="SG(G2) 颗石子", tone="mint", title_size=17.5, sub_size=14.5)
+        C.add_flow_node_in(g, 450, 428, 210, 72, "等价 Nim 堆", subtitle="SG(G3) 颗石子", tone="violet", title_size=17.5, sub_size=14.5)
+        C.add_arrow_in(g, 666, 260, 770, 344, color=C.PRIMARY, width=2.8)
+        C.add_arrow_in(g, 666, 362, 770, 362, color=C.TONES["mint"]["strong"], width=2.8)
+        C.add_arrow_in(g, 666, 464, 770, 380, color=C.TONES["violet"]["strong"], width=2.8)
+        C.add_card_in(g, 778, 272, 392, 180, tone="amber", radius=16)
+        C.add_rich_text_in(g, 800, 304, 348, "总局面异或和\n**SG(G) = SG(G1) ^ SG(G2) ^ SG(G3)**\n!= 0 → 先手必胜！", size=18.0, bold=True, color=C.TONES["amber"]["text"], align="center", leading=1.42)
+    C.add_callout(s, "s22v-call", 64, 594, 1152, 58, "牢记：多个**相互独立**、每次只能选一个子游戏走一步的总局面，直接把各子游戏 `SG` 异或！", tone="sky", size=18.0)
+    M.save_slide(s, 22, "sg_subgame_xor_viz")
+
+
+def _slide_22b_anti_nim_sj_viz() -> None:
+    s = M.make_slide(31, "08 · Anti-Nim 图解", "SJ 定理决策树：取走最后一颗反而输怎么判？")
+    with s.group("s31v-t", bounds=Rect(64, 166, 1152, 396)) as g:
+        C.add_card_in(g, 64, 166, 1152, 396, tone="white", radius=16, accent_top=C.TONES["pink"]["strong"])
+        C.add_flow_node_in(g, 430, 200, 420, 68, "检查所有堆是否全部 <= 1 ?", subtitle="count(a[i] >= 2) == 0 ?", tone="sky", title_size=18.5, sub_size=14.5)
+        C.add_arrow_in(g, 520, 270, 340, 336, color=C.TONES["mint"]["strong"], width=2.8)
+        C.add_arrow_in(g, 760, 270, 940, 336, color=C.TONES["pink"]["strong"], width=2.8)
+        C.add_card_in(g, 116, 342, 448, 176, tone="mint", radius=16)
+        C.add_rich_text_in(g, 138, 366, 404, "**是（全是 1 颗孤堆）**\n先手必胜 等价于 **堆数为偶数**（`xs == 0`）\n奇数个 1 堆谁拿谁吃最后一个！", size=17.5, color=C.TONES["mint"]["text"], align="center", leading=1.45)
+        C.add_card_in(g, 716, 342, 448, 176, tone="pink", radius=16)
+        C.add_rich_text_in(g, 738, 366, 404, "**否（至少有一堆 >= 2）**\n先手必胜 等价于 **`xs != 0`**（同普通 Nim！）\n总能掌控最后 1 堆拿走 1 颗还是全拿！", size=17.5, color=C.TONES["pink"]["text"], align="center", leading=1.45)
+    C.add_callout(s, "s31v-call", 64, 594, 1152, 58, "SJ 定理两行代码：**`(allLe1 && xs == 0) || (!allLe1 && xs != 0)`** → 先手必胜！", tone="pink", size=18.0)
+    M.save_slide(s, 31, "anti_nim_sj_viz")
 
 
 def build_part2() -> None:
     _slide_13_mex_sg()
     _slide_14_sg_dag()
+    _slide_14b_sg_mex_trace_viz()
     _slide_15_sg_theorem()
+    _slide_15b_sg_subgame_xor_viz()
     _slide_16_sg_memo()
     _slide_17_p2148_stmt()
     _slide_18_p2148_table()
@@ -365,4 +421,5 @@ def build_part2() -> None:
     _slide_20_p2148_code1()
     _slide_21_p2148_code2()
     _slide_22_cf_method()
+    _slide_22b_anti_nim_sj_viz()
     _slide_23_variants()

@@ -16,7 +16,7 @@ import cinnamo_svg as C  # noqa: E402
 from svg_slide import Group, Rect, Slide  # noqa: E402
 
 OUT = PROJ / "svg_output"
-TOTAL = 30
+TOTAL = 40
 FOOTER_LABEL = "CinnamoFan · C++ 算法竞赛课程 · 第 45 讲"
 
 P5854_CODE = [
@@ -217,26 +217,13 @@ def pill_tag(g: Group, cx: float, cy: float, w: float, h: float, text: str, *, t
 def draw_graph(
     g: Group,
     nodes: Dict[str, Tuple[float, float, str, str]],
-    edges: Sequence[Tuple[str, str, str, float, Optional[str], bool]],
+    edges: Sequence[tuple],
     *,
     r: float = 22.0,
     size: float = 17.0,
+    labels: Optional[dict] = None,
 ) -> None:
-    for u, v, col, sw, dsh, is_arrow in edges:
-        x1, y1, _, _ = nodes[u]
-        x2, y2, _, _ = nodes[v]
-        dx, dy = x2 - x1, y2 - y1
-        dist = max(1e-6, math.hypot(dx, dy))
-        sx = x1 + dx / dist * (r + 1)
-        sy = y1 + dy / dist * (r + 1)
-        ex = x2 - dx / dist * (r + (4 if is_arrow else 1))
-        ey = y2 - dy / dist * (r + (4 if is_arrow else 1))
-        if is_arrow:
-            C.add_arrow_in(g, sx, sy, ex, ey, color=col, width=sw, dash=dsh)
-        else:
-            g.line(sx, sy, ex, ey, stroke=col, stroke_width=sw, dash=dsh)
-    for _, (cx, cy, lbl, tn) in nodes.items():
-        C.add_graph_node_in(g, cx, cy, r, lbl, tone=tn, size=size)
+    C.draw_graph_in(g, nodes, edges, r=r, size=size, labels=labels)
 
 
 def add_code_slide(

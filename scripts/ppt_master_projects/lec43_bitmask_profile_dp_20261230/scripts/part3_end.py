@@ -8,7 +8,7 @@ from svg_slide import Rect
 
 
 def slide_24_compare() -> None:
-    s = M.make_slide(24, "06 · 全景对比", "状压 DP 三大流派选型：逐行 vs 轮廓线 vs 插头")
+    s = M.make_slide(31, "06 · 全景对比", "状压 DP 三大流派选型：逐行 vs 轮廓线 vs 插头")
     with s.group("s24-tbl", bounds=Rect(64, 152, 1152, 316)) as g:
         C.add_table_in(
             g, 64, 152, 1152, 316,
@@ -28,11 +28,11 @@ def slide_24_compare() -> None:
         C.add_card_in(g, 64, 488, 1152, 86, tone="violet", radius=14, accent_left="#8B5CF6")
         C.add_rich_text_in(g, 90, 488, 1100, "选型金律：**只需管「填没填」就用轮廓线 DP（二进制）**；需要管「谁和谁连成同一个环」才上插头 DP（括号表示法）！", size=18.0, color=C.TEXT, valign="middle", box_h=86, leading=1.0)
     C.add_callout(s, "s24-call", 64, 598, 1152, 56, "顺手记牢：把 `n × m` 棋盘较小那一维放在 `m` 上，能让指数 `2^{m}` 最小化！", tone="sky", size=18.5)
-    M.save_slide(s, 24, "compare")
+    M.save_slide(s, 31, "compare")
 
 
 def slide_25_budget() -> None:
-    s = M.make_slide(25, "06 · 数据范围速判", "考场看 n 反推状压策略：这张表救命无数次")
+    s = M.make_slide(34, "06 · 数据范围速判", "考场看 n 反推状压策略：这张表救命无数次")
     with s.group("s25-tbl", bounds=Rect(64, 152, 1152, 316)) as g:
         C.add_table_in(
             g, 64, 152, 1152, 316,
@@ -50,11 +50,11 @@ def slide_25_budget() -> None:
             row_tones=["mint", "sky", "violet", "amber"],
         )
     C.add_callout(s, "s25-call", 64, 598, 1152, 56, "只要看到题面有 **`m ≤ 12`** 或 **`n ≤ 18`**，脑子里立刻亮起「**状态压缩**」红灯！", tone="amber", size=19.0)
-    M.save_slide(s, 25, "budget")
+    M.save_slide(s, 34, "budget")
 
 
 def slide_26_pitfalls1() -> None:
-    s = M.make_slide(26, "07 · 结构化避坑 (1/2)", "四大高频翻车现场：优先级坑与模数记错")
+    s = M.make_slide(35, "07 · 结构化避坑 (1/2)", "四大高频翻车现场：优先级坑与模数记错")
     with s.group("s26-p1", bounds=Rect(64, 152, 1152, 206)) as g:
         C.add_pitfall_row_in(
             g, 64, 152, 1152, 206, "1", "位运算 & 不加括号，被 == / != 抢走优先级",
@@ -76,11 +76,11 @@ def slide_26_pitfalls1() -> None:
             ],
         )
     C.add_callout(s, "s26-call", 64, 598, 1152, 56, "统计表明：新手写状压 DP 挂掉的第一名原因就是 **`s & t == 0` 忘了套括号**！", tone="pink", size=19.0)
-    M.save_slide(s, 26, "pitfalls1")
+    M.save_slide(s, 35, "pitfalls1")
 
 
 def slide_27_pitfalls2() -> None:
-    s = M.make_slide(27, "07 · 结构化避坑 (2/2)", "四大高频翻车现场：滚动污染与 int 溢出")
+    s = M.make_slide(37, "07 · 结构化避坑 (2/2)", "四大高频翻车现场：滚动污染与 int 溢出")
     with s.group("s27-p3", bounds=Rect(64, 152, 1152, 206)) as g:
         C.add_pitfall_row_in(
             g, 64, 152, 1152, 206, "3", "滚动数组忘记每轮 memset 清空旧值",
@@ -102,11 +102,11 @@ def slide_27_pitfalls2() -> None:
             ],
         )
     C.add_callout(s, "s27-call", 64, 598, 1152, 56, "自检小窍门：POJ 2411 测完样例后，再手测一组 **`10 11`** 检查输出是否为正整数！", tone="amber", size=19.0)
-    M.save_slide(s, 27, "pitfalls2")
+    M.save_slide(s, 37, "pitfalls2")
 
 
 def slide_28_contest() -> None:
-    s = M.make_slide(28, "08 · 赛制实战", "OI / ICPC / CF 三大舞台状压实战要点")
+    s = M.make_slide(38, "08 · 赛制实战", "OI / ICPC / CF 三大舞台状压实战要点")
     with s.group("s28-cols", bounds=Rect(64, 152, 1152, 422)) as g:
         specs = [
             ("tabler-outline/trophy", "OI（NOIP / 省选）", "sky", [
@@ -132,11 +132,11 @@ def slide_28_contest() -> None:
             by = M.icon_card_header(g, x + 20, 174, cw - 40, ic, tt, tone=tn, title_size=19.5)
             C.add_bullets_in(g, x + 20, by + 16, cw - 40, items, size=18.0, bullet_color=C.TONES[tn]["strong"], space_after=16)
     C.add_callout(s, "s28-call", 64, 596, 1152, 56, "顺手彩蛋：`for (sub = mask; sub; sub = (sub - 1) & mask)` 是竞赛中最值得肌肉记忆的 1 行循环！", tone="sky", size=18.5)
-    M.save_slide(s, 28, "contest")
+    M.save_slide(s, 38, "contest")
 
 
 def slide_29_hw() -> None:
-    s = M.make_slide(29, "09 · 通关清单", "学完必须掌握 · 课后分层刷题路线")
+    s = M.make_slide(39, "09 · 通关清单", "学完必须掌握 · 课后分层刷题路线")
     with s.group("s29-l", bounds=Rect(64, 152, 520, 422)) as g:
         by = M.card_with_badge(g, 64, 152, 520, 422, "√", "通关自检清单", tone="mint", accent_top="#10B981")
         C.add_bullets_in(g, 88, by + 10, 472, [
@@ -145,6 +145,8 @@ def slide_29_hw() -> None:
             "理解轮廓线掩码第 `j` / `j-1` 位分别对应哪两格",
             "能默写 POJ 2411 骨牌铺砖 3 分支转移",
         ], size=18.5, bullet_color="#10B981", space_after=16)
+        C.add_card_in(g, 88, 446, 472, 102, tone="mint", radius=12)
+        C.add_rich_text_in(g, 108, 446, 432, "建议节奏：4 道题按顺序手敲一遍，\n重点训练位运算括号与滚动清空！", size=17.5, bold=True, color="#047857", align="center", valign="middle", box_h=102, leading=1.4)
     with s.group("s29-r", bounds=Rect(604, 152, 612, 422)) as g:
         C.add_card_in(g, 604, 152, 612, 422, tone="white", radius=16, accent_top=C.PRIMARY)
         C.add_badge_title_row_in(g, 628, 166, 564, "练", "课后分层刷题路线", tone="sky", r=17, title_size=21.5)
@@ -164,11 +166,11 @@ def slide_29_hw() -> None:
             row_tones=["mint", "sky", "violet", "amber"],
         )
     C.add_callout(s, "s29-call", 64, 598, 1152, 56, "小挑战：POJ 2411 加障碍格（`#`）—— 若 `!(s & (1<<j))` 直接跳过，否则保持 `bit j = 1` 原样转移！", tone="violet", size=18.0)
-    M.save_slide(s, 29, "hw")
+    M.save_slide(s, 39, "hw")
 
 
 def slide_30_next() -> None:
-    s = M.make_slide(30, "10 · 承上启下", "第 43 讲完美收官 · 下一站：树上差分与 DFS 序")
+    s = M.make_slide(40, "10 · 承上启下", "第 43 讲完美收官 · 下一站：树上差分与 DFS 序")
     with s.group("s30-top", bounds=Rect(64, 152, 1152, 260)) as g:
         C.add_card_in(g, 64, 152, 1152, 260, tone="white", radius=16, accent_top="#8B5CF6")
         C.add_rich_text_in(g, 92, 178, 1096, "本讲三大核心金句回顾", size=22.0, bold=True, color="#6D28D9", leading=1.0)
@@ -184,7 +186,7 @@ def slide_30_next() -> None:
         C.add_arrow_in(g, 824, 502, 874, 502, color="#8B5CF6", width=2.8)
         C.add_flow_node_in(g, 884, 456, 332, 92, "第 44 讲（下一站）", subtitle="树上差分 · Tarjan LCA · DFS 序", tone="violet")
     C.add_callout(s, "s30-call", 64, 596, 1152, 56, "CinnamoFan · C++ 算法竞赛课程 —— 下讲把区间差分与树状数组全搬到树上！", tone="violet", size=19.0)
-    M.save_slide(s, 30, "next")
+    M.save_slide(s, 40, "next")
 
 
 def build_part3() -> None:

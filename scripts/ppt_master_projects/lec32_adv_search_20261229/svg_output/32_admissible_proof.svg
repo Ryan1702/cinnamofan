@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#E86CA0" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8B5CF6" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">04 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> A* </tspan><tspan fill="#2563EB" font-weight="bold">与</tspan><tspan fill="#2563EB" font-weight="bold"> IDA*</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">可采纳性证明：为什么</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="37.5" font-weight="bold">h(x) &lt;= h*(x)</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">必得最优解？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="pf-flow" data-pptx-bounds="64 156 1152 260">
+    <rect x="64" y="156" width="1152" height="260" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="156" width="1120" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <text x="640" y="195" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#1B3550" font-weight="bold">设真实全局最优解长度为</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="19.5" font-weight="bold">OPT</tspan><tspan fill="#1B3550" font-weight="bold">，用反证法检验</tspan><tspan fill="#1B3550" font-weight="bold"> IDA*</tspan><tspan fill="#1B3550" font-weight="bold">（上限为</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="19.5" font-weight="bold">lim = OPT</tspan><tspan fill="#1B3550" font-weight="bold">）：</tspan></tspan></text>
+    <rect x="92" y="232" width="300" height="116" rx="14" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="242" y="279.725" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="242" dy="0"><tspan fill="#BE2E6B" font-weight="bold">假设</tspan><tspan fill="#BE2E6B" font-weight="bold"> 1 </tspan><tspan fill="#BE2E6B" font-weight="bold">·</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">被误剪</tspan></tspan></text>
+    <text x="242" y="310.16" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="242" dy="0"><tspan fill="#526A85">最优路径某节点</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.5">x</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">满足</tspan></tspan><tspan x="242" dy="16" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan font-family="Menlo" fill="#2563EB" font-size="15.5">g(x) + h(x) &gt; OPT</tspan></tspan></text>
+    <rect x="490" y="232" width="300" height="116" rx="14" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="640" y="279.725" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#6D28D9" font-weight="bold">代入可采纳条件</tspan></tspan></text>
+    <text x="640" y="310.16" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-size="15.5">h(x) &lt;= h*(x)</tspan></tspan><tspan x="640" dy="16" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">所以</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.5">g(x) + h(x) &lt;= g(x) + h*(x)</tspan></tspan></text>
+    <rect x="888" y="232" width="300" height="116" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="1038" y="279.725" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1038" dy="0"><tspan fill="#047857" font-weight="bold">推出荒谬矛盾</tspan><tspan fill="#047857" font-weight="bold">!</tspan></tspan></text>
+    <text x="1038" y="310.16" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1038" dy="0"><tspan fill="#526A85">最优路径总长</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.5">g(x) + h*(x) = OPT</tspan></tspan><tspan x="1038" dy="16" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">却被推出</tspan><tspan fill="#526A85"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="15.5">OPT &lt; OPT</tspan><tspan fill="#526A85">！</tspan></tspan></text>
+    <line x1="392" y1="290" x2="488" y2="290" fill="none" stroke="#E86CA0" stroke-width="2.6" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="790" y1="290" x2="886" y2="290" fill="none" stroke="#8B5CF6" stroke-width="2.6" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <text x="640" y="392.15" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#047857" font-weight="bold">结论：在</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5" font-weight="bold">lim &lt; OPT</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">时不可能找到解；在</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5" font-weight="bold">lim = OPT</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">时最优路径</tspan><tspan fill="#047857" font-weight="bold">一个节点都不会被剪掉！</tspan></tspan></text>
+  </g>
+  <g id="pf-l" data-pptx-bounds="64 440 564 206">
+    <rect x="64" y="440" width="564" height="206" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="452" width="5" height="182" rx="2.5" fill="#4A90E2" stroke="none" />
+    <circle cx="105" cy="477" r="17" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="105" y="483.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="105" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">A</tspan></tspan></text>
+    <text x="136" y="484.6875" font-size="20.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="136" dy="0"><tspan fill="#1B3550" font-weight="bold">A* </tspan><tspan fill="#1B3550" font-weight="bold">的等价结论（优先队列版）</tspan></tspan></text>
+    <text x="88" y="524.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="524.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">任何次优目标</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">T'</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">出堆时，</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">f(T') = g(T') &gt; OPT</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="88" y="556.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="556.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">而最优路径上的未扩节点</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">x</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">恒有</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">f(x) &lt;= OPT</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="88" y="588.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="588.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">所以</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">x</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550" font-weight="bold">一定比</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17" font-weight="bold">T'</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">更早出堆</tspan><tspan fill="#1B3550">，首次出堆必最优！</tspan></tspan></text>
+  </g>
+  <g id="pf-r" data-pptx-bounds="652 440 564 206">
+    <rect x="652" y="440" width="564" height="206" rx="14" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.4" />
+    <rect x="652" y="452" width="5" height="182" rx="2.5" fill="#F59E0B" stroke="none" />
+    <circle cx="693" cy="477" r="17" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
+    <text x="693" y="483.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="693" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">B</tspan></tspan></text>
+    <text x="724" y="484.6875" font-size="20.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="724" dy="0"><tspan fill="#1B3550" font-weight="bold">估价函数的“松紧权衡”</tspan></tspan></text>
+    <text x="676" y="524.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="692.6" y="524.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="692.6" dy="0"><tspan fill="#1B3550">极端</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#B45309" font-size="17">h(x) = 0</tspan><tspan fill="#1B3550">：退化为普通</tspan><tspan fill="#1B3550"> IDDFS / BFS</tspan><tspan fill="#1B3550">（最慢但稳）</tspan></tspan></text>
+    <text x="676" y="556.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="692.6" y="556.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="692.6" dy="0"><tspan fill="#1B3550">理想</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#B45309" font-size="17">h(x) = h*(x)</tspan><tspan fill="#1B3550">：一步不歪直奔终点（神仙）</tspan></tspan></text>
+    <text x="676" y="588.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="692.6" y="588.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="692.6" dy="0"><tspan fill="#1B3550">红线</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#B45309" font-size="17">h(x) &gt; h*(x)</tspan><tspan fill="#1B3550">：哪怕只高估</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#B45309" font-size="17">+1</tspan><tspan fill="#1B3550">，</tspan><tspan fill="#1B3550" font-weight="bold">立刻丢最优！</tspan></tspan></text>
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 32 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">32 / 51</tspan></tspan></text>
+  </g>
+</svg>

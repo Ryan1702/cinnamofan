@@ -43,7 +43,7 @@
     <rect x="704" y="150" width="512" height="426" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
     <rect x="720" y="150" width="480" height="4" rx="2" fill="#10B981" stroke="none" />
     <circle cx="740.5" cy="180.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
-    <text x="740.5" y="186.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="740.5" dy="0"><tspan fill="#047857" font-weight="bold">∑</tspan></tspan></text>
+    <text x="740.5" y="186.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="740.5" dy="0"><tspan fill="#047857" font-weight="bold">式</tspan></tspan></text>
     <text x="771" y="188.75" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="771" dy="0"><tspan fill="#1B3550" font-weight="bold">公式与事件拆解</tspan></tspan></text>
     <rect x="728" y="215" width="464" height="96" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.4" />
     <text x="960" y="257.45" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="960" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">ans = F(c, d) - F(a-1, d)</tspan></tspan><tspan x="960" dy="24.975" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan font-family="Menlo" fill="#047857" font-weight="bold">- F(c, b-1) + F(a-1, b-1)</tspan></tspan></text>

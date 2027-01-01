@@ -82,7 +82,7 @@ def slide_21_sum_examples() -> None:
     s = M.make_slide(21, "06 · 凸函数直觉", "曲线叠加实证：距离和与平方和为何必单谷？")
     with s.group("s21-left", bounds=Rect(64, 146, 562, 438)) as g:
         C.add_card_in(g, 64, 146, 562, 438, tone="white", radius=16, accent_top="#F59E0B")
-        C.add_chip_in(g, 86, 162, 336, 32, "分段线性：∑|x - a_{i}| (a = 1, 3, 6)", tone="amber", size=16.0)
+        C.add_chip_in(g, 86, 162, 336, 32, "分段线性：|x - a_{i}| 之和 (1, 3, 6)", tone="amber", size=16.0)
         pb = M.PlotBox(106, 236, 478, 232, 0.0, 7.0, 0.0, 13.0)
         pb.draw_axes(g, xlabel="x", ylabel="y")
         # Draw individual components dashed
@@ -95,7 +95,7 @@ def slide_21_sum_examples() -> None:
         C.add_rich_text_in(g, 86, 498, 518, "三条折线叠加后仍呈「下凸碗形」\n（偶数个点时中间 `[a_{k}, a_{k+1}]` 为**水平平段**，直接取中位数！）", size=17.5, color=C.TEXT_SUB, align="center", leading=1.34)
     with s.group("s21-right", bounds=Rect(654, 146, 562, 438)) as g:
         C.add_card_in(g, 654, 146, 562, 438, tone="white", radius=16, accent_top=C.PRIMARY)
-        C.add_chip_in(g, 676, 162, 356, 32, "光滑抛物线：∑(x - a_{i})^{2} (a = 1, 3, 6)", tone="sky", size=16.0)
+        C.add_chip_in(g, 676, 162, 356, 32, "光滑抛物线：(x - a_{i})^{2} 之和 (1, 3, 6)", tone="sky", size=16.0)
         pb = M.PlotBox(696, 236, 478, 232, 0.0, 7.0, 0.0, 56.0)
         pb.draw_axes(g, xlabel="x", ylabel="y")
         for ai in (1.0, 3.0, 6.0):
@@ -106,7 +106,7 @@ def slide_21_sum_examples() -> None:
         pb.dot(g, x_avg, fn_sq(x_avg), r=7, fill="#10B981", stroke="#047857")
         M.pill_tag(g, pb.sx(x_avg), pb.sy(fn_sq(x_avg)) - 26, 248, 28, "极小值 x = 3.33 (平均数)", tone="mint", size=16.0)
         C.add_rich_text_in(g, 676, 498, 518, "三条抛物线叠加仍是**严格凸抛物线**，\n且极小值恰好落在算术平均数（无平段，放心三分！）", size=17.5, color=C.TEXT_SUB, align="center", leading=1.34)
-    C.add_callout(s, "s21-call", 64, 602, 1152, 54, "竞赛妙用：识别出 `∑|x - a_{i}|` 直接中位数 `O(n log n)`；复杂凸函数才祭出三分法！", tone="mint", size=18.5)
+    C.add_callout(s, "s21-call", 64, 602, 1152, 54, "竞赛妙用：识别出 `|x - a_{i}|` 之和直接中位数 `O(n log n)`；复杂凸函数才祭出三分法！", tone="mint", size=18.5)
     M.save_slide(s, 21, "sum_examples")
 
 
@@ -148,7 +148,7 @@ def slide_22_stage_preview() -> None:
     with s.group("s22-note", bounds=Rect(64, 510, 1152, 76)) as g:
         C.add_card_in(g, 64, 510, 1152, 76, tone="slate", radius=14, accent_left="#64748B")
         C.add_rich_text_in(g, 88, 520, 1104, "共同灵魂：**凸函数的导数（斜率）单调！**\n现在先把「看形状、找切点、证单调」的直觉练熟，将来学到 Stage 6 就能一眼看穿 DP 优化本质。", size=18.5, color=C.TEXT, align="center", valign="middle", box_h=56, leading=1.32)
-    C.add_callout(s, "s22-call", 64, 604, 1152, 54, "下一节切换主线：如何优化「∑a_{i} / ∑b_{i}」这类无法直接贪心或 DP 的比值目标？", tone="mint", size=19.0)
+    C.add_callout(s, "s22-call", 64, 604, 1152, 54, "下一节切换主线：如何优化「sum(a) / sum(b)」这类无法直接贪心或 DP 的比值目标？", tone="mint", size=19.0)
     M.save_slide(s, 22, "stage_preview")
 
 
@@ -156,7 +156,7 @@ def slide_23_why_ratio_fails() -> None:
     s = M.make_slide(23, "07 · 0-1分数规划", "破局追问：为什么比值最值不能直接贪心或 DP？")
     with s.group("s23-top", bounds=Rect(64, 148, 1152, 232)) as g:
         C.add_card_in(g, 64, 148, 1152, 232, tone="white", radius=16, accent_top="#E86CA0")
-        C.add_rich_text_in(g, 88, 166, 1104, "反例：从下列 3 个物品中**恰好选 2 个**，最大化 `∑a_{i} / ∑b_{i}`", size=20.0, color=C.TEXT, bold=True, align="center", leading=1.0)
+        C.add_rich_text_in(g, 88, 166, 1104, "反例：从下列 3 个物品中**恰好选 2 个**，最大化 `sum(a) / sum(b)`", size=20.0, color=C.TEXT, bold=True, align="center", leading=1.0)
         C.add_table_in(
             g, 114, 214, 1052, 142,
             headers=["物品", "分子 a_{i}", "分母 b_{i}", "单项比值 a_{i} / b_{i}", "直觉排名"],
@@ -172,7 +172,7 @@ def slide_23_why_ratio_fails() -> None:
     with s.group("s23-bot", bounds=Rect(64, 400, 1152, 188)) as g:
         C.add_card_in(g, 64, 400, 562, 188, tone="mint", radius=16, accent_left="#10B981")
         C.add_chip_in(g, 88, 418, 286, 32, "选物品 1 + 3（按比值贪心）", tone="mint", size=16.0)
-        C.add_rich_text_in(g, 88, 466, 514, "`(10 + 2) / (10 + 1) = 12 / 11 ≈ 1.09`", size=22.0, color="#047857", bold=True, align="center", leading=1.0)
+        C.add_rich_text_in(g, 88, 466, 514, "`(10 + 2) / (10 + 1) = 12 / 11` 约 `1.09`", size=22.0, color="#047857", bold=True, align="center", leading=1.0)
         C.add_rich_text_in(g, 88, 512, 514, "但把物品 1 换成 `(a=5, b=2)` 呢？比值 **2.5**；\n换成 **`(a=10, b=10)` vs `(a=100, b=101)`**：分母权重不同！", size=17.0, color=C.TEXT_SUB, align="center", leading=1.32)
         C.add_card_in(g, 654, 400, 562, 188, tone="pink", radius=16, accent_left="#E86CA0")
         C.add_chip_in(g, 678, 418, 286, 32, "为什么「分母不同」会翻车？", tone="pink", size=16.0)
@@ -186,37 +186,47 @@ def slide_24_fp_algebra() -> None:
     s = M.make_slide(24, "07 · 0-1分数规划", "核心等价变形：一步移项消灭分数线！")
     with s.group("s24-chain", bounds=Rect(64, 152, 740, 434)) as g:
         C.add_card_in(g, 64, 152, 740, 434, tone="white", radius=16, accent_top=C.PRIMARY)
-        C.add_rich_text_in(g, 90, 170, 688, "目标：是否存在一种选法 `x_{i} ∈ {0, 1}`，使总比值达到 `mid`？", size=19.5, color=C.TEXT, bold=True, align="center", leading=1.0)
-        steps = [
-            ("第 1 步 · 提出判定问题", "∑(a_{i} × x_{i})  /  ∑(b_{i} × x_{i})  ≥  mid", "slate"),
-            ("第 2 步 · 两边同乘正分母", "∑(a_{i} × x_{i})  ≥  mid × ∑(b_{i} × x_{i})", "sky"),
-            ("第 3 步 · 移项并合并求和", "∑(a_{i} - mid × b_{i}) × x_{i}  ≥  0", "violet"),
-            ("第 4 步 · 转化为最优化判定", "令新权 c_{i} = a_{i} - mid × b_{i}，只需判 max ∑(c_{i} × x_{i}) ≥ 0！", "mint"),
+        C.add_rich_text_in(g, 90, 170, 688, "目标：是否存在一种选法 `x_{i}` 取 `{0, 1}`，使总比值达到 `mid`？", size=19.5, color=C.TEXT, bold=True, align="center", leading=1.0)
+        labels = [
+            ("① 判定目标", "slate"),
+            ("② 乘正分母", "sky"),
+            ("③ 移项合并", "violet"),
+            ("④ 独立新权", "mint"),
         ]
-        sy = 216.0
-        for i, (lbl, eq, tn) in enumerate(steps):
-            C.add_flow_node_in(g, 96, sy, 676, 68, eq, subtitle=lbl, tone=tn, title_size=19.5, sub_size=16.0)
+        sy = 214.0
+        for i, (lbl, tn) in enumerate(labels):
+            C.add_card_in(g, 96, sy, 676, 70, tone=tn, radius=12, accent_left=C.TONES[tn]["strong"])
+            C.add_rich_text_in(g, 118, sy, 146, lbl, size=17.5, bold=True, color=C.TONES[tn]["text"], valign="middle", box_h=70, leading=1.0)
             if i < 3:
-                C.add_arrow_in(g, 434, sy + 70, 434, sy + 94, color=C.PRIMARY, width=2.4)
-            sy += 96.0
+                C.add_arrow_in(g, 434, sy + 72, 434, sy + 92, color=C.PRIMARY, width=2.4)
+            sy += 94.0
+    for i, (tex, tn, sz) in enumerate([
+        (r"\frac{\sum a_i x_i}{\sum b_i x_i} \ge \mathrm{mid}", "slate", 16.5),
+        (r"\sum a_i x_i \ge \mathrm{mid} \cdot \sum b_i x_i", "sky", 18.0),
+        (r"\sum (a_i - \mathrm{mid} \cdot b_i) x_i \ge 0", "violet", 18.0),
+        (r"\max \sum c_i x_i \ge 0,\quad c_i = a_i - \mathrm{mid} \cdot b_i", "mint", 17.5),
+    ]):
+        C.add_formula(s, f"s24-f{i}", tex, 268, 218 + i * 94.0, 492, 62, size=sz, color=C.TONES[tn]["text"])
     with s.group("s24-warn", bounds=Rect(826, 152, 390, 434)) as g:
         by1 = M.card_with_badge(g, 826, 152, 390, 214, "!", "第一生死前提", tone="pink", accent_top="#E86CA0", title_size=22.0)
         C.add_rich_text_in(
-            g, 848, by1 + 4, 346,
-            "分母 `∑b_{i} × x_{i} > 0`\n**必须严格为正！**",
-            size=22.0, color="#BE2E6B", bold=True, align="center", leading=1.35,
+            g, 848, by1 + 2, 346,
+            "分母必须严格为正：",
+            size=18.0, color="#BE2E6B", bold=True, align="center", leading=1.0,
         )
         C.add_rich_text_in(
-            g, 848, by1 + 80, 346,
-            "若分母可能为负，乘过去时不等号必须翻转；若可能为 0，分数直接无意义！",
-            size=17.5, color=C.TEXT_SUB, align="center", leading=1.32,
+            g, 848, by1 + 98, 346,
+            "若分母可能为负，乘过去不等号必须翻转；若为 0 则无意义！",
+            size=16.5, color=C.TEXT_SUB, align="center", leading=1.30,
         )
         by2 = M.card_with_badge(g, 826, 386, 390, 200, "√", "最小值对称变形", tone="mint", accent_top="#10B981", title_size=22.0)
         C.add_rich_text_in(
-            g, 848, by2 + 6, 346,
-            "求**最小比值**时只需问：\n`∑a_{i} / ∑b_{i} ≤ mid`\n→ `∑(a_{i} - mid × b_{i}) ≤ 0`\n→ 判 **min ∑c_{i} ≤ 0**！",
-            size=18.0, color="#047857", bold=True, align="center", leading=1.40,
+            g, 848, by2 + 8, 346,
+            "求**最小比值**时对称变形为：",
+            size=18.0, color="#047857", bold=True, align="center", leading=1.0,
         )
+    C.add_formula(s, "s24-pos-f", r"\sum b_i x_i > 0", 848, by1 + 32, 346, 62, size=20.0, color="#BE2E6B")
+    C.add_formula(s, "s24-min-f", r"\min \sum (a_i - \mathrm{mid} \cdot b_i) \le 0", 840, by2 + 44, 362, 66, size=16.5, color="#047857")
     C.add_callout(s, "s24-call", 64, 606, 1152, 52, "魔法发生：移项之后，`mid` 是固定常数，新权 `c_{i}` 完全独立可加——贪心、背包、负环全部复活！", tone="mint", size=18.5)
     M.save_slide(s, 24, "fp_algebra")
 
@@ -225,7 +235,7 @@ def slide_25_g_monotonicity() -> None:
     s = M.make_slide(25, "07 · 0-1分数规划", "单调性证明：为什么 g(mid) 一定可以二分？")
     with s.group("s25-left", bounds=Rect(64, 146, 670, 442)) as g:
         C.add_card_in(g, 64, 146, 670, 442, tone="white", radius=16, accent_top=C.PRIMARY)
-        C.add_rich_text_in(g, 88, 164, 622, "定义 `g(mid) = max ∑(a_{i} - mid × b_{i}) × x_{i}`", size=19.5, color=C.TEXT, bold=True, align="center", leading=1.0)
+        C.add_rich_text_in(g, 88, 164, 622, "定义函数 `g(mid)`：随 `mid` 增大严格递减", size=19.5, color=C.TEXT, bold=True, align="center", leading=1.0)
         pb = M.PlotBox(118, 228, 562, 264, 0.0, 2.5, -2.5, 5.6)
         pb.draw_axes(g, xlabel="mid", ylabel="g(mid)", y_zero_axis=True)
         # g(mid) = max over several feasible subsets, piecewise linear strictly decreasing!
@@ -238,13 +248,13 @@ def slide_25_g_monotonicity() -> None:
         pb.draw_curve(g, fn_g, color=C.PRIMARY_DARK, width=3.6, samples=120)
         pb.dot(g, 2.0, 0.0, r=7.5, fill="#10B981", stroke="#047857")
         M.pill_tag(g, pb.sx(0.95), pb.sy(2.4) - 24, 184, 28, "g(mid) ≥ 0：可行", tone="mint", size=16.0)
-        M.pill_tag(g, pb.sx(2.26), pb.sy(-1.60), 118, 28, "不可行", tone="pink", size=16.0)
-        M.pill_tag(g, pb.sx(1.66), pb.sy(0.0) + 32, 168, 28, "唯一零点 = 最优解", tone="sky", size=16.0)
-        C.add_rich_text_in(g, 88, 520, 622, "每一种选法对应一条直线 `y = (∑a) - (∑b)·mid`，斜率 **`-∑b < 0`**！", size=18.0, color=C.TEXT_SUB, align="center", leading=1.0)
+        M.pill_tag(g, pb.sx(2.28), pb.sy(-1.95), 118, 28, "不可行", tone="pink", size=16.0)
+        M.pill_tag(g, pb.sx(1.38), pb.sy(0.0) + 34, 168, 28, "唯一零点 = 最优解", tone="sky", size=16.0)
+        C.add_rich_text_in(g, 88, 520, 622, "每一种选法对应一条直线 `y = sum(a) - sum(b)·mid`，斜率 **`-sum(b) < 0`**！", size=18.0, color=C.TEXT_SUB, align="center", leading=1.0)
     with s.group("s25-right", bounds=Rect(754, 146, 462, 442)) as g:
         by1 = M.card_with_badge(g, 754, 146, 462, 214, "1", "严格递减两行证明", tone="sky", accent_top=C.PRIMARY, title_size=21.5)
         C.add_bullets_in(g, 776, by1, 418, [
-            "因为每条直线斜率 `-∑b < 0`，随 `mid` 增大必严格下降。",
+            "因为每条直线斜率 `-sum(b) < 0`，随 `mid` 增大必严格下降。",
             "多个严格递减函数取 `max`，结果 `g(mid)` **仍严格递减**！",
         ], size=18.0, space_after=10)
         by2 = M.card_with_badge(g, 754, 378, 462, 210, "2", "同时顺带白嫖「凸性」", tone="violet", accent_top="#8B5CF6", title_size=21.5)
@@ -270,7 +280,7 @@ def slide_26_fp_template() -> None:
             headers=["附加约束条件", "check(mid) 判定子问题", "单次判定复杂度", "经典代表题目"],
             rows=[
                 ["恰好选 k 个物品", "新权 c_{i} 降序排序，取前 k 大求和", "O(n log n)", "Dropping Tests"],
-                ["总重量 ∑w_{i} ≥ W", "01 背包（超重状态封顶到 dp[W]）", "O(nW)", "洛谷 P4377《Talent Show》"],
+                ["总重量 sum(w) ≥ W", "01 背包（超重状态封顶到 dp[W]）", "O(nW)", "洛谷 P4377《Talent Show》"],
                 ["有向图中找一个环", "DFS 版 SPFA 判是否存在负环", "O(nm) 最坏（极快）", "洛谷 P3199《最小圈》"],
                 ["选一棵生成树", "Kruskal / Prim 求最小生成树", "O(m log m)", "最优比率生成树"],
             ],
@@ -288,22 +298,22 @@ def slide_27_p4377_problem() -> None:
         by1 = M.card_with_badge(g, 64, 148, 562, 224, "题", "题目约束摘要（USACO18OPEN G）", tone="sky", accent_top=C.PRIMARY, title_size=21.5)
         C.add_bullets_in(g, 86, by1, 518, [
             "共 `n ≤ 250` 头奶牛，每头有重量 `w_{i}` 与才艺 `t_{i}`。",
-            "挑选一个子集，要求总重量 **`∑w_{i} ≥ W`**（`W ≤ 1000`）。",
-            "最大化 **`floor(1000 × ∑t_{i} / ∑w_{i})`**。",
+            "挑选一个子集，要求总重量 **`sum(w) ≥ W`**（`W ≤ 1000`）。",
+            "最大化 **`floor(1000 × sum(t) / sum(w))`**。",
             "数据范围：`1 ≤ w_{i} ≤ 10^{6}`，`1 ≤ t_{i} ≤ 1000`。",
         ], size=18.0, space_after=8)
         by2 = M.card_with_badge(g, 64, 392, 562, 194, "样", "官方样例", tone="mint", accent_top="#10B981", title_size=21.5)
         C.add_code_box_in(
             g, 86, by2, 518,
             ["3 15", "20 21   // 牛1", "10 11   // 牛2", "30 31   // 牛3  → 选牛1+2 输出 1066"],
-            title="sample.txt", hl_lines=[2, 3], size_px=17.0, line_h_px=24.0, head_h=30.0, pad_y=7.0, show_ln=False,
+            title="sample.txt", hl_lines=[2, 3], size_px=16.5, line_h_px=21.5, head_h=28.0, pad_y=5.0, show_ln=False,
         )
     with s.group("s27-right", bounds=Rect(654, 148, 562, 438)) as g:
         C.add_card_in(g, 654, 148, 562, 438, tone="white", radius=16, accent_top="#8B5CF6")
         C.add_chip_in(g, 678, 166, 260, 32, "为什么推荐「整数二分」？", tone="violet", size=16.5)
-        C.add_flow_node_in(g, 682, 218, 506, 68, "1000 × ∑t_{i} / ∑w_{i}  ≥  mid", subtitle="mid 直接取整数答案，零小数误差", tone="sky", title_size=19.0, sub_size=16.0)
-        C.add_arrow_in(g, 935, 288, 935, 316, color="#8B5CF6", width=2.4)
-        C.add_flow_node_in(g, 682, 318, 506, 72, "∑(1000 × t_{i} - mid × w_{i})  ≥  0", subtitle="全程 long long 运算，彻底免除 eps 烦恼！", tone="mint", title_size=18.5, sub_size=16.0)
+        C.add_card_in(g, 682, 218, 506, 72, tone="sky", radius=12, accent_left=C.PRIMARY)
+        C.add_arrow_in(g, 935, 292, 935, 314, color="#8B5CF6", width=2.4)
+        C.add_card_in(g, 682, 316, 506, 72, tone="mint", radius=12, accent_left="#10B981")
         C.add_card_in(g, 682, 412, 506, 152, tone="amber", radius=12, border_w=1.3)
         C.add_rich_text_in(g, 704, 424, 462, "**防溢出估算（必须养成习惯）**", size=18.0, color="#B45309", bold=True, align="center", leading=1.0)
         C.add_bullets_in(g, 704, 456, 462, [
@@ -311,6 +321,8 @@ def slide_27_p4377_problem() -> None:
             "最多 `250` 项相加 → 总和 `≤ 2.5 × 10^{14}`。",
             "`long long` 上限约 `9.2 × 10^{18}` → **安全留余 3 万倍！**",
         ], size=17.0, bullet_color="#F59E0B", space_after=6)
+    C.add_formula(s, "s27-f1", r"\frac{1000 \sum t_i}{\sum w_i} \ge \mathrm{mid}", 698, 222, 474, 64, size=17.0, color=C.PRIMARY_DARK)
+    C.add_formula(s, "s27-f2", r"\sum (1000 t_i - \mathrm{mid} \cdot w_i) \ge 0", 698, 320, 474, 64, size=18.0, color="#047857")
     C.add_callout(s, "s27-call", 64, 606, 1152, 52, "关键转化：新价值 `val = 1000LL * t[i] - mid * w[i]`（可能是负数！），再做「重量 ≥ W」的 01 背包！", tone="sky", size=18.5)
     M.save_slide(s, 27, "p4377_problem")
 
@@ -351,7 +363,7 @@ def slide_28_knapsack_cap() -> None:
         C.add_card_in(g, 64, 462, 562, 126, tone="mint", radius=14, accent_left="#10B981")
         C.add_rich_text_in(g, 88, 474, 514, "**为什么可以无损合并？**\n题目只要求「总重 ≥ W」，不管 15 还是 22 甚至 10^{6}，都已经**满足门槛**，只需保留最大新权和！", size=17.5, color=C.TEXT, align="center", valign="middle", box_h=102, leading=1.36)
         C.add_card_in(g, 654, 462, 562, 126, tone="pink", radius=14, accent_left="#E86CA0")
-        C.add_rich_text_in(g, 678, 474, 514, "**若直接开 `dp[∑w_{i}]` 会怎样？**\n`∑w_{i}` 最大 `2.5 × 10^{8}`，数组**当场爆内存 + 超时**！封顶到 `W = 1000` 空间仅需 8 KB！", size=17.5, color=C.TEXT, align="center", valign="middle", box_h=102, leading=1.36)
+        C.add_rich_text_in(g, 678, 474, 514, "**若直接开 `dp[sum(w)]` 会怎样？**\n`sum(w)` 最大 `2.5 × 10^{8}`，数组**当场爆内存 + 超时**！封顶到 `W = 1000` 空间仅需 8 KB！", size=17.5, color=C.TEXT, align="center", valign="middle", box_h=102, leading=1.36)
     C.add_callout(s, "s28-call", 64, 606, 1152, 52, "注意不可达哨兵：由于 `val` 可能为负数，所有未达到状态必须初始化为 **`-INF`**（不能初始化为 0）！", tone="amber", size=18.5)
     M.save_slide(s, 28, "knapsack_cap")
 
@@ -441,8 +453,12 @@ def slide_31_p4377_code1_clean() -> None:
     s = M.make_slide(31, "08 · 母题二", "P4377 完整源码（1/2）：声明与封顶背包 check()")
     with s.group("s31-code", bounds=Rect(64, 148, 706, 496)) as g:
         C.add_code_box_in(
-            g, 64, 148, 706, M.P4377_CODE[9:27],
-            title="p4377.cpp · check()", hl_lines=[17, 22, 23, 26], size_px=17.5, line_h_px=24.8, head_h=32.0, pad_y=8.0, start_ln=10,
+            g, 64, 148, 706, M.P4377_CODE[9:18],
+            title="p4377.cpp · check() 上", hl_lines=[17], size_px=16.5, line_h_px=21.5, head_h=26.0, pad_y=6.0, start_ln=10,
+        )
+        C.add_code_box_in(
+            g, 64, 396, 706, M.P4377_CODE[18:27],
+            title="p4377.cpp · check() 下", hl_lines=[22, 23, 26], size_px=16.5, line_h_px=21.5, head_h=26.0, pad_y=6.0, start_ln=19,
         )
     with s.group("s31-side", bounds=Rect(788, 148, 428, 496)) as g:
         C.add_code_box_in(
@@ -463,8 +479,12 @@ def slide_32_p4377_code2() -> None:
     s = M.make_slide(32, "08 · 母题二", "P4377 完整源码（2/2）：上界收紧与整数二分")
     with s.group("s32-code", bounds=Rect(64, 146, 690, 516)) as g:
         C.add_code_box_in(
-            g, 64, 146, 690, M.P4377_CODE[27:],
-            title="p4377.cpp · main()", hl_lines=[37, 42, 43, 44, 46], size_px=17.5, line_h_px=20.4, head_h=28.0, pad_y=6.0, start_ln=28,
+            g, 64, 146, 690, M.P4377_CODE[27:39],
+            title="p4377.cpp · main() 上", hl_lines=[37], size_px=16.5, line_h_px=18.2, head_h=25.0, pad_y=5.0, start_ln=28,
+        )
+        C.add_code_box_in(
+            g, 64, 412, 690, M.P4377_CODE[39:],
+            title="p4377.cpp · main() 下", hl_lines=[42, 43, 44, 46], size_px=16.5, line_h_px=18.2, head_h=25.0, pad_y=5.0, start_ln=40,
         )
     with s.group("s32-side", bounds=Rect(774, 148, 442, 508)) as g:
         by1 = M.card_with_badge(g, 774, 148, 442, 232, "1", "二分边界与上取整", tone="sky", accent_top=C.PRIMARY, title_size=21.5)

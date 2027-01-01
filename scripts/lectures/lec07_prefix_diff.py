@@ -827,9 +827,9 @@ def slide_14_p2004_intro(prs):
     add_card(s, 648, 152, 568, 326, tone="mint", radius=16, accent_top=T.TONES["mint"]["strong"])
     add_text(s, 678, 178, 508, 34, "暴力 vs 二维前缀和", size=23, color=T.TONES["mint"]["text"], bold=True, valign=MSO_ANCHOR.MIDDLE)
     add_bullets(s, 678, 228, 508, 232, [
-        "暴力枚举正方形再逐格求和：`O(n m c^2) ≈ 10^{12}` 直接超时！",
+        "暴力枚举正方形再逐格求和：`O(n m c^2)` 约 `10^{12}` 直接超时！",
         "改用二维前缀和：枚举每个**右下角 `(i, j)`**（`i ≥ c, j ≥ c`）。",
-        "每次查询子矩阵和仅 **`O(1)`**，总复杂度降至 **`O(nm) ≈ 10^6`**！",
+        "每次查询子矩阵和仅 **`O(1)`**，总复杂度降至 **`O(nm)` 约 `10^6`**！",
     ], size=20.5, bullet_color=T.TONES["mint"]["strong"], space_after=16)
 
     add_callout(
@@ -906,7 +906,7 @@ def slide_16_p2004_code1(prs):
     add_text(s, 94, 516, 624, 30, "二维前缀和内存估算", size=21.5, color=T.TONES["violet"]["text"], bold=True, valign=MSO_ANCHOR.MIDDLE)
     add_text(
         s, 94, 554, 624, 58,
-        "`1010 × 1010 × 8 B ≈ 8.16 MB` —— 远低于题目 `128 MB` 限制！\n而且务必开在**全局区**（静态内存），不要开在 `main()` 栈里。",
+        "`1010 × 1010 × 8 B` 约 `8.16 MB` —— 远低于题目 `128 MB` 限制！\n而且务必开在**全局区**（静态内存），不要开在 `main()` 栈里。",
         size=19, color=T.TEXT, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.4,
     )
 
@@ -1175,7 +1175,7 @@ def slide_22_p2367_intro(prs):
     add_callout(
         s, 64, 518, 1152, 112,
         "500 万大数据两招保命：① **使用 `scanf / printf`** 防止 `cin` 读入超时；\n"
-        "② 边读入边做 `b[i] = x - prev`，**只开 1 个 `int b[]` 数组**（`5 × 10^6 × 4 B ≈ 20 MB`），内存轻松稳过！",
+        "② 边读入边做 `b[i] = x - prev`，**只开 1 个 `int b[]` 数组**（`5 × 10^6 × 4 B` 约 `20 MB`），内存轻松稳过！",
         tone="amber", size=20,
     )
     ftr(s, 22)
@@ -1431,7 +1431,7 @@ def slide_28_p3397_intro(prs):
     add_callout(
         s, 64, 518, 1152, 112,
         "复杂度对比：逐格暴力铺地毯最坏 **`O(m × n^2) = 10^9`**，容易超时；\n"
-        "二维差分每张地毯只需 4 次操作，总复杂度降至 **`O(m + n^2) ≈ 10^6`**，瞬间 AC！",
+        "二维差分每张地毯只需 4 次操作，总复杂度降至 **`O(m + n^2)` 约 `10^6`**，瞬间 AC！",
         tone="mint", size=20.5,
     )
     ftr(s, 28)

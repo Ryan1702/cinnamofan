@@ -98,7 +98,7 @@ def slide_03_mindset() -> None:
 
 
 def slide_04_invariants() -> None:
-    s = M.make_slide(4, "02 · 不变量体检", "四大高频不变量：一眼判死不可能的操作")
+    s = M.make_slide(5, "02 · 不变量体检", "四大高频不变量：一眼判死不可能的操作")
     with s.group("s4-grid", bounds=Rect(64, 152, 1152, 424)) as g:
         cards = [
             ("奇偶性 Parity", "sky", "每次操作同时给两个数各 `+1` 或各 `-1` → **总和奇偶性不变**。\n判死：初末状态总和奇偶不同直接 `NO`！"),
@@ -114,21 +114,22 @@ def slide_04_invariants() -> None:
             C.add_chip_in(g, x + 24, y + 18, 224, 30, tt, tone=tn, size=16.5)
             C.add_rich_text_in(g, x + 24, y + 66, cw - 48, body, size=18.0, color=C.TEXT, leading=1.42)
     C.add_callout(s, "s4-call", 64, 598, 1152, 56, "考场直觉：看到「可以执行任意次某操作」，第一反应就是找一个**操作前 = 操作后**的体检指标！", tone="violet", size=18.5)
-    M.save_slide(s, 4, "invariants")
+    M.save_slide(s, 5, "invariants")
 
 
 def slide_05_monovariant() -> None:
-    s = M.make_slide(5, "02 · 单调量证明", "单调量（Monovariant）：证明算法一定停机")
+    s = M.make_slide(7, "02 · 单调量证明", "单调量（Monovariant）：证明算法一定停机")
     with s.group("s5-l", bounds=Rect(64, 152, 560, 422)) as g:
         by = M.card_with_badge(g, 64, 152, 560, 422, "势", "什么是单调量？", tone="sky", accent_top=C.PRIMARY)
         C.add_bullets_in(g, 88, by + 10, 512, [
             "不变量：`f(S') = f(S)`（始终相等）",
             "单调量：`f(S') < f(S)`（每步**严格变小**）",
             "若 `f(S)` 是**非负整数**，则最多走 `f(S0)` 步必然停机！",
-            "常见势函数：**逆序对数**、总距离和、势能 `∑ a[i]^{2}`",
+            "常见势函数：**逆序对数**、总距离和、势能（如平方和）",
         ], size=18.5, bullet_color=C.PRIMARY, space_after=15)
         C.add_card_in(g, 88, 446, 512, 102, tone="sky", radius=12)
-        C.add_rich_text_in(g, 108, 446, 472, "例：每次交换一对逆序相邻元素\n逆序对数严格 `-1` → 最多 `n(n-1)/2` 步必有序！", size=17.5, bold=True, color=C.PRIMARY_DARK, align="center", valign="middle", box_h=102, leading=1.4)
+        C.add_rich_text_in(g, 108, 454, 472, "例：每次消 1 个逆序对，最多 `n(n-1)/2` 步停机", size=16.0, bold=True, color=C.PRIMARY_DARK, align="center", leading=1.0)
+    C.add_formula(s, "s5-mono-f", r"\Phi(S') < \Phi(S),\quad \Phi(S) = \sum_{i=1}^{n} a_i^2 \ge 0", 98, 480, 492, 64, size=17.0, color=C.PRIMARY_DARK)
     with s.group("s5-r", bounds=Rect(656, 152, 560, 422)) as g:
         by = M.card_with_badge(g, 656, 152, 560, 422, "图", "势能下降楼梯（不可逆）", tone="mint", accent_top="#10B981")
         heights = [190, 146, 108, 68, 34]
@@ -144,11 +145,11 @@ def slide_05_monovariant() -> None:
             if i < 4:
                 C.add_arrow_in(g, bx + bw + 2, base_y - hh + 24, bx + bw + gap - 2, base_y - heights[i + 1] + 24, color="#10B981", width=2.2)
     C.add_callout(s, "s5-call", 64, 598, 1152, 56, "很多看似会无限循环的局部调整（如边交换边去交叉），找准一个严格下降的势函数就能瞬间证明 `AC`！", tone="mint", size=18.5)
-    M.save_slide(s, 5, "monovariant")
+    M.save_slide(s, 7, "monovariant")
 
 
 def slide_06_small_n() -> None:
-    s = M.make_slide(6, "03 · 打表与归纳", "小规模探路：相邻差 ≥ 2 的排列怎么造？")
+    s = M.make_slide(10, "03 · 打表与归纳", "小规模探路：相邻差 ≥ 2 的排列怎么造？")
     with s.group("s6-tbl", bounds=Rect(64, 152, 1152, 314)) as g:
         C.add_table_in(
             g, 64, 152, 1152, 314,
@@ -158,7 +159,7 @@ def slide_06_small_n() -> None:
                 ["n = 2", "无解", "NO SOLUTION", "唯一差值 |1 - 2| = 1 < 2"],
                 ["n = 3", "无解", "NO SOLUTION", "2 与 1、3 均相邻，无处安放"],
                 ["n = 4", "有解", "2 4 1 3", "接缝 |4 - 1| = 3 ≥ 2！"],
-                ["n ≥ 5", "有解", "偶数升序 + 奇数升序", "接缝 `|2⌊n/2⌋ - 1| ≥ 3` 恒成立！"],
+                ["n ≥ 5", "有解", "偶数升序 + 奇数升序", "接缝最大偶数减 1 恒 ≥ 3！"],
             ],
             col_widths=[1.3, 1.5, 2.8, 4.4],
             header_size=18.0,
@@ -168,13 +169,14 @@ def slide_06_small_n() -> None:
         )
     with s.group("s6-tip", bounds=Rect(64, 486, 1152, 88)) as g:
         C.add_card_in(g, 64, 486, 1152, 88, tone="violet", radius=14, accent_left="#8B5CF6")
-        C.add_rich_text_in(g, 90, 486, 1100, "注意接缝：如果写成「奇数升序 + 偶数升序」，`n = 4` 会变成 `1 3 2 4`（接缝 `|3 - 2| = 1` 翻车！）。\n**偶数在前、奇数在后**，才能让 `n = 4` 也一次通过！", size=18.0, color=C.TEXT, valign="middle", box_h=88, leading=1.35)
+        C.add_rich_text_in(g, 90, 486, 690, "偶先奇后保证 `n = 4`（`2 4 1 3`）也合法，一般 `n ≥ 4` 接缝恒满足：", size=18.0, color=C.TEXT, valign="middle", box_h=88, leading=1.0)
+    C.add_formula(s, "s6-seam-f", r"|2\lfloor n/2 \rfloor - 1| \ge 3", 788, 496, 404, 68, size=22.0, color="#6D28D9")
     C.add_callout(s, "s6-call", 64, 596, 1152, 56, "血泪经验：构造题 **先手推 `n = 1, 2, 3, 4`**，90% 的边界坑都藏在接缝处！", tone="amber", size=19.0)
-    M.save_slide(s, 6, "small_n")
+    M.save_slide(s, 10, "small_n")
 
 
 def slide_07_parity_trace() -> None:
-    s = M.make_slide(7, "03 · 母题一图解", "偶先奇后分组法：n = 6 与 n = 7 零翻车演示")
+    s = M.make_slide(11, "03 · 母题一图解", "偶先奇后分组法：n = 6 与 n = 7 零翻车演示")
     with s.group("s7-l", bounds=Rect(64, 152, 560, 422)) as g:
         by = M.card_with_badge(g, 64, 152, 560, 422, "偶", "n = 6 构造与核对", tone="sky", accent_top=C.PRIMARY)
         C.add_array_strip_in(g, 88, by + 26, ["2", "4", "6", "1", "3", "5"], indices=["1", "2", "3", "4", "5", "6"], tones=["sky", "sky", "sky", "mint", "mint", "mint"], cell_w=72, cell_h=54, gap=12, center_in=(88, 512), val_size=20.0)
@@ -196,7 +198,7 @@ def slide_07_parity_trace() -> None:
         C.add_card_in(g, 680, 466, 512, 74, tone="violet", radius=12)
         C.add_rich_text_in(g, 700, 466, 472, "反例检验：`n = 4` → `2 4 1 3`（接缝 `4→1` 差 `3`）√", size=17.5, bold=True, color="#6D28D9", align="center", valign="middle", box_h=74, leading=1.0)
     C.add_callout(s, "s7-call", 64, 598, 1152, 56, "证明三行写完：偶内差 2、奇内差 2、当 `n ≥ 4` 时偶末 ≥ 4 且奇首 = 1，故接缝差 ≥ 3！", tone="sky", size=18.5)
-    M.save_slide(s, 7, "parity_trace")
+    M.save_slide(s, 11, "parity_trace")
 
 
 def build_part1() -> None:
@@ -208,16 +210,16 @@ def build_part1() -> None:
     slide_06_small_n()
     slide_07_parity_trace()
     M.add_code_slide(
-        8, "03 · 母题一代码 (1/2)", "奇偶分组构造：特判无解与输入输出框架", "parity_code1",
-        M.PARITY_CODE, "parity_perm.cpp", 1, 12, [11, 12],
-        "先拦住无解边界", ["`n == 2 || n == 3` 直接输出 `NO SOLUTION`", "`n == 1` 会放行并在后段输出 `1`", "教学示例数组开 `10^{5}`（CSES 原题开 `10^{6}`）"],
+        12, "03 · 母题一代码 (1/2)", "奇偶分组构造：全局数组与输入框架", "parity_code1",
+        M.PARITY_CODE, "parity_perm.cpp", 1, 10, [4, 9, 10],
+        "先拦住无解边界", ["教学示例数组开 `10^{5}`（CSES 原题开 `10^{6}`）", "读入 `n` 后立即检查无解边界 `n == 2, 3`", "`n == 1` 会放行并在后段输出 `1`"],
         "为何用 NO SOLUTION？", "本题对应 CSES《Permutations》官方要求：仅 `n = 2, 3` 无解，其余全部构造成功。",
         "写构造题第一步：永远把已知无解分支放在 `main()` 最开头立即返回！", "pink",
     )
     M.add_code_slide(
-        9, "03 · 母题一代码 (2/2)", "奇偶分组构造：偶先奇后与实测验收", "parity_code2",
-        M.PARITY_CODE, "parity_perm.cpp", 13, 24, [17, 18, 19, 20],
-        "核心构造 4 行", ["第 17–18 行：按 `i += 2` 填偶数 `2, 4, ...`", "第 19–20 行：按 `i += 2` 填奇数 `1, 3, ...`", "第 22 行：三目控末尾换行不留多空格"],
+        13, "03 · 母题一代码 (2/2)", "奇偶分组构造：特判无解与偶先奇后", "parity_code2",
+        M.PARITY_CODE, "parity_perm.cpp", 11, 24, [13, 17, 18, 19, 20],
+        "核心构造 4 行", ["第 11–14 行：`n == 2 || n == 3` 判无解", "第 17–18 行：按 `i += 2` 填偶数 `2, 4, ...`", "第 19–20 行：按 `i += 2` 填奇数 `1, 3, ...`"],
         "实测验收结果", "`n = 5` → `2 4 1 3 5`（过 `checker` → **`AC`**）√\n`n = 3` → **`NO SOLUTION`** √\n`g++-15 -Wall -Wextra -Werror` 零警告！",
         "24 行极简满分！下面进入构造第二大杀器：极端原理。", "mint",
     )

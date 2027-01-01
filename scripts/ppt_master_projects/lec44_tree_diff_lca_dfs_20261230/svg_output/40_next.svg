@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8B5CF6" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">12 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">承上启下</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">第</tspan><tspan fill="#1B3550" font-weight="bold"> 44 </tspan><tspan fill="#1B3550" font-weight="bold">讲完美收官</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">·</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">下一站：笛卡尔树与</tspan><tspan fill="#1B3550" font-weight="bold"> O(1) LCA</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 44 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">40 / 40</tspan></tspan></text>
+  </g>
+  <g id="s34-top" data-pptx-bounds="64 152 1152 260">
+    <rect x="64" y="152" width="1152" height="260" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="1120" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <text x="92" y="196.7" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan fill="#6D28D9" font-weight="bold">本讲三大核心金句回顾</tspan></tspan></text>
+    <text x="92" y="240.575" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="110.5" y="240.575" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="110.5" dy="0"><tspan fill="#1B3550" font-weight="bold">树上差分</tspan><tspan fill="#1B3550">：点</tspan><tspan fill="#1B3550"> 4 </tspan><tspan fill="#1B3550">笔、边</tspan><tspan fill="#1B3550"> 3 </tspan><tspan fill="#1B3550">笔（下放儿子），后序</tspan><tspan fill="#1B3550"> DFS </tspan><tspan fill="#1B3550">一次还原全树！</tspan></tspan></text>
+    <text x="92" y="285.075" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="110.5" y="285.075" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="110.5" dy="0"><tspan fill="#1B3550" font-weight="bold">Tarjan LCA</tspan><tspan fill="#1B3550">：三色</tspan><tspan fill="#1B3550"> DFS + </tspan><tspan fill="#1B3550">并查集，</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="19">vis[v]==2</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">时</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="19">findFa(v)</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">一锤定音！</tspan></tspan></text>
+    <text x="92" y="329.575" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="110.5" y="329.575" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="110.5" dy="0"><tspan fill="#1B3550" font-weight="bold">DFS </tspan><tspan fill="#1B3550" font-weight="bold">序</tspan><tspan fill="#1B3550">：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="19">[dfn[u], out[u]]</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">拉平子树，</tspan><tspan fill="#1B3550">BIT/</tspan><tspan fill="#1B3550">线段树直接空降树上！</tspan></tspan></text>
+  </g>
+  <g id="s34-nav" data-pptx-bounds="64 456 1152 92">
+    <rect x="64" y="456" width="340" height="92" rx="14" fill="#F1F5F9" stroke="#64748B" stroke-width="1.8" />
+    <text x="234" y="495.325" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="234" dy="0"><tspan fill="#475569" font-weight="bold">第</tspan><tspan fill="#475569" font-weight="bold"> 43 </tspan><tspan fill="#475569" font-weight="bold">讲（已完成）</tspan></tspan></text>
+    <text x="234" y="526.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="234" dy="0"><tspan fill="#526A85">状压进阶与轮廓线</tspan><tspan fill="#526A85"> DP</tspan></tspan></text>
+    <line x1="414" y1="502" x2="464" y2="502" fill="none" stroke="#4A90E2" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="474" y="456" width="340" height="92" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="644" y="495.325" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="644" dy="0"><tspan fill="#047857" font-weight="bold">第</tspan><tspan fill="#047857" font-weight="bold"> 44 </tspan><tspan fill="#047857" font-weight="bold">讲（当前完成）</tspan></tspan></text>
+    <text x="644" y="526.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="644" dy="0"><tspan fill="#526A85">树上差分</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">·</tspan><tspan fill="#526A85"> Tarjan </tspan><tspan fill="#526A85">·</tspan><tspan fill="#526A85"> DFS </tspan><tspan fill="#526A85">序</tspan></tspan></text>
+    <line x1="824" y1="502" x2="874" y2="502" fill="none" stroke="#8B5CF6" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <rect x="884" y="456" width="332" height="92" rx="14" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="1050" y="495.325" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1050" dy="0"><tspan fill="#6D28D9" font-weight="bold">第</tspan><tspan fill="#6D28D9" font-weight="bold"> 45 </tspan><tspan fill="#6D28D9" font-weight="bold">讲（下一站）</tspan></tspan></text>
+    <text x="1050" y="526.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1050" dy="0"><tspan fill="#526A85">笛卡尔树与欧拉序</tspan><tspan fill="#526A85"> O(1) LCA</tspan></tspan></text>
+  </g>
+  <g id="s34-call" data-pptx-bounds="64 596 1152 56">
+    <rect x="64" y="596" width="1152" height="56" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="604" width="5" height="40" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="631.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">CinnamoFan </tspan><tspan fill="#6D28D9" font-weight="bold">·</tspan><tspan fill="#6D28D9" font-weight="bold"> C++ </tspan><tspan fill="#6D28D9" font-weight="bold">算法竞赛课程</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">——</tspan><tspan fill="#6D28D9" font-weight="bold"> Stage 4 </tspan><tspan fill="#6D28D9" font-weight="bold">第</tspan><tspan fill="#6D28D9" font-weight="bold"> 14 </tspan><tspan fill="#6D28D9" font-weight="bold">讲圆满通关！</tspan></tspan></text>
+  </g>
+</svg>

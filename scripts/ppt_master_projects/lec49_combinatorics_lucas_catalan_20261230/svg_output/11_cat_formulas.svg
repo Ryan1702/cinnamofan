@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">03 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">卡特兰数</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">卡特兰数（</tspan><tspan fill="#1B3550" font-weight="bold">Catalan</tspan><tspan fill="#1B3550" font-weight="bold">）：三大公式与前</tspan><tspan fill="#1B3550" font-weight="bold"> 9 </tspan><tspan fill="#1B3550" font-weight="bold">项</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 49 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">11 / 41</tspan></tspan></text>
+  </g>
+  <g id="s10-f" data-pptx-bounds="64 152 1152 224">
+    <rect x="64" y="152" width="368" height="224" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="336" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="182.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="189.625" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">组合差公式（折线翻折）</tspan></tspan></text>
+    <rect x="80" y="223" width="336" height="74" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.4" />
+    <text x="248" y="322.77" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="248" dy="0"><tspan fill="#526A85">最常用，适合模数下</tspan><tspan fill="#526A85"> O(n) </tspan><tspan fill="#526A85">直算</tspan></tspan></text>
+    <rect x="456" y="152" width="368" height="224" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="472" y="152" width="336" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="492.5" cy="182.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="492.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="492.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <text x="523" y="189.625" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="523" dy="0"><tspan fill="#1B3550" font-weight="bold">化简闭式公式</tspan></tspan></text>
+    <rect x="472" y="223" width="336" height="74" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.4" />
+    <text x="640" y="322.77" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#526A85">质数模数下乘</tspan><tspan fill="#526A85"> inv(n + 1)</tspan></tspan></text>
+    <rect x="848" y="152" width="368" height="224" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="864" y="152" width="336" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="884.5" cy="182.5" r="16.5" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="884.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="884.5" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">3</tspan></tspan></text>
+    <text x="915" y="189.625" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="915" dy="0"><tspan fill="#1B3550" font-weight="bold">卷积递推公式</tspan></tspan></text>
+    <rect x="864" y="223" width="336" height="74" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.4" />
+    <text x="1032" y="322.77" font-size="16.2" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1032" dy="0"><tspan fill="#526A85">体现“根劈成左右两子树”</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="86 227 324 66" data-pptx-x="86" data-pptx-y="227" data-pptx-width="324" data-pptx-height="66" id="s10-eq-0">
+    <metadata type="application/json">{"latex":"C_n = \\binom{2n}{n} - \\binom{2n}{n-1}","display":"block","font_size":17.5,"color":"#2563EB","align":"center"}</metadata>
+    <text x="248" y="264.375" font-size="17.5" text-anchor="middle" fill="#2563EB">C_(n)=C(2n, n)−C(2n, n−1)</text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="478 227 324 66" data-pptx-x="478" data-pptx-y="227" data-pptx-width="324" data-pptx-height="66" id="s10-eq-1">
+    <metadata type="application/json">{"latex":"C_n = \\frac{1}{n+1}\\binom{2n}{n}","display":"block","font_size":18.5,"color":"#047857","align":"center"}</metadata>
+    <text x="640" y="264.625" font-size="18.5" text-anchor="middle" fill="#047857">C_(n)=(1)/(n+1)C(2n, n)</text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="870 227 324 66" data-pptx-x="870" data-pptx-y="227" data-pptx-width="324" data-pptx-height="66" id="s10-eq-2">
+    <metadata type="application/json">{"latex":"C_n = \\sum_{i=0}^{n-1} C_i C_{n-1-i}","display":"block","font_size":17.5,"color":"#6D28D9","align":"center"}</metadata>
+    <text x="1032" y="264.375" font-size="17.5" text-anchor="middle" fill="#6D28D9">C_(n)=∑_(i=0)^(n−1)C_(i)C_(n−1−i)</text>
+  </g>
+  <g id="s10-tbl" data-pptx-bounds="64 400 1152 176">
+    <rect x="64" y="400" width="1152" height="176" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="400" width="1120" height="4" rx="2" fill="#F59E0B" stroke="none" />
+    <text x="92" y="436.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan fill="#B45309" font-weight="bold">强烈建议背熟</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5" font-weight="bold">C</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5" font-weight="bold" baseline-shift="sub">0</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5" font-weight="bold">..C</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5" font-weight="bold" baseline-shift="sub">6</tspan><tspan fill="#B45309" font-weight="bold">：比赛打表看到</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="18.5" font-weight="bold">1, 1, 2, 5, 14, 42, 132</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan fill="#B45309" font-weight="bold">立刻条件反射！</tspan></tspan></text>
+    <text x="166" y="470.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="166" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">n=0</tspan></tspan></text>
+    <rect x="114" y="480" width="104" height="54" rx="9" fill="#F1F5F9" stroke="#64748B" stroke-width="1.6" />
+    <text x="166" y="514.3125" font-size="19.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="166" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">1</tspan></tspan></text>
+    <text x="284" y="470.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="284" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">n=1</tspan></tspan></text>
+    <rect x="232" y="480" width="104" height="54" rx="9" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.6" />
+    <text x="284" y="514.3125" font-size="19.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="284" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="402" y="470.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="402" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">n=2</tspan></tspan></text>
+    <rect x="350" y="480" width="104" height="54" rx="9" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.6" />
+    <text x="402" y="514.3125" font-size="19.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="402" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">2</tspan></tspan></text>
+    <text x="520" y="470.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="520" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">n=3</tspan></tspan></text>
+    <rect x="468" y="480" width="104" height="54" rx="9" fill="#ECFDF5" stroke="#10B981" stroke-width="1.6" />
+    <text x="520" y="514.3125" font-size="19.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="520" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">5</tspan></tspan></text>
+    <text x="638" y="470.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="638" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">n=4</tspan></tspan></text>
+    <rect x="586" y="480" width="104" height="54" rx="9" fill="#ECFDF5" stroke="#10B981" stroke-width="1.6" />
+    <text x="638" y="514.3125" font-size="19.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="638" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">14</tspan></tspan></text>
+    <text x="756" y="470.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="756" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">n=5</tspan></tspan></text>
+    <rect x="704" y="480" width="104" height="54" rx="9" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.6" />
+    <text x="756" y="514.3125" font-size="19.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="756" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">42</tspan></tspan></text>
+    <text x="874" y="470.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="874" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">n=6</tspan></tspan></text>
+    <rect x="822" y="480" width="104" height="54" rx="9" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.6" />
+    <text x="874" y="514.3125" font-size="19.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="874" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">132</tspan></tspan></text>
+    <text x="992" y="470.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="992" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">n=7</tspan></tspan></text>
+    <rect x="940" y="480" width="104" height="54" rx="9" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.6" />
+    <text x="992" y="514.3125" font-size="19.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="992" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">429</tspan></tspan></text>
+    <text x="1110" y="470.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1110" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">n=8</tspan></tspan></text>
+    <rect x="1058" y="480" width="104" height="54" rx="9" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.6" />
+    <text x="1110" y="514.3125" font-size="19.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1110" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">1430</tspan></tspan></text>
+  </g>
+  <g id="s10-call" data-pptx-bounds="64 594 1152 58">
+    <rect x="64" y="594" width="1152" height="58" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="42" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="629.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">线性递推补充：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">C</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold" baseline-shift="sub">n</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold"> = C</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold" baseline-shift="sub">n-1</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold"> </tspan><tspan fill="#2563EB" font-size="17.5" font-weight="bold">×</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold"> (4n - 2) / (n + 1)</tspan><tspan fill="#2563EB" font-weight="bold">（若不取模需防大整数，取模用逆元即可）。</tspan></tspan></text>
+  </g>
+</svg>
