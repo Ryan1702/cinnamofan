@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="cover" font-family="Hiragino Sans GB">
+  <defs>
+    <clipPath id="clip-1" clipPathUnits="userSpaceOnUse">
+      <circle cx="114" cy="130" r="46" />
+    </clipPath>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8FA3B8" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+    <marker id="marker-3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+    <marker id="marker-4" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#E86CA0" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="cover-bg-decor" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720" stroke="none">
+    <circle cx="1140" cy="110" r="260" fill="#E8F2FF" />
+    <circle cx="1080" cy="620" r="220" fill="#FCEFF6" />
+    <circle cx="60" cy="660" r="160" fill="#EFF6FF" />
+  </g>
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 6" stroke="none">
+    <rect x="0" y="0" width="960" height="6" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="6" fill="#F497BE" />
+  </g>
+  <g id="cover-left" data-pptx-bounds="68 84 640 586">
+    <image href="../images/logo_circle.png" x="68" y="84" width="92" height="92" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-1)" />
+    <rect x="178" y="111" width="308" height="38" rx="19" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="332" y="136.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="332" dy="0"><tspan fill="#2563EB" font-weight="bold">Stage 5 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">第</tspan><tspan fill="#2563EB" font-weight="bold"> 68 </tspan><tspan fill="#2563EB" font-weight="bold">讲</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">共</tspan><tspan fill="#2563EB" font-weight="bold"> 44 </tspan><tspan fill="#2563EB" font-weight="bold">页</tspan></tspan></text>
+    <text x="72" y="251.1" font-size="46" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="72" dy="0"><tspan fill="#1B3550" font-weight="bold">计算几何</tspan><tspan fill="#1B3550" font-weight="bold"> I</tspan><tspan fill="#1B3550" font-weight="bold">：</tspan></tspan></text>
+    <text x="72" y="308.14" font-size="46" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="72" dy="0"><tspan fill="#1B3550" font-weight="bold">精确整数向量与极角排序</tspan></tspan></text>
+    <text x="72" y="349.08" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="72" dy="0"><tspan font-family="Menlo" fill="#2563EB">Exact Integer Vectors, Segments &amp; Polar Sort</tspan></tspan></text>
+    <rect x="72" y="374.08" width="120" height="6" rx="3" fill="#4A90E2" stroke="none" />
+    <text x="72" y="417.93" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="620"><tspan x="72" dy="0"><tspan fill="#526A85">用一条叉积公式</tspan><tspan fill="#526A85"> x1*y2 - x2*y1 </tspan><tspan fill="#526A85">替代一切三角函数与斜率除</tspan></tspan><tspan x="72" dy="29.82" data-paragraph-join-space="0"><tspan fill="#526A85">法：零除零错误、零浮点误差！</tspan></tspan></text>
+    <rect x="72" y="548" width="124" height="42" rx="21" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="134" y="575.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="134" dy="0"><tspan fill="#6D28D9" font-weight="bold">__int128</tspan></tspan></text>
+    <rect x="210" y="548" width="124" height="42" rx="21" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="272" y="575.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="272" dy="0"><tspan fill="#2563EB" font-weight="bold">叉积左右转</tspan></tspan></text>
+    <rect x="348" y="548" width="124" height="42" rx="21" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="410" y="575.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="410" dy="0"><tspan fill="#047857" font-weight="bold">跨立实验</tspan></tspan></text>
+    <rect x="486" y="548" width="124" height="42" rx="21" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.2" />
+    <text x="548" y="575.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="548" dy="0"><tspan fill="#B45309" font-weight="bold">极角排序</tspan></tspan></text>
+    <text x="72" y="661.1875" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="72" dy="0"><tspan fill="#8FA3B8">C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">作者：</tspan><tspan fill="#8FA3B8">Wu Youfan (Ryan1702)</tspan></tspan></text>
+  </g>
+  <g id="cover-preview" data-pptx-bounds="736 128 480 474">
+    <rect x="736" y="128" width="480" height="474" rx="22" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.6" />
+    <rect x="752" y="128" width="448" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <rect x="760" y="152" width="212" height="32" rx="16" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="866" y="173.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="866" dy="0"><tspan fill="#047857" font-weight="bold">叉积</tspan><tspan fill="#047857" font-weight="bold"> &gt; 0</tspan><tspan fill="#047857" font-weight="bold">：逆时针左转</tspan></tspan></text>
+    <rect x="986" y="152" width="206" height="32" rx="16" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="1089" y="173.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1089" dy="0"><tspan fill="#6D28D9" font-weight="bold">纯整数</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">·</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">零</tspan><tspan fill="#6D28D9" font-weight="bold"> eps </tspan><tspan fill="#6D28D9" font-weight="bold">误差</tspan></tspan></text>
+    <line x1="780" y1="440" x2="1170" y2="440" fill="none" stroke="#8FA3B8" stroke-width="2" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="840" y1="500" x2="840" y2="210" fill="none" stroke="#8FA3B8" stroke-width="2" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <path fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.6" stroke-dasharray="5 4" d="M 840 440 L 1060 390 L 1120 260 L 900 310 Z" />
+    <line x1="840" y1="440" x2="1054" y2="392" fill="none" stroke="#4A90E2" stroke-width="3.6" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <line x1="840" y1="440" x2="898" y2="314" fill="none" stroke="#10B981" stroke-width="3.6" stroke-opacity="1" marker-end="url(#marker-3)" />
+    <circle cx="840" cy="440" r="6" fill="#8B5CF6" stroke="#FFFFFF" stroke-width="2" />
+    <circle cx="1060" cy="390" r="6" fill="#4A90E2" stroke="#FFFFFF" stroke-width="2" />
+    <circle cx="900" cy="310" r="6" fill="#10B981" stroke="#FFFFFF" stroke-width="2" />
+    <rect x="1020" y="408" width="76" height="28" rx="14" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="1058" y="427.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1058" dy="0"><tspan fill="#2563EB" font-weight="bold">a</tspan></tspan></text>
+    <rect x="852" y="266" width="62" height="28" rx="14" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="883" y="285.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="883" dy="0"><tspan fill="#047857" font-weight="bold">b</tspan></tspan></text>
+    <rect x="916" y="336" width="148" height="30" rx="15" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="990" y="356.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="990" dy="0"><tspan fill="#6D28D9" font-weight="bold">面积</tspan><tspan fill="#6D28D9" font-weight="bold"> = |a </tspan><tspan fill="#6D28D9" font-weight="bold">×</tspan><tspan fill="#6D28D9" font-weight="bold"> b|</tspan></tspan></text>
+    <path fill="none" stroke="#E86CA0" stroke-width="2.4" marker-end="url(#marker-4)" d="M 920 422 Q 912 396 880 398" />
+    <rect x="760" y="540" width="432" height="34" rx="17" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="976" y="562.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="976" dy="0"><tspan fill="#2563EB" font-weight="bold">ICPC / WF </tspan><tspan fill="#2563EB" font-weight="bold">铁律：整数坐标全程用</tspan><tspan fill="#2563EB" font-weight="bold"> __int128</tspan></tspan></text>
+  </g>
+</svg>

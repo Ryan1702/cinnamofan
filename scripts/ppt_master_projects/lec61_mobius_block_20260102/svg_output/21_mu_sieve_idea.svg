@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#E86CA0" />
+    </marker>
+    <marker id="marker-3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8B5CF6" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">05 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">莫比乌斯函数</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">欧拉线性筛</tspan><tspan fill="#1B3550" font-weight="bold"> O(n) </tspan><tspan fill="#1B3550" font-weight="bold">预处理</tspan><tspan fill="#1B3550" font-weight="bold"> mu</tspan><tspan fill="#1B3550" font-weight="bold">：三分支精确决策图</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 61 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">21 / 46</tspan></tspan></text>
+  </g>
+  <g id="s21-flow" data-pptx-bounds="64 152 1152 424">
+    <rect x="64" y="152" width="1152" height="424" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="96" y="294" width="232" height="84" rx="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="212" y="330.525" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="212" dy="0"><tspan fill="#2563EB" font-weight="bold">枚举</tspan><tspan fill="#2563EB" font-weight="bold"> i = 2..n</tspan></tspan></text>
+    <text x="212" y="358.8" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="212" dy="0"><tspan fill="#526A85">先置</tspan><tspan fill="#526A85"> mu[1] = 1</tspan></tspan></text>
+    <line x1="330" y1="336" x2="444" y2="226" fill="none" stroke="#10B981" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="450" y="184" width="396" height="84" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="648" y="220.525" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="648" dy="0"><tspan fill="#047857" font-weight="bold">分支</tspan><tspan fill="#047857" font-weight="bold"> 1</tspan><tspan fill="#047857" font-weight="bold">：</tspan><tspan fill="#047857" font-weight="bold">i </tspan><tspan fill="#047857" font-weight="bold">是质数</tspan></tspan></text>
+    <text x="648" y="242.96" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="648" dy="0"><tspan fill="#526A85">isComp[i] == false</tspan></tspan><tspan x="648" dy="16" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">mu[i] = -1</tspan><tspan fill="#526A85">，加入</tspan><tspan fill="#526A85"> primes</tspan></tspan></text>
+    <line x1="848" y1="226" x2="926" y2="336" fill="none" stroke="#10B981" stroke-width="2.2" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="330" y1="336" x2="444" y2="336" fill="none" stroke="#E86CA0" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <rect x="450" y="294" width="396" height="84" rx="14" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="648" y="330.525" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="648" dy="0"><tspan fill="#BE2E6B" font-weight="bold">分支</tspan><tspan fill="#BE2E6B" font-weight="bold"> 2</tspan><tspan fill="#BE2E6B" font-weight="bold">：</tspan><tspan fill="#BE2E6B" font-weight="bold">p </tspan><tspan fill="#BE2E6B" font-weight="bold">整除</tspan><tspan fill="#BE2E6B" font-weight="bold"> i</tspan></tspan></text>
+    <text x="648" y="352.96" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="648" dy="0"><tspan fill="#526A85">i % p == 0 (</tspan><tspan fill="#526A85">含</tspan><tspan fill="#526A85"> p</tspan><tspan fill="#526A85" baseline-shift="super">2</tspan><tspan fill="#526A85">)</tspan></tspan><tspan x="648" dy="16" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">mu[i * p] = 0</tspan><tspan fill="#526A85">，立刻</tspan><tspan fill="#526A85"> break!</tspan></tspan></text>
+    <line x1="848" y1="336" x2="926" y2="336" fill="none" stroke="#E86CA0" stroke-width="2.2" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <line x1="330" y1="336" x2="444" y2="446" fill="none" stroke="#8B5CF6" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-3)" />
+    <rect x="450" y="404" width="396" height="84" rx="14" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="648" y="440.525" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="648" dy="0"><tspan fill="#6D28D9" font-weight="bold">分支</tspan><tspan fill="#6D28D9" font-weight="bold"> 3</tspan><tspan fill="#6D28D9" font-weight="bold">：</tspan><tspan fill="#6D28D9" font-weight="bold">p </tspan><tspan fill="#6D28D9" font-weight="bold">不整除</tspan><tspan fill="#6D28D9" font-weight="bold"> i</tspan></tspan></text>
+    <text x="648" y="462.96" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="648" dy="0"><tspan fill="#526A85">p </tspan><tspan fill="#526A85">与</tspan><tspan fill="#526A85"> i </tspan><tspan fill="#526A85">互质</tspan><tspan fill="#526A85"> (</tspan><tspan fill="#526A85">新质因子</tspan><tspan fill="#526A85">)</tspan></tspan><tspan x="648" dy="16" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">mu[i * p] = -mu[i]</tspan></tspan></text>
+    <line x1="848" y1="446" x2="926" y2="336" fill="none" stroke="#8B5CF6" stroke-width="2.2" stroke-opacity="1" marker-end="url(#marker-3)" />
+    <rect x="932" y="286" width="250" height="100" rx="14" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
+    <text x="1057" y="328.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1057" dy="0"><tspan fill="#B45309" font-weight="bold">累加前缀和</tspan></tspan></text>
+    <text x="1057" y="353.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="234"><tspan x="1057" dy="0"><tspan fill="#526A85">preMu[i] = preMu[i-1] +</tspan></tspan><tspan x="1057" dy="16" data-paragraph-join-space="1"><tspan fill="#526A85">mu[i]</tspan></tspan></text>
+    <text x="640" y="529.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#526A85" font-weight="bold">为什么严格</tspan><tspan fill="#526A85" font-weight="bold"> O(n)</tspan><tspan fill="#526A85" font-weight="bold">？每个合数只会被它的最小质因子</tspan><tspan fill="#526A85" font-weight="bold"> p </tspan><tspan fill="#526A85" font-weight="bold">筛到恰好</tspan><tspan fill="#526A85" font-weight="bold"> 1 </tspan><tspan fill="#526A85" font-weight="bold">次，赋值</tspan><tspan fill="#526A85" font-weight="bold"> mu[i * p] </tspan><tspan fill="#526A85" font-weight="bold">绝不重复。</tspan></tspan></text>
+  </g>
+  <g id="s21-call" data-pptx-bounds="64 598 1152 56">
+    <rect x="64" y="598" width="1152" height="56" rx="12" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="40" rx="2.5" fill="#E86CA0" stroke="none" />
+    <text x="642" y="632.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#BE2E6B" font-weight="bold">特别注意：千万别漏掉最开头的</tspan><tspan fill="#BE2E6B" font-weight="bold"> mu[1] = 1</tspan><tspan fill="#BE2E6B" font-weight="bold">，否则整张表全都是</tspan><tspan fill="#BE2E6B" font-weight="bold"> 0</tspan><tspan fill="#BE2E6B" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748B" />
+    </marker>
+    <marker id="marker-3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#E86CA0" />
+    </marker>
+    <marker id="marker-4" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+    <marker id="marker-5" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8B5CF6" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">破局直觉</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">反例证伪</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">为什么只顺着正边贪心找路一定出错？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 66 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">04 / 48</tspan></tspan></text>
+  </g>
+  <g id="s4-l" data-pptx-bounds="64 152 560 420">
+    <rect x="64" y="152" width="560" height="420" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="528" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <text x="88" y="187" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan fill="#BE2E6B" font-weight="bold">反例：贪心先走中间对角线</tspan><tspan fill="#BE2E6B" font-weight="bold"> S </tspan><tspan fill="#BE2E6B" font-weight="bold">→</tspan><tspan fill="#BE2E6B" font-weight="bold"> A </tspan><tspan fill="#BE2E6B" font-weight="bold">→</tspan><tspan fill="#BE2E6B" font-weight="bold"> B </tspan><tspan fill="#BE2E6B" font-weight="bold">→</tspan><tspan fill="#BE2E6B" font-weight="bold"> T</tspan></tspan></text>
+    <line x1="156.419653" y1="342.48129576" x2="317.77148382" y2="266.3719416" fill="none" stroke="#4A90E2" stroke-width="3" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="230.77470457" y="309.70638734" width="28" height="22" rx="6" fill="#FFFFFF" stroke="#4A90E2" stroke-width="1.2" />
+    <text x="244.77470457" y="324.03138734" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="244.77470457" dy="0"><tspan fill="#1B3550" font-weight="bold">1</tspan></tspan></text>
+    <line x1="156.419653" y1="365.51870424" x2="317.77148382" y2="441.6280584" fill="none" stroke="#64748B" stroke-width="2.2" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <rect x="215.41643224" y="408.85314999" width="28" height="22" rx="6" fill="#FFFFFF" stroke="#64748B" stroke-width="1.2" />
+    <text x="229.41643224" y="423.17814999" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="229.41643224" dy="0"><tspan fill="#1B3550" font-weight="bold">1</tspan></tspan></text>
+    <line x1="344" y1="281" x2="344" y2="425" fill="none" stroke="#E86CA0" stroke-width="3" stroke-opacity="1" marker-end="url(#marker-3)" />
+    <rect x="312" y="342" width="28" height="22" rx="6" fill="#FFFFFF" stroke="#E86CA0" stroke-width="1.2" />
+    <text x="326" y="356.325" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="326" dy="0"><tspan fill="#1B3550" font-weight="bold">1</tspan></tspan></text>
+    <line x1="368.419653" y1="265.51870424" x2="529.77148382" y2="341.6280584" fill="none" stroke="#64748B" stroke-width="2.2" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <rect x="427.41643224" y="308.85314999" width="28" height="22" rx="6" fill="#FFFFFF" stroke="#64748B" stroke-width="1.2" />
+    <text x="441.41643224" y="323.17814999" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="441.41643224" dy="0"><tspan fill="#1B3550" font-weight="bold">1</tspan></tspan></text>
+    <line x1="368.419653" y1="442.48129576" x2="529.77148382" y2="366.3719416" fill="none" stroke="#4A90E2" stroke-width="3" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="442.77470457" y="409.70638734" width="28" height="22" rx="6" fill="#FFFFFF" stroke="#4A90E2" stroke-width="1.2" />
+    <text x="456.77470457" y="424.03138734" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="456.77470457" dy="0"><tspan fill="#1B3550" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="132" cy="354" r="24" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="132" y="360.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="132" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">S</tspan></tspan></text>
+    <circle cx="344" cy="254" r="24" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="344" y="260.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">A</tspan></tspan></text>
+    <circle cx="344" cy="454" r="24" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="344" y="460.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">B</tspan></tspan></text>
+    <circle cx="556" cy="354" r="24" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="556" y="360.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="556" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">T</tspan></tspan></text>
+    <rect x="88" y="514" width="512" height="36" rx="18" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="344" y="537.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#BE2E6B" font-weight="bold">S</tspan><tspan fill="#BE2E6B" font-weight="bold">→</tspan><tspan fill="#BE2E6B" font-weight="bold">A</tspan><tspan fill="#BE2E6B" font-weight="bold">→</tspan><tspan fill="#BE2E6B" font-weight="bold">B</tspan><tspan fill="#BE2E6B" font-weight="bold">→</tspan><tspan fill="#BE2E6B" font-weight="bold">T </tspan><tspan fill="#BE2E6B" font-weight="bold">占满容量</tspan><tspan fill="#BE2E6B" font-weight="bold"> 1 </tspan><tspan fill="#BE2E6B" font-weight="bold">后，正边被卡死，总流仅</tspan><tspan fill="#BE2E6B" font-weight="bold"> = 1</tspan></tspan></text>
+  </g>
+  <g id="s4-r" data-pptx-bounds="648 152 568 420">
+    <rect x="648" y="152" width="568" height="420" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="664" y="152" width="536" height="4" rx="2" fill="#10B981" stroke="none" />
+    <text x="672" y="187" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan fill="#047857" font-weight="bold">正解：允许“撤销”中间边</tspan><tspan fill="#047857" font-weight="bold"> A </tspan><tspan fill="#047857" font-weight="bold">→</tspan><tspan fill="#047857" font-weight="bold"> B</tspan><tspan fill="#047857" font-weight="bold">，总流翻倍到</tspan><tspan fill="#047857" font-weight="bold"> 2</tspan></tspan></text>
+    <line x1="740.419653" y1="342.48129576" x2="901.77148382" y2="266.3719416" fill="none" stroke="#10B981" stroke-width="3" stroke-opacity="1" marker-end="url(#marker-4)" />
+    <rect x="814.77470457" y="309.70638734" width="28" height="22" rx="6" fill="#FFFFFF" stroke="#10B981" stroke-width="1.2" />
+    <text x="828.77470457" y="324.03138734" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="828.77470457" dy="0"><tspan fill="#1B3550" font-weight="bold">1</tspan></tspan></text>
+    <line x1="740.419653" y1="365.51870424" x2="901.77148382" y2="441.6280584" fill="none" stroke="#10B981" stroke-width="3" stroke-opacity="1" marker-end="url(#marker-4)" />
+    <rect x="799.41643224" y="408.85314999" width="28" height="22" rx="6" fill="#FFFFFF" stroke="#10B981" stroke-width="1.2" />
+    <text x="813.41643224" y="423.17814999" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="813.41643224" dy="0"><tspan fill="#1B3550" font-weight="bold">1</tspan></tspan></text>
+    <line x1="928" y1="427" x2="928" y2="283" fill="none" stroke="#8B5CF6" stroke-width="3" stroke-dasharray="6 4" stroke-opacity="1" marker-end="url(#marker-5)" />
+    <rect x="932" y="344" width="28" height="22" rx="6" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.2" />
+    <text x="946" y="358.325" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="946" dy="0"><tspan fill="#1B3550" font-weight="bold">1</tspan></tspan></text>
+    <line x1="952.419653" y1="265.51870424" x2="1113.77148382" y2="341.6280584" fill="none" stroke="#10B981" stroke-width="3" stroke-opacity="1" marker-end="url(#marker-4)" />
+    <rect x="1011.41643224" y="308.85314999" width="28" height="22" rx="6" fill="#FFFFFF" stroke="#10B981" stroke-width="1.2" />
+    <text x="1025.41643224" y="323.17814999" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1025.41643224" dy="0"><tspan fill="#1B3550" font-weight="bold">1</tspan></tspan></text>
+    <line x1="952.419653" y1="442.48129576" x2="1113.77148382" y2="366.3719416" fill="none" stroke="#10B981" stroke-width="3" stroke-opacity="1" marker-end="url(#marker-4)" />
+    <rect x="1026.77470457" y="409.70638734" width="28" height="22" rx="6" fill="#FFFFFF" stroke="#10B981" stroke-width="1.2" />
+    <text x="1040.77470457" y="424.03138734" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1040.77470457" dy="0"><tspan fill="#1B3550" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="716" cy="354" r="24" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="716" y="360.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="716" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">S</tspan></tspan></text>
+    <circle cx="928" cy="254" r="24" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="928" y="260.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="928" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">A</tspan></tspan></text>
+    <circle cx="928" cy="454" r="24" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="928" y="460.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="928" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">B</tspan></tspan></text>
+    <circle cx="1140" cy="354" r="24" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="1140" y="360.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1140" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">T</tspan></tspan></text>
+    <rect x="672" y="514" width="520" height="36" rx="18" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="932" y="537.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="932" dy="0"><tspan fill="#047857" font-weight="bold">再走</tspan><tspan fill="#047857" font-weight="bold"> S</tspan><tspan fill="#047857" font-weight="bold">→</tspan><tspan fill="#047857" font-weight="bold">B</tspan><tspan fill="#047857" font-weight="bold">→</tspan><tspan fill="#047857" font-weight="bold">A</tspan><tspan fill="#047857" font-weight="bold">→</tspan><tspan fill="#047857" font-weight="bold">T </tspan><tspan fill="#047857" font-weight="bold">抵消</tspan><tspan fill="#047857" font-weight="bold"> A</tspan><tspan fill="#047857" font-weight="bold">→</tspan><tspan fill="#047857" font-weight="bold">B</tspan><tspan fill="#047857" font-weight="bold">，等效两条独立满流路径</tspan></tspan></text>
+  </g>
+  <g id="s4-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="627.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">破局关键：每走</tspan><tspan fill="#047857" font-weight="bold"> 1 </tspan><tspan fill="#047857" font-weight="bold">单位正边，就给反向边充入</tspan><tspan fill="#047857" font-weight="bold"> 1 </tspan><tspan fill="#047857" font-weight="bold">单位“可退票额度”。</tspan></tspan></text>
+  </g>
+</svg>

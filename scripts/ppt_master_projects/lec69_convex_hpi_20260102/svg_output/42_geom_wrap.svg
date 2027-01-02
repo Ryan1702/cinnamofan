@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">双讲收官</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">第</tspan><tspan fill="#2563EB" font-weight="bold"> 68–69 </tspan><tspan fill="#2563EB" font-weight="bold">讲</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">ICPC </tspan><tspan fill="#1B3550" font-weight="bold">平面计算几何完整工具箱已集齐</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 69 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">42 / 49</tspan></tspan></text>
+  </g>
+  <g id="s42-wrap" data-pptx-bounds="64 152 1152 412">
+    <rect x="64" y="152" width="270" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="238" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="182.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="189.8125" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">精确底座</tspan></tspan></text>
+    <text x="84" y="249.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="84" dy="0"><tspan fill="#1B3550">全整数</tspan><tspan fill="#1B3550"> __int128</tspan></tspan><tspan x="84" dy="31.15" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">点积</tspan><tspan fill="#1B3550"> dot / </tspan><tspan fill="#1B3550">叉积</tspan><tspan fill="#1B3550"> cross</tspan></tspan><tspan x="84" dy="31.15" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">sgn </tspan><tspan fill="#1B3550">符号防乘法溢出</tspan></tspan><tspan x="84" dy="31.15" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">极角排序</tspan><tspan fill="#1B3550"> half+cross</tspan></tspan></text>
+    <rect x="84" y="514" width="230" height="32" rx="16" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="199" y="535.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="199" dy="0"><tspan fill="#2563EB" font-weight="bold">几何模块</tspan><tspan fill="#2563EB" font-weight="bold"> 1/4 </tspan><tspan fill="#2563EB" font-weight="bold">完成</tspan></tspan></text>
+    <rect x="358" y="152" width="270" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="374" y="152" width="238" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="394.5" cy="182.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="394.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="394.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <text x="425" y="189.8125" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="425" dy="0"><tspan fill="#1B3550" font-weight="bold">点线与多边形</tspan></tspan></text>
+    <text x="378" y="249.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="378" dy="0"><tspan fill="#1B3550">onSeg </tspan><tspan fill="#1B3550">零误差判定</tspan></tspan><tspan x="378" dy="31.15" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">快速排斥</tspan><tspan fill="#1B3550"> + </tspan><tspan fill="#1B3550">两次跨立</tspan></tspan><tspan x="378" dy="31.15" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">鞋带公式</tspan><tspan fill="#1B3550"> area2</tspan></tspan><tspan x="378" dy="31.15" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">Winding Number </tspan><tspan fill="#1B3550">点内</tspan></tspan></text>
+    <rect x="378" y="514" width="230" height="32" rx="16" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="493" y="535.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="493" dy="0"><tspan fill="#047857" font-weight="bold">几何模块</tspan><tspan fill="#047857" font-weight="bold"> 2/4 </tspan><tspan fill="#047857" font-weight="bold">完成</tspan></tspan></text>
+    <rect x="652" y="152" width="270" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="668" y="152" width="238" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="688.5" cy="182.5" r="16.5" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="688.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.5" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">3</tspan></tspan></text>
+    <text x="719" y="189.8125" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="719" dy="0"><tspan fill="#1B3550" font-weight="bold">凸包与卡壳</tspan></tspan></text>
+    <text x="672" y="249.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan fill="#1B3550">Andrew </tspan><tspan fill="#1B3550">单调链凸包</tspan></tspan><tspan x="672" dy="31.15" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">&lt;=0 </tspan><tspan fill="#1B3550">去共线</tspan><tspan fill="#1B3550"> / &lt;0 </tspan><tspan fill="#1B3550">保共线</tspan></tspan><tspan x="672" dy="31.15" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">旋转卡壳求直径平方</tspan></tspan><tspan x="672" dy="31.15" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">三指针最小外接矩形</tspan></tspan></text>
+    <rect x="672" y="514" width="230" height="32" rx="16" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="787" y="535.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="787" dy="0"><tspan fill="#6D28D9" font-weight="bold">几何模块</tspan><tspan fill="#6D28D9" font-weight="bold"> 3/4 </tspan><tspan fill="#6D28D9" font-weight="bold">完成</tspan></tspan></text>
+    <rect x="946" y="152" width="270" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="962" y="152" width="238" height="4" rx="2" fill="#F59E0B" stroke="none" />
+    <circle cx="982.5" cy="182.5" r="16.5" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
+    <text x="982.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="982.5" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">4</tspan></tspan></text>
+    <text x="1013" y="189.8125" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1013" dy="0"><tspan fill="#1B3550" font-weight="bold">半平面与分治</tspan></tspan></text>
+    <text x="966" y="249.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="966" dy="0"><tspan fill="#1B3550">HPI </tspan><tspan fill="#1B3550">排序去重</tspan><tspan fill="#1B3550"> + deque</tspan></tspan><tspan x="966" dy="31.15" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">先尾后头</tspan><tspan fill="#1B3550"> + </tspan><tspan fill="#1B3550">闭环裁剪</tspan></tspan><tspan x="966" dy="31.15" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">多边形核与可行域</tspan></tspan><tspan x="966" dy="31.15" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">平面最近点对鸽巢法</tspan></tspan></text>
+    <rect x="966" y="514" width="230" height="32" rx="16" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.2" />
+    <text x="1081" y="535.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1081" dy="0"><tspan fill="#B45309" font-weight="bold">几何模块</tspan><tspan fill="#B45309" font-weight="bold"> 4/4 </tspan><tspan fill="#B45309" font-weight="bold">完成</tspan></tspan></text>
+  </g>
+  <g id="s42-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="627.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">至此，</tspan><tspan fill="#047857" font-weight="bold">Stage 5 </tspan><tspan fill="#047857" font-weight="bold">计算几何双讲圆满收官！下一站回到图</tspan><tspan fill="#047857" font-weight="bold">/</tspan><tspan fill="#047857" font-weight="bold">树与概率期望！</tspan></tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">03 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> fail </tspan><tspan fill="#2563EB" font-weight="bold">树视角</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">把</tspan><tspan fill="#1B3550" font-weight="bold"> fail </tspan><tspan fill="#1B3550" font-weight="bold">指针单独抽出来看：这是一棵真正的树！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 59 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">35 / 45</tspan></tspan></text>
+  </g>
+  <g id="s35-c" data-pptx-bounds="64 170 1152 384">
+    <rect x="64" y="170" width="1152" height="382" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="170" width="1120" height="4" rx="2" fill="#10B981" stroke="none" />
+    <text x="92" y="221.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.1" y="221.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.1" dy="0"><tspan fill="#1B3550">每个非根节点</tspan><tspan fill="#1B3550"> u </tspan><tspan fill="#1B3550">的</tspan><tspan fill="#1B3550"> fail[u] </tspan><tspan fill="#1B3550">长度严格小于</tspan><tspan fill="#1B3550"> u</tspan><tspan fill="#1B3550">，所以</tspan><tspan fill="#1B3550"> (fail[u] </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> u) </tspan><tspan fill="#1B3550">绝不会成环，构成以</tspan><tspan fill="#1B3550"> 0 </tspan><tspan fill="#1B3550">为根的树！</tspan></tspan></text>
+    <text x="92" y="263.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.1" y="263.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.1" dy="0"><tspan fill="#1B3550">一个节点</tspan><tspan fill="#1B3550"> x </tspan><tspan fill="#1B3550">在</tspan><tspan fill="#1B3550"> fail </tspan><tspan fill="#1B3550">树上的子树</tspan><tspan fill="#1B3550"> = </tspan><tspan fill="#1B3550">所有“以</tspan><tspan fill="#1B3550"> x </tspan><tspan fill="#1B3550">为后缀”的模式串前缀</tspan></tspan></text>
+    <text x="92" y="306.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.1" y="306.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.1" dy="0"><tspan fill="#1B3550">因此“文本串中有多少次包含模式串</tspan><tspan fill="#1B3550"> P</tspan><tspan fill="#1B3550">”，等价于“文本串经过的点有多少个落在</tspan><tspan fill="#1B3550"> P </tspan><tspan fill="#1B3550">的</tspan><tspan fill="#1B3550"> fail </tspan><tspan fill="#1B3550">子树里”</tspan></tspan></text>
+    <text x="92" y="348.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.1" y="348.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.1" dy="0"><tspan fill="#1B3550">拓扑排序汇总本质上就是求</tspan><tspan fill="#1B3550"> fail </tspan><tspan fill="#1B3550">树上每个点的“子树权值和”！</tspan></tspan></text>
+    <rect x="386" y="488" width="380" height="38" rx="19" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="576" y="513" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="576" dy="0"><tspan fill="#047857" font-weight="bold">高阶拓展：</tspan><tspan fill="#047857" font-weight="bold">fail </tspan><tspan fill="#047857" font-weight="bold">树</tspan><tspan fill="#047857" font-weight="bold"> DFS </tspan><tspan fill="#047857" font-weight="bold">序</tspan><tspan fill="#047857" font-weight="bold"> + BIT</tspan><tspan fill="#047857" font-weight="bold">！</tspan></tspan></text>
+  </g>
+  <g id="s35-call" data-pptx-bounds="64 600 1152 54">
+    <rect x="64" y="600" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="608" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="633.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">把</tspan><tspan fill="#047857" font-weight="bold"> fail </tspan><tspan fill="#047857" font-weight="bold">树拍成</tspan><tspan fill="#047857" font-weight="bold"> DFS </tspan><tspan fill="#047857" font-weight="bold">序再套树状数组，就能解</tspan><tspan fill="#047857" font-weight="bold"> NOI </tspan><tspan fill="#047857" font-weight="bold">经典题《阿狸的打字机》！</tspan></tspan></text>
+  </g>
+</svg>

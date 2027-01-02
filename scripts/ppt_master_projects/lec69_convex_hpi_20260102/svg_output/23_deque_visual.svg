@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1B3550" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">半平面交</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">队列裁剪</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">新直线来切一刀：把落在它右手边的旧交点全弹出！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 69 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">23 / 49</tspan></tspan></text>
+  </g>
+  <g id="s23-vis" data-pptx-bounds="64 152 1152 418">
+    <rect x="64" y="152" width="364" height="418" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="332" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <rect x="86" y="176" width="320" height="34" rx="17" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="246" y="199.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="246" dy="0"><tspan fill="#BE2E6B" font-weight="bold">1. </tspan><tspan fill="#BE2E6B" font-weight="bold">弹出队尾旧点</tspan></tspan></text>
+    <rect x="86" y="236" width="320" height="172" rx="12" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.4" />
+    <text x="100" y="279.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">while (!onLeft(L, p.back()))</tspan></tspan><tspan x="100" dy="26.4" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">p.pop_back();</tspan></tspan><tspan x="100" dy="26.4" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">q.pop_back();</tspan></tspan></text>
+    <rect x="86" y="502" width="320" height="36" rx="18" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="246" y="526" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="246" dy="0"><tspan fill="#2563EB" font-weight="bold">队列不变量：</tspan><tspan fill="#2563EB" font-weight="bold">|q| == |p| + 1</tspan></tspan></text>
+    <rect x="458" y="152" width="364" height="418" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="474" y="152" width="332" height="4" rx="2" fill="#F59E0B" stroke="none" />
+    <rect x="480" y="176" width="320" height="34" rx="17" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.2" />
+    <text x="640" y="199.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#B45309" font-weight="bold">2. </tspan><tspan fill="#B45309" font-weight="bold">弹出队头旧点</tspan></tspan></text>
+    <rect x="480" y="236" width="320" height="172" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.4" />
+    <text x="494" y="279.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="494" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">while (!onLeft(L, p.front()))</tspan></tspan><tspan x="494" dy="26.4" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">p.pop_front();</tspan></tspan><tspan x="494" dy="26.4" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">q.pop_front();</tspan></tspan></text>
+    <rect x="480" y="502" width="320" height="36" rx="18" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="640" y="526" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#2563EB" font-weight="bold">队列不变量：</tspan><tspan fill="#2563EB" font-weight="bold">|q| == |p| + 1</tspan></tspan></text>
+    <rect x="852" y="152" width="364" height="418" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="868" y="152" width="332" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <rect x="874" y="176" width="320" height="34" rx="17" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="1034" y="199.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1034" dy="0"><tspan fill="#6D28D9" font-weight="bold">3. </tspan><tspan fill="#6D28D9" font-weight="bold">结束闭环裁剪</tspan></tspan></text>
+    <rect x="874" y="236" width="320" height="172" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.4" />
+    <text x="888" y="279.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="292"><tspan x="888" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">while (!onLeft(q.front(),</tspan></tspan><tspan x="888" dy="26.4" data-paragraph-join-space="1"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">p.back()))</tspan></tspan><tspan x="888" dy="26.4" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">p.pop_back();</tspan></tspan><tspan x="888" dy="26.4" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">q.pop_back();</tspan></tspan></text>
+    <rect x="874" y="502" width="320" height="36" rx="18" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="1034" y="526" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1034" dy="0"><tspan fill="#2563EB" font-weight="bold">队列不变量：</tspan><tspan fill="#2563EB" font-weight="bold">|q| == |p| + 1</tspan></tspan></text>
+    <line x1="432" y1="322" x2="454" y2="322" fill="none" stroke="#1B3550" stroke-width="2.6" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="826" y1="322" x2="848" y2="322" fill="none" stroke="#1B3550" stroke-width="2.6" stroke-opacity="1" marker-end="url(#marker-1)" />
+  </g>
+  <g id="s23-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="627.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">为什么</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">p.size() &gt;= 1</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">时</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">q.size() &gt;= 2</tspan><tspan fill="#2563EB" font-weight="bold">？因为每相邻两条直线恰好产生</tspan><tspan fill="#2563EB" font-weight="bold"> 1 </tspan><tspan fill="#2563EB" font-weight="bold">个交点！</tspan></tspan></text>
+  </g>
+</svg>

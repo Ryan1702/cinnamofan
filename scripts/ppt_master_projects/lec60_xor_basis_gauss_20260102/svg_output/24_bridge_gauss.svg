@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8B5CF6" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">02 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">思维升级</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">从</tspan><tspan fill="#1B3550" font-weight="bold"> GF(2) </tspan><tspan fill="#1B3550" font-weight="bold">线性基迈向通用“高斯</tspan><tspan fill="#1B3550" font-weight="bold">-</tspan><tspan fill="#1B3550" font-weight="bold">约旦消元”！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 60 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">24 / 43</tspan></tspan></text>
+  </g>
+  <g id="s24-c" data-pptx-bounds="64 174 1152 370">
+    <rect x="64" y="174" width="530" height="368" rx="16" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.4" />
+    <text x="329" y="224.7" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="329" dy="0"><tspan fill="#2563EB" font-weight="bold">线性基（</tspan><tspan fill="#2563EB" font-weight="bold">GF(2) </tspan><tspan fill="#2563EB" font-weight="bold">消元）</tspan></tspan></text>
+    <text x="100" y="275.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="117.1" y="275.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="117.1" dy="0"><tspan fill="#1B3550">系数只有</tspan><tspan fill="#1B3550"> 0 </tspan><tspan fill="#1B3550">和</tspan><tspan fill="#1B3550"> 1</tspan><tspan fill="#1B3550">（二进制位）</tspan></tspan></text>
+    <text x="100" y="317.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="117.1" y="317.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="117.1" dy="0"><tspan fill="#1B3550">消元动作：整行异或</tspan><tspan fill="#1B3550"> ^</tspan></tspan></text>
+    <text x="100" y="360.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="117.1" y="360.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="117.1" dy="0"><tspan fill="#1B3550">天然没有浮点精度误差！</tspan></tspan></text>
+    <rect x="134" y="464" width="390" height="40" rx="20" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="329" y="489.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="329" dy="0"><tspan fill="#2563EB" font-weight="bold">代表题：</tspan><tspan fill="#2563EB" font-weight="bold">P3812 / P4151 / HDU 3949</tspan></tspan></text>
+    <line x1="604" y1="358" x2="676" y2="358" fill="none" stroke="#8B5CF6" stroke-width="3.2" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="686" y="174" width="530" height="368" rx="16" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.4" />
+    <text x="951" y="224.7" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="951" dy="0"><tspan fill="#6D28D9" font-weight="bold">高斯</tspan><tspan fill="#6D28D9" font-weight="bold">-</tspan><tspan fill="#6D28D9" font-weight="bold">约旦消元（实数</tspan><tspan fill="#6D28D9" font-weight="bold"> R</tspan><tspan fill="#6D28D9" font-weight="bold">）</tspan></tspan></text>
+    <text x="722" y="275.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="722" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="739.1" y="275.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="739.1" dy="0"><tspan fill="#1B3550">系数是任意实数（</tspan><tspan fill="#1B3550">double</tspan><tspan fill="#1B3550">）</tspan></tspan></text>
+    <text x="722" y="317.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="722" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="739.1" y="317.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="739.1" dy="0"><tspan fill="#1B3550">消元动作：归一化</tspan><tspan fill="#1B3550"> + </tspan><tspan fill="#1B3550">上下全消</tspan></tspan></text>
+    <text x="722" y="360.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="722" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="739.1" y="360.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="739.1" dy="0"><tspan fill="#1B3550">列主元选最大减少浮点舍入误差！</tspan></tspan></text>
+    <rect x="756" y="464" width="390" height="40" rx="20" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="951" y="489.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="951" dy="0"><tspan fill="#6D28D9" font-weight="bold">代表题：</tspan><tspan fill="#6D28D9" font-weight="bold">P3389 / </tspan><tspan fill="#6D28D9" font-weight="bold">期望</tspan><tspan fill="#6D28D9" font-weight="bold"> DP </tspan><tspan fill="#6D28D9" font-weight="bold">含环</tspan></tspan></text>
+  </g>
+  <g id="s24-call" data-pptx-bounds="64 600 1152 54">
+    <rect x="64" y="600" width="1152" height="54" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="608" width="5" height="38" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="633.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">接下来</tspan><tspan fill="#6D28D9" font-weight="bold"> Part 3</tspan><tspan fill="#6D28D9" font-weight="bold">：用高斯</tspan><tspan fill="#6D28D9" font-weight="bold">-</tspan><tspan fill="#6D28D9" font-weight="bold">约旦消元一步到位把系数矩阵变成单位阵！</tspan></tspan></text>
+  </g>
+</svg>

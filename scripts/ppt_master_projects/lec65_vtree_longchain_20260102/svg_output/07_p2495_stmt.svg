@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">02 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">母题一</tspan><tspan fill="#2563EB" font-weight="bold"> P2495</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">洛谷</tspan><tspan fill="#1B3550" font-weight="bold"> P2495</tspan><tspan fill="#1B3550" font-weight="bold">《消耗战》：虚树入门第一经典题</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 65 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">07 / 47</tspan></tspan></text>
+  </g>
+  <g id="s7-main" data-pptx-bounds="64 152 1152 422">
+    <rect x="64" y="152" width="616" height="420" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="584" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="182.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="190.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">题意与关键简化</tspan></tspan></text>
+    <text x="92" y="242.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.1" y="242.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.1" dy="0"><tspan fill="#1B3550">一棵</tspan><tspan fill="#1B3550"> n &lt;= 250,000 </tspan><tspan fill="#1B3550">点的带边权树，根为</tspan><tspan fill="#1B3550"> 1</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="92" y="280.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.1" y="280.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.1" dy="0"><tspan fill="#1B3550">m </tspan><tspan fill="#1B3550">组询问，每组给</tspan><tspan fill="#1B3550"> k </tspan><tspan fill="#1B3550">个资源点（</tspan><tspan fill="#1B3550">sum k &lt;= 500,000</tspan><tspan fill="#1B3550">）。</tspan></tspan></text>
+    <text x="92" y="319.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.1" y="319.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.1" dy="0"><tspan fill="#1B3550">目标：切断一些边，使所有资源点都无法到达根</tspan><tspan fill="#1B3550"> 1</tspan><tspan fill="#1B3550">，</tspan></tspan></text>
+    <text x="92" y="357.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.1" y="357.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.1" dy="0"><tspan fill="#1B3550">求切断边权总和的最小值！</tspan></tspan></text>
+    <rect x="148" y="492" width="444" height="40" rx="20" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="370" y="518.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="370" dy="0"><tspan fill="#2563EB" font-weight="bold">典型特征：多组询问</tspan><tspan fill="#2563EB" font-weight="bold"> + sum k &lt;= 5e5</tspan></tspan></text>
+    <rect x="704" y="152" width="512" height="420" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="720" y="152" width="480" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="740.5" cy="182.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="740.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="740.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <text x="771" y="190.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="771" dy="0"><tspan fill="#1B3550" font-weight="bold">预处理神技：</tspan><tspan fill="#1B3550" font-weight="bold">mn[u]</tspan></tspan></text>
+    <text x="732" y="351.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="732" dy="0"><tspan fill="#526A85">从根</tspan><tspan fill="#526A85"> 1 </tspan><tspan fill="#526A85">到任意点</tspan><tspan fill="#526A85"> u </tspan><tspan fill="#526A85">的路径上，</tspan></tspan><tspan x="732" dy="26.25" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">只需剪断最便宜的那</tspan><tspan fill="#526A85"> 1 </tspan><tspan fill="#526A85">条边！</tspan></tspan><tspan x="732" dy="52.5" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">虚树上根本不需要再存边权，</tspan></tspan><tspan x="732" dy="26.25" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">直接用</tspan><tspan fill="#526A85"> mn[u] </tspan><tspan fill="#526A85">代表切断</tspan><tspan fill="#526A85"> u </tspan><tspan fill="#526A85">上方整条链的代价！</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="724 233 472 84" data-pptx-x="724" data-pptx-y="233" data-pptx-width="472" data-pptx-height="84" id="s7-f1">
+    <metadata type="application/json">{"latex":"\\mathrm{mn}[u] = \\min_{e \\in \\mathrm{path}(1 \\to u)} w(e)","display":"block","font_size":20.0,"color":"#047857","align":"center"}</metadata>
+    <text x="960" y="280" font-size="20" text-anchor="middle" fill="#047857">mn[u]=min_(e∈path(1→u))w(e)</text>
+  </g>
+  <g id="s7-call" data-pptx-bounds="64 598 1152 54">
+    <rect x="64" y="598" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="631.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">树形</tspan><tspan fill="#047857" font-weight="bold"> DP </tspan><tspan fill="#047857" font-weight="bold">转移瞬间退化成两行代码——关键点返回</tspan><tspan fill="#047857" font-weight="bold"> mn[u]</tspan><tspan fill="#047857" font-weight="bold">，普通点返回</tspan><tspan fill="#047857" font-weight="bold"> min(mn[u], sum)</tspan><tspan fill="#047857" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

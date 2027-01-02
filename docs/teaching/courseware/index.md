@@ -1,6 +1,6 @@
 # 课程 PPT 课件
 
-全新重制的 **CinnamoFan · C++ 算法竞赛课程** 配套课件（目前已上线 **60 讲，共 2,424 页**，含先导篇 `Pre-01`–`Pre-05` 与正课 `01`–`55`），统一采用天空浅蓝白主题、统一眉注角标、macOS 零回落双字体（`Hiragino Sans GB` + `Menlo`）、Vim `=` 规范排版与通过 C++17 零警告编译验证的完整代码。
+全新重制的 **CinnamoFan · C++ 算法竞赛课程** 配套课件（目前已上线 **75 讲，共 3,282 页**，含先导篇 `Pre-01`–`Pre-05` 与正课 `01`–`70`），统一采用天空浅蓝白主题、统一眉注角标、macOS 零回落双字体（`Hiragino Sans GB` + `Menlo`）、Vim `=` 规范排版与通过 C++17 零警告编译验证的完整代码。
 
 !!! tip "浏览与下载说明"
     每讲均同时提供两种格式：点击 **在线浏览** 可直接在新标签页打开高清矢量 PDF（无需下载，支持翻页与选中复制代码）；点击 **PPTX** 可下载可编辑源文件，用于课堂放映或二次修改。
@@ -100,7 +100,7 @@
 | 第 49 讲 | Lucas 定理、卡特兰与斯特林数 | 37 页 | 洛谷 P3807《Lucas 模板》、P1641《生成字符串》、二类斯特林容斥 | [:material-file-pdf-box: 在线浏览](49-Lucas定理、卡特兰与斯特林数.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](49-Lucas定理、卡特兰与斯特林数.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
 | 第 50 讲 | 贡献法、等价转化与正难则反 | 40 页 | 洛谷 P1197《星球大战》、CF 817D《Imbalanced Array》、CF 1486D《Max Median》 | [:material-file-pdf-box: 在线浏览](50-贡献法、等价转化与正难则反.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](50-贡献法、等价转化与正难则反.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
 
-## 模块八：省选与 ICPC 区域赛金奖武器库（第 51–55 讲）
+## 模块八：省选与 ICPC 区域赛金奖武器库（第 51–70 讲）
 
 | 讲次 | 主题 | 页数 | 配套例题 / 核心实战 | 在线浏览 / 下载 |
 | :---: | :--- | :---: | :--- | :---: |
@@ -109,3 +109,18 @@
 | 第 53 讲 | 强连通分量（Tarjan SCC）与缩点 DAG | 30 页 | 洛谷 P3387《【模板】缩点》、P2341《受欢迎的牛 G》 | [:material-file-pdf-box: 在线浏览](53-强连通分量与缩点DAG.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](53-强连通分量与缩点DAG.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
 | 第 54 讲 | 割点、割边、双连通分量与 2-SAT | 34 页 | 洛谷 P3388《割点》、P8436《边双连通分量》、P4782《2-SAT》 | [:material-file-pdf-box: 在线浏览](54-割点、割边、双连通分量与2-SAT.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](54-割点、割边、双连通分量与2-SAT.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
 | 第 55 讲 | 树链剖分（HLD）与 DSU on Tree | 32 页 | 洛谷 P3384《【模板】重链剖分》、CF 600E《Lomsat gelral》 | [:material-file-pdf-box: 在线浏览](55-树链剖分与DSUonTree.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](55-树链剖分与DSUonTree.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 56 讲 | 分块思想、根号分治与莫队算法 | 49 页 | 洛谷 P3396《哈希冲突》、P1494《小 Z 的袜子》、P5906《回滚莫队》 | [:material-file-pdf-box: 在线浏览](56-分块思想、根号分治与莫队算法.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](56-分块思想、根号分治与莫队算法.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 57 讲 | CDQ 分治与整体二分 | 44 页 | 洛谷 P3810《陌上花开》、P3527《MET-Meteors》、P2617《Dynamic Rankings》 | [:material-file-pdf-box: 在线浏览](57-CDQ分治与整体二分.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](57-CDQ分治与整体二分.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 58 讲 | 树分治：点分治、点分树与边分治直觉 | 47 页 | 洛谷 P3806《点分治 1》、P4178《Tree》、P6329《点分树 \| 震波》 | [:material-file-pdf-box: 在线浏览](58-树分治：点分治、点分树与边分治直觉.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](58-树分治：点分治、点分树与边分治直觉.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 59 讲 | 扩展 KMP（Z 函数）、Manacher 与 AC 自动机 | 45 页 | 洛谷 P5410《Z 函数》、P3805《Manacher》、P5357《AC 自动机》 | [:material-file-pdf-box: 在线浏览](59-扩展KMP、Manacher与AC自动机.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](59-扩展KMP、Manacher与AC自动机.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 60 讲 | 线性基（XOR Basis）与高斯消元 | 43 页 | 洛谷 P3812《线性基》、P4151《最大 XOR 路径》、P3389《高斯消元》、P2447 | [:material-file-pdf-box: 在线浏览](60-线性基与高斯消元.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](60-线性基与高斯消元.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 61 讲 | 莫比乌斯反演与整除分块 | 46 页 | 洛谷 P2261《余数求和》、P2522《Problem b》、P1829《Crash 的数字表格》 | [:material-file-pdf-box: 在线浏览](61-莫比乌斯反演与整除分块.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](61-莫比乌斯反演与整除分块.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 62 讲 | DP 优化 I：单调队列、斜率优化与四边形不等式 | 49 页 | 洛谷 P1776《宝物筛选》、P3195《玩具装箱》、P1880《石子合并》、分治决策单调性 | [:material-file-pdf-box: 在线浏览](62-DP优化I：单调队列、斜率优化与四边形不等式.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](62-DP优化I：单调队列、斜率优化与四边形不等式.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 63 讲 | 二分图最大匹配、KM 与欧拉回路 | 45 页 | 洛谷 P3386《二分图最大匹配》、P6577《KM》、P7771《欧拉路径》 | [:material-file-pdf-box: 在线浏览](63-二分图最大匹配、KM与欧拉回路.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](63-二分图最大匹配、KM与欧拉回路.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 64 讲 | 李超线段树、势能线段树与历史值初窥 | 44 页 | 洛谷 P4097《Segment》、P4145《上帝造题的七分钟 2》、P4655《Building Bridges》 | [:material-file-pdf-box: 在线浏览](64-李超线段树、势能线段树与历史值初窥.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](64-李超线段树、势能线段树与历史值初窥.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 65 讲 | 虚树与长链剖分 | 47 页 | 洛谷 P2495《消耗战》、P5903《树上 k 级祖先》、CF 1009F《Dominant Indices》 | [:material-file-pdf-box: 在线浏览](65-虚树与长链剖分.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](65-虚树与长链剖分.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 66 讲 | 网络流 I：最大流与最小割定理 | 48 页 | 洛谷 P3376《网络最大流》、P2762《太空飞行计划》、P2774《方格取数》 | [:material-file-pdf-box: 在线浏览](66-网络流I：最大流与最小割定理.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](66-网络流I：最大流与最小割定理.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 67 讲 | 网络流 II：费用流与上下界网络流 | 50 页 | 洛谷 P3381《最小费用最大流》、LOJ 115–117 上下界三模板、P2045 | [:material-file-pdf-box: 在线浏览](67-网络流II：费用流与上下界网络流.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](67-网络流II：费用流与上下界网络流.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 68 讲 | 计算几何 I：精确整数向量、点线关系与极角排序 | 44 页 | 线段相交、鞋带公式与 Winding Number、全整数极角排序 | [:material-file-pdf-box: 在线浏览](68-计算几何I：精确整数向量、点线关系与极角排序.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](68-计算几何I：精确整数向量、点线关系与极角排序.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 69 讲 | 计算几何 II：凸包、旋转卡壳与半平面交 | 49 页 | 洛谷 P2742《二维凸包》、P1452《旋转卡壳》、P4196《半平面交》 | [:material-file-pdf-box: 在线浏览](69-计算几何II：凸包、旋转卡壳与半平面交.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](69-计算几何II：凸包、旋转卡壳与半平面交.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |
+| 第 70 讲 | 概率期望进阶：期望 DP 与线性方程组 | 46 页 | 洛谷 P3232《游走》、树上随机游走 O(n) 消元、P4284《概率充电器》 | [:material-file-pdf-box: 在线浏览](70-概率期望进阶：期望DP与线性方程组.pdf){ .cf-pill-btn .cf-pill-btn--pdf target="_blank" } [:material-download: PPTX](70-概率期望进阶：期望DP与线性方程组.pptx){ .cf-pill-btn .cf-pill-btn--pptx download="" } |

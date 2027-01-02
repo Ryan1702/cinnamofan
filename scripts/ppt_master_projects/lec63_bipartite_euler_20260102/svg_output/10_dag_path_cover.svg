@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8FA3B8" />
+    </marker>
+    <marker id="marker-3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">02 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">二分图四大定理</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">拆点建模图解：</tspan><tspan fill="#1B3550" font-weight="bold">DAG </tspan><tspan fill="#1B3550" font-weight="bold">最小路径覆盖</tspan><tspan fill="#1B3550" font-weight="bold"> -&gt; </tspan><tspan fill="#1B3550" font-weight="bold">二分图匹配</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 63 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">10 / 45</tspan></tspan></text>
+  </g>
+  <g id="s10-vis" data-pptx-bounds="64 152 1152 422">
+    <rect x="64" y="152" width="520" height="420" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="488" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="182.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="190.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">原</tspan><tspan fill="#1B3550" font-weight="bold"> DAG</tspan><tspan fill="#1B3550" font-weight="bold">（</tspan><tspan fill="#1B3550" font-weight="bold">n = 4 </tspan><tspan fill="#1B3550" font-weight="bold">个点，</tspan><tspan fill="#1B3550" font-weight="bold">2 </tspan><tspan fill="#1B3550" font-weight="bold">条路径）</tspan></tspan></text>
+    <line x1="194" y1="272" x2="316" y2="272" fill="none" stroke="#4A90E2" stroke-width="2.6" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="360" y1="272" x2="476" y2="272" fill="none" stroke="#4A90E2" stroke-width="2.6" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="194" y1="290" x2="318" y2="392" fill="none" stroke="#8FA3B8" stroke-width="2.2" stroke-dasharray="5 4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <circle cx="172" cy="272" r="22" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="172" y="278.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="172" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="338" cy="272" r="22" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="338" y="278.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="338" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">2</tspan></tspan></text>
+    <circle cx="498" cy="272" r="22" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="498" y="278.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="498" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">3</tspan></tspan></text>
+    <circle cx="338" cy="412" r="22" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="338" y="418.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="338" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">4</tspan></tspan></text>
+    <text x="324" y="488.875" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="324" dy="0"><tspan fill="#526A85">初始</tspan><tspan fill="#526A85"> 4 </tspan><tspan fill="#526A85">条孤立路径：</tspan><tspan fill="#526A85">{1}, {2}, {3}, {4}</tspan></tspan><tspan x="324" dy="25.375" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">合并</tspan><tspan fill="#526A85"> 1-&gt;2 </tspan><tspan fill="#526A85">和</tspan><tspan fill="#526A85"> 2-&gt;3 </tspan><tspan fill="#526A85">后，只剩</tspan><tspan fill="#526A85"> 2 </tspan><tspan fill="#526A85">条路径！</tspan></tspan></text>
+    <line x1="594" y1="358" x2="666" y2="358" fill="none" stroke="#10B981" stroke-width="3.2" stroke-opacity="1" marker-end="url(#marker-3)" />
+    <rect x="596" y="316" width="68" height="28" rx="14" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="630" y="335.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="630" dy="0"><tspan fill="#047857" font-weight="bold">拆点</tspan><tspan fill="#047857" font-weight="bold">!</tspan></tspan></text>
+    <rect x="676" y="152" width="540" height="420" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="692" y="152" width="508" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="712.5" cy="182.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="712.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="712.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <text x="743" y="190.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="743" dy="0"><tspan fill="#1B3550" font-weight="bold">拆点二分图：</tspan><tspan fill="#1B3550" font-weight="bold">u -&gt; u'</tspan><tspan fill="#1B3550" font-weight="bold">（匹配</tspan><tspan fill="#1B3550" font-weight="bold"> M = 2</tspan><tspan fill="#1B3550" font-weight="bold">）</tspan></tspan></text>
+    <line x1="810" y1="242" x2="1074" y2="304" fill="none" stroke="#10B981" stroke-width="3.2" stroke-opacity="1" />
+    <line x1="810" y1="304" x2="1074" y2="366" fill="none" stroke="#10B981" stroke-width="3.2" stroke-opacity="1" />
+    <line x1="810" y1="242" x2="1074" y2="428" fill="none" stroke="#8FA3B8" stroke-width="1.8" stroke-dasharray="5 4" stroke-opacity="1" />
+    <circle cx="810" cy="242" r="20" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="810" y="248" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="810" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="1074" cy="242" r="20" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="1074" y="248" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1074" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="810" cy="304" r="20" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="810" y="310" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="810" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">2</tspan></tspan></text>
+    <circle cx="1074" cy="304" r="20" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="1074" y="310" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1074" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">2</tspan></tspan></text>
+    <circle cx="810" cy="366" r="20" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="810" y="372" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="810" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">3</tspan></tspan></text>
+    <circle cx="1074" cy="366" r="20" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="1074" y="372" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1074" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">3</tspan></tspan></text>
+    <circle cx="810" cy="428" r="20" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="810" y="434" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="810" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">4</tspan></tspan></text>
+    <circle cx="1074" cy="428" r="20" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="1074" y="434" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1074" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">4</tspan></tspan></text>
+    <text x="946" y="492.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="946" dy="0"><tspan fill="#526A85">最小路径覆盖数</tspan><tspan fill="#526A85"> = n - M = 4 - 2 = 2</tspan><tspan fill="#526A85">！</tspan></tspan><tspan x="946" dy="24.14" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">（若允许路径交叉，先跑</tspan><tspan fill="#526A85"> Floyd </tspan><tspan fill="#526A85">传递闭包再拆点）</tspan></tspan></text>
+  </g>
+  <g id="s10-call" data-pptx-bounds="64 598 1152 54">
+    <rect x="64" y="598" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="631.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">拆点本质：左部</tspan><tspan fill="#047857" font-weight="bold"> u </tspan><tspan fill="#047857" font-weight="bold">代表“出度</tspan><tspan fill="#047857" font-weight="bold"> &lt;= 1</tspan><tspan fill="#047857" font-weight="bold">”，右部</tspan><tspan fill="#047857" font-weight="bold"> v' </tspan><tspan fill="#047857" font-weight="bold">代表“入度</tspan><tspan fill="#047857" font-weight="bold"> &lt;= 1</tspan><tspan fill="#047857" font-weight="bold">”，每匹配</tspan><tspan fill="#047857" font-weight="bold"> 1 </tspan><tspan fill="#047857" font-weight="bold">条就合并</tspan><tspan fill="#047857" font-weight="bold"> 2 </tspan><tspan fill="#047857" font-weight="bold">条路径！</tspan></tspan></text>
+  </g>
+</svg>

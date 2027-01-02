@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">04 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">平衡证明</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">为什么度数</tspan><tspan fill="#1B3550" font-weight="bold"> &lt;= 3 </tspan><tspan fill="#1B3550" font-weight="bold">的树总能切出</tspan><tspan fill="#1B3550" font-weight="bold"> [1/3, 2/3]</tspan><tspan fill="#1B3550" font-weight="bold">？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 58 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">41 / 47</tspan></tspan></text>
+  </g>
+  <g id="s41-r0" data-pptx-bounds="64 158 1152 76">
+    <rect x="64" y="158" width="1152" height="74" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="170" width="5" height="50" rx="2.5" fill="#4A90E2" stroke="none" />
+    <circle cx="101" cy="191" r="15" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="101" y="196.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="101" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="130" y="197.75" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="130" dy="0"><tspan fill="#1B3550" font-weight="bold">找最大子树</tspan><tspan fill="#1B3550" font-weight="bold"> &lt;= n/2 </tspan><tspan fill="#1B3550" font-weight="bold">的重心点</tspan><tspan fill="#1B3550" font-weight="bold"> rt</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="514 162 682 66" data-pptx-x="514" data-pptx-y="162" data-pptx-width="682" data-pptx-height="66" id="s41-f0">
+    <metadata type="application/json">{"latex":"\\mathrm{mx}[\\mathrm{rt}] \\le \\frac{n}{2}","display":"block","font_size":22.0,"color":"#1B3550","align":"center"}</metadata>
+    <text x="855" y="200.5" font-size="22" text-anchor="middle" fill="#1B3550">mx[rt]≤(n)/(2)</text>
+  </g>
+  <g id="s41-r1" data-pptx-bounds="64 246 1152 76">
+    <rect x="64" y="246" width="1152" height="74" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="258" width="5" height="50" rx="2.5" fill="#10B981" stroke="none" />
+    <circle cx="101" cy="279" r="15" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="101" y="284.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="101" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <text x="130" y="285.75" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="130" dy="0"><tspan fill="#1B3550" font-weight="bold">rt </tspan><tspan fill="#1B3550" font-weight="bold">至多有</tspan><tspan fill="#1B3550" font-weight="bold"> 3 </tspan><tspan fill="#1B3550" font-weight="bold">个邻居，必有一个最大</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="514 250 682 66" data-pptx-x="514" data-pptx-y="250" data-pptx-width="682" data-pptx-height="66" id="s41-f1">
+    <metadata type="application/json">{"latex":"\\mathrm{sz}_1 + \\mathrm{sz}_2 + \\mathrm{sz}_3 = n - 1","display":"block","font_size":22.0,"color":"#1B3550","align":"center"}</metadata>
+    <text x="855" y="288.5" font-size="22" text-anchor="middle" fill="#1B3550">sz_(1)+sz_(2)+sz_(3)=n−1</text>
+  </g>
+  <g id="s41-r2" data-pptx-bounds="64 334 1152 76">
+    <rect x="64" y="334" width="1152" height="74" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="346" width="5" height="50" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <circle cx="101" cy="367" r="15" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="101" y="372.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="101" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">3</tspan></tspan></text>
+    <text x="130" y="373.75" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="130" dy="0"><tspan fill="#1B3550" font-weight="bold">抽屉原理：最大邻子树</tspan><tspan fill="#1B3550" font-weight="bold"> &gt;= (n-1)/3</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="514 338 682 66" data-pptx-x="514" data-pptx-y="338" data-pptx-width="682" data-pptx-height="66" id="s41-f2">
+    <metadata type="application/json">{"latex":"\\frac{n - 1}{3} \\le \\max(\\mathrm{sz}_i) \\le \\frac{n}{2}","display":"block","font_size":22.0,"color":"#1B3550","align":"center"}</metadata>
+    <text x="855" y="376.5" font-size="22" text-anchor="middle" fill="#1B3550">(n−1)/(3)≤max(sz_(i))≤(n)/(2)</text>
+  </g>
+  <g id="s41-r3" data-pptx-bounds="64 422 1152 76">
+    <rect x="64" y="422" width="1152" height="74" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="434" width="5" height="50" rx="2.5" fill="#F59E0B" stroke="none" />
+    <circle cx="101" cy="455" r="15" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
+    <text x="101" y="460.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="101" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">4</tspan></tspan></text>
+    <text x="130" y="461.75" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="130" dy="0"><tspan fill="#1B3550" font-weight="bold">按</tspan><tspan fill="#1B3550" font-weight="bold"> 2/3 </tspan><tspan fill="#1B3550" font-weight="bold">缩减，边分治层数稳控</tspan><tspan fill="#1B3550" font-weight="bold"> log</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="514 426 682 66" data-pptx-x="514" data-pptx-y="426" data-pptx-width="682" data-pptx-height="66" id="s41-f3">
+    <metadata type="application/json">{"latex":"\\mathrm{depth} \\le \\log_{3/2}(2n) = O(\\log n)","display":"block","font_size":22.0,"color":"#1B3550","align":"center"}</metadata>
+    <text x="855" y="464.5" font-size="22" text-anchor="middle" fill="#1B3550">depth≤log_(3/2)(2n)=O(log n)</text>
+  </g>
+  <g id="s41-call" data-pptx-bounds="64 600 1152 54">
+    <rect x="64" y="600" width="1152" height="54" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="608" width="5" height="38" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="633.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">虽然边分治写起来略繁琐，但在“每次只合并两半”的题上它是唯一王者！</tspan></tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">费用流基础</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">数学定义</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">第一优先最大化流量，第二优先最小化总运费</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 67 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">03 / 50</tspan></tspan></text>
+  </g>
+  <g id="s3-l" data-pptx-bounds="64 152 588 418">
+    <rect x="64" y="152" width="588" height="418" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="556" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="182.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="190.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">最小费用最大流（</tspan><tspan fill="#1B3550" font-weight="bold">MCMF</tspan><tspan fill="#1B3550" font-weight="bold">）</tspan></tspan></text>
+    <text x="88" y="231.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="231.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">每条有向边带双参数：容量</tspan><tspan fill="#1B3550"> c(u, v) </tspan><tspan fill="#1B3550">与单价</tspan><tspan fill="#1B3550"> w(u, v)</tspan></tspan></text>
+    <text x="88" y="270.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="270.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">流过</tspan><tspan fill="#1B3550"> f </tspan><tspan fill="#1B3550">单位水产生费用</tspan><tspan fill="#1B3550"> f </tspan><tspan fill="#1B3550">×</tspan><tspan fill="#1B3550"> w(u, v)</tspan></tspan></text>
+    <text x="88" y="309.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="309.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">字典序目标：在所有最大流里，挑总费用最小的那一个</tspan></tspan></text>
+    <text x="88" y="348.275" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="348.275" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">若题目求“最大费用最大流”，只需把边权取负</tspan><tspan fill="#1B3550"> -w </tspan><tspan fill="#1B3550">即可</tspan></tspan></text>
+    <rect x="88" y="514" width="540" height="34" rx="17" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="358" y="536.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="358" dy="0"><tspan fill="#2563EB" font-weight="bold">贪心定理：每次沿最小费用路增广，终态必最优</tspan></tspan></text>
+  </g>
+  <g id="s3-rc" data-pptx-bounds="676 152 540 418" stroke-width="1.4">
+    <rect x="676" y="152" width="540" height="128" rx="14" fill="#EBF4FF" stroke="#B9D7FA" />
+    <rect x="676" y="300" width="540" height="128" rx="14" fill="#ECFDF5" stroke="#A7F3D0" />
+    <rect x="676" y="448" width="540" height="122" rx="14" fill="#F5F3FF" stroke="#DDD6FE" />
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="692 168 508 96" data-pptx-x="692" data-pptx-y="168" data-pptx-width="508" data-pptx-height="96" id="s3-f1">
+    <metadata type="application/json">{"latex":"\\mathrm{cost}(f) = \\sum_{(u,v) \\in E} f(u, v) \\cdot w(u, v)","display":"block","font_size":21.0,"color":"#1B3550","align":"center"}</metadata>
+    <text x="946" y="221.25" font-size="21" text-anchor="middle" fill="#1B3550">cost(f)=∑_((u,v)∈E)f(u,v)⋅w(u,v)</text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="692 316 508 96" data-pptx-x="692" data-pptx-y="316" data-pptx-width="508" data-pptx-height="96" id="s3-f2">
+    <metadata type="application/json">{"latex":"w(v, u) = -w(u, v) \\quad (\\text{reverse arc})","display":"block","font_size":21.0,"color":"#1B3550","align":"center"}</metadata>
+    <text x="946" y="369.25" font-size="21" text-anchor="middle" fill="#1B3550">w(v,u)=−w(u,v) (reverse arc)</text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="692 464 508 90" data-pptx-x="692" data-pptx-y="464" data-pptx-width="508" data-pptx-height="90" id="s3-f3">
+    <metadata type="application/json">{"latex":"\\Delta \\mathrm{cost} = f \\cdot \\mathrm{dis}[t]","display":"block","font_size":23.0,"color":"#1B3550","align":"center"}</metadata>
+    <text x="946" y="514.75" font-size="23" text-anchor="middle" fill="#1B3550">Δcost=f⋅dis[t]</text>
+  </g>
+  <g id="s3-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#F59E0B" stroke="none" />
+    <text x="642" y="627.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#B45309" font-weight="bold">总费用上限可达</tspan><tspan fill="#B45309" font-weight="bold"> (</tspan><tspan fill="#B45309" font-weight="bold">总流量</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan fill="#B45309" font-weight="bold">×</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan fill="#B45309" font-weight="bold">最大单价</tspan><tspan fill="#B45309" font-weight="bold">)</tspan><tspan fill="#B45309" font-weight="bold">，务必全程使用</tspan><tspan fill="#B45309" font-weight="bold"> long long </tspan><tspan fill="#B45309" font-weight="bold">防爆</tspan><tspan fill="#B45309" font-weight="bold"> int</tspan><tspan fill="#B45309" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

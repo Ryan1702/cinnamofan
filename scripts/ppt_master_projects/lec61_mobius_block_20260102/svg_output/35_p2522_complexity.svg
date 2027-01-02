@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">08 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">母题二</tspan><tspan fill="#2563EB" font-weight="bold"> P2522</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">P2522 </tspan><tspan fill="#1B3550" font-weight="bold">复杂度账本：为什么</tspan><tspan fill="#1B3550" font-weight="bold"> 50,000 </tspan><tspan fill="#1B3550" font-weight="bold">组查询稳过？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 61 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">35 / 46</tspan></tspan></text>
+  </g>
+  <g id="s35-cards" data-pptx-bounds="64 154 1152 418">
+    <rect x="64" y="154" width="560" height="416" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="154" width="528" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="184.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="190.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="192.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">时间复杂度拆分</tspan></tspan></text>
+    <text x="92" y="346.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.1" y="346.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.1" dy="0"><tspan fill="#1B3550">预处理</tspan><tspan fill="#1B3550"> N = 50,000</tspan><tspan fill="#1B3550">，仅需</tspan><tspan fill="#1B3550"> ~0.001 </tspan><tspan fill="#1B3550">秒。</tspan></tspan></text>
+    <text x="92" y="384.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.1" y="384.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.1" dy="0"><tspan fill="#1B3550">单次</tspan><tspan fill="#1B3550"> calc(50000, 50000) </tspan><tspan fill="#1B3550">至多约</tspan><tspan fill="#1B3550"> 440 </tspan><tspan fill="#1B3550">段。</tspan></tspan></text>
+    <text x="92" y="423.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.1" y="423.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.1" dy="0"><tspan fill="#1B3550">最坏情况</tspan><tspan fill="#1B3550"> T=50,000, k=1 </tspan><tspan fill="#1B3550">时总循环次数可控。</tspan></tspan></text>
+    <rect x="644" y="154" width="572" height="416" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="660" y="154" width="540" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="680.5" cy="184.5" r="16.5" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="680.5" y="190.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="680.5" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">2</tspan></tspan></text>
+    <text x="711" y="192.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="711" dy="0"><tspan fill="#1B3550" font-weight="bold">空间与进阶优化</tspan></tspan></text>
+    <text x="672" y="240.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="689.1" y="240.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="689.1" dy="0"><tspan fill="#1B3550">空间仅</tspan><tspan fill="#1B3550"> 4 </tspan><tspan fill="#1B3550">个长度为</tspan><tspan fill="#1B3550"> 50,005 </tspan><tspan fill="#1B3550">的</tspan><tspan fill="#1B3550"> int/bool </tspan><tspan fill="#1B3550">数组（</tspan><tspan fill="#1B3550">&lt; 1 MB</tspan><tspan fill="#1B3550">）。</tspan></tspan></text>
+    <text x="672" y="278.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="689.1" y="278.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="689.1" dy="0"><tspan fill="#1B3550">若题目询问固定</tspan><tspan fill="#1B3550"> k = 1 </tspan><tspan fill="#1B3550">且多测，</tspan></tspan></text>
+    <text x="672" y="317.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="689.1" y="317.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="689.1" dy="0"><tspan fill="#1B3550">还可提前把常用块结果缓存加速。</tspan></tspan></text>
+    <text x="672" y="355.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="689.1" y="355.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="689.1" dy="0"><tspan fill="#1B3550">本题用</tspan><tspan fill="#1B3550"> int preMu </tspan><tspan fill="#1B3550">即可，不会爆</tspan><tspan fill="#1B3550"> 32 </tspan><tspan fill="#1B3550">位！</tspan></tspan></text>
+    <rect x="710" y="488" width="440" height="46" rx="23" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="930" y="517.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="930" dy="0"><tspan fill="#6D28D9" font-weight="bold">内存占用</tspan><tspan fill="#6D28D9" font-weight="bold"> &lt; 1 MB </tspan><tspan fill="#6D28D9" font-weight="bold">·</tspan><tspan fill="#6D28D9" font-weight="bold"> 50,000 </tspan><tspan fill="#6D28D9" font-weight="bold">组稳过</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="92 229 504 84" data-pptx-x="92" data-pptx-y="229" data-pptx-width="504" data-pptx-height="84" id="s35-f1">
+    <metadata type="application/json">{"latex":"O(N) + O\\!\\left(T \\cdot \\sqrt{\\min(b, d)}\\right)","display":"block","font_size":22.0,"color":"#2563EB","align":"center"}</metadata>
+    <text x="344" y="276.5" font-size="22" text-anchor="middle" fill="#2563EB">O(N)+O​(T⋅√(min(b,d)))</text>
+  </g>
+  <g id="s35-call" data-pptx-bounds="64 596 1152 56">
+    <rect x="64" y="596" width="1152" height="56" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.3" />
+    <rect x="64" y="604" width="5" height="40" rx="2.5" fill="#F59E0B" stroke="none" />
+    <text x="642" y="630.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#B45309" font-weight="bold">注意：若</tspan><tspan fill="#B45309" font-weight="bold"> T </tspan><tspan fill="#B45309" font-weight="bold">很大且值域达</tspan><tspan fill="#B45309" font-weight="bold"> 10</tspan><tspan fill="#B45309" font-weight="bold" baseline-shift="super">7</tspan><tspan fill="#B45309" font-weight="bold">，循环内应避免</tspan><tspan fill="#B45309" font-weight="bold"> 64 </tspan><tspan fill="#B45309" font-weight="bold">位除法（改用</tspan><tspan fill="#B45309" font-weight="bold"> unsigned </tspan><tspan fill="#B45309" font-weight="bold">或预处理）。</tspan></tspan></text>
+  </g>
+</svg>

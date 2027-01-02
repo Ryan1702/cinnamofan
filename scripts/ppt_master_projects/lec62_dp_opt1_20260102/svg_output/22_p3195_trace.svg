@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">04 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">母题二</tspan><tspan fill="#2563EB" font-weight="bold"> P3195</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">样例手推：</tspan><tspan fill="#1B3550" font-weight="bold">n=5, L=4, C=[3,4,2,1,4] </tspan><tspan fill="#1B3550" font-weight="bold">逐步入壳</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 62 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">22 / 49</tspan></tspan></text>
+  </g>
+  <g id="s22-tbl" data-pptx-bounds="64 158 1152 374">
+    <rect x="64" y="158" width="1152" height="48" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="158" width="1152" height="1.8" fill="#4A90E2" stroke="none" />
+    <rect x="64" y="204.4" width="1152" height="1.6" fill="#4A90E2" stroke="none" />
+    <text x="109" y="188.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109" dy="0"><tspan fill="#2563EB" font-weight="bold">i</tspan></tspan></text>
+    <text x="214" y="188.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="214" dy="0"><tspan fill="#2563EB" font-weight="bold">pre[i]</tspan></tspan></text>
+    <text x="384" y="188.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="384" dy="0"><tspan fill="#2563EB" font-weight="bold">k = 2*(pre[i]-5)</tspan></tspan></text>
+    <text x="579" y="188.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="579" dy="0"><tspan fill="#2563EB" font-weight="bold">队头选择</tspan><tspan fill="#2563EB" font-weight="bold"> j</tspan></tspan></text>
+    <text x="809" y="188.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="809" dy="0"><tspan fill="#2563EB" font-weight="bold">dp[i]</tspan></tspan></text>
+    <text x="1085" y="188.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1085" dy="0"><tspan fill="#2563EB" font-weight="bold">入壳后队列</tspan><tspan fill="#2563EB" font-weight="bold"> q</tspan></tspan></text>
+    <rect x="64" y="206" width="1152" height="54.33333333" fill="#FFFFFF" stroke="none" />
+    <rect x="64" y="259.33333333" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="109" y="239.54166667" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109" dy="0"><tspan font-family="Menlo" fill="#2563EB">0</tspan></tspan></text>
+    <text x="214" y="239.54166667" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="214" dy="0"><tspan font-family="Menlo" fill="#2563EB">0</tspan></tspan></text>
+    <text x="384" y="239.54166667" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="384" dy="0"><tspan font-family="Menlo" fill="#2563EB">-</tspan></tspan></text>
+    <text x="579" y="239.54166667" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="579" dy="0"><tspan fill="#1B3550">-</tspan></tspan></text>
+    <text x="809" y="239.54166667" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="809" dy="0"><tspan font-family="Menlo" fill="#2563EB">0</tspan></tspan></text>
+    <text x="1085" y="239.54166667" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1085" dy="0"><tspan font-family="Menlo" fill="#2563EB">[0]</tspan></tspan></text>
+    <rect x="64" y="260.33333333" width="1152" height="54.33333333" fill="#F4F8FE" stroke="none" />
+    <rect x="64" y="313.66666667" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="109" y="293.875" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109" dy="0"><tspan font-family="Menlo" fill="#2563EB">1</tspan></tspan></text>
+    <text x="214" y="293.875" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="214" dy="0"><tspan font-family="Menlo" fill="#2563EB">4</tspan></tspan></text>
+    <text x="384" y="293.875" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="384" dy="0"><tspan font-family="Menlo" fill="#2563EB">-2</tspan></tspan></text>
+    <text x="579" y="293.875" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="579" dy="0"><tspan fill="#1B3550">j = 0</tspan></tspan></text>
+    <text x="809" y="293.875" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="809" dy="0"><tspan font-family="Menlo" fill="#2563EB">(4-0-5)</tspan><tspan font-family="Menlo" fill="#2563EB" baseline-shift="super">2</tspan><tspan font-family="Menlo" fill="#2563EB"> = 1</tspan></tspan></text>
+    <text x="1085" y="293.875" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1085" dy="0"><tspan font-family="Menlo" fill="#2563EB">[0, 1]</tspan></tspan></text>
+    <rect x="64" y="314.66666667" width="1152" height="54.33333333" fill="#FFFFFF" stroke="none" />
+    <rect x="64" y="368" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="109" y="348.20833333" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109" dy="0"><tspan font-family="Menlo" fill="#2563EB">2</tspan></tspan></text>
+    <text x="214" y="348.20833333" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="214" dy="0"><tspan font-family="Menlo" fill="#2563EB">9</tspan></tspan></text>
+    <text x="384" y="348.20833333" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="384" dy="0"><tspan font-family="Menlo" fill="#2563EB">8</tspan></tspan></text>
+    <text x="579" y="348.20833333" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="579" dy="0"><tspan fill="#1B3550">j = 1</tspan></tspan></text>
+    <text x="809" y="348.20833333" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="809" dy="0"><tspan font-family="Menlo" fill="#2563EB">1+(9-4-5)</tspan><tspan font-family="Menlo" fill="#2563EB" baseline-shift="super">2</tspan><tspan font-family="Menlo" fill="#2563EB"> = 1</tspan></tspan></text>
+    <text x="1085" y="348.20833333" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1085" dy="0"><tspan font-family="Menlo" fill="#2563EB">[1, 2]</tspan></tspan></text>
+    <rect x="64" y="369" width="1152" height="54.33333333" fill="#F4F8FE" stroke="none" />
+    <rect x="64" y="422.33333333" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="109" y="402.54166667" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109" dy="0"><tspan font-family="Menlo" fill="#2563EB">3</tspan></tspan></text>
+    <text x="214" y="402.54166667" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="214" dy="0"><tspan font-family="Menlo" fill="#2563EB">12</tspan></tspan></text>
+    <text x="384" y="402.54166667" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="384" dy="0"><tspan font-family="Menlo" fill="#2563EB">14</tspan></tspan></text>
+    <text x="579" y="402.54166667" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="579" dy="0"><tspan fill="#1B3550">j = 1</tspan></tspan></text>
+    <text x="809" y="402.54166667" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="809" dy="0"><tspan font-family="Menlo" fill="#2563EB">1+(12-4-5)</tspan><tspan font-family="Menlo" fill="#2563EB" baseline-shift="super">2</tspan><tspan font-family="Menlo" fill="#2563EB"> = 10</tspan></tspan></text>
+    <text x="1085" y="402.54166667" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1085" dy="0"><tspan font-family="Menlo" fill="#2563EB">[1, 2, 3]</tspan></tspan></text>
+    <rect x="64" y="423.33333333" width="1152" height="54.33333333" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="476.66666667" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="109" y="456.875" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">4</tspan></tspan></text>
+    <text x="214" y="456.875" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="214" dy="0"><tspan font-family="Menlo" fill="#2563EB">14</tspan></tspan></text>
+    <text x="384" y="456.875" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="384" dy="0"><tspan font-family="Menlo" fill="#2563EB">18</tspan></tspan></text>
+    <text x="579" y="456.875" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="579" dy="0"><tspan fill="#1B3550">j = 2</tspan></tspan></text>
+    <text x="809" y="456.875" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="809" dy="0"><tspan font-family="Menlo" fill="#2563EB">1+(14-9-5)</tspan><tspan font-family="Menlo" fill="#2563EB" baseline-shift="super">2</tspan><tspan font-family="Menlo" fill="#2563EB"> = 1</tspan></tspan></text>
+    <text x="1085" y="456.875" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1085" dy="0"><tspan font-family="Menlo" fill="#2563EB">[2, 4]</tspan></tspan></text>
+    <rect x="64" y="477.66666667" width="1152" height="54.33333333" fill="#ECFDF5" stroke="none" />
+    <rect x="64" y="531" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="109" y="511.20833333" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">5</tspan></tspan></text>
+    <text x="214" y="511.20833333" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="214" dy="0"><tspan font-family="Menlo" fill="#2563EB">19</tspan></tspan></text>
+    <text x="384" y="511.20833333" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="384" dy="0"><tspan font-family="Menlo" fill="#2563EB">28</tspan></tspan></text>
+    <text x="579" y="511.20833333" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="579" dy="0"><tspan fill="#1B3550">j = 4</tspan></tspan></text>
+    <text x="809" y="511.20833333" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="809" dy="0"><tspan font-family="Menlo" fill="#2563EB">1+(19-14-5)</tspan><tspan font-family="Menlo" fill="#2563EB" baseline-shift="super">2</tspan><tspan font-family="Menlo" fill="#2563EB"> = 1</tspan></tspan></text>
+    <text x="1085" y="511.20833333" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1085" dy="0"><tspan font-family="Menlo" fill="#2563EB">[4, 5]</tspan></tspan></text>
+  </g>
+  <g id="s22-call" data-pptx-bounds="64 598 1152 54">
+    <rect x="64" y="598" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="631.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">最终答案</tspan><tspan fill="#047857" font-weight="bold"> dp[5] = 1</tspan><tspan fill="#047857" font-weight="bold">：分组为</tspan><tspan fill="#047857" font-weight="bold"> [1]</tspan><tspan fill="#047857" font-weight="bold">、</tspan><tspan fill="#047857" font-weight="bold">[2]</tspan><tspan fill="#047857" font-weight="bold">、</tspan><tspan fill="#047857" font-weight="bold">[3, 4]</tspan><tspan fill="#047857" font-weight="bold">、</tspan><tspan fill="#047857" font-weight="bold">[5]</tspan><tspan fill="#047857" font-weight="bold">，仅第</tspan><tspan fill="#047857" font-weight="bold"> 1 </tspan><tspan fill="#047857" font-weight="bold">组差</tspan><tspan fill="#047857" font-weight="bold"> 1 </tspan><tspan fill="#047857" font-weight="bold">罚分</tspan><tspan fill="#047857" font-weight="bold"> 1</tspan><tspan fill="#047857" font-weight="bold" baseline-shift="super">2</tspan><tspan fill="#047857" font-weight="bold"> = 1</tspan><tspan fill="#047857" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

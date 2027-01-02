@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">完整手推</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">洛谷</tspan><tspan fill="#2563EB" font-weight="bold"> P3376</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">样例</tspan><tspan fill="#1B3550" font-weight="bold"> 4 </tspan><tspan fill="#1B3550" font-weight="bold">节点图：</tspan><tspan fill="#1B3550" font-weight="bold">2 </tspan><tspan fill="#1B3550" font-weight="bold">轮</tspan><tspan fill="#1B3550" font-weight="bold"> BFS </tspan><tspan fill="#1B3550" font-weight="bold">推满最大流</tspan><tspan fill="#1B3550" font-weight="bold"> = 50</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 66 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">24 / 48</tspan></tspan></text>
+  </g>
+  <g id="s24-tbl" data-pptx-bounds="64 152 1152 286">
+    <rect x="64" y="152" width="1152" height="47.66666667" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="152" width="1152" height="1.8" fill="#4A90E2" stroke="none" />
+    <rect x="64" y="198.06666667" width="1152" height="1.6" fill="#4A90E2" stroke="none" />
+    <text x="124" y="182.95833333" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="124" dy="0"><tspan fill="#2563EB" font-weight="bold">轮次</tspan></tspan></text>
+    <text x="314" y="182.95833333" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="314" dy="0"><tspan fill="#2563EB" font-weight="bold">BFS </tspan><tspan fill="#2563EB" font-weight="bold">分层</tspan><tspan fill="#2563EB" font-weight="bold"> dep[4, 2, 1, 3]</tspan></tspan></text>
+    <text x="589" y="182.95833333" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="589" dy="0"><tspan fill="#2563EB" font-weight="bold">增广路径与流量</tspan></tspan></text>
+    <text x="794" y="182.95833333" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="794" dy="0"><tspan fill="#2563EB" font-weight="bold">本轮累计</tspan></tspan></text>
+    <text x="1035" y="182.95833333" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1035" dy="0"><tspan fill="#2563EB" font-weight="bold">剩余关键边容量</tspan></tspan></text>
+    <rect x="64" y="199.66666667" width="1152" height="47.66666667" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="246.33333333" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="124" y="230.25" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="124" dy="0"><tspan fill="#2563EB" font-weight="bold">第</tspan><tspan fill="#2563EB" font-weight="bold"> 1 </tspan><tspan fill="#2563EB" font-weight="bold">轮</tspan></tspan></text>
+    <text x="314" y="230.25" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="314" dy="0"><tspan fill="#1B3550">dep = [0, 1, -, 1]</tspan></tspan></text>
+    <text x="589" y="230.25" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="589" dy="0"><tspan fill="#1B3550">4 </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> 3 (</tspan><tspan fill="#1B3550">直接推流</tspan><tspan fill="#1B3550"> 20)</tspan></tspan></text>
+    <text x="794" y="230.25" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="794" dy="0"><tspan fill="#1B3550">20</tspan></tspan></text>
+    <text x="1035" y="230.25" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1035" dy="0"><tspan fill="#1B3550">cap(4,3)=0, cap(4,2)=30</tspan></tspan></text>
+    <rect x="64" y="247.33333333" width="1152" height="47.66666667" fill="#FFFBEB" stroke="none" />
+    <rect x="64" y="294" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="124" y="277.91666667" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="124" dy="0"><tspan fill="#B45309" font-weight="bold">第</tspan><tspan fill="#B45309" font-weight="bold"> 1 </tspan><tspan fill="#B45309" font-weight="bold">轮</tspan></tspan></text>
+    <text x="314" y="277.91666667" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="314" dy="0"><tspan fill="#1B3550">同上</tspan><tspan fill="#1B3550"> (dep[2]=1, dep[3]=1)</tspan></tspan></text>
+    <text x="589" y="277.91666667" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="589" dy="0"><tspan fill="#1B3550">4 </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> 2 </tspan><tspan fill="#1B3550">无法走</tspan><tspan fill="#1B3550"> dep=2</tspan></tspan></text>
+    <text x="794" y="277.91666667" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="794" dy="0"><tspan fill="#1B3550">20</tspan></tspan></text>
+    <text x="1035" y="277.91666667" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1035" dy="0"><tspan fill="#1B3550">2</tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550">3 </tspan><tspan fill="#1B3550">为同层边被跳过</tspan></tspan></text>
+    <rect x="64" y="295" width="1152" height="47.66666667" fill="#ECFDF5" stroke="none" />
+    <rect x="64" y="341.66666667" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="124" y="325.58333333" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="124" dy="0"><tspan fill="#047857" font-weight="bold">第</tspan><tspan fill="#047857" font-weight="bold"> 2 </tspan><tspan fill="#047857" font-weight="bold">轮</tspan></tspan></text>
+    <text x="314" y="325.58333333" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="314" dy="0"><tspan fill="#1B3550">dep = [0, 1, 2, 2]</tspan></tspan></text>
+    <text x="589" y="325.58333333" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="589" dy="0"><tspan fill="#1B3550">4 </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> 2 </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> 3 (</tspan><tspan fill="#1B3550">推流</tspan><tspan fill="#1B3550"> 20)</tspan></tspan></text>
+    <text x="794" y="325.58333333" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="794" dy="0"><tspan fill="#1B3550">40</tspan></tspan></text>
+    <text x="1035" y="325.58333333" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1035" dy="0"><tspan fill="#1B3550">cap(4,2)=10, cap(2,3)=0</tspan></tspan></text>
+    <rect x="64" y="342.66666667" width="1152" height="47.66666667" fill="#ECFDF5" stroke="none" />
+    <rect x="64" y="389.33333333" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="124" y="373.25" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="124" dy="0"><tspan fill="#047857" font-weight="bold">第</tspan><tspan fill="#047857" font-weight="bold"> 2 </tspan><tspan fill="#047857" font-weight="bold">轮</tspan></tspan></text>
+    <text x="314" y="373.25" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="314" dy="0"><tspan fill="#1B3550">同上</tspan><tspan fill="#1B3550"> (dep[1]=2, dep[3]=2)</tspan></tspan></text>
+    <text x="589" y="373.25" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="589" dy="0"><tspan fill="#1B3550">4 </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> 2 </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> 1 </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> 3 (</tspan><tspan fill="#1B3550">推流</tspan><tspan fill="#1B3550"> 10)</tspan></tspan></text>
+    <text x="794" y="373.25" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="794" dy="0"><tspan fill="#1B3550">50</tspan></tspan></text>
+    <text x="1035" y="373.25" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1035" dy="0"><tspan fill="#1B3550">cap(4,2)=0, cap(2,1)=20</tspan></tspan></text>
+    <rect x="64" y="390.33333333" width="1152" height="47.66666667" fill="#F5F3FF" stroke="none" />
+    <rect x="64" y="437" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="124" y="420.91666667" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="124" dy="0"><tspan fill="#6D28D9" font-weight="bold">第</tspan><tspan fill="#6D28D9" font-weight="bold"> 3 </tspan><tspan fill="#6D28D9" font-weight="bold">轮</tspan></tspan></text>
+    <text x="314" y="420.91666667" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="314" dy="0"><tspan fill="#1B3550">dep[3] == -1 (</tspan><tspan fill="#1B3550">终止</tspan><tspan fill="#1B3550">)</tspan></tspan></text>
+    <text x="589" y="420.91666667" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="589" dy="0"><tspan fill="#1B3550">s </tspan><tspan fill="#1B3550">出边容量全为</tspan><tspan fill="#1B3550"> 0</tspan></tspan></text>
+    <text x="794" y="420.91666667" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="794" dy="0"><tspan fill="#1B3550">50</tspan></tspan></text>
+    <text x="1035" y="420.91666667" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1035" dy="0"><tspan fill="#1B3550">最终最大流</tspan><tspan fill="#1B3550"> = 50</tspan></tspan></text>
+  </g>
+  <g id="s24-bot" data-pptx-bounds="64 462 1152 108">
+    <rect x="64" y="462" width="1152" height="108" rx="16" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.4" />
+    <text x="88" y="495.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan fill="#047857" font-weight="bold">核对最小割：</tspan></tspan></text>
+    <text x="88" y="528.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan fill="#1B3550">终止时</tspan><tspan fill="#1B3550"> S = {4}</tspan><tspan fill="#1B3550">，</tspan><tspan fill="#1B3550">T = {1, 2, 3}</tspan><tspan fill="#1B3550">；跨割边为</tspan><tspan fill="#1B3550"> (4, 2) </tspan><tspan fill="#1B3550">容量</tspan><tspan fill="#1B3550"> 30 </tspan><tspan fill="#1B3550">与</tspan><tspan fill="#1B3550"> (4, 3) </tspan><tspan fill="#1B3550">容量</tspan><tspan fill="#1B3550"> 20</tspan><tspan fill="#1B3550">，最小割</tspan><tspan fill="#1B3550"> = 30 + 20 = 50 = </tspan><tspan fill="#1B3550">最大流！</tspan></tspan></text>
+  </g>
+  <g id="s24-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="627.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">验证习惯：小样例手推完最大流后，顺手找一组等容量最小割，双保险零失误。</tspan></tspan></text>
+  </g>
+</svg>

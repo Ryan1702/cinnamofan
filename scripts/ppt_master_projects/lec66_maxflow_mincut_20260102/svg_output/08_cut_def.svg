@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#E86CA0" />
+    </marker>
+    <marker id="marker-3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748B" />
+    </marker>
+    <marker id="marker-4" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#F59E0B" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">最小割定理</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">直观图解</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">把所有点分成</tspan><tspan fill="#1B3550" font-weight="bold"> S </tspan><tspan fill="#1B3550" font-weight="bold">侧和</tspan><tspan fill="#1B3550" font-weight="bold"> T </tspan><tspan fill="#1B3550" font-weight="bold">侧，只剪从</tspan><tspan fill="#1B3550" font-weight="bold"> S </tspan><tspan fill="#1B3550" font-weight="bold">跨到</tspan><tspan fill="#1B3550" font-weight="bold"> T </tspan><tspan fill="#1B3550" font-weight="bold">的边</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 66 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">08 / 48</tspan></tspan></text>
+  </g>
+  <g id="s8-l" data-pptx-bounds="64 152 648 420">
+    <rect x="64" y="152" width="648" height="420" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="616" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <rect x="86" y="178" width="286" height="314" rx="16" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" stroke-dasharray="6 4" />
+    <rect x="404" y="178" width="286" height="314" rx="16" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="6 4" />
+    <text x="100" y="204.025" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100" dy="0"><tspan fill="#2563EB" font-weight="bold">点集</tspan><tspan fill="#2563EB" font-weight="bold"> S</tspan><tspan fill="#2563EB" font-weight="bold">（含源点</tspan><tspan fill="#2563EB" font-weight="bold"> s</tspan><tspan fill="#2563EB" font-weight="bold">）</tspan></tspan></text>
+    <text x="418" y="204.025" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="418" dy="0"><tspan fill="#B45309" font-weight="bold">点集</tspan><tspan fill="#B45309" font-weight="bold"> T</tspan><tspan fill="#B45309" font-weight="bold">（含汇点</tspan><tspan fill="#B45309" font-weight="bold"> t</tspan><tspan fill="#B45309" font-weight="bold">）</tspan></tspan></text>
+    <line x1="388" y1="168" x2="388" y2="504" fill="none" stroke="#E86CA0" stroke-width="3" stroke-dasharray="9 6" stroke-opacity="1" />
+    <line x1="176.57989489" y1="324.8273205" x2="279.59937215" y2="278.00028538" fill="none" stroke="#4A90E2" stroke-width="2.2" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="212.08963352" y="266.41380294" width="32" height="22" rx="6" fill="#FFFFFF" stroke="#4A90E2" stroke-width="1.2" />
+    <text x="228.08963352" y="280.31380294" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="228.08963352" dy="0"><tspan fill="#1B3550" font-weight="bold">30</tspan></tspan></text>
+    <line x1="176.45882353" y1="347.43529412" x2="279.72941176" y2="395.71764706" fill="none" stroke="#4A90E2" stroke-width="2.2" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="212.09411765" y="384.57647059" width="32" height="22" rx="6" fill="#FFFFFF" stroke="#4A90E2" stroke-width="1.2" />
+    <text x="228.09411765" y="398.47647059" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="228.09411765" dy="0"><tspan fill="#1B3550" font-weight="bold">20</tspan></tspan></text>
+    <line x1="333" y1="266" x2="443" y2="266" fill="none" stroke="#E86CA0" stroke-width="3.4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <rect x="372" y="231" width="32" height="22" rx="6" fill="#FFFFFF" stroke="#E86CA0" stroke-width="1.2" />
+    <text x="388" y="244.9" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="388" dy="0"><tspan fill="#1B3550" font-weight="bold">20</tspan></tspan></text>
+    <line x1="333" y1="408" x2="443" y2="408" fill="none" stroke="#E86CA0" stroke-width="3.4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <rect x="372" y="421" width="32" height="22" rx="6" fill="#FFFFFF" stroke="#E86CA0" stroke-width="1.2" />
+    <text x="388" y="434.9" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="388" dy="0"><tspan fill="#1B3550" font-weight="bold">20</tspan></tspan></text>
+    <line x1="451.48263263" y1="390.448999" x2="328.03717236" y2="284.85107515" fill="none" stroke="#64748B" stroke-width="2.2" stroke-dasharray="5 4" stroke-opacity="1" marker-end="url(#marker-3)" />
+    <rect x="349.7599025" y="304.65003707" width="32" height="22" rx="6" fill="#FFFFFF" stroke="#64748B" stroke-width="1.2" />
+    <text x="365.7599025" y="318.55003707" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="365.7599025" dy="0"><tspan fill="#1B3550" font-weight="bold">15</tspan></tspan></text>
+    <line x1="496.57989489" y1="277.1726795" x2="599.59937215" y2="323.99971462" fill="none" stroke="#F59E0B" stroke-width="2.2" stroke-opacity="1" marker-end="url(#marker-4)" />
+    <rect x="532.08963352" y="265.58619706" width="32" height="22" rx="6" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2" />
+    <text x="548.08963352" y="279.48619706" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="548.08963352" dy="0"><tspan fill="#1B3550" font-weight="bold">20</tspan></tspan></text>
+    <line x1="496.45882353" y1="396.56470588" x2="599.72941176" y2="348.28235294" fill="none" stroke="#F59E0B" stroke-width="2.2" stroke-dasharray="5 4" stroke-opacity="1" marker-end="url(#marker-4)" />
+    <rect x="532.09411765" y="385.42352941" width="32" height="22" rx="6" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2" />
+    <text x="548.09411765" y="399.32352941" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="548.09411765" dy="0"><tspan fill="#1B3550" font-weight="bold">30</tspan></tspan></text>
+    <circle cx="152" cy="336" r="24" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="152" y="342.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="152" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">s</tspan></tspan></text>
+    <circle cx="306" cy="266" r="24" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="306" y="272.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="306" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">a</tspan></tspan></text>
+    <circle cx="306" cy="408" r="24" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="306" y="414.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="306" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">b</tspan></tspan></text>
+    <circle cx="472" cy="266" r="24" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="472" y="272.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="472" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">c</tspan></tspan></text>
+    <circle cx="472" cy="408" r="24" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="472" y="414.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="472" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">d</tspan></tspan></text>
+    <circle cx="626" cy="336" r="24" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="626" y="342.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="626" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">t</tspan></tspan></text>
+    <rect x="88" y="514" width="600" height="36" rx="18" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="388" y="537.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="388" dy="0"><tspan fill="#BE2E6B" font-weight="bold">割容量仅计</tspan><tspan fill="#BE2E6B" font-weight="bold"> S </tspan><tspan fill="#BE2E6B" font-weight="bold">→</tspan><tspan fill="#BE2E6B" font-weight="bold"> T </tspan><tspan fill="#BE2E6B" font-weight="bold">边（</tspan><tspan fill="#BE2E6B" font-weight="bold">20+20 = 40</tspan><tspan fill="#BE2E6B" font-weight="bold">），不计</tspan><tspan fill="#BE2E6B" font-weight="bold"> T </tspan><tspan fill="#BE2E6B" font-weight="bold">→</tspan><tspan fill="#BE2E6B" font-weight="bold"> S </tspan><tspan fill="#BE2E6B" font-weight="bold">边</tspan></tspan></text>
+  </g>
+  <g id="s8-r" data-pptx-bounds="732 152 484 420">
+    <rect x="732" y="152" width="484" height="420" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="748" y="152" width="452" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="768.5" cy="182.5" r="16.5" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="768.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="768.5" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">!</tspan></tspan></text>
+    <text x="799" y="190.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="799" dy="0"><tspan fill="#1B3550" font-weight="bold">为什么</tspan><tspan fill="#1B3550" font-weight="bold"> T </tspan><tspan fill="#1B3550" font-weight="bold">→</tspan><tspan fill="#1B3550" font-weight="bold"> S </tspan><tspan fill="#1B3550" font-weight="bold">边不计入割容量？</tspan></tspan></text>
+    <text x="756" y="231.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="756" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="772.6" y="231.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="772.6" dy="0"><tspan fill="#1B3550">我们关心的是源到汇的最大净流量</tspan></tspan></text>
+    <text x="756" y="271.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="756" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="772.6" y="271.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="772.6" dy="0"><tspan fill="#1B3550">任何从</tspan><tspan fill="#1B3550"> T </tspan><tspan fill="#1B3550">流回</tspan><tspan fill="#1B3550"> S </tspan><tspan fill="#1B3550">的水只会抵消净流出</tspan></tspan></text>
+    <text x="756" y="311.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="756" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="772.6" y="311.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="772.6" dy="0"><tspan fill="#1B3550">剪断</tspan><tspan fill="#1B3550"> S </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> T </tspan><tspan fill="#1B3550">边后，水再也无法从</tspan><tspan fill="#1B3550"> s </tspan><tspan fill="#1B3550">到</tspan><tspan fill="#1B3550"> t</tspan></tspan></text>
+    <text x="756" y="351.275" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="756" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="772.6" y="351.275" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="772.6" dy="0"><tspan fill="#1B3550">反向边</tspan><tspan fill="#1B3550"> d </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> a </tspan><tspan fill="#1B3550">在最小割上实际流量为</tspan><tspan fill="#1B3550"> 0</tspan></tspan></text>
+    <rect x="756" y="514" width="436" height="36" rx="18" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="974" y="537.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="974" dy="0"><tspan fill="#6D28D9" font-weight="bold">cap(S, T) = sum c(u, v) (u in S, v in T)</tspan></tspan></text>
+  </g>
+  <g id="s8-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="627.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">最小割</tspan><tspan fill="#6D28D9" font-weight="bold"> = </tspan><tspan fill="#6D28D9" font-weight="bold">找出一种</tspan><tspan fill="#6D28D9" font-weight="bold"> s in S</tspan><tspan fill="#6D28D9" font-weight="bold">、</tspan><tspan fill="#6D28D9" font-weight="bold">t in T </tspan><tspan fill="#6D28D9" font-weight="bold">的二分方案，让从</tspan><tspan fill="#6D28D9" font-weight="bold"> S </tspan><tspan fill="#6D28D9" font-weight="bold">跨到</tspan><tspan fill="#6D28D9" font-weight="bold"> T </tspan><tspan fill="#6D28D9" font-weight="bold">的边权之和最小。</tspan></tspan></text>
+  </g>
+</svg>

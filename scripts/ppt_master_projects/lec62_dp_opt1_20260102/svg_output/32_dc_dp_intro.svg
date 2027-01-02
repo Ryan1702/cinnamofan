@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">07 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">分治决策单调性</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">分层</tspan><tspan fill="#1B3550" font-weight="bold"> DP </tspan><tspan fill="#1B3550" font-weight="bold">神器：</tspan><tspan fill="#1B3550" font-weight="bold">solve(l, r, optL, optR) </tspan><tspan fill="#1B3550" font-weight="bold">分治优化</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 62 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">32 / 49</tspan></tspan></text>
+  </g>
+  <g id="s32-main" data-pptx-bounds="64 152 1152 422">
+    <rect x="64" y="152" width="608" height="420" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="576" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="182.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="190.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">适用场景：把序列分成</tspan><tspan fill="#1B3550" font-weight="bold"> m </tspan><tspan fill="#1B3550" font-weight="bold">段最小代价</tspan></tspan></text>
+    <text x="92" y="340.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.1" y="340.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.1" dy="0"><tspan fill="#1B3550">f[] </tspan><tspan fill="#1B3550">是上一层完整</tspan><tspan fill="#1B3550"> DP </tspan><tspan fill="#1B3550">数组（与</tspan><tspan fill="#1B3550"> g[] </tspan><tspan fill="#1B3550">分离）。</tspan></tspan></text>
+    <text x="92" y="376.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.1" y="376.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.1" dy="0"><tspan fill="#1B3550">满足决策单调性：</tspan><tspan fill="#1B3550">i1 &lt; i2 =&gt; opt(i1) &lt;= opt(i2)</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="92" y="413.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.1" y="413.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.1" dy="0"><tspan fill="#1B3550">每层朴素</tspan><tspan fill="#1B3550"> O(n</tspan><tspan fill="#1B3550" baseline-shift="super">2</tspan><tspan fill="#1B3550">)</tspan><tspan fill="#1B3550">，</tspan><tspan fill="#1B3550">m </tspan><tspan fill="#1B3550">层总计</tspan><tspan fill="#1B3550"> O(m * n</tspan><tspan fill="#1B3550" baseline-shift="super">2</tspan><tspan fill="#1B3550">)</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="92" y="449.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.1" y="449.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.1" dy="0"><tspan fill="#1B3550">分治优化后每层</tspan><tspan fill="#1B3550"> O(n log n)</tspan><tspan fill="#1B3550">，总计</tspan><tspan fill="#1B3550"> O(m * n log n)</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <rect x="696" y="152" width="520" height="420" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="712" y="152" width="488" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="732.5" cy="182.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="732.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="732.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <text x="763" y="190.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="763" dy="0"><tspan fill="#1B3550" font-weight="bold">分治递归核心三行</tspan></tspan></text>
+    <rect x="728" y="223" width="456" height="82" rx="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="956" y="258.825" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="956" dy="0"><tspan fill="#2563EB" font-weight="bold">1. </tspan><tspan fill="#2563EB" font-weight="bold">求中点</tspan><tspan fill="#2563EB" font-weight="bold"> mid </tspan><tspan fill="#2563EB" font-weight="bold">最优决策</tspan><tspan fill="#2563EB" font-weight="bold"> pos</tspan></tspan></text>
+    <text x="956" y="286.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="956" dy="0"><tspan fill="#526A85">只在</tspan><tspan fill="#526A85"> [optL, min(mid-1, optR)] </tspan><tspan fill="#526A85">扫</tspan></tspan></text>
+    <line x1="956" y1="307" x2="956" y2="337" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="728" y="341" width="456" height="82" rx="14" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="956" y="376.825" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="956" dy="0"><tspan fill="#6D28D9" font-weight="bold">2. </tspan><tspan fill="#6D28D9" font-weight="bold">递归左半区间</tspan></tspan></text>
+    <text x="956" y="404.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="956" dy="0"><tspan fill="#526A85">solve(l, mid - 1, optL, pos)</tspan></tspan></text>
+    <line x1="956" y1="425" x2="956" y2="455" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="728" y="459" width="456" height="82" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="956" y="494.825" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="956" dy="0"><tspan fill="#047857" font-weight="bold">3. </tspan><tspan fill="#047857" font-weight="bold">递归右半区间</tspan></tspan></text>
+    <text x="956" y="522.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="956" dy="0"><tspan fill="#526A85">solve(mid + 1, r, pos, optR)</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="88 223 560 84" data-pptx-x="88" data-pptx-y="223" data-pptx-width="560" data-pptx-height="84" id="s32-f1">
+    <metadata type="application/json">{"latex":"g[i] = \\min_{k &lt; i} \\big(\\, f[k] + \\mathrm{cost}(k+1, i) \\,\\big)","display":"block","font_size":21.5,"color":"#2563EB","align":"center"}</metadata>
+    <text x="368" y="270.375" font-size="21.5" text-anchor="middle" fill="#2563EB">g[i]=min_(k&lt;i)( f[k]+cost(k+1,i) )</text>
+  </g>
+  <g id="s32-call" data-pptx-bounds="64 598 1152 54">
+    <rect x="64" y="598" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="631.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">为什么快？每一层递归树所有节点扫描的</tspan><tspan fill="#047857" font-weight="bold"> [optL, optR] </tspan><tspan fill="#047857" font-weight="bold">总长度不超过</tspan><tspan fill="#047857" font-weight="bold"> 2n</tspan><tspan fill="#047857" font-weight="bold">，共</tspan><tspan fill="#047857" font-weight="bold"> log n </tspan><tspan fill="#047857" font-weight="bold">层！</tspan></tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">09 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">自检清单</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">写完欧拉路径</tspan><tspan fill="#1B3550" font-weight="bold">/</tspan><tspan fill="#1B3550" font-weight="bold">回路提交前，花</tspan><tspan fill="#1B3550" font-weight="bold"> 15 </tspan><tspan fill="#1B3550" font-weight="bold">秒核对这</tspan><tspan fill="#1B3550" font-weight="bold"> 5 </tspan><tspan fill="#1B3550" font-weight="bold">条</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 63 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">42 / 45</tspan></tspan></text>
+  </g>
+  <g id="s42-list" data-pptx-bounds="64 152 1152 422">
+    <rect x="64" y="158" width="1152" height="70" rx="12" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="170" width="5" height="46" rx="2.5" fill="#4A90E2" stroke="none" />
+    <circle cx="110" cy="193" r="17" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="110" y="198.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="110" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="148" y="193.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="148" dy="0"><tspan fill="#1B3550" font-weight="bold">无向图与有向图度数判据是否没有混用？</tspan></tspan></text>
+    <rect x="64" y="240" width="1152" height="70" rx="12" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="252" width="5" height="46" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <circle cx="110" cy="275" r="17" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="110" y="280.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="110" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">2</tspan></tspan></text>
+    <text x="148" y="275.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="148" dy="0"><tspan fill="#1B3550" font-weight="bold">要求字典序最小时，是否提前对每个</tspan><tspan fill="#1B3550" font-weight="bold"> g[i] </tspan><tspan fill="#1B3550" font-weight="bold">升序排序？</tspan></tspan></text>
+    <rect x="64" y="322" width="1152" height="70" rx="12" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="334" width="5" height="46" rx="2.5" fill="#F59E0B" stroke="none" />
+    <circle cx="110" cy="357" r="17" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="110" y="362.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="110" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">3</tspan></tspan></text>
+    <text x="148" y="357.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="148" dy="0"><tspan fill="#1B3550" font-weight="bold">是否在递归</tspan><tspan fill="#1B3550" font-weight="bold"> dfs(v) </tspan><tspan fill="#1B3550" font-weight="bold">之前就执行</tspan><tspan fill="#1B3550" font-weight="bold"> cur[u]++</tspan><tspan fill="#1B3550" font-weight="bold">？</tspan></tspan></text>
+    <rect x="64" y="404" width="1152" height="70" rx="12" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="416" width="5" height="46" rx="2.5" fill="#E86CA0" stroke="none" />
+    <circle cx="110" cy="439" r="17" fill="#FDF0F6" stroke="#E86CA0" stroke-width="2.2" />
+    <text x="110" y="444.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="110" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">4</tspan></tspan></text>
+    <text x="148" y="439.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="148" dy="0"><tspan fill="#1B3550" font-weight="bold">无向图是否按边编号</tspan><tspan fill="#1B3550" font-weight="bold"> edgeId </tspan><tspan fill="#1B3550" font-weight="bold">标记已走，兼容重边和自环？</tspan></tspan></text>
+    <rect x="64" y="486" width="1152" height="70" rx="12" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="498" width="5" height="46" rx="2.5" fill="#10B981" stroke="none" />
+    <circle cx="110" cy="521" r="17" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="110" y="526.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="110" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">5</tspan></tspan></text>
+    <text x="148" y="521.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="148" dy="0"><tspan fill="#1B3550" font-weight="bold">输出前是否校验</tspan><tspan fill="#1B3550" font-weight="bold"> path.size() == m + 1 </tspan><tspan fill="#1B3550" font-weight="bold">且执行</tspan><tspan fill="#1B3550" font-weight="bold"> reverse</tspan><tspan fill="#1B3550" font-weight="bold">？</tspan></tspan></text>
+  </g>
+  <g id="s42-call" data-pptx-bounds="64 598 1152 54">
+    <rect x="64" y="598" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="631.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">这</tspan><tspan fill="#047857" font-weight="bold"> 5 </tspan><tspan fill="#047857" font-weight="bold">条检查完，欧拉路基本一次提交</tspan><tspan fill="#047857" font-weight="bold"> 1A </tspan><tspan fill="#047857" font-weight="bold">稳过！</tspan></tspan></text>
+  </g>
+</svg>

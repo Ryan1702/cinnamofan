@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">工程技巧</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">成对编号</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">为什么边计数器</tspan><tspan fill="#1B3550" font-weight="bold"> tot </tspan><tspan fill="#1B3550" font-weight="bold">必须从</tspan><tspan fill="#1B3550" font-weight="bold"> 1 </tspan><tspan fill="#1B3550" font-weight="bold">开始？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 66 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">07 / 48</tspan></tspan></text>
+  </g>
+  <g id="s7-tbl" data-pptx-bounds="64 152 748 286">
+    <rect x="64" y="152" width="748" height="48" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="152" width="748" height="1.8" fill="#4A90E2" stroke="none" />
+    <rect x="64" y="198.4" width="748" height="1.6" fill="#4A90E2" stroke="none" />
+    <text x="124" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="124" dy="0"><tspan fill="#2563EB" font-weight="bold">边序号</tspan><tspan fill="#2563EB" font-weight="bold"> i</tspan></tspan></text>
+    <text x="264" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="264" dy="0"><tspan fill="#2563EB" font-weight="bold">方向</tspan></tspan></text>
+    <text x="419" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="419" dy="0"><tspan fill="#2563EB" font-weight="bold">i </tspan><tspan fill="#2563EB" font-weight="bold">的二进制</tspan></tspan></text>
+    <text x="549" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="549" dy="0"><tspan fill="#2563EB" font-weight="bold">i ^ 1</tspan></tspan></text>
+    <text x="708" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="708" dy="0"><tspan fill="#2563EB" font-weight="bold">对应配对边</tspan></tspan></text>
+    <rect x="64" y="200" width="748" height="59.5" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="258.5" width="748" height="1" fill="#DFECFB" stroke="none" />
+    <text x="124" y="236.5" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="124" dy="0"><tspan fill="#2563EB" font-weight="bold">2</tspan></tspan></text>
+    <text x="264" y="236.5" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="264" dy="0"><tspan fill="#1B3550">u </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> v (</tspan><tspan fill="#1B3550">正</tspan><tspan fill="#1B3550">)</tspan></tspan></text>
+    <text x="419" y="236.5" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="419" dy="0"><tspan fill="#1B3550">0010</tspan></tspan></text>
+    <text x="549" y="236.5" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="549" dy="0"><tspan fill="#1B3550">3</tspan></tspan></text>
+    <text x="708" y="236.5" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="708" dy="0"><tspan fill="#1B3550">v </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> u (</tspan><tspan fill="#1B3550">反</tspan><tspan fill="#1B3550">)</tspan></tspan></text>
+    <rect x="64" y="259.5" width="748" height="59.5" fill="#FDF0F6" stroke="none" />
+    <rect x="64" y="318" width="748" height="1" fill="#DFECFB" stroke="none" />
+    <text x="124" y="296" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="124" dy="0"><tspan fill="#BE2E6B" font-weight="bold">3</tspan></tspan></text>
+    <text x="264" y="296" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="264" dy="0"><tspan fill="#1B3550">v </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> u (</tspan><tspan fill="#1B3550">反</tspan><tspan fill="#1B3550">)</tspan></tspan></text>
+    <text x="419" y="296" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="419" dy="0"><tspan fill="#1B3550">0011</tspan></tspan></text>
+    <text x="549" y="296" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="549" dy="0"><tspan fill="#1B3550">2</tspan></tspan></text>
+    <text x="708" y="296" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="708" dy="0"><tspan fill="#1B3550">u </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> v (</tspan><tspan fill="#1B3550">正</tspan><tspan fill="#1B3550">)</tspan></tspan></text>
+    <rect x="64" y="319" width="748" height="59.5" fill="#ECFDF5" stroke="none" />
+    <rect x="64" y="377.5" width="748" height="1" fill="#DFECFB" stroke="none" />
+    <text x="124" y="355.5" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="124" dy="0"><tspan fill="#047857" font-weight="bold">4</tspan></tspan></text>
+    <text x="264" y="355.5" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="264" dy="0"><tspan fill="#1B3550">a </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> b (</tspan><tspan fill="#1B3550">正</tspan><tspan fill="#1B3550">)</tspan></tspan></text>
+    <text x="419" y="355.5" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="419" dy="0"><tspan fill="#1B3550">0100</tspan></tspan></text>
+    <text x="549" y="355.5" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="549" dy="0"><tspan fill="#1B3550">5</tspan></tspan></text>
+    <text x="708" y="355.5" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="708" dy="0"><tspan fill="#1B3550">b </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> a (</tspan><tspan fill="#1B3550">反</tspan><tspan fill="#1B3550">)</tspan></tspan></text>
+    <rect x="64" y="378.5" width="748" height="59.5" fill="#FDF0F6" stroke="none" />
+    <rect x="64" y="437" width="748" height="1" fill="#DFECFB" stroke="none" />
+    <text x="124" y="415" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="124" dy="0"><tspan fill="#BE2E6B" font-weight="bold">5</tspan></tspan></text>
+    <text x="264" y="415" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="264" dy="0"><tspan fill="#1B3550">b </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> a (</tspan><tspan fill="#1B3550">反</tspan><tspan fill="#1B3550">)</tspan></tspan></text>
+    <text x="419" y="415" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="419" dy="0"><tspan fill="#1B3550">0101</tspan></tspan></text>
+    <text x="549" y="415" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="549" dy="0"><tspan fill="#1B3550">4</tspan></tspan></text>
+    <text x="708" y="415" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="708" dy="0"><tspan fill="#1B3550">a </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> b (</tspan><tspan fill="#1B3550">正</tspan><tspan fill="#1B3550">)</tspan></tspan></text>
+  </g>
+  <g id="s7-r" data-pptx-bounds="832 152 384 286">
+    <rect x="832" y="152" width="384" height="286" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="848" y="152" width="352" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <circle cx="868.5" cy="182.5" r="16.5" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="868.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="868.5" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">!</tspan></tspan></text>
+    <text x="899" y="190.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="899" dy="0"><tspan fill="#1B3550" font-weight="bold">反例：</tspan><tspan fill="#1B3550" font-weight="bold">tot = 0 </tspan><tspan fill="#1B3550" font-weight="bold">会出事</tspan></tspan></text>
+    <text x="854" y="229.025" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="854" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="869.7" y="229.025" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="869.7" dy="0"><tspan fill="#1B3550">第</tspan><tspan fill="#1B3550"> 1 </tspan><tspan fill="#1B3550">条边若占下标</tspan><tspan fill="#1B3550"> 1</tspan><tspan fill="#1B3550">，则</tspan><tspan fill="#1B3550"> 1</tspan><tspan fill="#1B3550" baseline-shift="super">1</tspan><tspan fill="#1B3550"> = 0</tspan></tspan></text>
+    <text x="854" y="263.425" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="854" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="869.7" y="263.425" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="869.7" dy="0"><tspan fill="#1B3550">而</tspan><tspan fill="#1B3550"> head[u] </tspan><tspan fill="#1B3550">结束哨兵恰好是</tspan><tspan fill="#1B3550"> 0</tspan></tspan></text>
+    <text x="854" y="297.825" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="854" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="869.7" y="297.825" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="869.7" dy="0"><tspan fill="#1B3550">配对错位成</tspan><tspan fill="#1B3550"> (0,1)(2,3) </tspan><tspan fill="#1B3550">彻底炸裂</tspan></tspan></text>
+    <rect x="854" y="386" width="340" height="32" rx="16" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="1024" y="407.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1024" dy="0"><tspan fill="#BE2E6B" font-weight="bold">死记：</tspan><tspan fill="#BE2E6B" font-weight="bold">int tot = 1; // </tspan><tspan fill="#BE2E6B" font-weight="bold">首条正边</tspan><tspan fill="#BE2E6B" font-weight="bold">=2</tspan></tspan></text>
+  </g>
+  <g id="s7-bot" data-pptx-bounds="64 460 1152 110">
+    <rect x="64" y="460" width="1152" height="110" rx="16" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.4" />
+    <text x="88" y="495.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan fill="#2563EB" font-weight="bold">链式前向星成对加边数组大小红线：</tspan></tspan></text>
+    <text x="88" y="528.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan fill="#1B3550">每条有向边插入</tspan><tspan fill="#1B3550"> 2 </tspan><tspan fill="#1B3550">次（正</tspan><tspan fill="#1B3550">+</tspan><tspan fill="#1B3550">反），无向图需</tspan><tspan fill="#1B3550"> 4 </tspan><tspan fill="#1B3550">倍空间；</tspan><tspan fill="#1B3550">Maxm </tspan><tspan fill="#1B3550">务必至少开</tspan><tspan fill="#1B3550"> 2 * m + 10</tspan><tspan fill="#1B3550">（并算上</tspan><tspan fill="#1B3550"> S/T </tspan><tspan fill="#1B3550">虚拟边）！</tspan></tspan></text>
+  </g>
+  <g id="s7-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="627.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">口诀：</tspan><tspan fill="#047857" font-weight="bold">tot </tspan><tspan fill="#047857" font-weight="bold">从</tspan><tspan fill="#047857" font-weight="bold"> 1 </tspan><tspan fill="#047857" font-weight="bold">起，</tspan><tspan fill="#047857" font-weight="bold">2 </tspan><tspan fill="#047857" font-weight="bold">配</tspan><tspan fill="#047857" font-weight="bold"> 3</tspan><tspan fill="#047857" font-weight="bold">、</tspan><tspan fill="#047857" font-weight="bold">4 </tspan><tspan fill="#047857" font-weight="bold">配</tspan><tspan fill="#047857" font-weight="bold"> 5</tspan><tspan fill="#047857" font-weight="bold">，异或</tspan><tspan fill="#047857" font-weight="bold"> 1 </tspan><tspan fill="#047857" font-weight="bold">秒跳对边，</tspan><tspan fill="#047857" font-weight="bold">0 </tspan><tspan fill="#047857" font-weight="bold">号留作链表终止符。</tspan></tspan></text>
+  </g>
+</svg>

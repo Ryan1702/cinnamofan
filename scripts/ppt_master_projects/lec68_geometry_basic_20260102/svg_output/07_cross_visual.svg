@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+    <marker id="marker-3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#F59E0B" />
+    </marker>
+    <marker id="marker-4" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#E86CA0" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">几何直觉</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">二维叉积</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">叉积看“左转还是右转”</tspan><tspan fill="#1B3550" font-weight="bold"> + </tspan><tspan fill="#1B3550" font-weight="bold">平行四边形有向面积</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 68 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">07 / 44</tspan></tspan></text>
+  </g>
+  <g id="s7-vis" data-pptx-bounds="64 152 1152 418">
+    <rect x="64" y="152" width="364" height="418" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="332" height="4" rx="2" fill="#10B981" stroke="none" />
+    <rect x="86" y="174" width="320" height="34" rx="17" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="246" y="197.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="246" dy="0"><tspan fill="#047857" font-weight="bold">a </tspan><tspan fill="#047857" font-weight="bold">×</tspan><tspan fill="#047857" font-weight="bold"> b &gt; 0 </tspan><tspan fill="#047857" font-weight="bold">·</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">左转</tspan></tspan></text>
+    <line x1="130" y1="396" x2="340" y2="396" fill="none" stroke="#4A90E2" stroke-width="3.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="130" y1="396" x2="220" y2="266" fill="none" stroke="#10B981" stroke-width="3.4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <circle cx="130" cy="396" r="5.5" fill="#1B3550" stroke="#FFFFFF" stroke-width="1.5" />
+    <text x="246" y="458.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="246" dy="0"><tspan fill="#1B3550" font-weight="bold">a</tspan><tspan fill="#1B3550" font-weight="bold">×</tspan><tspan fill="#1B3550" font-weight="bold">b = |a| |b| sin(θ)</tspan></tspan></text>
+    <rect x="86" y="502" width="320" height="36" rx="18" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="246" y="525.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="246" dy="0"><tspan fill="#047857" font-weight="bold">b </tspan><tspan fill="#047857" font-weight="bold">在</tspan><tspan fill="#047857" font-weight="bold"> a </tspan><tspan fill="#047857" font-weight="bold">的逆时针左侧</tspan></tspan></text>
+    <rect x="458" y="152" width="364" height="418" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="474" y="152" width="332" height="4" rx="2" fill="#F59E0B" stroke="none" />
+    <rect x="480" y="174" width="320" height="34" rx="17" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.2" />
+    <text x="640" y="197.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#B45309" font-weight="bold">a </tspan><tspan fill="#B45309" font-weight="bold">×</tspan><tspan fill="#B45309" font-weight="bold"> b == 0 </tspan><tspan fill="#B45309" font-weight="bold">·</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan fill="#B45309" font-weight="bold">共线</tspan></tspan></text>
+    <line x1="504" y1="318" x2="636" y2="318" fill="none" stroke="#4A90E2" stroke-width="3.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="504" y1="356" x2="766" y2="356" fill="none" stroke="#F59E0B" stroke-width="3.4" stroke-opacity="1" marker-end="url(#marker-3)" />
+    <circle cx="504" cy="318" r="5" fill="#1B3550" stroke="#FFFFFF" stroke-width="1.4" />
+    <circle cx="504" cy="356" r="5" fill="#1B3550" stroke="#FFFFFF" stroke-width="1.4" />
+    <text x="646" y="316.75" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="646" dy="0"><tspan fill="#2563EB" font-weight="bold">a</tspan></tspan></text>
+    <text x="774" y="354.75" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="774" dy="0"><tspan fill="#B45309" font-weight="bold">b</tspan></tspan></text>
+    <text x="640" y="458.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#1B3550" font-weight="bold">a</tspan><tspan fill="#1B3550" font-weight="bold">×</tspan><tspan fill="#1B3550" font-weight="bold">b = |a| |b| sin(θ)</tspan></tspan></text>
+    <rect x="480" y="502" width="320" height="36" rx="18" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.2" />
+    <text x="640" y="525.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#B45309" font-weight="bold">同向或反向平行共线</tspan></tspan></text>
+    <rect x="852" y="152" width="364" height="418" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="868" y="152" width="332" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <rect x="874" y="174" width="320" height="34" rx="17" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="1034" y="197.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1034" dy="0"><tspan fill="#BE2E6B" font-weight="bold">a </tspan><tspan fill="#BE2E6B" font-weight="bold">×</tspan><tspan fill="#BE2E6B" font-weight="bold"> b &lt; 0 </tspan><tspan fill="#BE2E6B" font-weight="bold">·</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">右转</tspan></tspan></text>
+    <line x1="920" y1="276" x2="1130" y2="276" fill="none" stroke="#4A90E2" stroke-width="3.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="920" y1="276" x2="1010" y2="406" fill="none" stroke="#E86CA0" stroke-width="3.4" stroke-opacity="1" marker-end="url(#marker-4)" />
+    <circle cx="920" cy="276" r="5.5" fill="#1B3550" stroke="#FFFFFF" stroke-width="1.5" />
+    <text x="1034" y="458.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1034" dy="0"><tspan fill="#1B3550" font-weight="bold">a</tspan><tspan fill="#1B3550" font-weight="bold">×</tspan><tspan fill="#1B3550" font-weight="bold">b = |a| |b| sin(θ)</tspan></tspan></text>
+    <rect x="874" y="502" width="320" height="36" rx="18" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="1034" y="525.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1034" dy="0"><tspan fill="#BE2E6B" font-weight="bold">b </tspan><tspan fill="#BE2E6B" font-weight="bold">在</tspan><tspan fill="#BE2E6B" font-weight="bold"> a </tspan><tspan fill="#BE2E6B" font-weight="bold">的顺时针右侧</tspan></tspan></text>
+  </g>
+  <g id="s7-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#E86CA0" stroke="none" />
+    <text x="642" y="627.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#BE2E6B" font-weight="bold">绝对铁律：叉积不满足交换律，而是反交换</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#BE2E6B" font-size="17.5" font-weight="bold">a </tspan><tspan fill="#BE2E6B" font-size="17.5" font-weight="bold">×</tspan><tspan font-family="Menlo" fill="#BE2E6B" font-size="17.5" font-weight="bold"> b = -(b </tspan><tspan fill="#BE2E6B" font-size="17.5" font-weight="bold">×</tspan><tspan font-family="Menlo" fill="#BE2E6B" font-size="17.5" font-weight="bold"> a)</tspan><tspan fill="#BE2E6B" font-weight="bold">！顺序一反符号就翻。</tspan></tspan></text>
+  </g>
+</svg>

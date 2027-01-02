@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#E86CA0" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8B5CF6" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">痛点直击</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">有环依赖</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">双向图上的随机游走：你等我、我等你，永远算不出</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 70 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">04 / 46</tspan></tspan></text>
+  </g>
+  <g id="s4-l" data-pptx-bounds="64 152 560 418">
+    <rect x="64" y="152" width="560" height="418" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="528" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <text x="88" y="191" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan fill="#BE2E6B" font-weight="bold">循环依赖示意图（</tspan><tspan fill="#BE2E6B" font-weight="bold">u </tspan><tspan fill="#BE2E6B" font-weight="bold">和</tspan><tspan fill="#BE2E6B" font-weight="bold"> v </tspan><tspan fill="#BE2E6B" font-weight="bold">互相转移）</tspan></tspan></text>
+    <circle cx="196" cy="336" r="26" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="196" y="343.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="196" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">u</tspan></tspan></text>
+    <circle cx="488" cy="336" r="26" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="488" y="343.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="488" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">v</tspan></tspan></text>
+    <path fill="none" stroke="#E86CA0" stroke-width="3.2" marker-end="url(#marker-1)" d="M 222 318 Q 342 250 462 318" />
+    <path fill="none" stroke="#8B5CF6" stroke-width="3.2" marker-end="url(#marker-2)" d="M 462 354 Q 342 422 222 354" />
+    <rect x="240" y="224" width="204" height="30" rx="15" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="342" y="244.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="342" dy="0"><tspan fill="#BE2E6B" font-weight="bold">E[u] </tspan><tspan fill="#BE2E6B" font-weight="bold">需要</tspan><tspan fill="#BE2E6B" font-weight="bold"> E[v]</tspan></tspan></text>
+    <rect x="240" y="412" width="204" height="30" rx="15" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="342" y="432.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="342" dy="0"><tspan fill="#6D28D9" font-weight="bold">E[v] </tspan><tspan fill="#6D28D9" font-weight="bold">又需要</tspan><tspan fill="#6D28D9" font-weight="bold"> E[u]</tspan></tspan></text>
+    <rect x="88" y="514" width="512" height="34" rx="17" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="344" y="536.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#BE2E6B" font-weight="bold">普通记忆化</tspan><tspan fill="#BE2E6B" font-weight="bold"> DFS </tspan><tspan fill="#BE2E6B" font-weight="bold">也会无限递归栈溢出！</tspan></tspan></text>
+  </g>
+  <g id="s4-r" data-pptx-bounds="648 152 568 418">
+    <rect x="648" y="152" width="568" height="418" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="664" y="152" width="536" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="684.5" cy="182.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="684.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="684.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">!</tspan></tspan></text>
+    <text x="715" y="190.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="715" dy="0"><tspan fill="#1B3550" font-weight="bold">破局关键：把“递推”改写成“方程”！</tspan></tspan></text>
+    <text x="672" y="235.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="688.6" y="235.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.6" dy="0"><tspan fill="#1B3550">别急着立刻算出数值，先把每个</tspan><tspan fill="#1B3550"> E[u] </tspan><tspan fill="#1B3550">当成未知数</tspan></tspan></text>
+    <text x="672" y="274.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="688.6" y="274.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.6" dy="0"><tspan fill="#1B3550">每个点写一条线性方程，</tspan><tspan fill="#1B3550">n </tspan><tspan fill="#1B3550">个点就有</tspan><tspan fill="#1B3550"> n </tspan><tspan fill="#1B3550">条方程</tspan></tspan></text>
+    <text x="672" y="313.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="688.6" y="313.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.6" dy="0"><tspan fill="#1B3550">一般无向图：丢给第</tspan><tspan fill="#1B3550"> 60 </tspan><tspan fill="#1B3550">讲的</tspan><tspan fill="#1B3550" font-weight="bold">高斯消元</tspan><tspan fill="#1B3550"> O(n</tspan><tspan fill="#1B3550" baseline-shift="super">3</tspan><tspan fill="#1B3550">)</tspan></tspan></text>
+    <text x="672" y="352.275" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="688.6" y="352.275" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.6" dy="0"><tspan fill="#1B3550">如果图恰好是一棵树：自底向上线性消元</tspan><tspan fill="#1B3550"> O(n)</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <rect x="672" y="514" width="520" height="34" rx="17" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="932" y="536.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="932" dy="0"><tspan fill="#047857" font-weight="bold">本质：概率期望方程天然是线性的！</tspan></tspan></text>
+  </g>
+  <g id="s4-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="627.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">记法：无环做</tspan><tspan fill="#2563EB" font-weight="bold"> DP</tspan><tspan fill="#2563EB" font-weight="bold">（递推），有环解方程（消元），树上做待定系数！</tspan></tspan></text>
+  </g>
+</svg>

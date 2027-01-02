@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">速查卡片</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> 3 / 3</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">网络流关键词</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">→</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">模型秒选字典</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 67 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">46 / 50</tspan></tspan></text>
+  </g>
+  <g id="s46-tbl" data-pptx-bounds="64 152 1152 342">
+    <rect x="64" y="152" width="1152" height="48" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="152" width="1152" height="1.8" fill="#4A90E2" stroke="none" />
+    <rect x="64" y="198.4" width="1152" height="1.6" fill="#4A90E2" stroke="none" />
+    <text x="279" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="279" dy="0"><tspan fill="#2563EB" font-weight="bold">题面关键词</tspan></tspan></text>
+    <text x="654" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="654" dy="0"><tspan fill="#2563EB" font-weight="bold">第一反应模型</tspan></tspan></text>
+    <text x="1015" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1015" dy="0"><tspan fill="#2563EB" font-weight="bold">核心技巧</tspan></tspan></text>
+    <rect x="64" y="200" width="1152" height="58.8" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="257.8" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="279" y="236.15" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="279" dy="0"><tspan fill="#2563EB" font-weight="bold">最多同时</tspan><tspan fill="#2563EB" font-weight="bold"> / </tspan><tspan fill="#2563EB" font-weight="bold">最大匹配</tspan><tspan fill="#2563EB" font-weight="bold"> / </tspan><tspan fill="#2563EB" font-weight="bold">不相交路径</tspan></tspan></text>
+    <text x="654" y="236.15" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="654" dy="0"><tspan fill="#1B3550">普通最大流</tspan><tspan fill="#1B3550"> Dinic</tspan></tspan></text>
+    <text x="1015" y="236.15" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1015" dy="0"><tspan fill="#1B3550">二分图</tspan><tspan fill="#1B3550"> O(m</tspan><tspan fill="#1B3550">√</tspan><tspan fill="#1B3550">n)</tspan></tspan></text>
+    <rect x="64" y="258.8" width="1152" height="58.8" fill="#ECFDF5" stroke="none" />
+    <rect x="64" y="316.6" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="279" y="294.95" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="279" dy="0"><tspan fill="#047857" font-weight="bold">选</tspan><tspan fill="#047857" font-weight="bold"> A </tspan><tspan fill="#047857" font-weight="bold">必选</tspan><tspan fill="#047857" font-weight="bold"> B / </tspan><tspan fill="#047857" font-weight="bold">收益与成本</tspan><tspan fill="#047857" font-weight="bold"> / </tspan><tspan fill="#047857" font-weight="bold">二选一</tspan></tspan></text>
+    <text x="654" y="294.95" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="654" dy="0"><tspan fill="#1B3550">最大权闭合子图</tspan></tspan></text>
+    <text x="1015" y="294.95" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1015" dy="0"><tspan fill="#1B3550">sumPos - minCut</tspan></tspan></text>
+    <rect x="64" y="317.6" width="1152" height="58.8" fill="#F5F3FF" stroke="none" />
+    <rect x="64" y="375.4" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="279" y="353.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="279" dy="0"><tspan fill="#6D28D9" font-weight="bold">最小代价</tspan><tspan fill="#6D28D9" font-weight="bold"> + </tspan><tspan fill="#6D28D9" font-weight="bold">最多流量</tspan><tspan fill="#6D28D9" font-weight="bold"> / </tspan><tspan fill="#6D28D9" font-weight="bold">恰好走</tspan><tspan fill="#6D28D9" font-weight="bold"> K </tspan><tspan fill="#6D28D9" font-weight="bold">次</tspan></tspan></text>
+    <text x="654" y="353.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="654" dy="0"><tspan fill="#1B3550">最小费用最大流</tspan></tspan></text>
+    <text x="1015" y="353.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1015" dy="0"><tspan fill="#1B3550">SPFA </tspan><tspan fill="#1B3550">或</tspan><tspan fill="#1B3550"> Primal-Dual</tspan></tspan></text>
+    <rect x="64" y="376.4" width="1152" height="58.8" fill="#FFFBEB" stroke="none" />
+    <rect x="64" y="434.2" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="279" y="412.55" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="279" dy="0"><tspan fill="#B45309" font-weight="bold">每个点</tspan><tspan fill="#B45309" font-weight="bold"> / </tspan><tspan fill="#B45309" font-weight="bold">边至少经过</tspan><tspan fill="#B45309" font-weight="bold"> l </tspan><tspan fill="#B45309" font-weight="bold">次、最多</tspan><tspan fill="#B45309" font-weight="bold"> r </tspan><tspan fill="#B45309" font-weight="bold">次</tspan></tspan></text>
+    <text x="654" y="412.55" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="654" dy="0"><tspan fill="#1B3550">上下界网络流</tspan></tspan></text>
+    <text x="1015" y="412.55" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1015" dy="0"><tspan fill="#1B3550">强灌</tspan><tspan fill="#1B3550"> l + S'/T' </tspan><tspan fill="#1B3550">平账</tspan></tspan></text>
+    <rect x="64" y="435.2" width="1152" height="58.8" fill="#FDF0F6" stroke="none" />
+    <rect x="64" y="493" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="279" y="471.35" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="279" dy="0"><tspan fill="#BE2E6B" font-weight="bold">走多次但权值只拿一次</tspan></tspan></text>
+    <text x="654" y="471.35" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="654" dy="0"><tspan fill="#1B3550">拆点双边费用流</tspan></tspan></text>
+    <text x="1015" y="471.35" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1015" dy="0"><tspan fill="#1B3550">(1, -w) </tspan><tspan fill="#1B3550">与</tspan><tspan fill="#1B3550"> (K-1, 0)</tspan></tspan></text>
+  </g>
+  <g id="s46-bot" data-pptx-bounds="64 514 1152 56">
+    <rect x="64" y="514" width="1152" height="40" rx="20" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="640" y="539.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#2563EB" font-weight="bold">终极心法：网络流题“建图定生死”，代码永远只是可复用的标准工具箱！</tspan></tspan></text>
+  </g>
+  <g id="s46-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="627.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">遇到任何最优化题，只要出现“流量</tspan><tspan fill="#2563EB" font-weight="bold">/</tspan><tspan fill="#2563EB" font-weight="bold">匹配</tspan><tspan fill="#2563EB" font-weight="bold">/</tspan><tspan fill="#2563EB" font-weight="bold">二选一</tspan><tspan fill="#2563EB" font-weight="bold">/</tspan><tspan fill="#2563EB" font-weight="bold">守恒</tspan><tspan fill="#2563EB" font-weight="bold">/</tspan><tspan fill="#2563EB" font-weight="bold">保底”，先试试画一张网络流图！</tspan></tspan></text>
+  </g>
+</svg>

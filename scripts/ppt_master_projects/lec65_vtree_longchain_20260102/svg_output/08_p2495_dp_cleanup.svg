@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">02 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">母题一</tspan><tspan fill="#2563EB" font-weight="bold"> P2495</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">虚树</tspan><tspan fill="#1B3550" font-weight="bold"> DP </tspan><tspan fill="#1B3550" font-weight="bold">转移与“用完即清”防</tspan><tspan fill="#1B3550" font-weight="bold"> TLE </tspan><tspan fill="#1B3550" font-weight="bold">铁律</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 65 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">08 / 47</tspan></tspan></text>
+  </g>
+  <g id="s8-cards" data-pptx-bounds="64 154 1152 418">
+    <rect x="64" y="154" width="560" height="416" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="154" width="528" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="184.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="190.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="192.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">两种节点的转移方程</tspan></tspan></text>
+    <text x="344" y="393.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#526A85">直觉：如果</tspan><tspan fill="#526A85"> u </tspan><tspan fill="#526A85">本身是关键点，必须切断它头顶那条边</tspan></tspan><tspan x="344" dy="24.65" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">（</tspan><tspan fill="#526A85">mn[u]</tspan><tspan fill="#526A85">），下方子树顺带也全断开了，无需再管！</tspan></tspan></text>
+    <rect x="644" y="154" width="572" height="416" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="660" y="154" width="540" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <circle cx="680.5" cy="184.5" r="16.5" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="680.5" y="190.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="680.5" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">2</tspan></tspan></text>
+    <text x="711" y="192.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="711" dy="0"><tspan fill="#1B3550" font-weight="bold">多测清空铁律：绝不准写</tspan><tspan fill="#1B3550" font-weight="bold"> memset</tspan><tspan fill="#1B3550" font-weight="bold">！</tspan></tspan></text>
+    <text x="672" y="244.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="689.1" y="244.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="689.1" dy="0"><tspan fill="#1B3550">若每组询问都</tspan><tspan fill="#1B3550"> memset(isKey) </tspan><tspan fill="#1B3550">或清空</tspan><tspan fill="#1B3550"> 1..n</tspan><tspan fill="#1B3550">：</tspan></tspan></text>
+    <text x="672" y="282.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="689.1" y="282.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="689.1" dy="0"><tspan fill="#1B3550">总复杂度立刻退回</tspan><tspan fill="#1B3550"> O(m * n) </tspan><tspan fill="#1B3550">直接</tspan><tspan fill="#1B3550"> TLE</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <text x="672" y="321.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="689.1" y="321.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="689.1" dy="0"><tspan fill="#1B3550">正确做法：在</tspan><tspan fill="#1B3550"> dp(u) </tspan><tspan fill="#1B3550">退出前顺手写：</tspan></tspan></text>
+    <text x="672" y="359.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="689.1" y="359.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="689.1" dy="0"><tspan fill="#1B3550">vg[u].clear(); if (isKey[u]) isKey[u] = false;</tspan></tspan></text>
+    <rect x="740" y="492" width="380" height="40" rx="20" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="930" y="518.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="930" dy="0"><tspan fill="#047857" font-weight="bold">只清理本轮访问过的虚树节点！</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="84 229 520 128" data-pptx-x="84" data-pptx-y="229" data-pptx-width="520" data-pptx-height="128" id="s8-f1">
+    <metadata type="application/json">{"latex":"\\mathrm{dp}(u) = \\begin{cases} \\mathrm{mn}[u], &amp; u \\text{ 是关键点} \\\\ \\min(\\mathrm{mn}[u],\\; \\sum_{v \\in \\mathrm{son}(u)} \\mathrm{dp}(v)), &amp; u \\text{ 是普通点} \\end{cases}","display":"block","font_size":18.0,"color":"#2563EB","align":"center"}</metadata>
+    <text x="344" y="296.62291968" font-size="14.49167873" text-anchor="middle" fill="#2563EB">dp(u)={mn[u],&amp;u 是关键点  min(mn[u], ∑_(v∈son(u))dp(v)),&amp;u 是普通点</text>
+  </g>
+  <g id="s8-call" data-pptx-bounds="64 598 1152 54">
+    <rect x="64" y="598" width="1152" height="54" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="38" rx="2.5" fill="#F59E0B" stroke="none" />
+    <text x="642" y="631.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#B45309" font-weight="bold">顺便记得设</tspan><tspan fill="#B45309" font-weight="bold"> mn[1] = INF</tspan><tspan fill="#B45309" font-weight="bold">，确保根节点</tspan><tspan fill="#B45309" font-weight="bold"> 1 </tspan><tspan fill="#B45309" font-weight="bold">不会被误判成“可切断头顶边”！</tspan></tspan></text>
+  </g>
+</svg>

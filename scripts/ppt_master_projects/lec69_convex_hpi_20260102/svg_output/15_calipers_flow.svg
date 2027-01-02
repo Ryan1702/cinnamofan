@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1B3550" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">旋转卡壳</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> 4 </tspan><tspan fill="#2563EB" font-weight="bold">步执行</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">只有</tspan><tspan fill="#1B3550" font-weight="bold"> 10 </tspan><tspan fill="#1B3550" font-weight="bold">行循环的</tspan><tspan fill="#1B3550" font-weight="bold"> O(n) </tspan><tspan fill="#1B3550" font-weight="bold">直径平方算法</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 69 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">15 / 49</tspan></tspan></text>
+  </g>
+  <g id="s15-flow" data-pptx-bounds="64 168 1152 160">
+    <rect x="64" y="192" width="256" height="98" rx="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="192" y="233.425" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="192" dy="0"><tspan fill="#2563EB" font-weight="bold">1. </tspan><tspan fill="#2563EB" font-weight="bold">退化特判</tspan></tspan></text>
+    <text x="192" y="266.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="192" dy="0"><tspan fill="#526A85">m&lt;=1 </tspan><tspan fill="#526A85">返</tspan><tspan fill="#526A85"> 0; m==2 </tspan><tspan fill="#526A85">返</tspan><tspan fill="#526A85"> d2</tspan></tspan></text>
+    <line x1="324" y1="241" x2="356" y2="241" fill="none" stroke="#1B3550" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="360" y="192" width="256" height="98" rx="14" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="488" y="233.425" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="488" dy="0"><tspan fill="#6D28D9" font-weight="bold">2. </tspan><tspan fill="#6D28D9" font-weight="bold">初始化</tspan><tspan fill="#6D28D9" font-weight="bold"> j=1</tspan></tspan></text>
+    <text x="488" y="266.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="488" dy="0"><tspan fill="#526A85">从第</tspan><tspan fill="#526A85"> 0 </tspan><tspan fill="#526A85">条边起步</tspan></tspan></text>
+    <line x1="620" y1="241" x2="652" y2="241" fill="none" stroke="#1B3550" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="656" y="192" width="256" height="98" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="784" y="233.425" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="784" dy="0"><tspan fill="#047857" font-weight="bold">3. </tspan><tspan fill="#047857" font-weight="bold">推进</tspan><tspan fill="#047857" font-weight="bold"> j</tspan></tspan></text>
+    <text x="784" y="266.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="784" dy="0"><tspan fill="#526A85">下一点面积更大就</tspan><tspan fill="#526A85"> j++</tspan></tspan></text>
+    <line x1="916" y1="241" x2="948" y2="241" fill="none" stroke="#1B3550" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="952" y="192" width="256" height="98" rx="14" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
+    <text x="1080" y="233.425" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1080" dy="0"><tspan fill="#B45309" font-weight="bold">4. </tspan><tspan fill="#B45309" font-weight="bold">更新</tspan><tspan fill="#B45309" font-weight="bold"> ans</tspan></tspan></text>
+    <text x="1080" y="266.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1080" dy="0"><tspan fill="#526A85">取</tspan><tspan fill="#526A85"> d2(a,hj), d2(b,hj)</tspan></tspan></text>
+  </g>
+  <g id="s15-bot" data-pptx-bounds="64 356 1152 214">
+    <rect x="64" y="356" width="1152" height="214" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="368" width="5" height="190" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="88" y="393" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan fill="#047857" font-weight="bold">为什么用</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="19.5" font-weight="bold">ll dist2</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">而不用</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="19.5" font-weight="bold">sqrt</tspan><tspan fill="#047857" font-weight="bold">？</tspan></tspan></text>
+    <text x="88" y="426.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="426.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">洛谷</tspan><tspan fill="#1B3550"> P1452</tspan><tspan fill="#1B3550">《旋转卡壳》直接要求输出</tspan><tspan fill="#1B3550" font-weight="bold">最远距离的平方</tspan><tspan fill="#1B3550">（整数！）</tspan></tspan></text>
+    <text x="88" y="462.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="462.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">全程使用</tspan><tspan fill="#1B3550"> __int128 </tspan><tspan fill="#1B3550">做叉积比较</tspan><tspan fill="#1B3550"> + long long </tspan><tspan fill="#1B3550">存距离平方，零浮点误差</tspan></tspan></text>
+    <text x="88" y="498.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="498.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">若某题要求实际欧氏距离，只在最后输出时做一次</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">sqrt((long double)ans)</tspan></tspan></text>
+    <rect x="88" y="526" width="1104" height="30" rx="15" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.2" />
+    <text x="640" y="546.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#B45309" font-weight="bold">如果坐标达</tspan><tspan fill="#B45309" font-weight="bold"> 10</tspan><tspan fill="#B45309" font-weight="bold" baseline-shift="super">9</tspan><tspan fill="#B45309" font-weight="bold">，</tspan><tspan fill="#B45309" font-weight="bold">dist2 </tspan><tspan fill="#B45309" font-weight="bold">最大</tspan><tspan fill="#B45309" font-weight="bold"> 8 </tspan><tspan fill="#B45309" font-weight="bold">×</tspan><tspan fill="#B45309" font-weight="bold"> 10</tspan><tspan fill="#B45309" font-weight="bold" baseline-shift="super">18</tspan><tspan fill="#B45309" font-weight="bold">，刚好装进</tspan><tspan fill="#B45309" font-weight="bold"> ll</tspan><tspan fill="#B45309" font-weight="bold">（或稳妥起见开</tspan><tspan fill="#B45309" font-weight="bold"> i128</tspan><tspan fill="#B45309" font-weight="bold">）！</tspan></tspan></text>
+  </g>
+  <g id="s15-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="627.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">记住：求凸包直径前必须先用</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">cross &lt;= 0</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">做好严格凸包去共线！</tspan></tspan></text>
+  </g>
+</svg>

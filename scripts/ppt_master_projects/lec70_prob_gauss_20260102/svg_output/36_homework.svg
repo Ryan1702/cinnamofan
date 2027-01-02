@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">课后演练</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">梯度习题</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">把期望</tspan><tspan fill="#1B3550" font-weight="bold"> DP </tspan><tspan fill="#1B3550" font-weight="bold">与线性消元练成看家本领</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 70 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">36 / 46</tspan></tspan></text>
+  </g>
+  <g id="s36-tbl" data-pptx-bounds="64 152 1152 342">
+    <rect x="64" y="152" width="1152" height="48" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="152" width="1152" height="1.8" fill="#4A90E2" stroke="none" />
+    <rect x="64" y="198.4" width="1152" height="1.6" fill="#4A90E2" stroke="none" />
+    <text x="154" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="154" dy="0"><tspan fill="#2563EB" font-weight="bold">题号</tspan><tspan fill="#2563EB" font-weight="bold"> / </tspan><tspan fill="#2563EB" font-weight="bold">平台</tspan></tspan></text>
+    <text x="394" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="394" dy="0"><tspan fill="#2563EB" font-weight="bold">题目名称</tspan></tspan></text>
+    <text x="794" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="794" dy="0"><tspan fill="#2563EB" font-weight="bold">核心建模</tspan><tspan fill="#2563EB" font-weight="bold"> / </tspan><tspan fill="#2563EB" font-weight="bold">考点</tspan></tspan></text>
+    <text x="1130" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1130" dy="0"><tspan fill="#2563EB" font-weight="bold">难度</tspan></tspan></text>
+    <rect x="64" y="200" width="1152" height="58.8" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="257.8" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="154" y="236.15" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="154" dy="0"><tspan fill="#2563EB" font-weight="bold">洛谷</tspan><tspan fill="#2563EB" font-weight="bold"> P3232</tspan></tspan></text>
+    <text x="394" y="236.15" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="394" dy="0"><tspan fill="#1B3550">游走</tspan></tspan></text>
+    <text x="794" y="236.15" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="794" dy="0"><tspan fill="#1B3550">一般图期望方程</tspan><tspan fill="#1B3550"> + </tspan><tspan fill="#1B3550">高斯消元</tspan><tspan fill="#1B3550"> + </tspan><tspan fill="#1B3550">贪心</tspan></tspan></text>
+    <text x="1130" y="236.15" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1130" dy="0"><tspan fill="#1B3550">★★★★</tspan></tspan></text>
+    <rect x="64" y="258.8" width="1152" height="58.8" fill="#ECFDF5" stroke="none" />
+    <rect x="64" y="316.6" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="154" y="294.95" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="154" dy="0"><tspan fill="#047857" font-weight="bold">洛谷</tspan><tspan fill="#047857" font-weight="bold"> P4284</tspan></tspan></text>
+    <text x="394" y="294.95" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="394" dy="0"><tspan fill="#1B3550">概率充电器</tspan></tspan></text>
+    <text x="794" y="294.95" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="794" dy="0"><tspan fill="#1B3550">反面转化</tspan><tspan fill="#1B3550"> + </tspan><tspan fill="#1B3550">换根概率</tspan><tspan fill="#1B3550"> DP + </tspan><tspan fill="#1B3550">除零特判</tspan></tspan></text>
+    <text x="1130" y="294.95" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1130" dy="0"><tspan fill="#1B3550">★★★★</tspan></tspan></text>
+    <rect x="64" y="317.6" width="1152" height="58.8" fill="#F5F3FF" stroke="none" />
+    <rect x="64" y="375.4" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="154" y="353.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="154" dy="0"><tspan fill="#6D28D9" font-weight="bold">洛谷</tspan><tspan fill="#6D28D9" font-weight="bold"> P6835</tspan></tspan></text>
+    <text x="394" y="353.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="394" dy="0"><tspan fill="#1B3550">线形生物</tspan></tspan></text>
+    <text x="794" y="353.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="794" dy="0"><tspan fill="#1B3550">链上带返祖边期望前缀和优化</tspan></tspan></text>
+    <text x="1130" y="353.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1130" dy="0"><tspan fill="#1B3550">★★★</tspan></tspan></text>
+    <rect x="64" y="376.4" width="1152" height="58.8" fill="#FFFBEB" stroke="none" />
+    <rect x="64" y="434.2" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="154" y="412.55" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="154" dy="0"><tspan fill="#B45309" font-weight="bold">CF 1823F</tspan></tspan></text>
+    <text x="394" y="412.55" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="394" dy="0"><tspan fill="#1B3550">Random Walk</tspan></tspan></text>
+    <text x="794" y="412.55" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="794" dy="0"><tspan fill="#1B3550">树上随机游走</tspan><tspan fill="#1B3550"> O(n) </tspan><tspan fill="#1B3550">待定系数实战</tspan></tspan></text>
+    <text x="1130" y="412.55" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1130" dy="0"><tspan fill="#1B3550">★★★★</tspan></tspan></text>
+    <rect x="64" y="435.2" width="1152" height="58.8" fill="#FDF0F6" stroke="none" />
+    <rect x="64" y="493" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="154" y="471.35" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="154" dy="0"><tspan fill="#BE2E6B" font-weight="bold">洛谷</tspan><tspan fill="#BE2E6B" font-weight="bold"> P2973</tspan></tspan></text>
+    <text x="394" y="471.35" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="394" dy="0"><tspan fill="#1B3550">赶小猪</tspan></tspan></text>
+    <text x="794" y="471.35" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="794" dy="0"><tspan fill="#1B3550">带吸收概率的随机游走高斯消元</tspan></tspan></text>
+    <text x="1130" y="471.35" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1130" dy="0"><tspan fill="#1B3550">★★★★</tspan></tspan></text>
+  </g>
+  <g id="s36-bot" data-pptx-bounds="64 514 1152 56">
+    <rect x="64" y="514" width="1152" height="40" rx="20" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="640" y="539.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#2563EB" font-weight="bold">推荐顺序：先独立</tspan><tspan fill="#2563EB" font-weight="bold"> AC P3232 </tspan><tspan fill="#2563EB" font-weight="bold">与</tspan><tspan fill="#2563EB" font-weight="bold"> P4284</tspan><tspan fill="#2563EB" font-weight="bold">，再挑战</tspan><tspan fill="#2563EB" font-weight="bold"> CF 1823F </tspan><tspan fill="#2563EB" font-weight="bold">与</tspan><tspan fill="#2563EB" font-weight="bold"> P6835</tspan><tspan fill="#2563EB" font-weight="bold">！</tspan></tspan></text>
+  </g>
+  <g id="s36-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="627.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">小提示：做期望题时多用手算</tspan><tspan fill="#2563EB" font-weight="bold"> 2~3 </tspan><tspan fill="#2563EB" font-weight="bold">个点的小样例验证方程正负号，准确率</tspan><tspan fill="#2563EB" font-weight="bold"> 100%</tspan><tspan fill="#2563EB" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

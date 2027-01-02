@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8B5CF6" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">07 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">分治决策单调性</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">分治递归树图解：中点</tspan><tspan fill="#1B3550" font-weight="bold"> pos </tspan><tspan fill="#1B3550" font-weight="bold">一刀劈开所有后续决策</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 62 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">33 / 49</tspan></tspan></text>
+  </g>
+  <g id="s33-vis" data-pptx-bounds="64 150 1152 430">
+    <rect x="64" y="150" width="1152" height="430" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="430" y="184" width="420" height="82" rx="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="640" y="219.825" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#2563EB" font-weight="bold">solve(1, 8, optL=1, optR=7)</tspan></tspan></text>
+    <text x="640" y="247.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#526A85">算出</tspan><tspan fill="#526A85"> mid = 4 </tspan><tspan fill="#526A85">的最优决策</tspan><tspan fill="#526A85"> pos = 3</tspan></tspan></text>
+    <line x1="540" y1="268" x2="300" y2="326" fill="none" stroke="#8B5CF6" stroke-width="2.6" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="740" y1="268" x2="980" y2="326" fill="none" stroke="#10B981" stroke-width="2.6" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <rect x="200" y="268" width="132" height="26" rx="13" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="266" y="286.0625" font-size="13.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="266" dy="0"><tspan fill="#6D28D9" font-weight="bold">右界锁死</tspan><tspan fill="#6D28D9" font-weight="bold"> pos=3</tspan></tspan></text>
+    <rect x="948" y="268" width="132" height="26" rx="13" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="1014" y="286.0625" font-size="13.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1014" dy="0"><tspan fill="#047857" font-weight="bold">左界锁死</tspan><tspan fill="#047857" font-weight="bold"> pos=3</tspan></tspan></text>
+    <rect x="112" y="332" width="386" height="82" rx="14" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="305" y="367.825" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="305" dy="0"><tspan fill="#6D28D9" font-weight="bold">solve(1, 3, 1, 3)</tspan></tspan></text>
+    <text x="305" y="395.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="305" dy="0"><tspan fill="#526A85">k </tspan><tspan fill="#526A85">仅在</tspan><tspan fill="#526A85"> [1, 3] </tspan><tspan fill="#526A85">内枚举</tspan><tspan fill="#526A85"> (</tspan><tspan fill="#526A85">共</tspan><tspan fill="#526A85"> 3 </tspan><tspan fill="#526A85">次</tspan><tspan fill="#526A85">)</tspan></tspan></text>
+    <rect x="782" y="332" width="386" height="82" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="975" y="367.825" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="975" dy="0"><tspan fill="#047857" font-weight="bold">solve(5, 8, 3, 7)</tspan></tspan></text>
+    <text x="975" y="395.4" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="975" dy="0"><tspan fill="#526A85">k </tspan><tspan fill="#526A85">仅在</tspan><tspan fill="#526A85"> [3, 7] </tspan><tspan fill="#526A85">内枚举</tspan><tspan fill="#526A85"> (</tspan><tspan fill="#526A85">共</tspan><tspan fill="#526A85"> 5 </tspan><tspan fill="#526A85">次</tspan><tspan fill="#526A85">)</tspan></tspan></text>
+    <rect x="112" y="448" width="1056" height="98" rx="14" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.4" />
+    <text x="640" y="483.725" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#B45309" font-weight="bold">同一深度所有节点的候选</tspan><tspan fill="#B45309" font-weight="bold"> k </tspan><tspan fill="#B45309" font-weight="bold">区间相加</tspan><tspan fill="#B45309" font-weight="bold"> = [1, 3] + [3, 7] = n + 1</tspan><tspan fill="#B45309" font-weight="bold">（重叠边界仅</tspan><tspan fill="#B45309" font-weight="bold"> 1 </tspan><tspan fill="#B45309" font-weight="bold">个！）</tspan></tspan></text>
+    <text x="640" y="520.875" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#1B3550">递归深度严格</tspan><tspan fill="#1B3550"> ceil(log</tspan><tspan fill="#1B3550" baseline-shift="sub">2</tspan><tspan fill="#1B3550"> n) </tspan><tspan fill="#1B3550">层，因此单层总工作量严格</tspan><tspan fill="#1B3550"> O(n log n)</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+  </g>
+  <g id="s33-call" data-pptx-bounds="64 598 1152 54">
+    <rect x="64" y="598" width="1152" height="54" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="38" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="631.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">代码仅</tspan><tspan fill="#2563EB" font-weight="bold"> 20 </tspan><tspan fill="#2563EB" font-weight="bold">行，无需任何队列</tspan><tspan fill="#2563EB" font-weight="bold">/</tspan><tspan fill="#2563EB" font-weight="bold">栈</tspan><tspan fill="#2563EB" font-weight="bold">/</tspan><tspan fill="#2563EB" font-weight="bold">凸壳，是考场遇到分段</tspan><tspan fill="#2563EB" font-weight="bold"> DP </tspan><tspan fill="#2563EB" font-weight="bold">的性价比之王！</tspan></tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">01 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">逐步手推</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">insert() </tspan><tspan fill="#1B3550" font-weight="bold">跟踪：把</tspan><tspan fill="#1B3550" font-weight="bold"> {13, 11, 6} </tspan><tspan fill="#1B3550" font-weight="bold">依次插进线性基</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 60 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">04 / 43</tspan></tspan></text>
+  </g>
+  <g id="s4-tbl" data-pptx-bounds="64 166 1152 290">
+    <rect x="64" y="166" width="1152" height="48" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="166" width="1152" height="1.8" fill="#4A90E2" stroke="none" />
+    <rect x="64" y="212.4" width="1152" height="1.6" fill="#4A90E2" stroke="none" />
+    <text x="129" y="196.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="129" dy="0"><tspan fill="#2563EB" font-weight="bold">插入</tspan><tspan fill="#2563EB" font-weight="bold"> x</tspan></tspan></text>
+    <text x="264" y="196.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="264" dy="0"><tspan fill="#2563EB" font-weight="bold">二进制</tspan></tspan></text>
+    <text x="464" y="196.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="464" dy="0"><tspan fill="#2563EB" font-weight="bold">最高位检查</tspan></tspan></text>
+    <text x="755" y="196.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="755" dy="0"><tspan fill="#2563EB" font-weight="bold">消元过程</tspan></tspan></text>
+    <text x="1066" y="196.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1066" dy="0"><tspan fill="#2563EB" font-weight="bold">最终结果</tspan></tspan></text>
+    <rect x="64" y="214" width="1152" height="76" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="289" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="129" y="258.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="129" dy="0"><tspan fill="#2563EB" font-weight="bold">13</tspan></tspan></text>
+    <text x="264" y="258.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="264" dy="0"><tspan fill="#1B3550">1101</tspan></tspan></text>
+    <text x="464" y="258.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="464" dy="0"><tspan fill="#1B3550">i = 3: p[3] </tspan><tspan fill="#1B3550">为空</tspan></tspan></text>
+    <text x="755" y="258.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="755" dy="0"><tspan fill="#1B3550">直接存入</tspan></tspan></text>
+    <text x="1066" y="258.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1066" dy="0"><tspan fill="#1B3550">p[3] = 13 (1101)</tspan></tspan></text>
+    <rect x="64" y="290" width="1152" height="76" fill="#ECFDF5" stroke="none" />
+    <rect x="64" y="365" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="129" y="334.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="129" dy="0"><tspan fill="#047857" font-weight="bold">11</tspan></tspan></text>
+    <text x="264" y="334.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="264" dy="0"><tspan fill="#1B3550">1011</tspan></tspan></text>
+    <text x="464" y="334.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="464" dy="0"><tspan fill="#1B3550">i = 3: p[3] </tspan><tspan fill="#1B3550">已占</tspan></tspan></text>
+    <text x="755" y="334.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="755" dy="0"><tspan fill="#1B3550">x = 11 ^ 13 = 6 (0110)</tspan></tspan></text>
+    <text x="1066" y="334.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1066" dy="0"><tspan fill="#1B3550">i = 2 </tspan><tspan fill="#1B3550">空</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> p[2] = 6</tspan></tspan></text>
+    <rect x="64" y="366" width="1152" height="76" fill="#FFFBEB" stroke="none" />
+    <rect x="64" y="441" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="129" y="410.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="129" dy="0"><tspan fill="#B45309" font-weight="bold">6</tspan></tspan></text>
+    <text x="264" y="410.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="264" dy="0"><tspan fill="#1B3550">0110</tspan></tspan></text>
+    <text x="464" y="410.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="464" dy="0"><tspan fill="#1B3550">i = 2: p[2] </tspan><tspan fill="#1B3550">已占</tspan></tspan></text>
+    <text x="755" y="410.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="755" dy="0"><tspan fill="#1B3550">x = 6 ^ 6 = 0 (</tspan><tspan fill="#1B3550">归零</tspan><tspan fill="#1B3550">!)</tspan></tspan></text>
+    <text x="1066" y="410.5625" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1066" dy="0"><tspan fill="#1B3550">线性相关</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> zero = true</tspan></tspan></text>
+  </g>
+  <g id="s4-bot" data-pptx-bounds="64 478 1152 102">
+    <rect x="64" y="478" width="1152" height="100" rx="14" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.4" />
+    <text x="92" y="512.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan fill="#6D28D9" font-weight="bold">核对：原集合</tspan><tspan fill="#6D28D9" font-weight="bold"> {13, 11, 6} </tspan><tspan fill="#6D28D9" font-weight="bold">的非空子集异或和共</tspan><tspan fill="#6D28D9" font-weight="bold"> 7 </tspan><tspan fill="#6D28D9" font-weight="bold">个：</tspan><tspan fill="#6D28D9" font-weight="bold">{13, 11, 6, 6, 11, 13, 0} </tspan><tspan fill="#6D28D9" font-weight="bold">→</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">去重后恰为</tspan><tspan fill="#6D28D9" font-weight="bold"> {0, 6, 11, 13}</tspan><tspan fill="#6D28D9" font-weight="bold">！</tspan></tspan></text>
+    <text x="92" y="548.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan fill="#1B3550">线性基</tspan><tspan fill="#1B3550"> {p[3]=13, p[2]=6} </tspan><tspan fill="#1B3550">加上</tspan><tspan fill="#1B3550"> zero=true </tspan><tspan fill="#1B3550">同样精确生成</tspan><tspan fill="#1B3550"> {0, 6, 11, 13}</tspan><tspan fill="#1B3550">（</tspan><tspan fill="#1B3550">13 ^ 6 = 11</tspan><tspan fill="#1B3550">）！</tspan></tspan></text>
+  </g>
+  <g id="s4-call" data-pptx-bounds="64 600 1152 54">
+    <rect x="64" y="600" width="1152" height="54" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="608" width="5" height="38" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="633.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">本质就是把原数列当成</tspan><tspan fill="#2563EB" font-weight="bold"> 0/1 </tspan><tspan fill="#2563EB" font-weight="bold">矩阵做高斯消元，化成了漂亮的阶梯形！</tspan></tspan></text>
+  </g>
+</svg>

@@ -88,6 +88,233 @@ def _inline_local_images(svg_text: str, svg_dir: Path) -> str:
 _KATEX_RENDER_JS = r"""
 (function() {
   window.__katexErrors = [];
+
+  // 0. Normalize SVG keyword sup/sub tspans to match PowerPoint (0.68x size + exact baseline shift)
+  document.querySelectorAll('tspan[baseline-shift="super"], tspan[baseline-shift="sub"]').forEach(function(ts) {
+    var kind = ts.getAttribute('baseline-shift');
+    var fs = parseFloat(window.getComputedStyle(ts).fontSize || '18');
+    if (!isFinite(fs) || fs <= 0) fs = 18;
+    ts.setAttribute('font-size', (fs * 0.68).toFixed(2));
+    ts.setAttribute('baseline-shift', (fs * (kind === 'super' ? 0.30 : -0.25)).toFixed(2) + 'px');
+  });
+
+  // 0b. Materialize SVG arrow markers and recess line shafts inside the arrowhead base (matching DrawingML)
+  window.__arrowsFixed = 0;
+  (function() {
+    var SVG_NS = 'http://www.w3.org/2000/svg';
+    function resolveMarker(val) {
+      if (!val || val === 'none') return null;
+      var m = String(val).match(/url\(\s*['"]?#([^'"\)\s]+)['"]?\s*\)/);
+      if (!m) return null;
+      var el = document.getElementById(m[1]);
+      if (!el || el.tagName.toLowerCase() !== 'marker') return null;
+      return el;
+    }
+    function parseMarker(marker, sw) {
+      var vbStr = marker.getAttribute('viewBox');
+      var vb = [0, 0, 10, 10];
+      if (vbStr) {
+        var parts = vbStr.trim().split(/[\s,]+/).map(parseFloat);
+        if (parts.length === 4 && parts[2] > 0 && parts[3] > 0 && parts.every(isFinite)) vb = parts;
+      }
+      var refX = parseFloat(marker.getAttribute('refX') || '0');
+      var refY = parseFloat(marker.getAttribute('refY') || '0');
+      if (!isFinite(refX)) refX = 0;
+      if (!isFinite(refY)) refY = 0;
+      var mw = parseFloat(marker.getAttribute('markerWidth') || '3');
+      var mh = parseFloat(marker.getAttribute('markerHeight') || '3');
+      if (!isFinite(mw) || mw <= 0) mw = 3;
+      if (!isFinite(mh) || mh <= 0) mh = 3;
+      var units = marker.getAttribute('markerUnits') || 'strokeWidth';
+      var orient = marker.getAttribute('orient') || 'auto';
+      var arrowLen = (units === 'userSpaceOnUse') ? mw : (mw * sw);
+      var arrowH = (units === 'userSpaceOnUse') ? mh : (mh * sw);
+      var sx = arrowLen / vb[2];
+      var sy = arrowH / vb[3];
+      var baseFrac = 0.75;
+      var inner = marker.innerHTML || '';
+      if (marker.querySelector('circle')) {
+        baseFrac = 0.50;
+      } else if (/fill\s*=\s*['"]none['"]/i.test(inner)) {
+        baseFrac = 0.15;
+      } else if (/L\s*3\s+5/i.test(inner)) {
+        baseFrac = 0.65;
+      } else if (/M\s*0\s+5/i.test(inner)) {
+        baseFrac = 0.50;
+      }
+      return { vb: vb, refX: refX, refY: refY, sx: sx, sy: sy, orient: orient, arrowLen: arrowLen, baseFrac: baseFrac };
+    }
+    function buildHeadGroup(el, marker, info, px, py, angDeg, alpha) {
+      var g = document.createElementNS(SVG_NS, 'g');
+      var elTf = (el.getAttribute('transform') || '').trim();
+      var tf = (elTf ? elTf + ' ' : '') +
+        'translate(' + px.toFixed(3) + ',' + py.toFixed(3) + ') ' +
+        'rotate(' + angDeg.toFixed(3) + ') ' +
+        'scale(' + info.sx.toFixed(5) + ',' + info.sy.toFixed(5) + ') ' +
+        'translate(' + (-info.refX).toFixed(3) + ',' + (-info.refY).toFixed(3) + ')';
+      g.setAttribute('transform', tf);
+      g.setAttribute('stroke', 'none');
+      if (alpha < 0.999) g.setAttribute('opacity', alpha.toFixed(3));
+      var child = marker.firstChild;
+      while (child) {
+        g.appendChild(child.cloneNode(true));
+        child = child.nextSibling;
+      }
+      return g;
+    }
+
+    var els = document.querySelectorAll(
+      'line[marker-end], line[marker-start], path[marker-end], path[marker-start], polyline[marker-end], polyline[marker-start]'
+    );
+    els.forEach(function(el) {
+      try {
+        var cs = window.getComputedStyle(el);
+        if (cs.visibility === 'hidden' || cs.display === 'none' || el.getAttribute('visibility') === 'hidden') return;
+        if (typeof el.getTotalLength !== 'function') return;
+        var L = el.getTotalLength();
+        if (!isFinite(L) || L <= 0.1) return;
+
+        var mEnd = resolveMarker(el.getAttribute('marker-end') || cs.markerEnd);
+        var mStart = resolveMarker(el.getAttribute('marker-start') || cs.markerStart);
+        if (!mEnd && !mStart) return;
+
+        var sw = parseFloat(cs.strokeWidth || el.getAttribute('stroke-width') || '1');
+        if (!isFinite(sw) || sw <= 0) sw = 1;
+        var linecap = (cs.strokeLinecap || el.getAttribute('stroke-linecap') || 'butt').toLowerCase();
+        var capPad = (linecap === 'round' || linecap === 'square') ? sw * 0.5 : 0;
+
+        var op = parseFloat(el.getAttribute('opacity'));
+        var sop = parseFloat(el.getAttribute('stroke-opacity'));
+        var alpha = (isFinite(op) ? op : 1) * (isFinite(sop) ? sop : 1);
+
+        var recessEnd = 0;
+        var recessStart = 0;
+        var endInfo = null;
+        var startInfo = null;
+        if (mEnd) {
+          endInfo = parseMarker(mEnd, sw);
+          if (endInfo.refX > endInfo.vb[0] + endInfo.vb[2] * 0.5) {
+            recessEnd = Math.min(endInfo.arrowLen * (capPad > 0 ? 1.0 : 0.90), endInfo.arrowLen * endInfo.baseFrac + capPad);
+          }
+        }
+        if (mStart) {
+          startInfo = parseMarker(mStart, sw);
+          recessStart = Math.min(startInfo.arrowLen * (capPad > 0 ? 1.0 : 0.90), startInfo.arrowLen * startInfo.baseFrac + capPad);
+        }
+        var maxRecess = Math.max(0, L - 0.5);
+        if (recessStart + recessEnd > maxRecess) {
+          var scaleR = maxRecess / (recessStart + recessEnd);
+          recessStart *= scaleR;
+          recessEnd *= scaleR;
+        }
+
+        var delta = Math.min(1.5, Math.max(0.1, L * 0.05));
+        var inserted = [];
+        if (mEnd && endInfo) {
+          var pEnd = el.getPointAtLength(L);
+          var pPrev = el.getPointAtLength(Math.max(0, L - delta));
+          var angEnd = Math.atan2(pEnd.y - pPrev.y, pEnd.x - pPrev.x) * 180 / Math.PI;
+          if (!isNaN(parseFloat(endInfo.orient))) angEnd = parseFloat(endInfo.orient);
+          inserted.push(buildHeadGroup(el, mEnd, endInfo, pEnd.x, pEnd.y, angEnd, alpha));
+        }
+        if (mStart && startInfo) {
+          var pStart = el.getPointAtLength(0);
+          var pNext = el.getPointAtLength(Math.min(L, delta));
+          var angStart = Math.atan2(pNext.y - pStart.y, pNext.x - pStart.x) * 180 / Math.PI;
+          if (startInfo.orient === 'auto-start-reverse') angStart += 180;
+          else if (!isNaN(parseFloat(startInfo.orient))) angStart = parseFloat(startInfo.orient);
+          inserted.push(buildHeadGroup(el, mStart, startInfo, pStart.x, pStart.y, angStart, alpha));
+        }
+
+        var parent = el.parentNode;
+        for (var i = inserted.length - 1; i >= 0; i--) {
+          parent.insertBefore(inserted[i], el.nextSibling);
+        }
+
+        el.removeAttribute('marker-end');
+        el.removeAttribute('marker-start');
+        el.style.markerEnd = 'none';
+        el.style.markerStart = 'none';
+
+        var tag = el.tagName.toLowerCase();
+        if (tag === 'line') {
+          var x1 = parseFloat(el.getAttribute('x1') || '0');
+          var y1 = parseFloat(el.getAttribute('y1') || '0');
+          var x2 = parseFloat(el.getAttribute('x2') || '0');
+          var y2 = parseFloat(el.getAttribute('y2') || '0');
+          var dx = x2 - x1;
+          var dy = y2 - y1;
+          var len = Math.hypot(dx, dy);
+          if (len > 0.1) {
+            var ux = dx / len;
+            var uy = dy / len;
+            if (recessStart > 0) {
+              el.setAttribute('x1', (x1 + ux * recessStart).toFixed(3));
+              el.setAttribute('y1', (y1 + uy * recessStart).toFixed(3));
+            }
+            if (recessEnd > 0) {
+              el.setAttribute('x2', (x2 - ux * recessEnd).toFixed(3));
+              el.setAttribute('y2', (y2 - uy * recessEnd).toFixed(3));
+            }
+          }
+        } else {
+          var rawDash = (el.getAttribute('stroke-dasharray') || cs.strokeDasharray || '').trim();
+          var visibleEnd = Math.max(recessStart + 0.5, L - recessEnd);
+          var hideGap = (L + 100).toFixed(1);
+          if (!rawDash || rawDash === 'none') {
+            el.setAttribute('stroke-dasharray', (visibleEnd - recessStart).toFixed(3) + ' ' + hideGap);
+            el.setAttribute('stroke-dashoffset', recessStart > 0 ? (-recessStart).toFixed(3) : '0');
+          } else {
+            var pat = rawDash.split(/[\s,]+/).map(parseFloat).filter(function(v) { return isFinite(v) && v >= 0; });
+            if (pat.length === 0 || pat.every(function(v) { return v === 0; })) {
+              el.setAttribute('stroke-dasharray', (visibleEnd - recessStart).toFixed(3) + ' ' + hideGap);
+              el.setAttribute('stroke-dashoffset', recessStart > 0 ? (-recessStart).toFixed(3) : '0');
+            } else {
+              if (pat.length % 2 === 1) pat = pat.concat(pat);
+              var segs = [];
+              var pos = 0;
+              var pi = 0;
+              var isDash = true;
+              if (recessStart > 0) {
+                segs.push('0', recessStart.toFixed(3));
+              }
+              while (pos < visibleEnd - 0.01 && segs.length < 2000) {
+                var step = pat[pi % pat.length];
+                pi++;
+                var nextPos = pos + step;
+                if (nextPos <= recessStart) {
+                  pos = nextPos;
+                  isDash = !isDash;
+                  continue;
+                }
+                var a = Math.max(pos, recessStart);
+                var b = Math.min(nextPos, visibleEnd);
+                var segLen = b - a;
+                if (segLen > 0) {
+                  if (isDash) {
+                    segs.push(segLen.toFixed(3));
+                  } else {
+                    if (segs.length % 2 === 0) segs.push('0');
+                    segs.push(segLen.toFixed(3));
+                  }
+                }
+                pos = nextPos;
+                isDash = !isDash;
+              }
+              if (segs.length % 2 === 1) segs.push(hideGap);
+              else segs.push('0', hideGap);
+              el.setAttribute('stroke-dasharray', segs.join(' '));
+              el.setAttribute('stroke-dashoffset', '0');
+            }
+          }
+        }
+        window.__arrowsFixed += 1;
+      } catch (err) {
+        window.__katexErrors.push('Arrow fix: ' + err.message);
+      }
+    });
+  })();
+
   var layer = document.getElementById('katex-layer');
   if (!layer || typeof katex === 'undefined') {
     window.__katexErrors.push('KaTeX runtime not loaded');
@@ -318,6 +545,7 @@ def _export_svgs_with_page(
     merged = fitz.open()
     katex_blocks_total = 0
     sup_sub_total = 0
+    arrows_fixed_total = 0
 
     for name, inlined in svg_items:
         sup_sub_total += inlined.count("baseline-shift=")
@@ -334,6 +562,7 @@ def _export_svgs_with_page(
             raise RuntimeError(f"KaTeX render error on {name}: {errs}")
         n_k = page.evaluate("() => document.querySelectorAll('#katex-layer .katex').length")
         katex_blocks_total += n_k
+        arrows_fixed_total += page.evaluate("() => window.__arrowsFixed || 0")
         pdf_bytes = page.pdf(
             width="13.333333in",
             height="7.5in",
@@ -355,6 +584,8 @@ def _export_svgs_with_page(
     print(f"[OK] Exported PDF: {out_pdf}")
     print(f"     Pages: {page_count}, Rect: {rect.width:.1f} x {rect.height:.1f} pt, Size: {size_mb:.2f} MB")
     extra = f", Sup/sub spans: {sup_sub_total}" if sup_sub_total else ""
+    if arrows_fixed_total:
+        extra += f", Arrows fixed: {arrows_fixed_total}"
     print(f"     Icons expanded: {icons_expanded_total}, KaTeX formulas rendered: {katex_blocks_total}{extra}")
     print(f"     Selectable text chars (first 3 pages): {len(sample_text)}")
     if page_count != len(svg_items):

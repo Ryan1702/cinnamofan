@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">速查卡片</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> 3 / 4</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">半平面交</tspan><tspan fill="#1B3550" font-weight="bold"> HPI </tspan><tspan fill="#1B3550" font-weight="bold">三阶段口诀</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 69 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">41 / 49</tspan></tspan></text>
+  </g>
+  <g id="s41-cards" data-pptx-bounds="64 152 1152 418">
+    <rect x="64" y="152" width="368" height="418" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="336" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="182.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="190.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">排序与去重</tspan></tspan></text>
+    <text x="86" y="253.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="86" dy="0"><tspan fill="#1B3550" font-weight="bold">极角排序</tspan><tspan fill="#1B3550" font-weight="bold"> atan2(v.y, v.x)</tspan></tspan><tspan x="86" dy="30.26" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550" font-weight="bold">同角</tspan><tspan fill="#1B3550" font-weight="bold"> cross(b.v, a.p-b.p)&gt;0</tspan></tspan><tspan x="86" dy="30.26" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550" font-weight="bold">保证最靠左排最前</tspan></tspan><tspan x="86" dy="30.26" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550" font-weight="bold">每个极角只留第</tspan><tspan fill="#1B3550" font-weight="bold"> 1 </tspan><tspan fill="#1B3550" font-weight="bold">条！</tspan></tspan></text>
+    <rect x="86" y="514" width="324" height="34" rx="17" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="248" y="536.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="248" dy="0"><tspan fill="#2563EB" font-weight="bold">先尾后头再闭环！</tspan></tspan></text>
+    <rect x="456" y="152" width="368" height="418" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="472" y="152" width="336" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="492.5" cy="182.5" r="16.5" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="492.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="492.5" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">2</tspan></tspan></text>
+    <text x="523" y="190.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="523" dy="0"><tspan fill="#1B3550" font-weight="bold">双端队列增量</tspan></tspan></text>
+    <text x="478" y="253.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="478" dy="0"><tspan fill="#1B3550" font-weight="bold">1. while !onLeft(L, p.back)</tspan></tspan><tspan x="478" dy="30.26" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550" font-weight="bold">弹队尾</tspan><tspan fill="#1B3550" font-weight="bold"> p, q</tspan></tspan><tspan x="478" dy="30.26" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550" font-weight="bold">2. while !onLeft(L, p.front)</tspan></tspan><tspan x="478" dy="30.26" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550" font-weight="bold">弹队头</tspan><tspan fill="#1B3550" font-weight="bold"> p, q</tspan></tspan><tspan x="478" dy="30.26" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550" font-weight="bold">3. </tspan><tspan fill="#1B3550" font-weight="bold">反向平行判空，入队算交</tspan></tspan></text>
+    <rect x="478" y="514" width="324" height="34" rx="17" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="640" y="536.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#6D28D9" font-weight="bold">先尾后头再闭环！</tspan></tspan></text>
+    <rect x="848" y="152" width="368" height="418" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="864" y="152" width="336" height="4" rx="2" fill="#F59E0B" stroke="none" />
+    <circle cx="884.5" cy="182.5" r="16.5" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
+    <text x="884.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="884.5" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">3</tspan></tspan></text>
+    <text x="915" y="190.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="915" dy="0"><tspan fill="#1B3550" font-weight="bold">闭环与求面积</tspan></tspan></text>
+    <text x="870" y="253.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="870" dy="0"><tspan fill="#1B3550" font-weight="bold">while !onLeft(q.front, p.back)</tspan></tspan><tspan x="870" dy="30.26" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550" font-weight="bold">弹队尾</tspan><tspan fill="#1B3550" font-weight="bold"> p, q</tspan></tspan><tspan x="870" dy="30.26" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550" font-weight="bold">if q.size() &lt;= 2 </tspan><tspan fill="#1B3550" font-weight="bold">返空</tspan></tspan><tspan x="870" dy="30.26" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550" font-weight="bold">补</tspan><tspan fill="#1B3550" font-weight="bold"> inter(q.back, q.front)</tspan></tspan></text>
+    <rect x="870" y="514" width="324" height="34" rx="17" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.2" />
+    <text x="1032" y="536.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1032" dy="0"><tspan fill="#B45309" font-weight="bold">先尾后头再闭环！</tspan></tspan></text>
+  </g>
+  <g id="s41-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="627.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">遇到无界半平面交，记得提前塞入</tspan><tspan fill="#6D28D9" font-weight="bold"> 4 </tspan><tspan fill="#6D28D9" font-weight="bold">条超大包围盒边！</tspan></tspan></text>
+  </g>
+</svg>

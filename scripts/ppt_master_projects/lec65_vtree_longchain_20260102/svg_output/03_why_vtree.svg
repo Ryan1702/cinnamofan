@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">01 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">虚树</tspan><tspan fill="#2563EB" font-weight="bold"> Virtual Tree</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">多组询问痛点：每次只问几个点，却要</tspan><tspan fill="#1B3550" font-weight="bold"> DFS </tspan><tspan fill="#1B3550" font-weight="bold">整棵十万点树？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 65 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">03 / 47</tspan></tspan></text>
+  </g>
+  <g id="s3-cards" data-pptx-bounds="64 154 1152 418">
+    <rect x="64" y="154" width="560" height="416" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="154" width="528" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <circle cx="100.5" cy="184.5" r="16.5" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="100.5" y="190.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="192.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">暴力重跑树形</tspan><tspan fill="#1B3550" font-weight="bold"> DP</tspan><tspan fill="#1B3550" font-weight="bold">：</tspan><tspan fill="#1B3550" font-weight="bold">O(q * n) </tspan><tspan fill="#1B3550" font-weight="bold">直接</tspan><tspan fill="#1B3550" font-weight="bold"> TLE</tspan></tspan></text>
+    <text x="92" y="244.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.1" y="244.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.1" dy="0"><tspan fill="#1B3550">树有</tspan><tspan fill="#1B3550"> n = 250,000 </tspan><tspan fill="#1B3550">个点，共</tspan><tspan fill="#1B3550"> q = 50,000 </tspan><tspan fill="#1B3550">组询问。</tspan></tspan></text>
+    <text x="92" y="282.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.1" y="282.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.1" dy="0"><tspan fill="#1B3550">每次询问仅给</tspan><tspan fill="#1B3550"> k </tspan><tspan fill="#1B3550">个关键点（但保证</tspan><tspan fill="#1B3550"> sum k &lt;= 5e5</tspan><tspan fill="#1B3550">！）。</tspan></tspan></text>
+    <text x="92" y="321.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.1" y="321.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.1" dy="0"><tspan fill="#1B3550">若每次全树</tspan><tspan fill="#1B3550"> DFS </tspan><tspan fill="#1B3550">一遍，总计</tspan><tspan fill="#1B3550"> 1.25e10 </tspan><tspan fill="#1B3550">直接爆炸。</tspan></tspan></text>
+    <text x="92" y="359.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.1" y="359.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.1" dy="0"><tspan fill="#1B3550">绝大部分节点既不是关键点，也不是关键点的分叉口！</tspan></tspan></text>
+    <rect x="148" y="492" width="392" height="40" rx="20" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="344" y="518.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#BE2E6B" font-weight="bold">空走廊浪费了</tspan><tspan fill="#BE2E6B" font-weight="bold"> 99.9% </tspan><tspan fill="#BE2E6B" font-weight="bold">的时间</tspan><tspan fill="#BE2E6B" font-weight="bold">!</tspan></tspan></text>
+    <rect x="644" y="154" width="572" height="416" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="660" y="154" width="540" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="680.5" cy="184.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="680.5" y="190.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="680.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <text x="711" y="192.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="711" dy="0"><tspan fill="#1B3550" font-weight="bold">虚树破局：把空走廊全部折叠起来</tspan></tspan></text>
+    <text x="672" y="244.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="689.1" y="244.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="689.1" dy="0"><tspan fill="#1B3550">只保留</tspan><tspan fill="#1B3550"> 3 </tspan><tspan fill="#1B3550">类点：根</tspan><tspan fill="#1B3550"> 1 + </tspan><tspan fill="#1B3550">关键点</tspan><tspan fill="#1B3550"> + </tspan><tspan fill="#1B3550">两两</tspan><tspan fill="#1B3550"> LCA</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="672" y="282.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="689.1" y="282.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="689.1" dy="0"><tspan fill="#1B3550">虚树点数严格</tspan><tspan fill="#1B3550"> &lt;= 2k - 1</tspan><tspan fill="#1B3550">（极小浓缩版！）。</tspan></tspan></text>
+    <text x="672" y="321.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="689.1" y="321.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="689.1" dy="0"><tspan fill="#1B3550">在虚树上跑</tspan><tspan fill="#1B3550"> DP </tspan><tspan fill="#1B3550">仅耗时</tspan><tspan fill="#1B3550"> O(k)</tspan><tspan fill="#1B3550">，而非</tspan><tspan fill="#1B3550"> O(n)</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="672" y="359.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="689.1" y="359.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="689.1" dy="0"><tspan fill="#1B3550">总复杂度</tspan><tspan fill="#1B3550"> O((sum k) * log n)</tspan><tspan fill="#1B3550">，轻松跑进</tspan><tspan fill="#1B3550"> 1 </tspan><tspan fill="#1B3550">秒！</tspan></tspan></text>
+    <rect x="740" y="492" width="380" height="40" rx="20" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="930" y="518" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="930" dy="0"><tspan fill="#047857" font-weight="bold">看到“保证</tspan><tspan fill="#047857" font-weight="bold"> sum k &lt;= 5e5</tspan><tspan fill="#047857" font-weight="bold">”必想虚树</tspan><tspan fill="#047857" font-weight="bold">!</tspan></tspan></text>
+  </g>
+  <g id="s3-call" data-pptx-bounds="64 598 1152 54">
+    <rect x="64" y="598" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="631.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">黄金识别信号：只要题面出现「多组询问</tspan><tspan fill="#047857" font-weight="bold"> + </tspan><tspan fill="#047857" font-weight="bold">关键点集合</tspan><tspan fill="#047857" font-weight="bold"> + sum k &lt;= 10</tspan><tspan fill="#047857" font-weight="bold" baseline-shift="super">6</tspan><tspan fill="#047857" font-weight="bold">」，第一反应就是虚树！</tspan></tspan></text>
+  </g>
+</svg>

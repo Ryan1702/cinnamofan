@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">02 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">母题一</tspan><tspan fill="#2563EB" font-weight="bold"> P2261</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">高频爆零坑：为什么必须截断</tspan><tspan fill="#1B3550" font-weight="bold"> lim = min(n, k)</tspan><tspan fill="#1B3550" font-weight="bold">？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 61 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">10 / 46</tspan></tspan></text>
+  </g>
+  <g id="s10-cards" data-pptx-bounds="64 154 1152 418">
+    <rect x="64" y="154" width="560" height="416" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="154" width="528" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <circle cx="100.5" cy="184.5" r="16.5" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="100.5" y="190.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="185.85" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="473"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">不截断的后果：直接</tspan><tspan fill="#1B3550" font-weight="bold"> Floating Point</tspan></tspan><tspan x="131" dy="21" data-paragraph-join-space="1"><tspan fill="#1B3550" font-weight="bold">Exception</tspan></tspan></text>
+    <text x="92" y="240.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.6" y="240.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.6" dy="0"><tspan fill="#1B3550">假设</tspan><tspan fill="#1B3550"> n = 10, k = 5</tspan><tspan fill="#1B3550">，当</tspan><tspan fill="#1B3550"> l = 6 </tspan><tspan fill="#1B3550">时：</tspan></tspan></text>
+    <text x="92" y="279.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.6" y="279.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.6" dy="0"><tspan fill="#1B3550">商</tspan><tspan fill="#1B3550"> q = k / l = 5 / 6 = 0</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="92" y="319.125" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.6" y="319.125" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.6" dy="0"><tspan fill="#1B3550">下一步计算</tspan><tspan fill="#1B3550"> r = k / q </tspan><tspan fill="#1B3550">时触发除以</tspan><tspan fill="#1B3550"> 0</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <text x="92" y="358.325" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.6" y="358.325" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.6" dy="0"><tspan fill="#1B3550">OJ </tspan><tspan fill="#1B3550">评测机立刻返回</tspan><tspan fill="#1B3550"> RE (SIGFPE)</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <rect x="168" y="496" width="352" height="42" rx="21" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="344" y="523.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#BE2E6B" font-weight="bold">q == 0 -&gt; r = k / 0 (RE!)</tspan></tspan></text>
+    <rect x="644" y="154" width="572" height="416" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="660" y="154" width="540" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="680.5" cy="184.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="680.5" y="190.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="680.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <text x="711" y="192.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="711" dy="0"><tspan fill="#1B3550" font-weight="bold">正确写法：双保险截断</tspan></tspan></text>
+    <text x="672" y="240.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="689.6" y="240.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="689.6" dy="0"><tspan fill="#1B3550">外层上界：</tspan><tspan fill="#1B3550">lim = min(n, k)</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="672" y="279.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="689.6" y="279.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="689.6" dy="0"><tspan fill="#1B3550">i &gt; k </tspan><tspan fill="#1B3550">的所有项商都是</tspan><tspan fill="#1B3550"> 0</tspan><tspan fill="#1B3550">，减</tspan><tspan fill="#1B3550"> 0 </tspan><tspan fill="#1B3550">对答案无影响。</tspan></tspan></text>
+    <text x="672" y="319.125" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="689.6" y="319.125" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="689.6" dy="0"><tspan fill="#1B3550">块内右端：</tspan><tspan fill="#1B3550">r = min(lim, k / q)</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="672" y="358.325" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="689.6" y="358.325" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="689.6" dy="0"><tspan fill="#1B3550">防止</tspan><tspan fill="#1B3550"> n &lt; k </tspan><tspan fill="#1B3550">时最后一段</tspan><tspan fill="#1B3550"> r </tspan><tspan fill="#1B3550">跑出</tspan><tspan fill="#1B3550"> n </tspan><tspan fill="#1B3550">之外！</tspan></tspan></text>
+    <rect x="742" y="496" width="376" height="42" rx="21" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="930" y="523.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="930" dy="0"><tspan fill="#047857" font-weight="bold">r = min(lim, k / (k / l))</tspan></tspan></text>
+  </g>
+  <g id="s10-call" data-pptx-bounds="64 596 1152 56">
+    <rect x="64" y="596" width="1152" height="56" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.3" />
+    <rect x="64" y="604" width="5" height="40" rx="2.5" fill="#F59E0B" stroke="none" />
+    <text x="642" y="630.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#B45309" font-weight="bold">另一隐患：若</tspan><tspan fill="#B45309" font-weight="bold"> n, k = 10</tspan><tspan fill="#B45309" font-weight="bold" baseline-shift="super">9</tspan><tspan fill="#B45309" font-weight="bold">，</tspan><tspan fill="#B45309" font-weight="bold">(l + r) * len </tspan><tspan fill="#B45309" font-weight="bold">在</tspan><tspan fill="#B45309" font-weight="bold"> long long </tspan><tspan fill="#B45309" font-weight="bold">下最大约</tspan><tspan fill="#B45309" font-weight="bold"> 10</tspan><tspan fill="#B45309" font-weight="bold" baseline-shift="super">18</tspan><tspan fill="#B45309" font-weight="bold">，恰好安全不溢出！</tspan></tspan></text>
+  </g>
+</svg>

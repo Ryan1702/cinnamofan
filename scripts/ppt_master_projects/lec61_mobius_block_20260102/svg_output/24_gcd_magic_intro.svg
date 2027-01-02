@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">06 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">莫比乌斯反演</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">万能钥匙：如何把难缠的</tspan><tspan fill="#1B3550" font-weight="bold"> [gcd(i, j) = 1] </tspan><tspan fill="#1B3550" font-weight="bold">彻底拆解？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 61 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">24 / 46</tspan></tspan></text>
+  </g>
+  <g id="s24-vis" data-pptx-bounds="64 152 1152 422">
+    <rect x="64" y="152" width="1152" height="422" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="1120" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <rect x="112" y="234" width="286" height="108" rx="14" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="255" y="278.925" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="255" dy="0"><tspan fill="#BE2E6B" font-weight="bold">原始难题</tspan></tspan></text>
+    <text x="255" y="315.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="255" dy="0"><tspan fill="#526A85">i </tspan><tspan fill="#526A85">与</tspan><tspan fill="#526A85"> j </tspan><tspan fill="#526A85">强耦合，无法拆开</tspan></tspan></text>
+    <line x1="404" y1="288" x2="492" y2="288" fill="none" stroke="#4A90E2" stroke-width="3" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="406" y="236" width="84" height="30" rx="15" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="448" y="256.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="448" dy="0"><tspan fill="#2563EB" font-weight="bold">代入</tspan><tspan fill="#2563EB" font-weight="bold"> mu</tspan></tspan></text>
+    <rect x="498" y="234" width="286" height="108" rx="14" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="641" y="278.925" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="641" dy="0"><tspan fill="#6D28D9" font-weight="bold">拆成倍数条件</tspan></tspan></text>
+    <text x="641" y="315.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="641" dy="0"><tspan fill="#526A85">d|gcd </tspan><tspan fill="#526A85">等价于</tspan><tspan fill="#526A85"> d|i </tspan><tspan fill="#526A85">且</tspan><tspan fill="#526A85"> d|j</tspan></tspan></text>
+    <line x1="790" y1="288" x2="878" y2="288" fill="none" stroke="#10B981" stroke-width="3" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <rect x="792" y="236" width="84" height="30" rx="15" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="834" y="256.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="834" dy="0"><tspan fill="#047857" font-weight="bold">换序</tspan><tspan fill="#047857" font-weight="bold">!</tspan></tspan></text>
+    <rect x="884" y="234" width="286" height="108" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="1027" y="278.925" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1027" dy="0"><tspan fill="#047857" font-weight="bold">完全独立</tspan><tspan fill="#047857" font-weight="bold">!</tspan></tspan></text>
+    <text x="1027" y="315.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1027" dy="0"><tspan fill="#526A85">左右独立</tspan><tspan fill="#526A85">: (n/d) * (m/d)</tspan></tspan></text>
+    <rect x="112" y="396" width="1058" height="134" rx="14" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.4" />
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="136 420 1010 86" data-pptx-x="136" data-pptx-y="420" data-pptx-width="1010" data-pptx-height="86" id="s24-f1">
+    <metadata type="application/json">{"latex":"\\big[\\gcd(i, j) = 1\\big] = \\sum_{d \\mid \\gcd(i, j)} \\mu(d) = \\sum_{d \\mid i,\\; d \\mid j} \\mu(d)","display":"block","font_size":19.5,"color":"#2563EB","align":"center"}</metadata>
+    <text x="641" y="467.875" font-size="19.5" text-anchor="middle" fill="#2563EB">[gcd(i,j)=1]=∑_(d∣gcd(i,j))μ(d)=∑_(d∣i, d∣j)μ(d)</text>
+  </g>
+  <g id="s24-call" data-pptx-bounds="64 598 1152 56">
+    <rect x="64" y="598" width="1152" height="56" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="40" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="632.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">记住这三步变形：代入</tspan><tspan fill="#047857" font-weight="bold"> mu </tspan><tspan fill="#047857" font-weight="bold">恒等式</tspan><tspan fill="#047857" font-weight="bold"> -&gt; </tspan><tspan fill="#047857" font-weight="bold">交换求和顺序</tspan><tspan fill="#047857" font-weight="bold"> -&gt; </tspan><tspan fill="#047857" font-weight="bold">用整除分块收割！</tspan></tspan></text>
+  </g>
+</svg>

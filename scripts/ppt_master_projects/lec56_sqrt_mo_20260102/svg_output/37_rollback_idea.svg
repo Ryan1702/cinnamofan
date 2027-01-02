@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#F59E0B" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#E86CA0" />
+    </marker>
+    <marker id="marker-3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">04 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">回滚莫队</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">不删除莫队：右端点只增不删，左端点临时扩完回滚！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 56 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">37 / 49</tspan></tspan></text>
+  </g>
+  <g id="s37-diag" data-pptx-bounds="64 154 1152 260">
+    <rect x="64" y="154" width="1152" height="260" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="154" width="1120" height="4" rx="2" fill="#F59E0B" stroke="none" />
+    <text x="92" y="190.575" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan fill="#1B3550" font-weight="bold">处理左端点同属第</tspan><tspan fill="#1B3550" font-weight="bold"> k </tspan><tspan fill="#1B3550" font-weight="bold">块（右边界</tspan><tspan fill="#1B3550" font-weight="bold"> br</tspan><tspan fill="#1B3550" font-weight="bold">）的所有询问（已按</tspan><tspan fill="#1B3550" font-weight="bold"> r </tspan><tspan fill="#1B3550" font-weight="bold">升序）</tspan></tspan></text>
+    <rect x="120" y="232" width="340" height="62" rx="10" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="290" y="265.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="290" dy="0"><tspan fill="#B45309" font-weight="bold">第</tspan><tspan fill="#B45309" font-weight="bold"> k </tspan><tspan fill="#B45309" font-weight="bold">块</tspan><tspan fill="#B45309" font-weight="bold"> [bl, br]</tspan></tspan></text>
+    <rect x="468" y="232" width="620" height="62" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="778" y="265.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="778" dy="0"><tspan fill="#047857" font-weight="bold">右侧区域</tspan><tspan fill="#047857" font-weight="bold"> [br + 1, r]</tspan><tspan fill="#047857" font-weight="bold">（单调右扩，绝不删除）</tspan></tspan></text>
+    <line x1="456" y1="326" x2="236" y2="326" fill="none" stroke="#F59E0B" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="252" y="340" width="200" height="28" rx="14" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.2" />
+    <text x="352" y="359.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="352" dy="0"><tspan fill="#B45309" font-weight="bold">① </tspan><tspan fill="#B45309" font-weight="bold">临时向左扩到</tspan><tspan fill="#B45309" font-weight="bold"> ql</tspan></tspan></text>
+    <path fill="none" stroke="#E86CA0" stroke-width="2.4" stroke-dasharray="5 4" marker-end="url(#marker-2)" d="M 236 312 Q 346 284 456 312" />
+    <rect x="252" y="374" width="200" height="28" rx="14" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="352" y="393.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="352" dy="0"><tspan fill="#BE2E6B" font-weight="bold">③ </tspan><tspan fill="#BE2E6B" font-weight="bold">回滚到</tspan><tspan fill="#BE2E6B" font-weight="bold"> br </tspan><tspan fill="#BE2E6B" font-weight="bold">快照</tspan></tspan></text>
+    <line x1="476" y1="326" x2="980" y2="326" fill="none" stroke="#10B981" stroke-width="3" stroke-opacity="1" marker-end="url(#marker-3)" />
+    <rect x="600" y="344" width="260" height="30" rx="15" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="730" y="364.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="730" dy="0"><tspan fill="#047857" font-weight="bold">② r </tspan><tspan fill="#047857" font-weight="bold">持续右移，保存</tspan><tspan fill="#047857" font-weight="bold"> save = cur</tspan></tspan></text>
+  </g>
+  <g id="s37-3" data-pptx-bounds="64 434 1152 146">
+    <rect x="64" y="434" width="368" height="146" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="434" width="336" height="4" rx="2" fill="#64748B" stroke="none" />
+    <circle cx="100.5" cy="464.5" r="16.5" fill="#F1F5F9" stroke="#64748B" stroke-width="1.8" />
+    <text x="100.5" y="470.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="471.625" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">同块查询</tspan></tspan></text>
+    <text x="86" y="503.025" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="86" dy="0"><tspan fill="#1B3550">ql, qr </tspan><tspan fill="#1B3550">同在第</tspan><tspan fill="#1B3550"> k </tspan><tspan fill="#1B3550">块</tspan></tspan><tspan x="86" dy="22.77" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">直接</tspan><tspan fill="#1B3550"> O(B) </tspan><tspan fill="#1B3550">暴力求解后清空</tspan></tspan></text>
+    <rect x="456" y="434" width="368" height="146" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="472" y="434" width="336" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="492.5" cy="464.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="492.5" y="470.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="492.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <text x="523" y="471.625" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="523" dy="0"><tspan fill="#1B3550" font-weight="bold">右端点持久推进</tspan></tspan></text>
+    <text x="478" y="503.025" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="478" dy="0"><tspan fill="#1B3550">因为</tspan><tspan fill="#1B3550"> r </tspan><tspan fill="#1B3550">升序，右侧只加不删</tspan></tspan><tspan x="478" dy="22.77" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">每次增量永久留在</tspan><tspan fill="#1B3550"> mn/mx </tspan><tspan fill="#1B3550">中</tspan></tspan></text>
+    <rect x="848" y="434" width="368" height="146" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="864" y="434" width="336" height="4" rx="2" fill="#F59E0B" stroke="none" />
+    <circle cx="884.5" cy="464.5" r="16.5" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
+    <text x="884.5" y="470.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="884.5" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">3</tspan></tspan></text>
+    <text x="915" y="471.625" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="915" dy="0"><tspan fill="#1B3550" font-weight="bold">左端点即用即撤</tspan></tspan></text>
+    <text x="870" y="503.025" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="870" dy="0"><tspan fill="#1B3550">用</tspan><tspan fill="#1B3550"> tmpMx </tspan><tspan fill="#1B3550">临时记左段最远位置</tspan></tspan><tspan x="870" dy="22.77" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">答完立刻清</tspan><tspan fill="#1B3550"> tmpMx</tspan><tspan fill="#1B3550">，恢复</tspan><tspan fill="#1B3550"> save</tspan></tspan></text>
+  </g>
+  <g id="s37-call" data-pptx-bounds="64 600 1152 54">
+    <rect x="64" y="600" width="1152" height="54" rx="12" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.3" />
+    <rect x="64" y="608" width="5" height="38" rx="2.5" fill="#E86CA0" stroke="none" />
+    <text x="642" y="633.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#BE2E6B" font-weight="bold">回滚莫队禁止使用奇偶排序！同一块内必须保证</tspan><tspan fill="#BE2E6B" font-weight="bold"> r </tspan><tspan fill="#BE2E6B" font-weight="bold">严格升序！</tspan></tspan></text>
+  </g>
+</svg>

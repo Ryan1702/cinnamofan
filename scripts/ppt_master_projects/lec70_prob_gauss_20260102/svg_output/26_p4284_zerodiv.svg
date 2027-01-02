@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">致命边界</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">除零保护</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">如果某个儿子</tspan><tspan fill="#1B3550" font-weight="bold"> v </tspan><tspan fill="#1B3550" font-weight="bold">的贡献因子</tspan><tspan fill="#1B3550" font-weight="bold"> child == 0 </tspan><tspan fill="#1B3550" font-weight="bold">怎么办？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 70 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">26 / 46</tspan></tspan></text>
+  </g>
+  <g id="s26-l" data-pptx-bounds="64 152 560 418">
+    <rect x="64" y="152" width="560" height="418" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="528" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <circle cx="100.5" cy="182.5" r="16.5" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="100.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">!</tspan></tspan></text>
+    <text x="131" y="190.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">什么时候会发生</tspan><tspan fill="#1B3550" font-weight="bold"> child == 0</tspan><tspan fill="#1B3550" font-weight="bold">？</tspan></tspan></text>
+    <text x="88" y="233.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="233.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">child = 1 - w + w * down[v]</tspan></tspan></text>
+    <text x="88" y="272.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="272.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">当导线</tspan><tspan fill="#1B3550"> 100% </tspan><tspan fill="#1B3550">导电</tspan><tspan fill="#1B3550"> (w = 1) </tspan><tspan fill="#1B3550">且</tspan><tspan fill="#1B3550"> v 100% </tspan><tspan fill="#1B3550">有电</tspan><tspan fill="#1B3550"> (down[v] = 0)</tspan></tspan></text>
+    <text x="88" y="311.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="311.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">此时</tspan><tspan fill="#1B3550"> child </tspan><tspan fill="#1B3550">严格等于</tspan><tspan fill="#1B3550"> 0</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <text x="88" y="350.275" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="350.275" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">直接做</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">selfOff / child</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">会算出</tspan><tspan fill="#1B3550"> 0 / 0 = NaN </tspan><tspan fill="#1B3550">炸全题！</tspan></tspan></text>
+    <rect x="88" y="514" width="512" height="34" rx="17" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="344" y="536.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#BE2E6B" font-weight="bold">NaN </tspan><tspan fill="#BE2E6B" font-weight="bold">一旦出现，最终答案直接打印</tspan><tspan fill="#BE2E6B" font-weight="bold"> nan 0 </tspan><tspan fill="#BE2E6B" font-weight="bold">分！</tspan></tspan></text>
+  </g>
+  <g id="s26-r" data-pptx-bounds="648 152 568 418">
+    <rect x="648" y="152" width="568" height="418" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="664" y="152" width="536" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="684.5" cy="182.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="684.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="684.5" dy="0"><tspan fill="#047857" font-weight="bold">对</tspan></tspan></text>
+    <text x="715" y="190.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="715" dy="0"><tspan fill="#1B3550" font-weight="bold">物理直觉</tspan><tspan fill="#1B3550" font-weight="bold"> + </tspan><tspan fill="#1B3550" font-weight="bold">零误差特判</tspan></tspan></text>
+    <text x="672" y="233.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="688.6" y="233.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.6" dy="0"><tspan fill="#1B3550">child == 0 </tspan><tspan fill="#1B3550">意味着儿子</tspan><tspan fill="#1B3550"> v </tspan><tspan fill="#1B3550" font-weight="bold">本来就</tspan><tspan fill="#1B3550" font-weight="bold"> 100% </tspan><tspan fill="#1B3550" font-weight="bold">通电</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <text x="672" y="272.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="688.6" y="272.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.6" dy="0"><tspan fill="#1B3550">那么无论父亲</tspan><tspan fill="#1B3550"> u </tspan><tspan fill="#1B3550">是否通电，</tspan><tspan fill="#1B3550">v </tspan><tspan fill="#1B3550">的总概率早就是</tspan><tspan fill="#1B3550"> 1</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <text x="672" y="311.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="688.6" y="311.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.6" dy="0"><tspan fill="#1B3550">所以</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">if (child &lt; Eps) up[v] = 1.0;</tspan><tspan fill="#1B3550">（任意值皆可）</tspan></tspan></text>
+    <text x="672" y="350.275" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="688.6" y="350.275" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.6" dy="0"><tspan fill="#1B3550">最终</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">down[v] * up[v] = 0 * 1 = 0</tspan><tspan fill="#1B3550">，</tspan><tspan fill="#1B3550">1 - 0 = 1.0 </tspan><tspan fill="#1B3550">精确！</tspan></tspan></text>
+    <rect x="672" y="514" width="520" height="34" rx="17" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="932" y="536.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="932" dy="0"><tspan fill="#047857" font-weight="bold">也可以用前后缀积避免除法，但特判更短更稳！</tspan></tspan></text>
+  </g>
+  <g id="s26-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="627.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">写完</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#047857" font-size="17.5" font-weight="bold">p4284_charger.cpp</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">必测样例：边权</tspan><tspan fill="#047857" font-weight="bold"> 100%</tspan><tspan fill="#047857" font-weight="bold">，某点自电</tspan><tspan fill="#047857" font-weight="bold"> 100%</tspan><tspan fill="#047857" font-weight="bold">（就是我们刚才验过的样本）！</tspan></tspan></text>
+  </g>
+</svg>

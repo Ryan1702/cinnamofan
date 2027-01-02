@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">面积计算</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">鞋带公式</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">凹凸多边形通用：累加叉积，绝对值除</tspan><tspan fill="#1B3550" font-weight="bold"> 2 </tspan><tspan fill="#1B3550" font-weight="bold">即面积</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 68 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">24 / 44</tspan></tspan></text>
+  </g>
+  <g id="s24-fbg" data-pptx-bounds="64 152 1152 120">
+    <rect x="64" y="152" width="1152" height="120" rx="16" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.4" />
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="88 166 1104 92" data-pptx-x="88" data-pptx-y="166" data-pptx-width="1104" data-pptx-height="92" id="s24-f1">
+    <metadata type="application/json">{"latex":"2S = \\left| \\sum_{i=0}^{n-1} P_{i} \\times P_{(i+1) \\bmod n} \\right|","display":"block","font_size":22.0,"color":"#1B3550","align":"center"}</metadata>
+    <text x="640" y="217.5" font-size="22" text-anchor="middle" fill="#1B3550">2S=|∑_(i=0)^(n−1)P_(i)×P_((i+1)mod n)|</text>
+  </g>
+  <g id="s24-cards" data-pptx-bounds="64 296 1152 276">
+    <rect x="64" y="296" width="368" height="276" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="296" width="336" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="326.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="332.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="334.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">正负三角形抵消</tspan></tspan></text>
+    <text x="86" y="379.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="324"><tspan x="86" dy="0"><tspan fill="#1B3550">把原点</tspan><tspan fill="#1B3550"> O </tspan><tspan fill="#1B3550">和每条有向边连成三角形</tspan></tspan><tspan x="86" dy="25.375" data-paragraph-join-space="1"><tspan fill="#1B3550">OP</tspan><tspan fill="#1B3550" baseline-shift="sub">i</tspan><tspan fill="#1B3550">P</tspan><tspan fill="#1B3550" baseline-shift="sub">i+1</tspan><tspan fill="#1B3550">。逆时针扫过加面积，顺时针</tspan></tspan><tspan x="86" dy="25.375" data-paragraph-join-space="0"><tspan fill="#1B3550">扫过减面积，外部空白完美抵消！</tspan></tspan></text>
+    <rect x="86" y="520" width="324" height="30" rx="15" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="248" y="540.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="248" dy="0"><tspan fill="#2563EB" font-weight="bold">鞋带公式特性</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> 1/3</tspan></tspan></text>
+    <rect x="456" y="296" width="368" height="276" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="472" y="296" width="336" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="492.5" cy="326.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="492.5" y="332.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="492.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <text x="523" y="334.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="523" dy="0"><tspan fill="#1B3550" font-weight="bold">整数面积必为半整数</tspan></tspan></text>
+    <text x="478" y="379.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="324"><tspan x="478" dy="0"><tspan fill="#1B3550">整点多边形的</tspan><tspan fill="#1B3550"> 2 </tspan><tspan fill="#1B3550">倍面积</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">area2</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">永远是精</tspan></tspan><tspan x="478" dy="25.375" data-paragraph-join-space="0"><tspan fill="#1B3550">确整数！因此最终面积小数部分只能</tspan></tspan><tspan x="478" dy="25.375" data-paragraph-join-space="0"><tspan fill="#1B3550">是</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">.0</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">或</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">.5</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <rect x="478" y="520" width="324" height="30" rx="15" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="640" y="540.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#047857" font-weight="bold">鞋带公式特性</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">·</tspan><tspan fill="#047857" font-weight="bold"> 2/3</tspan></tspan></text>
+    <rect x="848" y="296" width="368" height="276" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="864" y="296" width="336" height="4" rx="2" fill="#F59E0B" stroke="none" />
+    <circle cx="884.5" cy="326.5" r="16.5" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
+    <text x="884.5" y="332.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="884.5" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">3</tspan></tspan></text>
+    <text x="915" y="334.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="915" dy="0"><tspan fill="#1B3550" font-weight="bold">原点位置任意选</tspan></tspan></text>
+    <text x="870" y="379.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="324"><tspan x="870" dy="0"><tspan fill="#1B3550">无需把原点放在多边形内部——即便</tspan></tspan><tspan x="870" dy="25.375" data-paragraph-join-space="0"><tspan fill="#1B3550">多边形远离原点，正负抵消依然分</tspan></tspan><tspan x="870" dy="25.375" data-paragraph-join-space="0"><tspan fill="#1B3550">毫不差。</tspan></tspan></text>
+    <rect x="870" y="520" width="324" height="30" rx="15" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.2" />
+    <text x="1032" y="540.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1032" dy="0"><tspan fill="#B45309" font-weight="bold">鞋带公式特性</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan fill="#B45309" font-weight="bold">·</tspan><tspan fill="#B45309" font-weight="bold"> 3/3</tspan></tspan></text>
+  </g>
+  <g id="s24-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="627.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">工程建议：如果只比较两个多边形面积谁大谁小，直接比</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#6D28D9" font-size="17.5" font-weight="bold">area2</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">整数值，永不除以</tspan><tspan fill="#6D28D9" font-weight="bold"> 2</tspan><tspan fill="#6D28D9" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

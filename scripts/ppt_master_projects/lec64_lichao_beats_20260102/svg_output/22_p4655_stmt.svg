@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">05 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">母题三</tspan><tspan fill="#2563EB" font-weight="bold"> P4655</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">洛谷</tspan><tspan fill="#1B3550" font-weight="bold"> P4655</tspan><tspan fill="#1B3550" font-weight="bold">《</tspan><tspan fill="#1B3550" font-weight="bold">Building Bridges</tspan><tspan fill="#1B3550" font-weight="bold">》：李超树秒杀无序斜率优化</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 64 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">22 / 44</tspan></tspan></text>
+  </g>
+  <g id="s22-main" data-pptx-bounds="64 152 1152 422">
+    <rect x="64" y="152" width="620" height="420" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="588" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="182.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="190.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">题意与朴素转移方程</tspan></tspan></text>
+    <text x="92" y="344.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.1" y="344.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.1" dy="0"><tspan fill="#1B3550">n &lt;= 100,000 </tspan><tspan fill="#1B3550">根柱子，连接</tspan><tspan fill="#1B3550"> 1 </tspan><tspan fill="#1B3550">到</tspan><tspan fill="#1B3550"> n </tspan><tspan fill="#1B3550">的最小代价。</tspan></tspan></text>
+    <text x="92" y="382.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.1" y="382.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.1" dy="0"><tspan fill="#1B3550">柱子高度</tspan><tspan fill="#1B3550"> h</tspan><tspan fill="#1B3550" baseline-shift="sub">i</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">范围</tspan><tspan fill="#1B3550"> [0, 10</tspan><tspan fill="#1B3550" baseline-shift="super">6</tspan><tspan fill="#1B3550">]</tspan><tspan fill="#1B3550">，完全乱序！</tspan></tspan></text>
+    <text x="92" y="421.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.1" y="421.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.1" dy="0"><tspan fill="#1B3550">无法使用单调队列或普通凸壳二分！</tspan></tspan></text>
+    <rect x="708" y="152" width="508" height="420" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="724" y="152" width="476" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="744.5" cy="182.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="744.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="744.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <text x="775" y="190.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="775" dy="0"><tspan fill="#1B3550" font-weight="bold">为什么李超树是绝配？</tspan></tspan></text>
+    <text x="736" y="242.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="736" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="753.1" y="242.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="753.1" dy="0"><tspan fill="#1B3550">横坐标</tspan><tspan fill="#1B3550"> x = h</tspan><tspan fill="#1B3550" baseline-shift="sub">i</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">范围仅</tspan><tspan fill="#1B3550"> [0, 10</tspan><tspan fill="#1B3550" baseline-shift="super">6</tspan><tspan fill="#1B3550">]</tspan><tspan fill="#1B3550">，</tspan></tspan></text>
+    <text x="736" y="280.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="736" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="753.1" y="280.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="753.1" dy="0"><tspan fill="#1B3550">直接按值域建全局李超线段树！</tspan></tspan></text>
+    <text x="736" y="319.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="736" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="753.1" y="319.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="753.1" dy="0"><tspan fill="#1B3550">每条直线全局覆盖</tspan><tspan fill="#1B3550"> [0, 10</tspan><tspan fill="#1B3550" baseline-shift="super">6</tspan><tspan fill="#1B3550">]</tspan><tspan fill="#1B3550">，</tspan></tspan></text>
+    <text x="736" y="357.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="736" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="753.1" y="357.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="753.1" dy="0"><tspan fill="#1B3550">单次插入</tspan><tspan fill="#1B3550"> / </tspan><tspan fill="#1B3550">查询严格仅</tspan><tspan fill="#1B3550"> O(log V)</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <rect x="748" y="492" width="364" height="40" rx="20" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="930" y="518" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="930" dy="0"><tspan fill="#047857" font-weight="bold">零浮点误差</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">·</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">仅</tspan><tspan fill="#047857" font-weight="bold"> 35 </tspan><tspan fill="#047857" font-weight="bold">行全整数代码</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="84 223 580 88" data-pptx-x="84" data-pptx-y="223" data-pptx-width="580" data-pptx-height="88" id="s22-f1">
+    <metadata type="application/json">{"latex":"dp[i] = \\min_{j &lt; i}\\Big(dp[j] + (h_{i} - h_j)^2 + \\mathrm{pre}[i-1] - \\mathrm{pre}[j]\\Big)","display":"block","font_size":18.5,"color":"#2563EB","align":"center"}</metadata>
+    <text x="374" y="271.625" font-size="18.5" text-anchor="middle" fill="#2563EB">dp[i]=min_(j&lt;i)(dp[j]+(h_(i)−h_(j))^(2)+pre[i−1]−pre[j])</text>
+  </g>
+  <g id="s22-call" data-pptx-bounds="64 598 1152 54">
+    <rect x="64" y="598" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="631.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">不需要</tspan><tspan fill="#047857" font-weight="bold"> CDQ </tspan><tspan fill="#047857" font-weight="bold">分治！不需要动态凸壳！不需要</tspan><tspan fill="#047857" font-weight="bold"> __int128</tspan><tspan fill="#047857" font-weight="bold">！全整数李超树</tspan><tspan fill="#047857" font-weight="bold"> 35 </tspan><tspan fill="#047857" font-weight="bold">行搞定！</tspan></tspan></text>
+  </g>
+</svg>

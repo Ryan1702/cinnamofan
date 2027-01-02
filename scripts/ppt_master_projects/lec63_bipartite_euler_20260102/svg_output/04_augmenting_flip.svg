@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">01 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">匈牙利算法</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">增广路翻转图解：为什么一次取反必定让匹配数</tspan><tspan fill="#1B3550" font-weight="bold"> +1</tspan><tspan fill="#1B3550" font-weight="bold">？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 63 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">04 / 45</tspan></tspan></text>
+  </g>
+  <g id="s4-vis" data-pptx-bounds="64 152 1152 422">
+    <rect x="64" y="152" width="520" height="420" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="488" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <circle cx="100.5" cy="182.5" r="16.5" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="100.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="183.85" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="433"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">翻转前：</tspan><tspan fill="#1B3550" font-weight="bold">1 </tspan><tspan fill="#1B3550" font-weight="bold">条已匹配（实），</tspan><tspan fill="#1B3550" font-weight="bold">2 </tspan><tspan fill="#1B3550" font-weight="bold">条未</tspan></tspan><tspan x="131" dy="21" data-paragraph-join-space="0"><tspan fill="#1B3550" font-weight="bold">匹配（虚）</tspan></tspan></text>
+    <line x1="154" y1="326" x2="238" y2="326" fill="none" stroke="#8FA3B8" stroke-width="2.6" stroke-dasharray="6 4" stroke-opacity="1" />
+    <line x1="282" y1="326" x2="366" y2="326" fill="none" stroke="#E86CA0" stroke-width="3.8" stroke-opacity="1" />
+    <line x1="410" y1="326" x2="494" y2="326" fill="none" stroke="#8FA3B8" stroke-width="2.6" stroke-dasharray="6 4" stroke-opacity="1" />
+    <circle cx="132" cy="326" r="22" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="132" y="332.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="132" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="260" cy="326" r="22" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="260" y="332.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="260" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">2</tspan></tspan></text>
+    <circle cx="388" cy="326" r="22" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="388" y="332.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="388" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">3</tspan></tspan></text>
+    <circle cx="516" cy="326" r="22" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="516" y="332.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="516" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">4</tspan></tspan></text>
+    <rect x="194" y="384" width="260" height="36" rx="18" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="324" y="408.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="324" dy="0"><tspan fill="#BE2E6B" font-weight="bold">匹配边数</tspan><tspan fill="#BE2E6B" font-weight="bold"> = 1</tspan></tspan></text>
+    <text x="324" y="458.875" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="324" dy="0"><tspan fill="#526A85">两端节点</tspan><tspan fill="#526A85"> 1 </tspan><tspan fill="#526A85">和</tspan><tspan fill="#526A85"> 4 </tspan><tspan fill="#526A85">都空闲。</tspan></tspan><tspan x="324" dy="25.375" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">路径：虚</tspan><tspan fill="#526A85"> -&gt; </tspan><tspan fill="#526A85">实</tspan><tspan fill="#526A85"> -&gt; </tspan><tspan fill="#526A85">虚（共</tspan><tspan fill="#526A85"> 3 </tspan><tspan fill="#526A85">条边）。</tspan></tspan></text>
+    <line x1="594" y1="358" x2="666" y2="358" fill="none" stroke="#10B981" stroke-width="3.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="596" y="316" width="68" height="28" rx="14" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="630" y="335.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="630" dy="0"><tspan fill="#047857" font-weight="bold">取反</tspan><tspan fill="#047857" font-weight="bold">!</tspan></tspan></text>
+    <rect x="676" y="152" width="540" height="420" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="692" y="152" width="508" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="712.5" cy="182.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="712.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="712.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <text x="743" y="183.85" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="453"><tspan x="743" dy="0"><tspan fill="#1B3550" font-weight="bold">翻转后：</tspan><tspan fill="#1B3550" font-weight="bold">2 </tspan><tspan fill="#1B3550" font-weight="bold">条已匹配（绿实），</tspan></tspan><tspan x="743" dy="21" data-paragraph-join-space="0"><tspan fill="#1B3550" font-weight="bold">1 </tspan><tspan fill="#1B3550" font-weight="bold">条释放（虚）</tspan></tspan></text>
+    <line x1="774" y1="326" x2="860" y2="326" fill="none" stroke="#10B981" stroke-width="3.8" stroke-opacity="1" />
+    <line x1="904" y1="326" x2="990" y2="326" fill="none" stroke="#8FA3B8" stroke-width="2.6" stroke-dasharray="6 4" stroke-opacity="1" />
+    <line x1="1034" y1="326" x2="1120" y2="326" fill="none" stroke="#10B981" stroke-width="3.8" stroke-opacity="1" />
+    <circle cx="752" cy="326" r="22" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="752" y="332.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="752" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="882" cy="326" r="22" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="882" y="332.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="882" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <circle cx="1012" cy="326" r="22" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="1012" y="332.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1012" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">3</tspan></tspan></text>
+    <circle cx="1142" cy="326" r="22" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="1142" y="332.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1142" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">4</tspan></tspan></text>
+    <rect x="816" y="384" width="260" height="36" rx="18" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="946" y="408.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="946" dy="0"><tspan fill="#047857" font-weight="bold">匹配边数</tspan><tspan fill="#047857" font-weight="bold"> = 2 (+1!)</tspan></tspan></text>
+    <text x="946" y="458.875" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="946" dy="0"><tspan fill="#526A85">中间节点</tspan><tspan fill="#526A85"> 2 </tspan><tspan fill="#526A85">和</tspan><tspan fill="#526A85"> 3 </tspan><tspan fill="#526A85">的匹配度不变（仍是</tspan><tspan fill="#526A85"> 1</tspan><tspan fill="#526A85">），</tspan></tspan><tspan x="946" dy="25.375" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">两端</tspan><tspan fill="#526A85"> 1 </tspan><tspan fill="#526A85">和</tspan><tspan fill="#526A85"> 4 </tspan><tspan fill="#526A85">变为已匹配！</tspan></tspan></text>
+  </g>
+  <g id="s4-call" data-pptx-bounds="64 598 1152 54">
+    <rect x="64" y="598" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="631.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">已经配对的左部点绝不会再变回空闲——这就是匈牙利算法循环完</tspan><tspan fill="#047857" font-weight="bold"> 1..n </tspan><tspan fill="#047857" font-weight="bold">必得最大匹配的根基！</tspan></tspan></text>
+  </g>
+</svg>

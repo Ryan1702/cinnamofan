@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">引擎选型</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">横向对比</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">SPFA + Dinic vs Primal-Dual</tspan><tspan fill="#1B3550" font-weight="bold">：怎么选？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 67 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">22 / 50</tspan></tspan></text>
+  </g>
+  <g id="s22-tbl" data-pptx-bounds="64 152 1152 276">
+    <rect x="64" y="152" width="1152" height="48" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="152" width="1152" height="1.8" fill="#4A90E2" stroke="none" />
+    <rect x="64" y="198.4" width="1152" height="1.6" fill="#4A90E2" stroke="none" />
+    <text x="184" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="184" dy="0"><tspan fill="#2563EB" font-weight="bold">版本</tspan></tspan></text>
+    <text x="414" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="414" dy="0"><tspan fill="#2563EB" font-weight="bold">单轮找路复杂度</tspan></tspan></text>
+    <text x="624" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="624" dy="0"><tspan fill="#2563EB" font-weight="bold">支持初始负边权</tspan></tspan></text>
+    <text x="824" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="824" dy="0"><tspan fill="#2563EB" font-weight="bold">防卡能力</tspan></tspan></text>
+    <text x="1070" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1070" dy="0"><tspan fill="#2563EB" font-weight="bold">适用场景</tspan></tspan></text>
+    <rect x="64" y="200" width="1152" height="76" fill="#FFFBEB" stroke="none" />
+    <rect x="64" y="275" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="184" y="244.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="184" dy="0"><tspan fill="#B45309" font-weight="bold">SPFA + Dinic</tspan></tspan></text>
+    <text x="414" y="244.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="414" dy="0"><tspan fill="#1B3550">均摊快，最坏</tspan><tspan fill="#1B3550"> O(nm)</tspan></tspan></text>
+    <text x="624" y="244.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="624" dy="0"><tspan fill="#1B3550">天然支持</tspan></tspan></text>
+    <text x="824" y="244.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="824" dy="0"><tspan fill="#1B3550">网格图易被</tspan><tspan fill="#1B3550"> hack</tspan></tspan></text>
+    <text x="1070" y="244.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1070" dy="0"><tspan fill="#1B3550">普通</tspan><tspan fill="#1B3550"> OI / </tspan><tspan fill="#1B3550">蓝桥</tspan><tspan fill="#1B3550"> / </tspan><tspan fill="#1B3550">大量同费边</tspan></tspan></text>
+    <rect x="64" y="276" width="1152" height="76" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="351" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="184" y="320.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="184" dy="0"><tspan fill="#2563EB" font-weight="bold">Primal-Dual (</tspan><tspan fill="#2563EB" font-weight="bold">单路</tspan><tspan fill="#2563EB" font-weight="bold">)</tspan></tspan></text>
+    <text x="414" y="320.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="414" dy="0"><tspan fill="#1B3550">稳定</tspan><tspan fill="#1B3550"> O(m log n)</tspan></tspan></text>
+    <text x="624" y="320.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="624" dy="0"><tspan fill="#1B3550">开局加</tspan><tspan fill="#1B3550"> 1 </tspan><tspan fill="#1B3550">次</tspan><tspan fill="#1B3550"> SPFA</tspan></tspan></text>
+    <text x="824" y="320.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="824" dy="0"><tspan fill="#1B3550">绝对不怕卡</tspan></tspan></text>
+    <text x="1070" y="320.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1070" dy="0"><tspan fill="#1B3550">CF / ICPC / </tspan><tspan fill="#1B3550">边权复杂题</tspan></tspan></text>
+    <rect x="64" y="352" width="1152" height="76" fill="#ECFDF5" stroke="none" />
+    <rect x="64" y="427" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="184" y="396.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="184" dy="0"><tspan fill="#047857" font-weight="bold">Primal-Dual + Dinic</tspan></tspan></text>
+    <text x="414" y="396.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="414" dy="0"><tspan fill="#1B3550">稳定</tspan><tspan fill="#1B3550"> O(m log n) + </tspan><tspan fill="#1B3550">多路</tspan></tspan></text>
+    <text x="624" y="396.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="624" dy="0"><tspan fill="#1B3550">开局加</tspan><tspan fill="#1B3550"> 1 </tspan><tspan fill="#1B3550">次</tspan><tspan fill="#1B3550"> SPFA</tspan></tspan></text>
+    <text x="824" y="396.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="824" dy="0"><tspan fill="#1B3550">最稳最快</tspan></tspan></text>
+    <text x="1070" y="396.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1070" dy="0"><tspan fill="#1B3550">省选</tspan><tspan fill="#1B3550"> / WF </tspan><tspan fill="#1B3550">终极模板</tspan></tspan></text>
+  </g>
+  <g id="s22-bot" data-pptx-bounds="64 452 1152 118">
+    <rect x="64" y="452" width="1152" height="118" rx="16" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.4" />
+    <text x="88" y="488.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan fill="#2563EB" font-weight="bold">什么时候需要</tspan><tspan fill="#2563EB" font-weight="bold"> Primal-Dual + </tspan><tspan fill="#2563EB" font-weight="bold">多路</tspan><tspan fill="#2563EB" font-weight="bold"> Dinic</tspan><tspan fill="#2563EB" font-weight="bold">？</tspan></tspan></text>
+    <text x="88" y="520.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="1104"><tspan x="88" dy="0"><tspan fill="#1B3550">只需把</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">dijkstra()</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">后的回溯推流换成走</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">cost[i] + h[u] - h[v] == 0</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">零费边的</tspan><tspan fill="#1B3550"> Dinic DFS</tspan><tspan fill="#1B3550">（同样加</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="16.5">vis[]</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">防</tspan><tspan fill="#1B3550"> 0 </tspan><tspan fill="#1B3550">费环），</tspan></tspan><tspan x="88" dy="22.1" data-paragraph-join-space="0"><tspan fill="#1B3550">既有</tspan><tspan fill="#1B3550"> Dijkstra </tspan><tspan fill="#1B3550">的稳，又有多路增广的快！</tspan></tspan></text>
+  </g>
+  <g id="s22-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="627.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">考场口诀：无卡常先写</tspan><tspan fill="#047857" font-weight="bold"> SPFA+Dinic</tspan><tspan fill="#047857" font-weight="bold">，遇</tspan><tspan fill="#047857" font-weight="bold"> CF/ICPC </tspan><tspan fill="#047857" font-weight="bold">或大流量图直接切</tspan><tspan fill="#047857" font-weight="bold"> Primal-Dual</tspan><tspan fill="#047857" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

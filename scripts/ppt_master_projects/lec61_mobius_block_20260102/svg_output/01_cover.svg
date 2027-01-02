@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="cover" font-family="Hiragino Sans GB">
+  <defs>
+    <clipPath id="clip-1" clipPathUnits="userSpaceOnUse">
+      <circle cx="114" cy="130" r="46" />
+    </clipPath>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="cover-bg-decor" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720" stroke="none">
+    <circle cx="1140" cy="110" r="260" fill="#E8F2FF" />
+    <circle cx="1080" cy="620" r="220" fill="#FCEFF6" />
+    <circle cx="60" cy="660" r="160" fill="#EFF6FF" />
+  </g>
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 6" stroke="none">
+    <rect x="0" y="0" width="960" height="6" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="6" fill="#F497BE" />
+  </g>
+  <g id="cover-left" data-pptx-bounds="68 84 640 586">
+    <image href="../images/logo_circle.png" x="68" y="84" width="92" height="92" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-1)" />
+    <rect x="178" y="111" width="276" height="38" rx="19" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="316" y="136.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="316" dy="0"><tspan fill="#2563EB" font-weight="bold">CinnamoFan </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">第</tspan><tspan fill="#2563EB" font-weight="bold"> 61 </tspan><tspan fill="#2563EB" font-weight="bold">讲</tspan></tspan></text>
+    <text x="72" y="257.9" font-size="54" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="72" dy="0"><tspan fill="#1B3550" font-weight="bold">莫比乌斯反演</tspan></tspan></text>
+    <text x="72" y="324.86" font-size="54" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="72" dy="0"><tspan fill="#1B3550" font-weight="bold">与整除分块</tspan></tspan></text>
+    <text x="72" y="368.92" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="72" dy="0"><tspan font-family="Menlo" fill="#2563EB">Mobius Inversion &amp; Floor-Division Blocking</tspan></tspan></text>
+    <rect x="72" y="393.92" width="120" height="6" rx="3" fill="#4A90E2" stroke="none" />
+    <text x="72" y="437.77" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="620"><tspan x="72" dy="0"><tspan fill="#526A85">从</tspan><tspan fill="#526A85"> floor(n / i) </tspan><tspan fill="#526A85">的阶梯直觉出发，掌握狄利克雷卷积、欧拉筛预</tspan></tspan><tspan x="72" dy="29.82" data-paragraph-join-space="0"><tspan fill="#526A85">处理与经典</tspan><tspan fill="#526A85"> GCD/LCM </tspan><tspan fill="#526A85">反演套路。</tspan></tspan></text>
+    <rect x="72" y="548" width="124" height="42" rx="21" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="134" y="575.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="134" dy="0"><tspan fill="#2563EB" font-weight="bold">整除分块</tspan></tspan></text>
+    <rect x="210" y="548" width="139.97" height="42" rx="21" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="279.985" y="575.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="279.985" dy="0"><tspan fill="#6D28D9" font-weight="bold">狄利克雷卷积</tspan></tspan></text>
+    <rect x="363.97" y="548" width="139.97" height="42" rx="21" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="433.955" y="575.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="433.955" dy="0"><tspan fill="#047857" font-weight="bold">莫比乌斯反演</tspan></tspan></text>
+    <text x="72" y="661.1875" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="72" dy="0"><tspan fill="#8FA3B8">C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">作者：</tspan><tspan fill="#8FA3B8">Wu Youfan (Ryan1702)</tspan></tspan></text>
+  </g>
+  <g id="cover-preview" data-pptx-bounds="736 128 480 474">
+    <rect x="736" y="128" width="480" height="474" rx="22" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.6" />
+    <rect x="752" y="128" width="448" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <text x="764" y="167.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="764" dy="0"><tspan fill="#1B3550" font-weight="bold">核心直觉：</tspan><tspan fill="#1B3550" font-weight="bold">n = 20 </tspan><tspan fill="#1B3550" font-weight="bold">时的</tspan><tspan fill="#1B3550" font-weight="bold"> floor(n / x) </tspan><tspan fill="#1B3550" font-weight="bold">阶梯</tspan></tspan></text>
+    <rect x="772" y="216" width="32" height="196" rx="4" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.4" />
+    <text x="788" y="431.9" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="788" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">1</tspan></tspan></text>
+    <text x="788" y="205.9" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="788" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">20</tspan></tspan></text>
+    <rect x="812" y="314" width="32" height="98" rx="4" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.4" />
+    <text x="828" y="431.9" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="828" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">2</tspan></tspan></text>
+    <text x="828" y="303.9" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="828" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">10</tspan></tspan></text>
+    <rect x="852" y="353.2" width="32" height="58.8" rx="4" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.4" />
+    <text x="868" y="431.9" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="868" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">3</tspan></tspan></text>
+    <text x="868" y="343.1" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="868" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">6</tspan></tspan></text>
+    <rect x="892" y="363" width="32" height="49" rx="4" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.4" />
+    <text x="908" y="431.9" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="908" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">4</tspan></tspan></text>
+    <text x="908" y="352.9" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="908" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">5</tspan></tspan></text>
+    <rect x="932" y="372.8" width="32" height="39.2" rx="4" fill="#ECFDF5" stroke="#10B981" stroke-width="1.4" />
+    <text x="948" y="431.9" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="948" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">5</tspan></tspan></text>
+    <text x="948" y="362.7" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="948" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">4</tspan></tspan></text>
+    <rect x="972" y="382.6" width="32" height="29.4" rx="4" fill="#ECFDF5" stroke="#10B981" stroke-width="1.4" />
+    <text x="988" y="431.9" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="988" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">6</tspan></tspan></text>
+    <text x="988" y="372.5" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="988" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">3</tspan></tspan></text>
+    <rect x="1012" y="392.4" width="32" height="19.6" rx="4" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.4" />
+    <text x="1028" y="431.9" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1028" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">7</tspan></tspan></text>
+    <rect x="1052" y="392.4" width="32" height="19.6" rx="4" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.4" />
+    <text x="1068" y="431.9" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1068" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">8</tspan></tspan></text>
+    <rect x="1092" y="392.4" width="32" height="19.6" rx="4" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.4" />
+    <text x="1108" y="431.9" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1108" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">9</tspan></tspan></text>
+    <text x="1108" y="382.3" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1108" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">2</tspan></tspan></text>
+    <rect x="1132" y="392.4" width="32" height="19.6" rx="4" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.4" />
+    <text x="1148" y="431.9" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1148" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">10</tspan></tspan></text>
+    <line x1="762" y1="412" x2="1184" y2="412" fill="none" stroke="#D6E6F8" stroke-width="1.6" stroke-opacity="1" />
+    <rect x="836" y="548" width="280" height="34" rx="17" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="976" y="571" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="976" dy="0"><tspan fill="#047857" font-weight="bold">O(n) -&gt; O(sqrt(n))</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="756 464 440 74" data-pptx-x="756" data-pptx-y="464" data-pptx-width="440" data-pptx-height="74" id="cov-f">
+    <metadata type="application/json">{"latex":"\\sum_{i=1}^{n}\\left\\lfloor\\frac{n}{i}\\right\\rfloor \\;\\longrightarrow\\; O(\\sqrt{n}) \\text{ 段}","display":"block","font_size":19.5,"color":"#2563EB","align":"center"}</metadata>
+    <text x="976" y="505.875" font-size="19.5" text-anchor="middle" fill="#2563EB">∑_(i=1)^(n)⌊(n)/(i)⌋ ⟶ O(√(n)) 段</text>
+  </g>
+</svg>

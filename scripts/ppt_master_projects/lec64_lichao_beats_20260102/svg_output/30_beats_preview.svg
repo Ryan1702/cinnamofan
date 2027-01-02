@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">06 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">历史值与</tspan><tspan fill="#2563EB" font-weight="bold"> Beats </tspan><tspan fill="#2563EB" font-weight="bold">初窥</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">吉司机树</tspan><tspan fill="#1B3550" font-weight="bold"> (SegTree Beats) </tspan><tspan fill="#1B3550" font-weight="bold">初窥：区间对</tspan><tspan fill="#1B3550" font-weight="bold"> v </tspan><tspan fill="#1B3550" font-weight="bold">取</tspan><tspan fill="#1B3550" font-weight="bold"> min</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 64 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">30 / 44</tspan></tspan></text>
+  </g>
+  <g id="s30-cards" data-pptx-bounds="64 154 1152 418">
+    <rect x="64" y="154" width="560" height="416" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="154" width="528" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="184.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="190.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="192.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">每个节点多存</tspan><tspan fill="#1B3550" font-weight="bold"> 3 </tspan><tspan fill="#1B3550" font-weight="bold">个关键信息</tspan></tspan></text>
+    <text x="92" y="244.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.6" y="244.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.6" dy="0"><tspan fill="#1B3550">mx</tspan><tspan fill="#1B3550">：区间严格最大值。</tspan></tspan></text>
+    <text x="92" y="285.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.6" y="285.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.6" dy="0"><tspan fill="#1B3550">se</tspan><tspan fill="#1B3550">：区间严格次大值（</tspan><tspan fill="#1B3550">strictly second max</tspan><tspan fill="#1B3550">）。</tspan></tspan></text>
+    <text x="92" y="327.125" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.6" y="327.125" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.6" dy="0"><tspan fill="#1B3550">cnt</tspan><tspan fill="#1B3550">：最大值</tspan><tspan fill="#1B3550"> mx </tspan><tspan fill="#1B3550">在区间里出现的次数！</tspan></tspan></text>
+    <rect x="148" y="492" width="392" height="40" rx="20" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="344" y="518.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#2563EB" font-weight="bold">只修改最大值这一种数值！</tspan></tspan></text>
+    <rect x="644" y="154" width="572" height="416" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="660" y="154" width="540" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="680.5" cy="184.5" r="16.5" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="680.5" y="190.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="680.5" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">2</tspan></tspan></text>
+    <text x="711" y="192.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="711" dy="0"><tspan fill="#1B3550" font-weight="bold">区间</tspan><tspan fill="#1B3550" font-weight="bold"> chmin(v) </tspan><tspan fill="#1B3550" font-weight="bold">的三种分支</tspan></tspan></text>
+    <text x="672" y="239.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="688.6" y="239.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.6" dy="0"><tspan fill="#1B3550">1. v &gt;= mx</tspan><tspan fill="#1B3550">：什么都不影响，直接</tspan><tspan fill="#1B3550"> return</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <text x="672" y="275.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="688.6" y="275.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.6" dy="0"><tspan fill="#1B3550">2. se &lt; v &lt; mx</tspan><tspan fill="#1B3550">：只影响最大值</tspan><tspan fill="#1B3550"> -&gt;</tspan></tspan></text>
+    <text x="672" y="311.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="688.6" y="311.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.6" dy="0"><tspan fill="#1B3550">sum -= (mx - v) * cnt; mx = v; return!</tspan></tspan></text>
+    <text x="672" y="347.275" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="688.6" y="347.275" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.6" dy="0"><tspan fill="#1B3550">3. v &lt;= se</tspan><tspan fill="#1B3550">：影响不止一种值，继续递归左右儿子！</tspan></tspan></text>
+    <rect x="740" y="492" width="380" height="40" rx="20" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="930" y="517.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="930" dy="0"><tspan fill="#6D28D9" font-weight="bold">均摊</tspan><tspan fill="#6D28D9" font-weight="bold"> O((n+m) log n) (Stage 7 </tspan><tspan fill="#6D28D9" font-weight="bold">详讲</tspan><tspan fill="#6D28D9" font-weight="bold">)</tspan></tspan></text>
+  </g>
+  <g id="s30-call" data-pptx-bounds="64 598 1152 54">
+    <rect x="64" y="598" width="1152" height="54" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="38" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="631.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">只要把「最大值」和「其余值」彻底分离，区间取</tspan><tspan fill="#6D28D9" font-weight="bold"> min </tspan><tspan fill="#6D28D9" font-weight="bold">就能像区间加一样打懒标记！</tspan></tspan></text>
+  </g>
+</svg>

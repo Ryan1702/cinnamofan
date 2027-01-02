@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1B3550" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">线段相交</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">两步滤波</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">先用外包盒“快速排斥”，再用叉积“两次跨立”</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 68 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">14 / 44</tspan></tspan></text>
+  </g>
+  <g id="s14-flow" data-pptx-bounds="64 168 1152 160">
+    <rect x="64" y="192" width="256" height="98" rx="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="192" y="233.425" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="192" dy="0"><tspan fill="#2563EB" font-weight="bold">1. </tspan><tspan fill="#2563EB" font-weight="bold">快速排斥</tspan></tspan></text>
+    <text x="192" y="266.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="192" dy="0"><tspan fill="#526A85">外包盒</tspan><tspan fill="#526A85"> X/Y </tspan><tspan fill="#526A85">投影不交</tspan></tspan></text>
+    <line x1="324" y1="241" x2="356" y2="241" fill="none" stroke="#1B3550" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="360" y="192" width="256" height="98" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="488" y="233.425" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="488" dy="0"><tspan fill="#047857" font-weight="bold">2. AB </tspan><tspan fill="#047857" font-weight="bold">跨立</tspan><tspan fill="#047857" font-weight="bold"> CD</tspan></tspan></text>
+    <text x="488" y="266.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="488" dy="0"><tspan fill="#526A85">s1 * s2 &lt; 0</tspan></tspan></text>
+    <line x1="620" y1="241" x2="652" y2="241" fill="none" stroke="#1B3550" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="656" y="192" width="256" height="98" rx="14" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="784" y="233.425" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="784" dy="0"><tspan fill="#6D28D9" font-weight="bold">3. CD </tspan><tspan fill="#6D28D9" font-weight="bold">跨立</tspan><tspan fill="#6D28D9" font-weight="bold"> AB</tspan></tspan></text>
+    <text x="784" y="266.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="784" dy="0"><tspan fill="#526A85">s3 * s4 &lt; 0</tspan></tspan></text>
+    <line x1="916" y1="241" x2="948" y2="241" fill="none" stroke="#1B3550" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="952" y="192" width="256" height="98" rx="14" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
+    <text x="1080" y="233.425" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1080" dy="0"><tspan fill="#B45309" font-weight="bold">4. </tspan><tspan fill="#B45309" font-weight="bold">端点特判</tspan></tspan></text>
+    <text x="1080" y="266.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1080" dy="0"><tspan fill="#526A85">4 </tspan><tspan fill="#526A85">次</tspan><tspan fill="#526A85"> onSeg </tspan><tspan fill="#526A85">兜底</tspan></tspan></text>
+  </g>
+  <g id="s14-bot" data-pptx-bounds="64 356 1152 214">
+    <rect x="64" y="356" width="1152" height="214" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="368" width="5" height="190" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="88" y="393" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan fill="#2563EB" font-weight="bold">为什么一定要先做快速排斥？</tspan></tspan></text>
+    <text x="88" y="426.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="426.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">反例：两条共线但完全分离的线段</tspan><tspan fill="#1B3550"> AB </tspan><tspan fill="#1B3550">与</tspan><tspan fill="#1B3550"> CD</tspan><tspan fill="#1B3550">，仅做跨立判不出分离！</tspan></tspan></text>
+    <text x="88" y="462.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="462.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">快速排斥同时顺便拦住了</tspan><tspan fill="#1B3550"> 95% </tspan><tspan fill="#1B3550">距离很远的无关线段，加速巨大</tspan></tspan></text>
+    <text x="88" y="498.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="498.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">只要加上</tspan><tspan fill="#1B3550"> 4 </tspan><tspan fill="#1B3550">个</tspan><tspan fill="#1B3550"> max/min </tspan><tspan fill="#1B3550">判断</tspan><tspan fill="#1B3550"> + 4 </tspan><tspan fill="#1B3550">次</tspan><tspan fill="#1B3550"> onSeg</tspan><tspan fill="#1B3550">，就能</tspan><tspan fill="#1B3550"> 100% </tspan><tspan fill="#1B3550">无死角覆盖所有共线与端点情形</tspan></tspan></text>
+    <rect x="88" y="526" width="1104" height="30" rx="15" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="640" y="546.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#047857" font-weight="bold">严格闭区间语义：哪怕只有一个端点相碰，也返回</tspan><tspan fill="#047857" font-weight="bold"> true</tspan><tspan fill="#047857" font-weight="bold">！</tspan></tspan></text>
+  </g>
+  <g id="s14-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#F59E0B" stroke="none" />
+    <text x="642" y="627.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#B45309" font-weight="bold">若题目要求“严格内部相交（不含端点）”，只需删掉第</tspan><tspan fill="#B45309" font-weight="bold"> 4 </tspan><tspan fill="#B45309" font-weight="bold">步</tspan><tspan fill="#B45309" font-weight="bold"> onSeg </tspan><tspan fill="#B45309" font-weight="bold">特判！</tspan></tspan></text>
+  </g>
+</svg>

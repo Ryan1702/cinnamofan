@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">05 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">四边形不等式</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">opt[l][r] </tspan><tspan fill="#1B3550" font-weight="bold">夹逼矩阵：为什么</tspan><tspan fill="#1B3550" font-weight="bold"> O(n</tspan><tspan fill="#1B3550" font-weight="bold" baseline-shift="super">3</tspan><tspan fill="#1B3550" font-weight="bold">) </tspan><tspan fill="#1B3550" font-weight="bold">瞬间塌缩成</tspan><tspan fill="#1B3550" font-weight="bold"> O(n</tspan><tspan fill="#1B3550" font-weight="bold" baseline-shift="super">2</tspan><tspan fill="#1B3550" font-weight="bold">)</tspan><tspan fill="#1B3550" font-weight="bold">？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 62 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">27 / 49</tspan></tspan></text>
+  </g>
+  <g id="s27-vis" data-pptx-bounds="64 150 1152 430">
+    <rect x="64" y="150" width="560" height="428" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="150" width="528" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="180.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="186.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="188.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">夹逼搜索范围：向左和向下看两个邻居</tspan></tspan></text>
+    <rect x="176" y="223" width="54" height="54" rx="8" fill="#F1F5F9" stroke="#64748B" stroke-width="1.4" />
+    <text x="203" y="257.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="203" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">1</tspan></tspan></text>
+    <rect x="237" y="223" width="54" height="54" rx="8" fill="#FFFFFF" stroke="#4A90E2" stroke-width="1.4" />
+    <rect x="298" y="223" width="54" height="54" rx="8" fill="#FFFFFF" stroke="#4A90E2" stroke-width="1.4" />
+    <rect x="359" y="223" width="54" height="54" rx="8" fill="#FFFFFF" stroke="#4A90E2" stroke-width="1.4" />
+    <rect x="420" y="223" width="54" height="54" rx="8" fill="#FFFFFF" stroke="#4A90E2" stroke-width="1.4" />
+    <rect x="237" y="284" width="54" height="54" rx="8" fill="#F1F5F9" stroke="#64748B" stroke-width="1.4" />
+    <text x="264" y="318.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="264" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">2</tspan></tspan></text>
+    <rect x="298" y="284" width="54" height="54" rx="8" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.4" />
+    <text x="325" y="318.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="325" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">L</tspan></tspan></text>
+    <rect x="359" y="284" width="54" height="54" rx="8" fill="#ECFDF5" stroke="#10B981" stroke-width="2.4" />
+    <text x="386" y="318.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="386" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">opt</tspan></tspan></text>
+    <rect x="420" y="284" width="54" height="54" rx="8" fill="#FFFFFF" stroke="#4A90E2" stroke-width="1.4" />
+    <rect x="298" y="345" width="54" height="54" rx="8" fill="#F1F5F9" stroke="#64748B" stroke-width="1.4" />
+    <text x="325" y="379.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="325" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">3</tspan></tspan></text>
+    <rect x="359" y="345" width="54" height="54" rx="8" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.4" />
+    <text x="386" y="379.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="386" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">R</tspan></tspan></text>
+    <rect x="420" y="345" width="54" height="54" rx="8" fill="#FFFFFF" stroke="#4A90E2" stroke-width="1.4" />
+    <rect x="359" y="406" width="54" height="54" rx="8" fill="#F1F5F9" stroke="#64748B" stroke-width="1.4" />
+    <text x="386" y="440.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="386" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">4</tspan></tspan></text>
+    <rect x="420" y="406" width="54" height="54" rx="8" fill="#FFFFFF" stroke="#4A90E2" stroke-width="1.4" />
+    <rect x="420" y="467" width="54" height="54" rx="8" fill="#F1F5F9" stroke="#64748B" stroke-width="1.4" />
+    <text x="447" y="501.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="447" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">5</tspan></tspan></text>
+    <rect x="644" y="150" width="572" height="428" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="660" y="150" width="540" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="680.5" cy="180.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="680.5" y="186.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="680.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <text x="711" y="188.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="711" dy="0"><tspan fill="#1B3550" font-weight="bold">复杂度望远镜求和证明</tspan></tspan></text>
+    <text x="672" y="327.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan fill="#526A85">把同一条对角线（相同长度</tspan><tspan fill="#526A85"> len</tspan><tspan fill="#526A85">）的搜索区间全加起来：</tspan></tspan></text>
+    <text x="930" y="486.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="930" dy="0"><tspan fill="#1B3550">相邻格子的区间端点首尾相消，</tspan></tspan><tspan x="930" dy="26.1" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">每条对角线总工作量仅为</tspan><tspan fill="#1B3550"> O(n)</tspan><tspan fill="#1B3550">！</tspan></tspan><tspan x="930" dy="26.1" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">共有</tspan><tspan fill="#1B3550"> n </tspan><tspan fill="#1B3550">条对角线</tspan><tspan fill="#1B3550"> -&gt; </tspan><tspan fill="#1B3550">总复杂度</tspan><tspan fill="#1B3550"> O(n</tspan><tspan fill="#1B3550" baseline-shift="super">2</tspan><tspan fill="#1B3550">)</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="668 221 524 76" data-pptx-x="668" data-pptx-y="221" data-pptx-width="524" data-pptx-height="76" id="s27-f1">
+    <metadata type="application/json">{"latex":"\\mathrm{opt}[l][r-1] \\;\\le\\; \\mathrm{opt}[l][r] \\;\\le\\; \\mathrm{opt}[l+1][r]","display":"block","font_size":20.0,"color":"#047857","align":"center"}</metadata>
+    <text x="930" y="264" font-size="20" text-anchor="middle" fill="#047857">opt[l][r−1] ≤ opt[l][r] ≤ opt[l+1][r]</text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="664 369 532 80" data-pptx-x="664" data-pptx-y="369" data-pptx-width="532" data-pptx-height="80" id="s27-f2">
+    <metadata type="application/json">{"latex":"\\sum_{l} \\big(\\mathrm{opt}[l+1][r] - \\mathrm{opt}[l][r-1] + 1\\big) \\;\\le\\; 2n","display":"block","font_size":18.5,"color":"#2563EB","align":"center"}</metadata>
+    <text x="930" y="413.625" font-size="18.5" text-anchor="middle" fill="#2563EB">∑_(l)(opt[l+1][r]−opt[l][r−1]+1) ≤ 2n</text>
+  </g>
+  <g id="s27-call" data-pptx-bounds="64 598 1152 54">
+    <rect x="64" y="598" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="631.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">记法：枚举</tspan><tspan fill="#047857" font-weight="bold"> k </tspan><tspan fill="#047857" font-weight="bold">时只从</tspan><tspan fill="#047857" font-weight="bold"> opt[l][r-1] </tspan><tspan fill="#047857" font-weight="bold">到</tspan><tspan fill="#047857" font-weight="bold"> opt[l+1][r]</tspan><tspan fill="#047857" font-weight="bold">，记得初始化对角线</tspan><tspan fill="#047857" font-weight="bold"> opt[i][i] = i</tspan><tspan fill="#047857" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

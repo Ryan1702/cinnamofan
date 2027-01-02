@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">避坑指南</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">工程红线</tspan><tspan fill="#2563EB" font-weight="bold"> (2/2)</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">Dinic </tspan><tspan fill="#1B3550" font-weight="bold">性能与多测清空陷阱</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 66 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">43 / 48</tspan></tspan></text>
+  </g>
+  <g id="s43-p" data-pptx-bounds="64 152 1152 418">
+    <rect x="64" y="152" width="1152" height="130" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="164" width="5" height="106" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <circle cx="98" cy="178" r="16" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="98" y="184" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="98" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">4</tspan></tspan></text>
+    <text x="128" y="186.0625" font-size="21.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="128" dy="0"><tspan fill="#1B3550" font-weight="bold">cur[u] </tspan><tspan fill="#1B3550" font-weight="bold">忘写引用</tspan><tspan fill="#1B3550" font-weight="bold"> &amp;</tspan></tspan></text>
+    <rect x="82" y="204" width="270" height="66" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.2" />
+    <rect x="88" y="204" width="258" height="28" fill="#CBD5E1" stroke="none" />
+    <text x="217" y="224" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="217" dy="0"><tspan fill="#475569" font-weight="bold">触发原因</tspan></tspan></text>
+    <text x="217" y="257.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="217" dy="0"><tspan fill="#1B3550">手滑漏写引用符号</tspan></tspan></text>
+    <rect x="364" y="204" width="270" height="66" rx="10" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <rect x="370" y="204" width="258" height="28" fill="#F5B7D2" stroke="none" />
+    <text x="499" y="224" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="499" dy="0"><tspan fill="#BE2E6B" font-weight="bold">错误写法</tspan></tspan></text>
+    <text x="499" y="257.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="499" dy="0"><tspan fill="#1B3550">for (int i = cur[u]; ...)</tspan></tspan></text>
+    <rect x="646" y="204" width="270" height="66" rx="10" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <rect x="652" y="204" width="258" height="28" fill="#A7F3D0" stroke="none" />
+    <text x="781" y="224" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="781" dy="0"><tspan fill="#047857" font-weight="bold">正确写法</tspan></tspan></text>
+    <text x="781" y="257.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="781" dy="0"><tspan fill="#1B3550">for (int &amp;i = cur[u]; ...)</tspan></tspan></text>
+    <rect x="928" y="204" width="270" height="66" rx="10" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <rect x="934" y="204" width="258" height="28" fill="#B9D7FA" stroke="none" />
+    <text x="1063" y="224" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1063" dy="0"><tspan fill="#2563EB" font-weight="bold">自检口诀</tspan></tspan></text>
+    <text x="1063" y="257.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1063" dy="0"><tspan fill="#1B3550">无</tspan><tspan fill="#1B3550"> &amp; </tspan><tspan fill="#1B3550">优化失效直接</tspan><tspan fill="#1B3550"> TLE</tspan></tspan></text>
+    <rect x="64" y="294" width="1152" height="130" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="306" width="5" height="106" rx="2.5" fill="#4A90E2" stroke="none" />
+    <circle cx="98" cy="320" r="16" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="98" y="326" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="98" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">5</tspan></tspan></text>
+    <text x="128" y="328.0625" font-size="21.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="128" dy="0"><tspan fill="#1B3550" font-weight="bold">多测漏清</tspan><tspan fill="#1B3550" font-weight="bold"> head[0] </tspan><tspan fill="#1B3550" font-weight="bold">与</tspan><tspan fill="#1B3550" font-weight="bold"> tot</tspan></tspan></text>
+    <rect x="82" y="346" width="270" height="66" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.2" />
+    <rect x="88" y="346" width="258" height="28" fill="#CBD5E1" stroke="none" />
+    <text x="217" y="366" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="217" dy="0"><tspan fill="#475569" font-weight="bold">触发原因</tspan></tspan></text>
+    <text x="217" y="399.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="217" dy="0"><tspan fill="#1B3550">源点</tspan><tspan fill="#1B3550"> s </tspan><tspan fill="#1B3550">常设为</tspan><tspan fill="#1B3550"> 0</tspan></tspan></text>
+    <rect x="364" y="346" width="270" height="66" rx="10" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <rect x="370" y="346" width="258" height="28" fill="#F5B7D2" stroke="none" />
+    <text x="499" y="366" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="499" dy="0"><tspan fill="#BE2E6B" font-weight="bold">错误写法</tspan></tspan></text>
+    <text x="499" y="399.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="499" dy="0"><tspan fill="#1B3550">for (i = 1..n) head[i]=0</tspan></tspan></text>
+    <rect x="646" y="346" width="270" height="66" rx="10" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <rect x="652" y="346" width="258" height="28" fill="#A7F3D0" stroke="none" />
+    <text x="781" y="366" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="781" dy="0"><tspan fill="#047857" font-weight="bold">正确写法</tspan></tspan></text>
+    <text x="781" y="399.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="781" dy="0"><tspan fill="#1B3550">tot = 1; </tspan><tspan fill="#1B3550">清零</tspan><tspan fill="#1B3550"> 0..t</tspan></tspan></text>
+    <rect x="928" y="346" width="270" height="66" rx="10" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <rect x="934" y="346" width="258" height="28" fill="#B9D7FA" stroke="none" />
+    <text x="1063" y="366" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1063" dy="0"><tspan fill="#2563EB" font-weight="bold">自检口诀</tspan></tspan></text>
+    <text x="1063" y="399.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1063" dy="0"><tspan fill="#1B3550">从</tspan><tspan fill="#1B3550"> 0 </tspan><tspan fill="#1B3550">清到汇点</tspan><tspan fill="#1B3550"> t</tspan></tspan></text>
+    <rect x="64" y="436" width="1152" height="130" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="448" width="5" height="106" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <circle cx="98" cy="462" r="16" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="98" y="468" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="98" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">6</tspan></tspan></text>
+    <text x="128" y="470.0625" font-size="21.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="128" dy="0"><tspan fill="#1B3550" font-weight="bold">炸点误杀或误判割边</tspan></tspan></text>
+    <rect x="82" y="488" width="270" height="66" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.2" />
+    <rect x="88" y="488" width="258" height="28" fill="#CBD5E1" stroke="none" />
+    <text x="217" y="508" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="217" dy="0"><tspan fill="#475569" font-weight="bold">触发原因</tspan></tspan></text>
+    <text x="217" y="541.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="217" dy="0"><tspan fill="#1B3550">额度</tspan><tspan fill="#1B3550"> 0 </tspan><tspan fill="#1B3550">返回</tspan><tspan fill="#1B3550"> / </tspan><tspan fill="#1B3550">只看满流</tspan></tspan></text>
+    <rect x="364" y="488" width="270" height="66" rx="10" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <rect x="370" y="488" width="258" height="28" fill="#F5B7D2" stroke="none" />
+    <text x="499" y="508" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="499" dy="0"><tspan fill="#BE2E6B" font-weight="bold">错误写法</tspan></tspan></text>
+    <text x="499" y="541.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="499" dy="0"><tspan fill="#1B3550">cap[e] == 0 </tspan><tspan fill="#1B3550">即割边</tspan></tspan></text>
+    <rect x="646" y="488" width="270" height="66" rx="10" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <rect x="652" y="488" width="258" height="28" fill="#A7F3D0" stroke="none" />
+    <text x="781" y="508" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="781" dy="0"><tspan fill="#047857" font-weight="bold">正确写法</tspan></tspan></text>
+    <text x="781" y="541.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="781" dy="0"><tspan fill="#1B3550">if(!used) dep[u]=-1</tspan></tspan></text>
+    <rect x="928" y="488" width="270" height="66" rx="10" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <rect x="934" y="488" width="258" height="28" fill="#B9D7FA" stroke="none" />
+    <text x="1063" y="508" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1063" dy="0"><tspan fill="#2563EB" font-weight="bold">自检口诀</tspan></tspan></text>
+    <text x="1063" y="541.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1063" dy="0"><tspan fill="#1B3550">跨</tspan><tspan fill="#1B3550"> S</tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550">T </tspan><tspan fill="#1B3550">且满流才算割</tspan></tspan></text>
+  </g>
+  <g id="s43-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="627.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">多测题写</tspan><tspan fill="#2563EB" font-weight="bold"> reset() </tspan><tspan fill="#2563EB" font-weight="bold">时，记住源点常常是</tspan><tspan fill="#2563EB" font-weight="bold"> 0</tspan><tspan fill="#2563EB" font-weight="bold">、汇点常常是</tspan><tspan fill="#2563EB" font-weight="bold"> n+1</tspan><tspan fill="#2563EB" font-weight="bold">，循环范围</tspan><tspan fill="#2563EB" font-weight="bold"> 0..t</tspan><tspan fill="#2563EB" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">掌握度自评</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">达标标准</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">达成这四项，期望</tspan><tspan fill="#1B3550" font-weight="bold"> DP </tspan><tspan fill="#1B3550" font-weight="bold">与线性方程组彻底通关</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 70 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">44 / 46</tspan></tspan></text>
+  </g>
+  <g id="s44-cards" data-pptx-bounds="64 152 1152 418">
+    <rect x="64" y="152" width="566" height="196" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="534" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="182.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="190.75" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">能识别有环期望</tspan></tspan></text>
+    <text x="88" y="240.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="518"><tspan x="88" dy="0"><tspan fill="#1B3550">一眼分清</tspan><tspan fill="#1B3550"> DAG </tspan><tspan fill="#1B3550">递推、一般图方程组与树上待定系数三</tspan></tspan><tspan x="88" dy="26.825" data-paragraph-join-space="0"><tspan fill="#1B3550">种场景。</tspan></tspan></text>
+    <rect x="88" y="298" width="518" height="30" rx="15" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="347" y="318.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="347" dy="0"><tspan fill="#2563EB" font-weight="bold">达标线：独立</tspan><tspan fill="#2563EB" font-weight="bold"> AC </tspan><tspan fill="#2563EB" font-weight="bold">对应模板题</tspan></tspan></text>
+    <rect x="650" y="152" width="566" height="196" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="666" y="152" width="534" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="686.5" cy="182.5" r="16.5" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="686.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="686.5" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">2</tspan></tspan></text>
+    <text x="717" y="190.75" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="717" dy="0"><tspan fill="#1B3550" font-weight="bold">稳写</tspan><tspan fill="#1B3550" font-weight="bold"> P3232</tspan></tspan></text>
+    <text x="674" y="240.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="674" dy="0"><tspan fill="#1B3550">独立列出</tspan><tspan fill="#1B3550"> 1..n-1 </tspan><tspan fill="#1B3550">方程、选主元高斯消元并正确贪心编边。</tspan></tspan></text>
+    <rect x="674" y="298" width="518" height="30" rx="15" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="933" y="318.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="933" dy="0"><tspan fill="#6D28D9" font-weight="bold">达标线：独立</tspan><tspan fill="#6D28D9" font-weight="bold"> AC </tspan><tspan fill="#6D28D9" font-weight="bold">对应模板题</tspan></tspan></text>
+    <rect x="64" y="366" width="566" height="196" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="366" width="534" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="100.5" cy="396.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="100.5" y="402.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">3</tspan></tspan></text>
+    <text x="131" y="404.75" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">精通树上</tspan><tspan fill="#1B3550" font-weight="bold"> O(n)</tspan></tspan></text>
+    <text x="88" y="454.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="518"><tspan x="88" dy="0"><tspan fill="#1B3550">能不查资料默写出</tspan><tspan fill="#1B3550"> k = 1/(deg-sumK) </tspan><tspan fill="#1B3550">与</tspan><tspan fill="#1B3550"> b =</tspan></tspan><tspan x="88" dy="26.825" data-paragraph-join-space="1"><tspan fill="#1B3550">(deg+sumB)/(deg-sumK)</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <rect x="88" y="512" width="518" height="30" rx="15" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="347" y="532.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="347" dy="0"><tspan fill="#047857" font-weight="bold">达标线：独立</tspan><tspan fill="#047857" font-weight="bold"> AC </tspan><tspan fill="#047857" font-weight="bold">对应模板题</tspan></tspan></text>
+    <rect x="650" y="366" width="566" height="196" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="666" y="366" width="534" height="4" rx="2" fill="#F59E0B" stroke="none" />
+    <circle cx="686.5" cy="396.5" r="16.5" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
+    <text x="686.5" y="402.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="686.5" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">4</tspan></tspan></text>
+    <text x="717" y="404.75" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="717" dy="0"><tspan fill="#1B3550" font-weight="bold">掌握换根概率</tspan></tspan></text>
+    <text x="674" y="454.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="674" dy="0"><tspan fill="#1B3550">熟练运用“</tspan><tspan fill="#1B3550">1 - </tspan><tspan fill="#1B3550">全不通电”反面转化并加上除零保护。</tspan></tspan></text>
+    <rect x="674" y="512" width="518" height="30" rx="15" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.2" />
+    <text x="933" y="532.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="933" dy="0"><tspan fill="#B45309" font-weight="bold">达标线：独立</tspan><tspan fill="#B45309" font-weight="bold"> AC </tspan><tspan fill="#B45309" font-weight="bold">对应模板题</tspan></tspan></text>
+  </g>
+  <g id="s44-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="627.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">恭喜坚持到这里！你已经具备了省队</tspan><tspan fill="#047857" font-weight="bold"> / ICPC </tspan><tspan fill="#047857" font-weight="bold">区域赛金奖级别的完整算法武器库。</tspan></tspan></text>
+  </g>
+</svg>

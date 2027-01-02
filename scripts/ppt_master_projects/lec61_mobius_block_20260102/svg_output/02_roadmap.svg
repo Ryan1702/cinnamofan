@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">01 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">学习地图</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">本讲四步主线：从数论阶梯到</tspan><tspan fill="#1B3550" font-weight="bold"> GCD/LCM </tspan><tspan fill="#1B3550" font-weight="bold">反演</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 61 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">02 / 46</tspan></tspan></text>
+  </g>
+  <g id="s2-cards" data-pptx-bounds="64 174 1152 390">
+    <rect x="64" y="174" width="270" height="386" rx="18" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="174" width="238" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="199" cy="232" r="24" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="199" y="239.5" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="199" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="199" y="295.55" font-size="23" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="199" dy="0"><tspan fill="#1B3550" font-weight="bold">整除分块</tspan></tspan></text>
+    <text x="199" y="337.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="199" dy="0"><tspan fill="#526A85">发现</tspan><tspan fill="#526A85"> floor(n/i) </tspan><tspan fill="#526A85">至多</tspan></tspan><tspan x="199" dy="25.56" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">2 sqrt(n) </tspan><tspan fill="#526A85">段常数区间，</tspan></tspan><tspan x="199" dy="25.56" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">把线性求和压到根号级。</tspan></tspan></text>
+    <rect x="102" y="486" width="194" height="38" rx="19" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="199" y="511" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="199" dy="0"><tspan fill="#2563EB" font-weight="bold">P2261 </tspan><tspan fill="#2563EB" font-weight="bold">余数求和</tspan></tspan></text>
+    <line x1="337" y1="366" x2="355" y2="366" fill="none" stroke="#4A90E2" stroke-width="2.6" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="358" y="174" width="270" height="386" rx="18" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="374" y="174" width="238" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="493" cy="232" r="24" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="493" y="239.5" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="493" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">2</tspan></tspan></text>
+    <text x="493" y="295.55" font-size="23" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="493" dy="0"><tspan fill="#1B3550" font-weight="bold">卷积与性质</tspan></tspan></text>
+    <text x="493" y="337.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="493" dy="0"><tspan fill="#526A85">理解积性函数、狄利克雷</tspan></tspan><tspan x="493" dy="25.56" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">卷积与单位元配对法则。</tspan></tspan></text>
+    <rect x="396" y="486" width="194" height="38" rx="19" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="493" y="511" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="493" dy="0"><tspan fill="#6D28D9" font-weight="bold">约数配对图解</tspan></tspan></text>
+    <line x1="631" y1="366" x2="649" y2="366" fill="none" stroke="#4A90E2" stroke-width="2.6" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="652" y="174" width="270" height="386" rx="18" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="668" y="174" width="238" height="4" rx="2" fill="#F59E0B" stroke="none" />
+    <circle cx="787" cy="232" r="24" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="787" y="239.5" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="787" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">3</tspan></tspan></text>
+    <text x="787" y="295.55" font-size="23" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="787" dy="0"><tspan fill="#1B3550" font-weight="bold">莫比乌斯函数</tspan></tspan></text>
+    <text x="787" y="337.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="226"><tspan x="787" dy="0"><tspan fill="#526A85">掌握</tspan><tspan fill="#526A85"> mu </tspan><tspan fill="#526A85">三分支定义、</tspan></tspan><tspan x="787" dy="25.56" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">欧拉线性筛与抵消</tspan></tspan><tspan x="787" dy="25.56" data-paragraph-join-space="0"><tspan fill="#526A85">恒等式。</tspan></tspan></text>
+    <rect x="690" y="486" width="194" height="38" rx="19" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.2" />
+    <text x="787" y="511" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="787" dy="0"><tspan fill="#B45309" font-weight="bold">O(n) </tspan><tspan fill="#B45309" font-weight="bold">预处理</tspan></tspan></text>
+    <line x1="925" y1="366" x2="943" y2="366" fill="none" stroke="#4A90E2" stroke-width="2.6" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="946" y="174" width="270" height="386" rx="18" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="962" y="174" width="238" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="1081" cy="232" r="24" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="1081" y="239.5" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1081" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">4</tspan></tspan></text>
+    <text x="1081" y="295.55" font-size="23" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1081" dy="0"><tspan fill="#1B3550" font-weight="bold">经典反演实战</tspan></tspan></text>
+    <text x="1081" y="337.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1081" dy="0"><tspan fill="#526A85">拆解</tspan><tspan fill="#526A85"> [gcd(i,j)=k] </tspan><tspan fill="#526A85">与</tspan></tspan><tspan x="1081" dy="25.56" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">lcm(i,j) </tspan><tspan fill="#526A85">两大高频母题。</tspan></tspan></text>
+    <rect x="984" y="486" width="194" height="38" rx="19" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="1081" y="511" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1081" dy="0"><tspan fill="#047857" font-weight="bold">P2522 / P1829</tspan></tspan></text>
+  </g>
+  <g id="s2-call" data-pptx-bounds="64 592 1152 58">
+    <rect x="64" y="592" width="1152" height="58" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="600" width="5" height="42" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="627.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">先学会用整除分块“打包求和”，再用莫比乌斯反演把互质条件变成“可以打包的形式”。</tspan></tspan></text>
+  </g>
+</svg>

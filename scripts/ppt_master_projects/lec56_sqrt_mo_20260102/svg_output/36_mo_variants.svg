@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">03 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">莫队家族</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">遇到新限制怎么办？莫队三大进化分支</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 56 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">36 / 49</tspan></tspan></text>
+  </g>
+  <g id="s36-tbl" data-pptx-bounds="64 158 1152 310">
+    <rect x="64" y="158" width="1152" height="48" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="158" width="1152" height="1.8" fill="#4A90E2" stroke="none" />
+    <rect x="64" y="204.4" width="1152" height="1.6" fill="#4A90E2" stroke="none" />
+    <text x="169" y="189.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="169" dy="0"><tspan fill="#2563EB" font-weight="bold">变体</tspan></tspan></text>
+    <text x="434" y="189.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="434" dy="0"><tspan fill="#2563EB" font-weight="bold">应对难题</tspan></tspan></text>
+    <text x="765" y="189.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="765" dy="0"><tspan fill="#2563EB" font-weight="bold">核心改动</tspan></tspan></text>
+    <text x="1076" y="189.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1076" dy="0"><tspan fill="#2563EB" font-weight="bold">块长与复杂度</tspan></tspan></text>
+    <rect x="64" y="206" width="1152" height="62" fill="#FFFFFF" stroke="none" />
+    <rect x="64" y="267" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="169" y="243.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="169" dy="0"><tspan fill="#1B3550">普通莫队</tspan></tspan></text>
+    <text x="434" y="243.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="434" dy="0"><tspan fill="#1B3550">无修改</tspan><tspan fill="#1B3550"> + </tspan><tspan fill="#1B3550">增删</tspan><tspan fill="#1B3550"> O(1)</tspan></tspan></text>
+    <text x="765" y="243.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="765" dy="0"><tspan fill="#1B3550">左分块</tspan><tspan fill="#1B3550"> + </tspan><tspan fill="#1B3550">右奇偶排序</tspan></tspan></text>
+    <text x="1076" y="243.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1076" dy="0"><tspan fill="#1B3550">B=n/</tspan><tspan fill="#1B3550">√</tspan><tspan fill="#1B3550">q, O(n</tspan><tspan fill="#1B3550">√</tspan><tspan fill="#1B3550">q)</tspan></tspan></text>
+    <rect x="64" y="268" width="1152" height="62" fill="#F4F8FE" stroke="none" />
+    <rect x="64" y="329" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="169" y="305.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="169" dy="0"><tspan fill="#1B3550">回滚莫队</tspan></tspan></text>
+    <text x="434" y="305.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="434" dy="0"><tspan fill="#1B3550">只能增、不能删（如</tspan><tspan fill="#1B3550"> max</tspan><tspan fill="#1B3550">）</tspan></tspan></text>
+    <text x="765" y="305.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="765" dy="0"><tspan fill="#1B3550">右只增，左每问完撤销</tspan></tspan></text>
+    <text x="1076" y="305.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1076" dy="0"><tspan fill="#1B3550">B=</tspan><tspan fill="#1B3550">√</tspan><tspan fill="#1B3550">n, O(n</tspan><tspan fill="#1B3550">√</tspan><tspan fill="#1B3550">q)</tspan></tspan></text>
+    <rect x="64" y="330" width="1152" height="62" fill="#FFFFFF" stroke="none" />
+    <rect x="64" y="391" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="169" y="367.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="169" dy="0"><tspan fill="#1B3550">带修莫队</tspan></tspan></text>
+    <text x="434" y="367.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="434" dy="0"><tspan fill="#1B3550">支持单点修改</tspan></tspan></text>
+    <text x="765" y="367.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="765" dy="0"><tspan fill="#1B3550">加时间维</tspan><tspan fill="#1B3550"> t</tspan><tspan fill="#1B3550">，三维排序</tspan></tspan></text>
+    <text x="1076" y="367.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1076" dy="0"><tspan fill="#1B3550">B=n</tspan><tspan fill="#1B3550" baseline-shift="super">2/3</tspan><tspan fill="#1B3550">, O(n</tspan><tspan fill="#1B3550" baseline-shift="super">5/3</tspan><tspan fill="#1B3550">)</tspan></tspan></text>
+    <rect x="64" y="392" width="1152" height="62" fill="#F4F8FE" stroke="none" />
+    <rect x="64" y="453" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="169" y="429.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="169" dy="0"><tspan fill="#1B3550">树上莫队</tspan></tspan></text>
+    <text x="434" y="429.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="434" dy="0"><tspan fill="#1B3550">树上路径离线查询</tspan></tspan></text>
+    <text x="765" y="429.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="765" dy="0"><tspan fill="#1B3550">括号欧拉序拍平到数组</tspan></tspan></text>
+    <text x="1076" y="429.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1076" dy="0"><tspan fill="#1B3550">同普通莫队</tspan></tspan></text>
+  </g>
+  <g id="s36-box" data-pptx-bounds="64 486 1152 94">
+    <rect x="64" y="486" width="1152" height="92" rx="14" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.4" />
+    <text x="92" y="520.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan fill="#B45309" font-weight="bold">为什么很多题“删除”很痛苦？</tspan></tspan></text>
+    <text x="92" y="550.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan fill="#1B3550">比如维护区间“最大值</tspan><tspan fill="#1B3550"> / </tspan><tspan fill="#1B3550">最远同色距离”：新增一个元素只需</tspan><tspan fill="#1B3550"> take max</tspan><tspan fill="#1B3550">，删掉它却不知道次大值是谁！</tspan></tspan></text>
+  </g>
+  <g id="s36-call" data-pptx-bounds="64 600 1152 54">
+    <rect x="64" y="600" width="1152" height="54" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.3" />
+    <rect x="64" y="608" width="5" height="38" rx="2.5" fill="#F59E0B" stroke="none" />
+    <text x="642" y="633.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#B45309" font-weight="bold">下一部分</tspan><tspan fill="#B45309" font-weight="bold"> Part 4</tspan><tspan fill="#B45309" font-weight="bold">：用“快照回滚”彻底消灭删除操作</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan fill="#B45309" font-weight="bold">——</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan fill="#B45309" font-weight="bold">回滚莫队！</tspan></tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">01 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">为什么需要根号</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">性能光谱：在暴力与数据结构之间取折中</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 56 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">03 / 49</tspan></tspan></text>
+  </g>
+  <g id="s3-main" data-pptx-bounds="64 154 1152 424">
+    <rect x="64" y="154" width="1152" height="232" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="154" width="1120" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <text x="92" y="191.85" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan fill="#1B3550" font-weight="bold">常见区间查询方案的时间</tspan><tspan fill="#1B3550" font-weight="bold">-</tspan><tspan fill="#1B3550" font-weight="bold">代码权衡光谱</tspan></tspan></text>
+    <line x1="130" y1="268" x2="1150" y2="268" fill="none" stroke="#DFECFB" stroke-width="8" stroke-opacity="1" />
+    <rect x="138" y="206" width="124" height="30" rx="15" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="200" y="226.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="200" dy="0"><tspan fill="#BE2E6B" font-weight="bold">TLE</tspan></tspan></text>
+    <circle cx="200" cy="268" r="14" fill="#FDF0F6" stroke="#E86CA0" stroke-width="3" />
+    <text x="200" y="309.725" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="200" dy="0"><tspan fill="#1B3550" font-weight="bold">暴力扫描</tspan></tspan></text>
+    <text x="200" y="336.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="200" dy="0"><tspan fill="#BE2E6B">O(n) / </tspan><tspan fill="#BE2E6B">次</tspan></tspan></text>
+    <text x="200" y="361.175" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="200" dy="0"><tspan fill="#526A85">代码</tspan><tspan fill="#526A85"> 3 </tspan><tspan fill="#526A85">行</tspan></tspan></text>
+    <rect x="428" y="206" width="124" height="30" rx="15" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="490" y="226.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="490" dy="0"><tspan fill="#047857" font-weight="bold">黄金折中</tspan></tspan></text>
+    <circle cx="490" cy="268" r="14" fill="#ECFDF5" stroke="#10B981" stroke-width="3" />
+    <text x="490" y="309.725" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="490" dy="0"><tspan fill="#1B3550" font-weight="bold">分块</tspan><tspan fill="#1B3550" font-weight="bold"> / </tspan><tspan fill="#1B3550" font-weight="bold">莫队</tspan></tspan></text>
+    <text x="490" y="336.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="490" dy="0"><tspan fill="#047857">O(sqrt(n))</tspan></tspan></text>
+    <text x="490" y="361.175" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="490" dy="0"><tspan fill="#526A85">代码</tspan><tspan fill="#526A85"> 30 </tspan><tspan fill="#526A85">行</tspan></tspan></text>
+    <rect x="718" y="206" width="124" height="30" rx="15" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="780" y="226.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="780" dy="0"><tspan fill="#2563EB" font-weight="bold">需可合并</tspan></tspan></text>
+    <circle cx="780" cy="268" r="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="3" />
+    <text x="780" y="309.725" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="780" dy="0"><tspan fill="#1B3550" font-weight="bold">线段树</tspan><tspan fill="#1B3550" font-weight="bold"> / BIT</tspan></tspan></text>
+    <text x="780" y="336.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="780" dy="0"><tspan fill="#2563EB">O(log n)</tspan></tspan></text>
+    <text x="780" y="361.175" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="780" dy="0"><tspan fill="#526A85">代码</tspan><tspan fill="#526A85"> 60 </tspan><tspan fill="#526A85">行</tspan></tspan></text>
+    <rect x="1008" y="206" width="124" height="30" rx="15" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="1070" y="226.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1070" dy="0"><tspan fill="#6D28D9" font-weight="bold">限制最严</tspan></tspan></text>
+    <circle cx="1070" cy="268" r="14" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="3" />
+    <text x="1070" y="309.725" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1070" dy="0"><tspan fill="#1B3550" font-weight="bold">ST </tspan><tspan fill="#1B3550" font-weight="bold">表</tspan><tspan fill="#1B3550" font-weight="bold"> / </tspan><tspan fill="#1B3550" font-weight="bold">前缀和</tspan></tspan></text>
+    <text x="1070" y="336.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1070" dy="0"><tspan fill="#6D28D9">O(1) </tspan><tspan fill="#6D28D9">查询</tspan></tspan></text>
+    <text x="1070" y="361.175" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1070" dy="0"><tspan fill="#526A85">只支持静态</tspan></tspan></text>
+    <rect x="64" y="412" width="566" height="166" rx="16" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.4" />
+    <text x="88" y="447" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan fill="#BE2E6B" font-weight="bold">什么时候线段树也救不了你？</tspan></tspan></text>
+    <text x="88" y="480.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="480.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">信息无法快速合并：如区间众数、不同颜色数平方和</tspan></tspan></text>
+    <text x="88" y="514.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="514.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">区间内元素交互复杂：如取模分组、离线重排</tspan></tspan></text>
+    <rect x="650" y="412" width="566" height="166" rx="16" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.4" />
+    <text x="674" y="447" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="674" dy="0"><tspan fill="#047857" font-weight="bold">为什么根号在赛场特别香？</tspan></tspan></text>
+    <text x="674" y="480.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="674" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="690.6" y="480.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="690.6" dy="0"><tspan fill="#1B3550">n = 10</tspan><tspan fill="#1B3550" baseline-shift="super">5</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">时</tspan><tspan fill="#1B3550"> sqrt(n) </tspan><tspan fill="#1B3550">约</tspan><tspan fill="#1B3550"> 316</tspan><tspan fill="#1B3550">，常数极小跑得飞快</tspan></tspan></text>
+    <text x="674" y="514.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="674" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="690.6" y="514.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="690.6" dy="0"><tspan fill="#1B3550">思想直观、极易调试、考场拿满分或高分利器</tspan></tspan></text>
+  </g>
+  <g id="s3-call" data-pptx-bounds="64 600 1152 54">
+    <rect x="64" y="600" width="1152" height="54" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="608" width="5" height="38" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="633.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">遇到“信息不可合并</tspan><tspan fill="#2563EB" font-weight="bold"> / </tspan><tspan fill="#2563EB" font-weight="bold">带离线</tspan><tspan fill="#2563EB" font-weight="bold"> / </tspan><tspan fill="#2563EB" font-weight="bold">两端极端”的题，第一时间打开根号工具箱！</tspan></tspan></text>
+  </g>
+</svg>

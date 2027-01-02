@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">09 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">赛制实战</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">OI / ICPC / CF </tspan><tspan fill="#1B3550" font-weight="bold">差异化拿分建议</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 63 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">40 / 45</tspan></tspan></text>
+  </g>
+  <g id="s40-cards" data-pptx-bounds="64 168 1152 398">
+    <rect x="64" y="168" width="368" height="396" rx="18" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="168" width="336" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="248" cy="232" r="24" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="248" y="239.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="248" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="248" y="300.7" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="248" dy="0"><tspan fill="#2563EB" font-weight="bold">OI / </tspan><tspan fill="#2563EB" font-weight="bold">省选</tspan></tspan></text>
+    <text x="248" y="351.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="248" dy="0"><tspan fill="#526A85">KM </tspan><tspan fill="#526A85">必背</tspan><tspan fill="#526A85"> BFS </tspan><tspan fill="#526A85">迭代版防卡；</tspan></tspan><tspan x="248" dy="27.9" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">欧拉回路大链注意改写显式栈</tspan></tspan><tspan x="248" dy="27.9" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">防止爆系统递归栈。</tspan></tspan></text>
+    <rect x="456" y="168" width="368" height="396" rx="18" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="472" y="168" width="336" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="640" cy="232" r="24" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="640" y="239.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">2</tspan></tspan></text>
+    <text x="640" y="300.7" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#6D28D9" font-weight="bold">ICPC </tspan><tspan fill="#6D28D9" font-weight="bold">区域赛</tspan></tspan></text>
+    <text x="640" y="351.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#526A85">二分图建模极其高频，</tspan></tspan><tspan x="640" dy="27.9" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">团队模板库必须备齐：</tspan></tspan><tspan x="640" dy="27.9" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">匈牙利</tspan><tspan fill="#526A85"> + KM + Dinic</tspan><tspan fill="#526A85">。</tspan></tspan></text>
+    <rect x="848" y="168" width="368" height="396" rx="18" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="864" y="168" width="336" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="1032" cy="232" r="24" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="1032" y="239.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1032" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">3</tspan></tspan></text>
+    <text x="1032" y="300.7" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1032" dy="0"><tspan fill="#047857" font-weight="bold">Codeforces</tspan></tspan></text>
+    <text x="1032" y="351.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1032" dy="0"><tspan fill="#526A85">欧拉路常伪装成构造题</tspan></tspan><tspan x="1032" dy="27.9" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">（重排字符串</tspan><tspan fill="#526A85"> / </tspan><tspan fill="#526A85">翻转区间），</tspan></tspan><tspan x="1032" dy="27.9" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">遇到奇度数先判</tspan><tspan fill="#526A85"> NO</tspan><tspan fill="#526A85">！</tspan></tspan></text>
+  </g>
+  <g id="s40-call" data-pptx-bounds="64 598 1152 54">
+    <rect x="64" y="598" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="631.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">匹配</tspan><tspan fill="#047857" font-weight="bold"> + </tspan><tspan fill="#047857" font-weight="bold">欧拉是</tspan><tspan fill="#047857" font-weight="bold"> ICPC </tspan><tspan fill="#047857" font-weight="bold">区域赛铜冲银、银冲金最容易稳拿的“图论套路题”！</tspan></tspan></text>
+  </g>
+</svg>

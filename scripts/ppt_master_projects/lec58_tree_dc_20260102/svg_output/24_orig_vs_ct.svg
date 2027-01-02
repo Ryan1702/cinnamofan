@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8B5CF6" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">03 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">点分树</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">原树</tspan><tspan fill="#1B3550" font-weight="bold"> vs </tspan><tspan fill="#1B3550" font-weight="bold">点分树：把瘦高树“压扁”成</tspan><tspan fill="#1B3550" font-weight="bold"> O(log n) </tspan><tspan fill="#1B3550" font-weight="bold">矮树</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 58 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">24 / 47</tspan></tspan></text>
+  </g>
+  <g id="s24-l" data-pptx-bounds="64 156 562 420">
+    <rect x="64" y="156" width="562" height="420" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="156" width="530" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="186.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="192.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="194.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">原树：链长可达</tspan><tspan fill="#1B3550" font-weight="bold"> n</tspan><tspan fill="#1B3550" font-weight="bold">（用来算真实距离）</tspan></tspan></text>
+    <line x1="149" y1="310" x2="209" y2="310" fill="none" stroke="#4A90E2" stroke-width="2.8" stroke-opacity="1" />
+    <line x1="259" y1="310" x2="319" y2="310" fill="none" stroke="#4A90E2" stroke-width="2.8" stroke-opacity="1" />
+    <line x1="369" y1="310" x2="429" y2="310" fill="none" stroke="#4A90E2" stroke-width="2.8" stroke-opacity="1" />
+    <line x1="479" y1="310" x2="539" y2="310" fill="none" stroke="#4A90E2" stroke-width="2.8" stroke-opacity="1" />
+    <circle cx="124" cy="310" r="22" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="124" y="316.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="124" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="234" cy="310" r="22" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="234" y="316.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="234" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">2</tspan></tspan></text>
+    <circle cx="344" cy="310" r="22" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="344" y="316.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">3</tspan></tspan></text>
+    <circle cx="454" cy="310" r="22" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="454" y="316.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="454" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">4</tspan></tspan></text>
+    <circle cx="564" cy="310" r="22" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="564" y="316.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="564" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">5</tspan></tspan></text>
+    <text x="92" y="412.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="108.1" y="412.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="108.1" dy="0"><tspan fill="#1B3550">节点</tspan><tspan fill="#1B3550"> 1 </tspan><tspan fill="#1B3550">到节点</tspan><tspan fill="#1B3550"> 5 </tspan><tspan fill="#1B3550">真实距离</tspan><tspan fill="#1B3550"> dist(1, 5) = 4</tspan></tspan></text>
+    <text x="92" y="445.55" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="108.1" y="445.55" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="108.1" dy="0"><tspan fill="#1B3550">点分树不保存真实边权，只保存归属层级！</tspan></tspan></text>
+    <text x="92" y="478.65" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="108.1" y="478.65" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="108.1" dy="0"><tspan fill="#1B3550">所以必须配一个</tspan><tspan fill="#1B3550"> O(1) </tspan><tspan fill="#1B3550">欧拉序</tspan><tspan fill="#1B3550"> ST </tspan><tspan fill="#1B3550">表求</tspan><tspan fill="#1B3550"> LCA </tspan><tspan fill="#1B3550">距离</tspan></tspan></text>
+  </g>
+  <g id="s24-r" data-pptx-bounds="654 156 562 420">
+    <rect x="654" y="156" width="562" height="420" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="670" y="156" width="530" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="690.5" cy="186.5" r="16.5" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="690.5" y="192.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="690.5" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">2</tspan></tspan></text>
+    <text x="721" y="194.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="721" dy="0"><tspan fill="#1B3550" font-weight="bold">点分树：树高</tspan><tspan fill="#1B3550" font-weight="bold"> &lt;= ceil(log2 n)</tspan><tspan fill="#1B3550" font-weight="bold">（用来跳祖先）</tspan></tspan></text>
+    <line x1="914.95772873" y1="261.28305642" x2="824.22500615" y2="312.36221876" fill="none" stroke="#8B5CF6" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="955.04227127" y1="261.28305642" x2="1045.77499385" y2="312.36221876" fill="none" stroke="#8B5CF6" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="781.28413016" y1="339.36847846" x2="752.29629711" y2="360.07407349" fill="none" stroke="#10B981" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <line x1="1088.71586984" y1="339.36847846" x2="1117.70370289" y2="360.07407349" fill="none" stroke="#10B981" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <circle cx="935" cy="250" r="20" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="935" y="256" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="935" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">3</tspan></tspan></text>
+    <circle cx="800" cy="326" r="20" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="800" y="332" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="800" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">2</tspan></tspan></text>
+    <circle cx="1070" cy="326" r="20" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="1070" y="332" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1070" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">4</tspan></tspan></text>
+    <circle cx="730" cy="376" r="20" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="730" y="382" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="730" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="1140" cy="376" r="20" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="1140" y="382" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1140" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">5</tspan></tspan></text>
+    <text x="682" y="434.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="506"><tspan x="682" dy="0"><tspan fill="#6D28D9" font-weight="bold">神奇性质：对任意节点</tspan><tspan fill="#6D28D9" font-weight="bold"> u</tspan><tspan fill="#6D28D9" font-weight="bold">，它沿点分树父亲</tspan><tspan fill="#6D28D9" font-weight="bold"> pfa[x] </tspan><tspan fill="#6D28D9" font-weight="bold">一路跳到</tspan></tspan><tspan x="682" dy="24.14" data-paragraph-join-space="0"><tspan fill="#6D28D9" font-weight="bold">根，最多只有</tspan><tspan fill="#6D28D9" font-weight="bold"> O(log n) </tspan><tspan fill="#6D28D9" font-weight="bold">步！</tspan></tspan></text>
+    <rect x="760" y="504" width="350" height="34" rx="17" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="935" y="526.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="935" dy="0"><tspan fill="#6D28D9" font-weight="bold">更新</tspan><tspan fill="#6D28D9" font-weight="bold"> / </tspan><tspan fill="#6D28D9" font-weight="bold">查询只需沿</tspan><tspan fill="#6D28D9" font-weight="bold"> pfa </tspan><tspan fill="#6D28D9" font-weight="bold">跳</tspan><tspan fill="#6D28D9" font-weight="bold"> 17 </tspan><tspan fill="#6D28D9" font-weight="bold">步！</tspan></tspan></text>
+  </g>
+  <g id="s24-call" data-pptx-bounds="64 600 1152 54">
+    <rect x="64" y="600" width="1152" height="54" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="608" width="5" height="38" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="633.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">黄金口诀：原树负责算距离</tspan><tspan fill="#6D28D9" font-weight="bold"> getDist(u, v)</tspan><tspan fill="#6D28D9" font-weight="bold">，点分树负责沿</tspan><tspan fill="#6D28D9" font-weight="bold"> pfa </tspan><tspan fill="#6D28D9" font-weight="bold">跳祖先统计！</tspan></tspan></text>
+  </g>
+</svg>

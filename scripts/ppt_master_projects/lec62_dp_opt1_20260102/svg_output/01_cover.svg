@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="cover" font-family="Hiragino Sans GB">
+  <defs>
+    <clipPath id="clip-1" clipPathUnits="userSpaceOnUse">
+      <circle cx="114" cy="130" r="46" />
+    </clipPath>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8FA3B8" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="cover-bg-decor" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720" stroke="none">
+    <circle cx="1140" cy="110" r="260" fill="#E8F2FF" />
+    <circle cx="1080" cy="620" r="220" fill="#FCEFF6" />
+    <circle cx="60" cy="660" r="160" fill="#EFF6FF" />
+  </g>
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 6" stroke="none">
+    <rect x="0" y="0" width="960" height="6" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="6" fill="#F497BE" />
+  </g>
+  <g id="cover-left" data-pptx-bounds="68 84 640 586">
+    <image href="../images/logo_circle.png" x="68" y="84" width="92" height="92" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-1)" />
+    <rect x="178" y="111" width="276" height="38" rx="19" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="316" y="136.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="316" dy="0"><tspan fill="#2563EB" font-weight="bold">CinnamoFan </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">第</tspan><tspan fill="#2563EB" font-weight="bold"> 62 </tspan><tspan fill="#2563EB" font-weight="bold">讲</tspan></tspan></text>
+    <text x="72" y="251.1" font-size="46" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="72" dy="0"><tspan fill="#1B3550" font-weight="bold">DP </tspan><tspan fill="#1B3550" font-weight="bold">优化</tspan><tspan fill="#1B3550" font-weight="bold"> I</tspan><tspan fill="#1B3550" font-weight="bold">：单调队列、</tspan></tspan></text>
+    <text x="72" y="308.14" font-size="46" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="72" dy="0"><tspan fill="#1B3550" font-weight="bold">斜率优化与四边形不等式</tspan></tspan></text>
+    <text x="72" y="349.08" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="72" dy="0"><tspan font-family="Menlo" fill="#2563EB">Monotonic Queue, CHT &amp; Quadrangle Inequality</tspan></tspan></text>
+    <rect x="72" y="374.08" width="120" height="6" rx="3" fill="#4A90E2" stroke="none" />
+    <text x="72" y="417.93" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="620"><tspan x="72" dy="0"><tspan fill="#526A85">从</tspan><tspan fill="#526A85"> O(n</tspan><tspan fill="#526A85" baseline-shift="super">2</tspan><tspan fill="#526A85">) </tspan><tspan fill="#526A85">到</tspan><tspan fill="#526A85"> O(n)</tspan><tspan fill="#526A85">：掌握滑动窗口极值、下凸壳直尺切线与决</tspan></tspan><tspan x="72" dy="29.82" data-paragraph-join-space="0"><tspan fill="#526A85">策单调性三大经典加速引擎。</tspan></tspan></text>
+    <rect x="72" y="548" width="130.07" height="42" rx="21" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="137.035" y="575.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="137.035" dy="0"><tspan fill="#2563EB" font-weight="bold">单调队列</tspan><tspan fill="#2563EB" font-weight="bold"> DP</tspan></tspan></text>
+    <rect x="216.07" y="548" width="139.31" height="42" rx="21" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="285.725" y="575.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="285.725" dy="0"><tspan fill="#6D28D9" font-weight="bold">斜率优化</tspan><tspan fill="#6D28D9" font-weight="bold"> CHT</tspan></tspan></text>
+    <rect x="369.38" y="548" width="139.97" height="42" rx="21" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="439.365" y="575.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="439.365" dy="0"><tspan fill="#047857" font-weight="bold">四边形不等式</tspan></tspan></text>
+    <text x="72" y="661.1875" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="72" dy="0"><tspan fill="#8FA3B8">C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">作者：</tspan><tspan fill="#8FA3B8">Wu Youfan (Ryan1702)</tspan></tspan></text>
+  </g>
+  <g id="cover-preview" data-pptx-bounds="736 128 480 474">
+    <rect x="736" y="128" width="480" height="474" rx="22" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.6" />
+    <rect x="752" y="128" width="448" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <text x="764" y="167.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="764" dy="0"><tspan fill="#1B3550" font-weight="bold">核心几何直觉：下凸壳</tspan><tspan fill="#1B3550" font-weight="bold"> + </tspan><tspan fill="#1B3550" font-weight="bold">斜率</tspan><tspan fill="#1B3550" font-weight="bold"> k </tspan><tspan fill="#1B3550" font-weight="bold">直尺</tspan></tspan></text>
+    <line x1="786" y1="418" x2="1170" y2="418" fill="none" stroke="#8FA3B8" stroke-width="1.6" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="786" y1="418" x2="786" y2="198" fill="none" stroke="#8FA3B8" stroke-width="1.6" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="826" y1="366" x2="910" y2="354" fill="none" stroke="#4A90E2" stroke-width="2.6" stroke-opacity="1" />
+    <line x1="910" y1="354" x2="1000" y2="314" fill="none" stroke="#4A90E2" stroke-width="2.6" stroke-opacity="1" />
+    <line x1="1000" y1="314" x2="1094" y2="232" fill="none" stroke="#4A90E2" stroke-width="2.6" stroke-opacity="1" />
+    <circle cx="922" cy="244" r="12" fill="#FDF0F6" stroke="#E86CA0" stroke-width="2.2" />
+    <text x="922" y="249.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="922" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">x</tspan></tspan></text>
+    <line x1="826" y1="366" x2="922" y2="244" fill="none" stroke="#F5B7D2" stroke-width="1.6" stroke-dasharray="5 4" stroke-opacity="1" />
+    <line x1="922" y1="244" x2="1000" y2="314" fill="none" stroke="#F5B7D2" stroke-width="1.6" stroke-dasharray="5 4" stroke-opacity="1" />
+    <line x1="798" y1="386" x2="1118" y2="294" fill="none" stroke="#10B981" stroke-width="2" stroke-dasharray="6 4" stroke-opacity="1" />
+    <circle cx="826" cy="366" r="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="826" y="371.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="826" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="910" cy="354" r="14" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="910" y="359.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="910" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <circle cx="1000" cy="314" r="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="1000" y="319.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1000" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">3</tspan></tspan></text>
+    <circle cx="1094" cy="232" r="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="1094" y="237.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1094" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">4</tspan></tspan></text>
+    <rect x="826" y="542" width="300" height="34" rx="17" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="976" y="565" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="976" dy="0"><tspan fill="#047857" font-weight="bold">最小截距</tspan><tspan fill="#047857" font-weight="bold"> b = </tspan><tspan fill="#047857" font-weight="bold">最优</tspan><tspan fill="#047857" font-weight="bold"> DP </tspan><tspan fill="#047857" font-weight="bold">值</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="756 456 440 74" data-pptx-x="756" data-pptx-y="456" data-pptx-width="440" data-pptx-height="74" id="cov-f">
+    <metadata type="application/json">{"latex":"Y_{j} = k \\cdot X_{j} + b \\quad\\implies\\quad O(n^2) \\to O(n)","display":"block","font_size":20.0,"color":"#2563EB","align":"center"}</metadata>
+    <text x="976" y="498" font-size="20" text-anchor="middle" fill="#2563EB">Y_(j)=k⋅X_(j)+b ⟹ O(n^(2))→O(n)</text>
+  </g>
+</svg>

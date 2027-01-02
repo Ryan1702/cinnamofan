@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">引擎</tspan><tspan fill="#2563EB" font-weight="bold"> 2 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">为什么学</tspan><tspan fill="#2563EB" font-weight="bold"> Primal-Dual</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">SPFA </tspan><tspan fill="#1B3550" font-weight="bold">最坏</tspan><tspan fill="#1B3550" font-weight="bold"> O(nm) </tspan><tspan fill="#1B3550" font-weight="bold">会被卡成超时，</tspan><tspan fill="#1B3550" font-weight="bold">Dijkstra </tspan><tspan fill="#1B3550" font-weight="bold">稳如磐石</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 67 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">14 / 50</tspan></tspan></text>
+  </g>
+  <g id="s14-l" data-pptx-bounds="64 152 560 418">
+    <rect x="64" y="152" width="560" height="418" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="528" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <circle cx="100.5" cy="182.5" r="16.5" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="100.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="190.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">SPFA </tspan><tspan fill="#1B3550" font-weight="bold">的致命弱点</tspan></tspan></text>
+    <text x="88" y="233.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="233.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">最坏时间</tspan><tspan fill="#1B3550"> O(nm)</tspan><tspan fill="#1B3550">，构造网格图即可卡满</tspan></tspan></text>
+    <text x="88" y="272.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="272.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">在</tspan><tspan fill="#1B3550"> CF / ICPC / </tspan><tspan fill="#1B3550">省选里常出现专门针对</tspan><tspan fill="#1B3550"> SPFA </tspan><tspan fill="#1B3550">的</tspan><tspan fill="#1B3550"> hack</tspan></tspan></text>
+    <text x="88" y="311.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="311.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">但因为反向边带负权</tspan><tspan fill="#1B3550"> -w</tspan><tspan fill="#1B3550">，</tspan><tspan fill="#1B3550">Dijkstra </tspan><tspan fill="#1B3550">不能直接用</tspan></tspan></text>
+    <text x="88" y="350.275" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#E86CA0" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="350.275" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">破局问题：能不能把所有边权安全地变成</tspan><tspan fill="#1B3550"> &gt;= 0</tspan><tspan fill="#1B3550">？</tspan></tspan></text>
+    <rect x="88" y="514" width="512" height="34" rx="17" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="344" y="536.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#BE2E6B" font-weight="bold">目标：引入势能</tspan><tspan fill="#BE2E6B" font-weight="bold"> h[]</tspan><tspan fill="#BE2E6B" font-weight="bold">，让</tspan><tspan fill="#BE2E6B" font-weight="bold"> Dijkstra </tspan><tspan fill="#BE2E6B" font-weight="bold">合法起飞！</tspan></tspan></text>
+  </g>
+  <g id="s14-r" data-pptx-bounds="648 152 568 418">
+    <rect x="648" y="152" width="568" height="418" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="664" y="152" width="536" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="684.5" cy="182.5" r="16.5" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="684.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="684.5" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">2</tspan></tspan></text>
+    <text x="715" y="190.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="715" dy="0"><tspan fill="#1B3550" font-weight="bold">Johnson </tspan><tspan fill="#1B3550" font-weight="bold">势能重赋权直觉</tspan></tspan></text>
+    <text x="672" y="233.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="688.6" y="233.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.6" dy="0"><tspan fill="#1B3550">给每个点贴一个“海拔高度”势能</tspan><tspan fill="#1B3550"> h[u]</tspan></tspan></text>
+    <text x="672" y="272.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="688.6" y="272.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.6" dy="0"><tspan fill="#1B3550">把边</tspan><tspan fill="#1B3550"> (u, v) </tspan><tspan fill="#1B3550">的新费用改成：</tspan><tspan fill="#1B3550">w' = w + h[u] - h[v]</tspan></tspan></text>
+    <text x="672" y="311.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="688.6" y="311.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.6" dy="0"><tspan fill="#1B3550">任何从</tspan><tspan fill="#1B3550"> s </tspan><tspan fill="#1B3550">到</tspan><tspan fill="#1B3550"> t </tspan><tspan fill="#1B3550">的路径总费用只增加</tspan><tspan fill="#1B3550"> h[s] - h[t]</tspan><tspan fill="#1B3550">（常数！）</tspan></tspan></text>
+    <text x="672" y="350.275" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="688.6" y="350.275" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.6" dy="0"><tspan fill="#1B3550">因此新图上的最短路</tspan><tspan fill="#1B3550"> = </tspan><tspan fill="#1B3550">原图上的最短路！</tspan></tspan></text>
+    <rect x="672" y="514" width="520" height="34" rx="17" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="932" y="536.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="932" dy="0"><tspan fill="#6D28D9" font-weight="bold">中间点势能全部一正一负抵消：</tspan><tspan fill="#6D28D9" font-weight="bold">+h[u] - h[u] = 0</tspan></tspan></text>
+  </g>
+  <g id="s14-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="627.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">这叫原始对偶（</tspan><tspan fill="#6D28D9" font-weight="bold">Primal-Dual</tspan><tspan fill="#6D28D9" font-weight="bold">）算法：每次用</tspan><tspan fill="#6D28D9" font-weight="bold"> O(m log n) </tspan><tspan fill="#6D28D9" font-weight="bold">的</tspan><tspan fill="#6D28D9" font-weight="bold"> Dijkstra </tspan><tspan fill="#6D28D9" font-weight="bold">彻底告别被卡</tspan><tspan fill="#6D28D9" font-weight="bold"> SPFA</tspan><tspan fill="#6D28D9" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

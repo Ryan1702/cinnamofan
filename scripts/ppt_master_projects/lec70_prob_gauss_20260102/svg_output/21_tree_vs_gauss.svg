@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">对比总结</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">一般图</tspan><tspan fill="#2563EB" font-weight="bold"> vs </tspan><tspan fill="#2563EB" font-weight="bold">树</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">为什么见到“树上随机游走”绝对不能傻傻高斯消元？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 70 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">21 / 46</tspan></tspan></text>
+  </g>
+  <g id="s21-tbl" data-pptx-bounds="64 152 1152 276">
+    <rect x="64" y="152" width="1152" height="48" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="152" width="1152" height="1.8" fill="#4A90E2" stroke="none" />
+    <rect x="64" y="198.4" width="1152" height="1.6" fill="#4A90E2" stroke="none" />
+    <text x="194" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="194" dy="0"><tspan fill="#2563EB" font-weight="bold">方法</tspan></tspan></text>
+    <text x="419" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="419" dy="0"><tspan fill="#2563EB" font-weight="bold">时间复杂度</tspan></tspan></text>
+    <text x="609" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="609" dy="0"><tspan fill="#2563EB" font-weight="bold">空间复杂度</tspan></tspan></text>
+    <text x="809" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="809" dy="0"><tspan fill="#2563EB" font-weight="bold">支持最大</tspan><tspan fill="#2563EB" font-weight="bold"> n</tspan></tspan></text>
+    <text x="1065" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1065" dy="0"><tspan fill="#2563EB" font-weight="bold">适用拓扑</tspan></tspan></text>
+    <rect x="64" y="200" width="1152" height="114" fill="#FFFBEB" stroke="none" />
+    <rect x="64" y="313" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="194" y="263.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="194" dy="0"><tspan fill="#B45309" font-weight="bold">高斯</tspan><tspan fill="#B45309" font-weight="bold">-</tspan><tspan fill="#B45309" font-weight="bold">约当消元</tspan></tspan></text>
+    <text x="419" y="263.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="419" dy="0"><tspan fill="#1B3550">O(n</tspan><tspan fill="#1B3550" baseline-shift="super">3</tspan><tspan fill="#1B3550">)</tspan></tspan></text>
+    <text x="609" y="263.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="609" dy="0"><tspan fill="#1B3550">O(n</tspan><tspan fill="#1B3550" baseline-shift="super">2</tspan><tspan fill="#1B3550">)</tspan></tspan></text>
+    <text x="809" y="263.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="809" dy="0"><tspan fill="#1B3550">n &lt;= 500</tspan></tspan></text>
+    <text x="1065" y="263.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1065" dy="0"><tspan fill="#1B3550">任意一般有向</tspan><tspan fill="#1B3550">/</tspan><tspan fill="#1B3550">无向图</tspan></tspan></text>
+    <rect x="64" y="314" width="1152" height="114" fill="#ECFDF5" stroke="none" />
+    <rect x="64" y="427" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="194" y="377.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="194" dy="0"><tspan fill="#047857" font-weight="bold">待定系数两遍</tspan><tspan fill="#047857" font-weight="bold"> DFS</tspan></tspan></text>
+    <text x="419" y="377.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="419" dy="0"><tspan fill="#1B3550">O(n)</tspan></tspan></text>
+    <text x="609" y="377.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="609" dy="0"><tspan fill="#1B3550">O(n)</tspan></tspan></text>
+    <text x="809" y="377.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="809" dy="0"><tspan fill="#1B3550">n &lt;= 5 </tspan><tspan fill="#1B3550">×</tspan><tspan fill="#1B3550"> 10</tspan><tspan fill="#1B3550" baseline-shift="super">5</tspan></tspan></text>
+    <text x="1065" y="377.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1065" dy="0"><tspan fill="#1B3550">树（及基环树特化！）</tspan></tspan></text>
+  </g>
+  <g id="s21-bot" data-pptx-bounds="64 452 1152 118">
+    <rect x="64" y="452" width="1152" height="118" rx="16" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.4" />
+    <text x="88" y="488.575" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan fill="#6D28D9" font-weight="bold">进阶延伸：如果是“基环树”上的随机游走？</tspan></tspan></text>
+    <text x="88" y="520.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan fill="#1B3550">每棵挂在环上的子树先用</tspan><tspan fill="#1B3550"> O(n) </tspan><tspan fill="#1B3550">待定系数压成</tspan><tspan fill="#1B3550"> 1 </tspan><tspan fill="#1B3550">条关于环点</tspan><tspan fill="#1B3550"> x </tspan><tspan fill="#1B3550">的方程，再对环上点单独消元！</tspan></tspan></text>
+  </g>
+  <g id="s21-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="627.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">树上待定系数法的通用性极强：加边权、加传送门、改概率分布，只需微调分子分母！</tspan></tspan></text>
+  </g>
+</svg>

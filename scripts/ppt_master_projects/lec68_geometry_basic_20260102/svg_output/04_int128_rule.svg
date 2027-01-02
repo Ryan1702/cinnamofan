@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">精度护盾</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> __int128 </tspan><tspan fill="#2563EB" font-weight="bold">值域</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">坐标</tspan><tspan fill="#1B3550" font-weight="bold"> 10</tspan><tspan fill="#1B3550" font-weight="bold" baseline-shift="super">9</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">时，一次叉积就能瞬间炸穿</tspan><tspan fill="#1B3550" font-weight="bold"> long long</tspan><tspan fill="#1B3550" font-weight="bold">！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 68 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">04 / 44</tspan></tspan></text>
+  </g>
+  <g id="s4-tbl" data-pptx-bounds="64 152 1152 276">
+    <rect x="64" y="152" width="1152" height="48" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="152" width="1152" height="1.8" fill="#4A90E2" stroke="none" />
+    <rect x="64" y="198.4" width="1152" height="1.6" fill="#4A90E2" stroke="none" />
+    <text x="199" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="199" dy="0"><tspan fill="#2563EB" font-weight="bold">坐标绝对值上限</tspan></tspan></text>
+    <text x="444" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="444" dy="0"><tspan fill="#2563EB" font-weight="bold">向量差</tspan><tspan fill="#2563EB" font-weight="bold"> dx, dy</tspan></tspan></text>
+    <text x="734" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="734" dy="0"><tspan fill="#2563EB" font-weight="bold">叉积</tspan><tspan fill="#2563EB" font-weight="bold"> x1*y2 - x2*y1 </tspan><tspan fill="#2563EB" font-weight="bold">上限</tspan></tspan></text>
+    <text x="1065" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1065" dy="0"><tspan fill="#2563EB" font-weight="bold">安全数据类型</tspan></tspan></text>
+    <rect x="64" y="200" width="1152" height="76" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="275" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="199" y="244.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="199" dy="0"><tspan fill="#2563EB" font-weight="bold">|x|, |y| &lt;= 10</tspan><tspan fill="#2563EB" font-weight="bold" baseline-shift="super">4</tspan></tspan></text>
+    <text x="444" y="244.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="444" dy="0"><tspan fill="#1B3550">&lt;= 2 </tspan><tspan fill="#1B3550">×</tspan><tspan fill="#1B3550"> 10</tspan><tspan fill="#1B3550" baseline-shift="super">4</tspan></tspan></text>
+    <text x="734" y="244.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="734" dy="0"><tspan fill="#1B3550">&lt;= 8 </tspan><tspan fill="#1B3550">×</tspan><tspan fill="#1B3550"> 10</tspan><tspan fill="#1B3550" baseline-shift="super">8</tspan></tspan></text>
+    <text x="1065" y="244.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1065" dy="0"><tspan fill="#1B3550">int (</tspan><tspan fill="#1B3550">极限</tspan><tspan fill="#1B3550">) / long long</tspan></tspan></text>
+    <rect x="64" y="276" width="1152" height="76" fill="#FFFBEB" stroke="none" />
+    <rect x="64" y="351" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="199" y="320.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="199" dy="0"><tspan fill="#B45309" font-weight="bold">|x|, |y| &lt;= 10</tspan><tspan fill="#B45309" font-weight="bold" baseline-shift="super">8</tspan></tspan></text>
+    <text x="444" y="320.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="444" dy="0"><tspan fill="#1B3550">&lt;= 2 </tspan><tspan fill="#1B3550">×</tspan><tspan fill="#1B3550"> 10</tspan><tspan fill="#1B3550" baseline-shift="super">8</tspan></tspan></text>
+    <text x="734" y="320.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="734" dy="0"><tspan fill="#1B3550">&lt;= 8 </tspan><tspan fill="#1B3550">×</tspan><tspan fill="#1B3550"> 10</tspan><tspan fill="#1B3550" baseline-shift="super">16</tspan></tspan></text>
+    <text x="1065" y="320.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1065" dy="0"><tspan fill="#1B3550">long long (</tspan><tspan fill="#1B3550">上限</tspan><tspan fill="#1B3550"> 9</tspan><tspan fill="#1B3550">×</tspan><tspan fill="#1B3550">10</tspan><tspan fill="#1B3550" baseline-shift="super">18</tspan><tspan fill="#1B3550">)</tspan></tspan></text>
+    <rect x="64" y="352" width="1152" height="76" fill="#FDF0F6" stroke="none" />
+    <rect x="64" y="427" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="199" y="396.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="199" dy="0"><tspan fill="#BE2E6B" font-weight="bold">|x|, |y| &lt;= 10</tspan><tspan fill="#BE2E6B" font-weight="bold" baseline-shift="super">9</tspan></tspan></text>
+    <text x="444" y="396.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="444" dy="0"><tspan fill="#1B3550">&lt;= 2 </tspan><tspan fill="#1B3550">×</tspan><tspan fill="#1B3550"> 10</tspan><tspan fill="#1B3550" baseline-shift="super">9</tspan></tspan></text>
+    <text x="734" y="396.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="734" dy="0"><tspan fill="#1B3550">&lt;= 8 </tspan><tspan fill="#1B3550">×</tspan><tspan fill="#1B3550"> 10</tspan><tspan fill="#1B3550" baseline-shift="super">18</tspan><tspan fill="#1B3550"> (</tspan><tspan fill="#1B3550">极其危险</tspan><tspan fill="#1B3550">!)</tspan></tspan></text>
+    <text x="1065" y="396.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1065" dy="0"><tspan fill="#1B3550">__int128 (</tspan><tspan fill="#1B3550">上限</tspan><tspan fill="#1B3550"> 1.7</tspan><tspan fill="#1B3550">×</tspan><tspan fill="#1B3550">10</tspan><tspan fill="#1B3550" baseline-shift="super">38</tspan><tspan fill="#1B3550">)</tspan></tspan></text>
+  </g>
+  <g id="s4-bot" data-pptx-bounds="64 452 1152 118">
+    <rect x="64" y="452" width="1152" height="118" rx="16" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.4" />
+    <text x="88" y="488.575" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan fill="#6D28D9" font-weight="bold">为什么必须写</tspan><tspan fill="#6D28D9" font-weight="bold"> (i128)a.x * b.y </tspan><tspan fill="#6D28D9" font-weight="bold">而不是</tspan><tspan fill="#6D28D9" font-weight="bold"> (i128)(a.x * b.y)</tspan><tspan fill="#6D28D9" font-weight="bold">？</tspan></tspan></text>
+    <text x="88" y="520.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan fill="#1B3550">C++ </tspan><tspan fill="#1B3550">先在操作数自身类型下做乘法！如果写成</tspan><tspan fill="#1B3550"> (i128)(a.x * b.y)</tspan><tspan fill="#1B3550">，乘法早就按</tspan><tspan fill="#1B3550"> long long </tspan><tspan fill="#1B3550">溢出了，强转也无力回天！</tspan></tspan></text>
+  </g>
+  <g id="s4-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="627.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">记住：强转</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#6D28D9" font-size="17.5" font-weight="bold">(i128)</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">必须紧贴第一个因子前面，再做乘法与减法！</tspan></tspan></text>
+  </g>
+</svg>

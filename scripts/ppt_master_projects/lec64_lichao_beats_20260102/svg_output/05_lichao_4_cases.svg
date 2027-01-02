@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">01 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">李超线段树</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">新线与旧线</tspan><tspan fill="#1B3550" font-weight="bold"> PK </tspan><tspan fill="#1B3550" font-weight="bold">全情况图解（</tspan><tspan fill="#1B3550" font-weight="bold">4 </tspan><tspan fill="#1B3550" font-weight="bold">种位置关系）</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 64 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">05 / 44</tspan></tspan></text>
+  </g>
+  <g id="s5-grid" data-pptx-bounds="64 152 1152 424">
+    <rect x="64" y="152" width="564" height="200" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="164" width="5" height="176" rx="2.5" fill="#10B981" stroke="none" />
+    <circle cx="108" cy="196" r="17" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="108" y="201.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="108" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">1</tspan></tspan></text>
+    <text x="140" y="195.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="140" dy="0"><tspan fill="#1B3550" font-weight="bold">新线在</tspan><tspan fill="#1B3550" font-weight="bold"> l, mid, r </tspan><tspan fill="#1B3550" font-weight="bold">全赢</tspan></tspan></text>
+    <text x="96" y="250.025" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="96" dy="0"><tspan fill="#526A85">直接换主</tspan><tspan fill="#526A85"> best[u] = id</tspan></tspan><tspan x="96" dy="23.925" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">旧线彻底淘汰，零递归</tspan><tspan fill="#526A85">!</tspan></tspan></text>
+    <rect x="350" y="172" width="252" height="160" rx="10" fill="#F8FBFF" stroke="#D6E6F8" stroke-width="1.2" />
+    <line x1="476" y1="184" x2="476" y2="320" fill="none" stroke="#D6E6F8" stroke-width="1.4" stroke-dasharray="4 3" stroke-opacity="1" />
+    <line x1="378" y1="304" x2="538" y2="284" fill="none" stroke="#8FA3B8" stroke-width="2.2" stroke-opacity="1" />
+    <line x1="378" y1="264" x2="538" y2="214" fill="none" stroke="#10B981" stroke-width="2.8" stroke-opacity="1" />
+    <rect x="652" y="152" width="564" height="200" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="652" y="164" width="5" height="176" rx="2.5" fill="#64748B" stroke="none" />
+    <circle cx="696" cy="196" r="17" fill="#F1F5F9" stroke="#64748B" stroke-width="2.2" />
+    <text x="696" y="201.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="696" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">2</tspan></tspan></text>
+    <text x="728" y="195.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="728" dy="0"><tspan fill="#1B3550" font-weight="bold">新线在</tspan><tspan fill="#1B3550" font-weight="bold"> l, mid, r </tspan><tspan fill="#1B3550" font-weight="bold">全输</tspan></tspan></text>
+    <text x="684" y="250.025" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="684" dy="0"><tspan fill="#526A85">旧线稳坐不动</tspan></tspan><tspan x="684" dy="23.925" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">新线直接丢弃，零递归</tspan><tspan fill="#526A85">!</tspan></tspan></text>
+    <rect x="938" y="172" width="252" height="160" rx="10" fill="#F8FBFF" stroke="#D6E6F8" stroke-width="1.2" />
+    <line x1="1064" y1="184" x2="1064" y2="320" fill="none" stroke="#D6E6F8" stroke-width="1.4" stroke-dasharray="4 3" stroke-opacity="1" />
+    <line x1="966" y1="264" x2="1126" y2="214" fill="none" stroke="#8FA3B8" stroke-width="2.2" stroke-opacity="1" />
+    <line x1="966" y1="304" x2="1126" y2="284" fill="none" stroke="#64748B" stroke-width="2.8" stroke-opacity="1" />
+    <rect x="64" y="370" width="564" height="200" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="382" width="5" height="176" rx="2.5" fill="#4A90E2" stroke="none" />
+    <circle cx="108" cy="414" r="17" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="108" y="419.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="108" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">3</tspan></tspan></text>
+    <text x="140" y="413.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="140" dy="0"><tspan fill="#1B3550" font-weight="bold">mid </tspan><tspan fill="#1B3550" font-weight="bold">旧赢，左端</tspan><tspan fill="#1B3550" font-weight="bold"> l </tspan><tspan fill="#1B3550" font-weight="bold">新赢</tspan></tspan></text>
+    <text x="96" y="468.025" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="96" dy="0"><tspan fill="#526A85">交点在</tspan><tspan fill="#526A85"> [l, mid]</tspan></tspan><tspan x="96" dy="23.925" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">仅递归左子树</tspan><tspan fill="#526A85"> upd(ls, id)</tspan></tspan></text>
+    <rect x="350" y="390" width="252" height="160" rx="10" fill="#F8FBFF" stroke="#D6E6F8" stroke-width="1.2" />
+    <line x1="476" y1="402" x2="476" y2="538" fill="none" stroke="#D6E6F8" stroke-width="1.4" stroke-dasharray="4 3" stroke-opacity="1" />
+    <line x1="378" y1="502" x2="538" y2="442" fill="none" stroke="#8FA3B8" stroke-width="2.2" stroke-opacity="1" />
+    <line x1="378" y1="442" x2="538" y2="522" fill="none" stroke="#4A90E2" stroke-width="2.8" stroke-opacity="1" />
+    <rect x="652" y="370" width="564" height="200" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="652" y="382" width="5" height="176" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <circle cx="696" cy="414" r="17" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="696" y="419.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="696" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">4</tspan></tspan></text>
+    <text x="728" y="413.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="728" dy="0"><tspan fill="#1B3550" font-weight="bold">mid </tspan><tspan fill="#1B3550" font-weight="bold">旧赢，右端</tspan><tspan fill="#1B3550" font-weight="bold"> r </tspan><tspan fill="#1B3550" font-weight="bold">新赢</tspan></tspan></text>
+    <text x="684" y="468.025" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="684" dy="0"><tspan fill="#526A85">交点在</tspan><tspan fill="#526A85"> [mid+1, r]</tspan></tspan><tspan x="684" dy="23.925" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">仅递归右子树</tspan><tspan fill="#526A85"> upd(rs, id)</tspan></tspan></text>
+    <rect x="938" y="390" width="252" height="160" rx="10" fill="#F8FBFF" stroke="#D6E6F8" stroke-width="1.2" />
+    <line x1="1064" y1="402" x2="1064" y2="538" fill="none" stroke="#D6E6F8" stroke-width="1.4" stroke-dasharray="4 3" stroke-opacity="1" />
+    <line x1="966" y1="442" x2="1126" y2="502" fill="none" stroke="#8FA3B8" stroke-width="2.2" stroke-opacity="1" />
+    <line x1="966" y1="522" x2="1126" y2="442" fill="none" stroke="#8B5CF6" stroke-width="2.8" stroke-opacity="1" />
+  </g>
+  <g id="s5-call" data-pptx-bounds="64 598 1152 54">
+    <rect x="64" y="598" width="1152" height="54" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="38" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="631.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">代码技巧：先比</tspan><tspan fill="#2563EB" font-weight="bold"> mid</tspan><tspan fill="#2563EB" font-weight="bold">，若新线赢则</tspan><tspan fill="#2563EB" font-weight="bold"> swap(id, cur)</tspan><tspan fill="#2563EB" font-weight="bold">，之后就只需检查</tspan><tspan fill="#2563EB" font-weight="bold"> l </tspan><tspan fill="#2563EB" font-weight="bold">和</tspan><tspan fill="#2563EB" font-weight="bold"> r </tspan><tspan fill="#2563EB" font-weight="bold">端点，</tspan><tspan fill="#2563EB" font-weight="bold">4 </tspan><tspan fill="#2563EB" font-weight="bold">种情况合二为一！</tspan></tspan></text>
+  </g>
+</svg>

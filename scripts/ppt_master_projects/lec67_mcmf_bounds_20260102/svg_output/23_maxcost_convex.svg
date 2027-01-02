@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">变形拓展</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">费用流特性</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">最大费用流取负</tspan><tspan fill="#1B3550" font-weight="bold"> + </tspan><tspan fill="#1B3550" font-weight="bold">“最小费用流函数是凸函数”</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 67 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">23 / 50</tspan></tspan></text>
+  </g>
+  <g id="s23-l" data-pptx-bounds="64 152 560 418">
+    <rect x="64" y="152" width="560" height="418" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="528" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="182.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="190.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">最大费用最大流（取负法）</tspan></tspan></text>
+    <text x="88" y="233.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="233.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">建边时把单价取反：</tspan><tspan fill="#1B3550">addEdge(u, v, cap, -w)</tspan></tspan></text>
+    <text x="88" y="272.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="272.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">最小费用求出</tspan><tspan fill="#1B3550"> mincost </tspan><tspan fill="#1B3550">后，取反输出</tspan><tspan fill="#1B3550"> -mincost</tspan></tspan></text>
+    <text x="88" y="311.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="311.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">注意此时初始有负边权，</tspan><tspan fill="#1B3550">Primal-Dual </tspan><tspan fill="#1B3550">须先跑</tspan><tspan fill="#1B3550"> SPFA</tspan></tspan></text>
+    <text x="88" y="350.275" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="350.275" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">若是“最大费用任意流”，当</tspan><tspan fill="#1B3550"> dis[t] &gt;= 0 </tspan><tspan fill="#1B3550">立刻停止！</tspan></tspan></text>
+    <rect x="88" y="514" width="512" height="34" rx="17" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="344" y="536.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#2563EB" font-weight="bold">关键区别：只要再增广会亏钱</tspan><tspan fill="#2563EB" font-weight="bold"> (dis[t] &gt; 0) </tspan><tspan fill="#2563EB" font-weight="bold">就停</tspan></tspan></text>
+  </g>
+  <g id="s23-r" data-pptx-bounds="648 152 568 418">
+    <rect x="648" y="152" width="568" height="418" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="664" y="152" width="536" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <text x="672" y="188.575" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan fill="#6D28D9" font-weight="bold">费用函数</tspan><tspan fill="#6D28D9" font-weight="bold"> C(f)</tspan><tspan fill="#6D28D9" font-weight="bold">：斜率单调不降（下凸折线）</tspan></tspan></text>
+    <line x1="716" y1="464" x2="1148" y2="464" fill="none" stroke="#1B3550" stroke-width="2.2" stroke-opacity="1" />
+    <line x1="716" y1="464" x2="716" y2="226" fill="none" stroke="#1B3550" stroke-width="2.2" stroke-opacity="1" />
+    <line x1="716" y1="464" x2="826" y2="442" fill="none" stroke="#8B5CF6" stroke-width="3.2" stroke-opacity="1" />
+    <line x1="826" y1="442" x2="946" y2="396" fill="none" stroke="#8B5CF6" stroke-width="3.2" stroke-opacity="1" />
+    <line x1="946" y1="396" x2="1056" y2="322" fill="none" stroke="#8B5CF6" stroke-width="3.2" stroke-opacity="1" />
+    <line x1="1056" y1="322" x2="1126" y2="238" fill="none" stroke="#8B5CF6" stroke-width="3.2" stroke-opacity="1" />
+    <circle cx="716" cy="464" r="5.5" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2.2" />
+    <circle cx="826" cy="442" r="5.5" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2.2" />
+    <circle cx="946" cy="396" r="5.5" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2.2" />
+    <circle cx="1056" cy="322" r="5.5" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2.2" />
+    <circle cx="1126" cy="238" r="5.5" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="1116" y="482.75" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1116" dy="0"><tspan fill="#526A85" font-weight="bold">流量</tspan><tspan fill="#526A85" font-weight="bold"> f</tspan></tspan></text>
+    <text x="711" y="224.325" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="711" dy="0"><tspan fill="#526A85" font-weight="bold">费用</tspan><tspan fill="#526A85" font-weight="bold"> C(f)</tspan></tspan></text>
+    <rect x="672" y="514" width="520" height="34" rx="17" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="932" y="536.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="932" dy="0"><tspan fill="#6D28D9" font-weight="bold">边际成本递增</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">→</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">这也是后续</tspan><tspan fill="#6D28D9" font-weight="bold"> WQS </tspan><tspan fill="#6D28D9" font-weight="bold">二分的理论基础！</tspan></tspan></text>
+  </g>
+  <g id="s23-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="627.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">看到“最大费用流”和“恰好选</tspan><tspan fill="#6D28D9" font-weight="bold"> K </tspan><tspan fill="#6D28D9" font-weight="bold">次”，立刻联想到：取负费用流</tspan><tspan fill="#6D28D9" font-weight="bold"> + </tspan><tspan fill="#6D28D9" font-weight="bold">费用凸性！</tspan></tspan></text>
+  </g>
+</svg>

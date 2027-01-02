@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">理论进阶</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">二分图特化</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">为什么二分图跑</tspan><tspan fill="#1B3550" font-weight="bold"> Dinic </tspan><tspan fill="#1B3550" font-weight="bold">只需</tspan><tspan fill="#1B3550" font-weight="bold"> O(m</tspan><tspan fill="#1B3550" font-weight="bold">√</tspan><tspan fill="#1B3550" font-weight="bold">n)</tspan><tspan fill="#1B3550" font-weight="bold">？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 66 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">26 / 48</tspan></tspan></text>
+  </g>
+  <g id="s26-lad" data-pptx-bounds="64 152 1152 418">
+    <rect x="64" y="152" width="657.7" height="418" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="625.7" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <text x="86" y="182.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="86" dy="0"><tspan fill="#2563EB" font-weight="bold">二分图单位容量</tspan><tspan fill="#2563EB" font-weight="bold"> Dinic </tspan><tspan fill="#2563EB" font-weight="bold">复杂度证明</tspan></tspan></text>
+    <rect x="739.7" y="159" width="476.3" height="90.5" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="739.7" y="171" width="5" height="66.5" rx="2.5" fill="#4A90E2" stroke="none" />
+    <circle cx="767.7" cy="204.25" r="15" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="767.7" y="210.0625" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="767.7" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="791.7" y="210.625" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="791.7" dy="0"><tspan fill="#1B3550">前</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">√</tspan><tspan fill="#1B3550">n </tspan><tspan fill="#1B3550">轮每轮仅</tspan><tspan fill="#1B3550"> O(m)</tspan><tspan fill="#1B3550">，累计耗时</tspan><tspan fill="#1B3550"> O(m</tspan><tspan fill="#1B3550">√</tspan><tspan fill="#1B3550">n)</tspan></tspan></text>
+    <rect x="739.7" y="263.5" width="476.3" height="90.5" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="739.7" y="275.5" width="5" height="66.5" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <circle cx="767.7" cy="308.75" r="15" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="767.7" y="314.5625" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="767.7" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">2</tspan></tspan></text>
+    <text x="791.7" y="315.125" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="791.7" dy="0"><tspan fill="#1B3550">此后每条增广路长度至少为</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">√</tspan><tspan fill="#1B3550">n</tspan></tspan></text>
+    <rect x="739.7" y="368" width="476.3" height="90.5" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="739.7" y="380" width="5" height="66.5" rx="2.5" fill="#10B981" stroke="none" />
+    <circle cx="767.7" cy="413.25" r="15" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="767.7" y="419.0625" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="767.7" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">3</tspan></tspan></text>
+    <text x="791.7" y="419.625" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="791.7" dy="0"><tspan fill="#1B3550">点不重复，剩余未匹配流量</tspan><tspan fill="#1B3550"> &lt;= </tspan><tspan fill="#1B3550">√</tspan><tspan fill="#1B3550">n</tspan></tspan></text>
+    <rect x="739.7" y="472.5" width="476.3" height="90.5" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="739.7" y="484.5" width="5" height="66.5" rx="2.5" fill="#F59E0B" stroke="none" />
+    <circle cx="767.7" cy="517.75" r="15" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
+    <text x="767.7" y="523.5625" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="767.7" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">4</tspan></tspan></text>
+    <text x="791.7" y="524.125" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="791.7" dy="0"><tspan fill="#1B3550">每推</tspan><tspan fill="#1B3550"> 1 </tspan><tspan fill="#1B3550">流量最多花</tspan><tspan fill="#1B3550"> O(m)</tspan><tspan fill="#1B3550">，总计</tspan><tspan fill="#1B3550"> O(m</tspan><tspan fill="#1B3550">√</tspan><tspan fill="#1B3550">n)</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="86 198 613.7 354" data-pptx-x="86" data-pptx-y="198" data-pptx-width="613.7" data-pptx-height="354" id="s26-lad-formula">
+    <metadata type="application/json">{"latex":"\\begin{aligned}\\text{Rounds } 1..\\sqrt{n} &amp;: O(m\\sqrt{n}) \\\\\\text{Path len} &amp;\\ge \\sqrt{n} \\\\\\text{Flow left} &amp;\\le n / \\sqrt{n} = \\sqrt{n} \\\\\\text{Phase 2} &amp;: O(m\\sqrt{n})\\end{aligned}","display":"block","font_size":22.0,"color":"#1B3550","align":"center"}</metadata>
+    <text x="392.85" y="378.38180587" font-size="13.52722348" text-anchor="middle" fill="#1B3550">Rounds 1..√(n)&amp;:O(m√(n))  Path len&amp;≥√(n)  Flow left&amp;≤n/√(n)=√(n)  Phase 2&amp;:O(m√(n))</text>
+  </g>
+  <g id="s26-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="627.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">结论：当二分图点数达</tspan><tspan fill="#047857" font-weight="bold"> 10</tspan><tspan fill="#047857" font-weight="bold" baseline-shift="super">5</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">时，用</tspan><tspan fill="#047857" font-weight="bold"> Dinic </tspan><tspan fill="#047857" font-weight="bold">可以直接吊打</tspan><tspan fill="#047857" font-weight="bold"> O(nm) </tspan><tspan fill="#047857" font-weight="bold">的匈牙利算法！</tspan></tspan></text>
+  </g>
+</svg>

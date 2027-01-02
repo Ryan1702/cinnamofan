@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">01 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">核心直觉</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">序列分治切“中点”，树上分治切“重心”！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 58 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">03 / 47</tspan></tspan></text>
+  </g>
+  <g id="s3-l" data-pptx-bounds="64 160 562 412">
+    <rect x="64" y="160" width="562" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="160" width="530" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="190.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="196.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="198.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">序列分治：每次切</tspan><tspan fill="#1B3550" font-weight="bold"> mid</tspan></tspan></text>
+    <rect x="98" y="250" width="62" height="54" rx="10" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.4" />
+    <text x="129" y="281.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="129" dy="0"><tspan fill="#1B3550" font-weight="bold">1</tspan></tspan></text>
+    <rect x="170" y="250" width="62" height="54" rx="10" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.4" />
+    <text x="201" y="281.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="201" dy="0"><tspan fill="#1B3550" font-weight="bold">2</tspan></tspan></text>
+    <rect x="242" y="250" width="62" height="54" rx="10" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.4" />
+    <text x="273" y="281.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="273" dy="0"><tspan fill="#1B3550" font-weight="bold">3</tspan></tspan></text>
+    <rect x="314" y="250" width="62" height="54" rx="10" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="345" y="281.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="345" dy="0"><tspan fill="#1B3550" font-weight="bold">4</tspan></tspan></text>
+    <rect x="386" y="250" width="62" height="54" rx="10" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.4" />
+    <text x="417" y="281.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="417" dy="0"><tspan fill="#1B3550" font-weight="bold">5</tspan></tspan></text>
+    <rect x="458" y="250" width="62" height="54" rx="10" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.4" />
+    <text x="489" y="281.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="489" dy="0"><tspan fill="#1B3550" font-weight="bold">6</tspan></tspan></text>
+    <rect x="530" y="250" width="62" height="54" rx="10" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.4" />
+    <text x="561" y="281.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="561" dy="0"><tspan fill="#1B3550" font-weight="bold">7</tspan></tspan></text>
+    <rect x="118" y="326" width="174" height="30" rx="15" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="205" y="346.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="205" dy="0"><tspan fill="#2563EB" font-weight="bold">左半</tspan><tspan fill="#2563EB" font-weight="bold">: 3 </tspan><tspan fill="#2563EB" font-weight="bold">点</tspan></tspan></text>
+    <rect x="396" y="326" width="174" height="30" rx="15" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="483" y="346.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="483" dy="0"><tspan fill="#2563EB" font-weight="bold">右半</tspan><tspan fill="#2563EB" font-weight="bold">: 3 </tspan><tspan fill="#2563EB" font-weight="bold">点</tspan></tspan></text>
+    <text x="92" y="398.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="108.6" y="398.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="108.6" dy="0"><tspan fill="#1B3550">每切一刀，左右规模都</tspan><tspan fill="#1B3550"> &lt;= n / 2</tspan></tspan></text>
+    <text x="92" y="434.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="108.6" y="434.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="108.6" dy="0"><tspan fill="#1B3550">分治递归树高严格</tspan><tspan fill="#1B3550"> O(log n)</tspan></tspan></text>
+    <text x="92" y="470.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="108.6" y="470.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="108.6" dy="0"><tspan fill="#1B3550">路径统计：只算“跨过</tspan><tspan fill="#1B3550"> mid</tspan><tspan fill="#1B3550">”的区间！</tspan></tspan></text>
+  </g>
+  <g id="s3-r" data-pptx-bounds="654 160 562 412">
+    <rect x="654" y="160" width="562" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="670" y="160" width="530" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="690.5" cy="190.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="690.5" y="196.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="690.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <text x="721" y="198.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="721" dy="0"><tspan fill="#1B3550" font-weight="bold">树上分治：每次切重心</tspan><tspan fill="#1B3550" font-weight="bold"> rt</tspan></tspan></text>
+    <line x1="917.48335704" y1="237.51983828" x2="829.51664296" y2="274.48016172" fill="none" stroke="#4A90E2" stroke-width="2.8" stroke-opacity="1" />
+    <line x1="935" y1="249.16" x2="935" y2="262.84" fill="none" stroke="#10B981" stroke-width="2.8" stroke-opacity="1" />
+    <line x1="952.51664296" y1="237.51983828" x2="1040.48335704" y2="274.48016172" fill="none" stroke="#8B5CF6" stroke-width="2.8" stroke-opacity="1" />
+    <line x1="799.29651891" y1="295.9687497" x2="775.50348109" y2="322.4312503" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" />
+    <line x1="819.79060769" y1="299.16935174" x2="828.80939231" y2="319.23064826" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" />
+    <line x1="935" y1="300.84" x2="935" y2="317.56" fill="none" stroke="#10B981" stroke-width="2.4" stroke-opacity="1" />
+    <line x1="1048.23158902" y1="298.13656856" x2="1034.96841098" y2="320.26343144" fill="none" stroke="#8B5CF6" stroke-width="2.4" stroke-opacity="1" />
+    <line x1="1069.39288515" y1="297.04533354" x2="1087.60711485" y2="321.35466646" fill="none" stroke="#8B5CF6" stroke-width="2.4" stroke-opacity="1" />
+    <circle cx="935" cy="230.16" r="16" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="935" y="235.41" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="935" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="812" cy="281.84" r="16" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="812" y="287.09" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="812" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">2</tspan></tspan></text>
+    <circle cx="935" cy="281.84" r="16" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="935" y="287.09" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="935" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">3</tspan></tspan></text>
+    <circle cx="1058" cy="281.84" r="16" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="1058" y="287.09" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1058" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">4</tspan></tspan></text>
+    <circle cx="762.8" cy="336.56" r="16" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="762.8" y="341.81" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="762.8" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">5</tspan></tspan></text>
+    <circle cx="836.6" cy="336.56" r="16" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="836.6" y="341.81" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="836.6" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">6</tspan></tspan></text>
+    <circle cx="935" cy="336.56" r="16" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="935" y="341.81" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="935" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">7</tspan></tspan></text>
+    <circle cx="1025.2" cy="336.56" r="16" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="1025.2" y="341.81" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1025.2" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">8</tspan></tspan></text>
+    <circle cx="1099" cy="336.56" r="16" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="1099" y="341.81" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1099" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">9</tspan></tspan></text>
+    <text x="682" y="398.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="682" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="698.6" y="398.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="698.6" dy="0"><tspan fill="#1B3550">删除重心</tspan><tspan fill="#1B3550"> rt </tspan><tspan fill="#1B3550">后，每棵子树点数</tspan><tspan fill="#1B3550"> &lt;= n / 2</tspan></tspan></text>
+    <text x="682" y="434.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="682" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="698.6" y="434.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="698.6" dy="0"><tspan fill="#1B3550">分治递归树高同样严格</tspan><tspan fill="#1B3550"> O(log n)</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <text x="682" y="470.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="682" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="698.6" y="470.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="698.6" dy="0"><tspan fill="#1B3550">路径统计：只算“经过重心</tspan><tspan fill="#1B3550"> rt</tspan><tspan fill="#1B3550">”的路径！</tspan></tspan></text>
+  </g>
+  <g id="s3-call" data-pptx-bounds="64 600 1152 54">
+    <rect x="64" y="600" width="1152" height="54" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.3" />
+    <rect x="64" y="608" width="5" height="38" rx="2.5" fill="#F59E0B" stroke="none" />
+    <text x="642" y="633.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#B45309" font-weight="bold">为什么不能随便选个根？在一条链上随便选端头，层数会退化成</tspan><tspan fill="#B45309" font-weight="bold"> O(n)</tspan><tspan fill="#B45309" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

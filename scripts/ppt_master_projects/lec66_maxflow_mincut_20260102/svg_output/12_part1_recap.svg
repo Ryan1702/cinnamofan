@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">阶段小结</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">过渡</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">进入</tspan><tspan fill="#1B3550" font-weight="bold"> Dinic </tspan><tspan fill="#1B3550" font-weight="bold">算法前必须锁死的四个基石</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 66 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">12 / 48</tspan></tspan></text>
+  </g>
+  <g id="s12-grid" data-pptx-bounds="64 152 1152 412">
+    <rect x="64" y="152" width="566" height="192" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="164" width="5" height="168" rx="2.5" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="182.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="190.75" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">三大约束</tspan></tspan></text>
+    <text x="86" y="234.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="522"><tspan x="86" dy="0"><tspan fill="#1B3550">容量上限、反对称、除</tspan><tspan fill="#1B3550"> s/t </tspan><tspan fill="#1B3550">外流入</tspan><tspan fill="#1B3550">=</tspan><tspan fill="#1B3550">流出；最大流</tspan><tspan fill="#1B3550"> = </tspan><tspan fill="#1B3550">从</tspan><tspan fill="#1B3550"> s </tspan><tspan fill="#1B3550">净流</tspan></tspan><tspan x="86" dy="25.56" data-paragraph-join-space="0"><tspan fill="#1B3550">出总量。</tspan></tspan></text>
+    <rect x="86" y="296" width="522" height="30" rx="15" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="347" y="316.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="347" dy="0"><tspan fill="#2563EB" font-weight="bold">基石</tspan><tspan fill="#2563EB" font-weight="bold"> 1 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">后续所有网络流共用</tspan></tspan></text>
+    <rect x="650" y="152" width="566" height="192" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="650" y="164" width="5" height="168" rx="2.5" fill="#E86CA0" stroke="none" />
+    <circle cx="686.5" cy="182.5" r="16.5" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="686.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="686.5" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">2</tspan></tspan></text>
+    <text x="717" y="190.75" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="717" dy="0"><tspan fill="#1B3550" font-weight="bold">反悔边机制</tspan></tspan></text>
+    <text x="672" y="234.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan fill="#1B3550">正边推</tspan><tspan fill="#1B3550"> f</tspan><tspan fill="#1B3550">、反边加</tspan><tspan fill="#1B3550"> f</tspan><tspan fill="#1B3550">；本质是允许后续路径抵消早期错误决策。</tspan></tspan></text>
+    <rect x="672" y="296" width="522" height="30" rx="15" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="933" y="316.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="933" dy="0"><tspan fill="#BE2E6B" font-weight="bold">基石</tspan><tspan fill="#BE2E6B" font-weight="bold"> 2 </tspan><tspan fill="#BE2E6B" font-weight="bold">·</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">后续所有网络流共用</tspan></tspan></text>
+    <rect x="64" y="364" width="566" height="192" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="376" width="5" height="168" rx="2.5" fill="#10B981" stroke="none" />
+    <circle cx="100.5" cy="394.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="100.5" y="400.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">3</tspan></tspan></text>
+    <text x="131" y="402.75" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">成对存边</tspan><tspan fill="#1B3550" font-weight="bold"> i</tspan><tspan fill="#1B3550" font-weight="bold" baseline-shift="super">1</tspan></tspan></text>
+    <text x="86" y="446.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="86" dy="0"><tspan fill="#1B3550">tot </tspan><tspan fill="#1B3550">从</tspan><tspan fill="#1B3550"> 1 </tspan><tspan fill="#1B3550">起步，</tspan><tspan fill="#1B3550">2 </tspan><tspan fill="#1B3550">与</tspan><tspan fill="#1B3550"> 3</tspan><tspan fill="#1B3550">、</tspan><tspan fill="#1B3550">4 </tspan><tspan fill="#1B3550">与</tspan><tspan fill="#1B3550"> 5 </tspan><tspan fill="#1B3550">成对；数组至少开</tspan><tspan fill="#1B3550"> 2m+10</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <rect x="86" y="508" width="522" height="30" rx="15" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="347" y="528.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="347" dy="0"><tspan fill="#047857" font-weight="bold">基石</tspan><tspan fill="#047857" font-weight="bold"> 3 </tspan><tspan fill="#047857" font-weight="bold">·</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">后续所有网络流共用</tspan></tspan></text>
+    <rect x="650" y="364" width="566" height="192" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="650" y="376" width="5" height="168" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <circle cx="686.5" cy="394.5" r="16.5" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="686.5" y="400.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="686.5" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">4</tspan></tspan></text>
+    <text x="717" y="402.75" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="717" dy="0"><tspan fill="#1B3550" font-weight="bold">最大流</tspan><tspan fill="#1B3550" font-weight="bold">=</tspan><tspan fill="#1B3550" font-weight="bold">最小割</tspan></tspan></text>
+    <text x="672" y="446.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan fill="#1B3550">无增广路时</tspan><tspan fill="#1B3550"> dep != -1 </tspan><tspan fill="#1B3550">构成</tspan><tspan fill="#1B3550"> S </tspan><tspan fill="#1B3550">侧，直接定位最小割方案。</tspan></tspan></text>
+    <rect x="672" y="508" width="522" height="30" rx="15" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="933" y="528.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="933" dy="0"><tspan fill="#6D28D9" font-weight="bold">基石</tspan><tspan fill="#6D28D9" font-weight="bold"> 4 </tspan><tspan fill="#6D28D9" font-weight="bold">·</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">后续所有网络流共用</tspan></tspan></text>
+  </g>
+  <g id="s12-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="627.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">下一节：既然只需不断找增广路，怎么一次找很多条且绝不绕死？答案就是</tspan><tspan fill="#2563EB" font-weight="bold"> Dinic</tspan><tspan fill="#2563EB" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

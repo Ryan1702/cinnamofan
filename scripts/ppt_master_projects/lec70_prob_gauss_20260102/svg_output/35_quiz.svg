@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">课堂快检</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">当堂巩固</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">4 </tspan><tspan fill="#1B3550" font-weight="bold">道期望与消元直觉题，秒答检验掌握</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 70 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">35 / 46</tspan></tspan></text>
+  </g>
+  <g id="s35-q" data-pptx-bounds="64 152 1152 418">
+    <rect x="64" y="152" width="566" height="196" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="164" width="5" height="172" rx="2.5" fill="#E86CA0" stroke="none" />
+    <circle cx="100.5" cy="182.5" r="16.5" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="100.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="189.8125" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">P3232 </tspan><tspan fill="#1B3550" font-weight="bold">为什么终点</tspan><tspan fill="#1B3550" font-weight="bold"> n </tspan><tspan fill="#1B3550" font-weight="bold">的贡献是</tspan><tspan fill="#1B3550" font-weight="bold"> 0</tspan><tspan fill="#1B3550" font-weight="bold">？</tspan></tspan></text>
+    <text x="86" y="233.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="522"><tspan x="86" dy="0"><tspan fill="#1B3550">走到</tspan><tspan fill="#1B3550"> n </tspan><tspan fill="#1B3550">就立即结束游戏，不会再从</tspan><tspan fill="#1B3550"> n </tspan><tspan fill="#1B3550">踏出任何一步，</tspan></tspan><tspan x="86" dy="24.85" data-paragraph-join-space="0"><tspan fill="#1B3550">所以任何相邻边都吃不到</tspan><tspan fill="#1B3550"> n </tspan><tspan fill="#1B3550">的流出。</tspan></tspan></text>
+    <rect x="86" y="300" width="522" height="30" rx="15" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="347" y="320.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="347" dy="0"><tspan fill="#BE2E6B" font-weight="bold">吃透原理</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">·</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">告别背公式</tspan></tspan></text>
+    <rect x="650" y="152" width="566" height="196" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="650" y="164" width="5" height="172" rx="2.5" fill="#10B981" stroke="none" />
+    <circle cx="686.5" cy="182.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="686.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="686.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <text x="717" y="189.8125" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="717" dy="0"><tspan fill="#1B3550" font-weight="bold">树上叶子节点的</tspan><tspan fill="#1B3550" font-weight="bold"> (k, b) </tspan><tspan fill="#1B3550" font-weight="bold">是多少？</tspan></tspan></text>
+    <text x="672" y="233.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="522"><tspan x="672" dy="0"><tspan fill="#1B3550">deg = 1 </tspan><tspan fill="#1B3550">且无儿子（</tspan><tspan fill="#1B3550">sumK = sumB = 0</tspan><tspan fill="#1B3550">），故</tspan><tspan fill="#1B3550"> k = 1, b = 1</tspan><tspan fill="#1B3550">，</tspan></tspan><tspan x="672" dy="24.85" data-paragraph-join-space="0"><tspan fill="#1B3550">即</tspan><tspan fill="#1B3550"> f[leaf] = f[fa] + 1</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <rect x="672" y="300" width="522" height="30" rx="15" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="933" y="320.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="933" dy="0"><tspan fill="#047857" font-weight="bold">吃透原理</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">·</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">告别背公式</tspan></tspan></text>
+    <rect x="64" y="366" width="566" height="196" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="378" width="5" height="172" rx="2.5" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="396.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="402.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">3</tspan></tspan></text>
+    <text x="131" y="403.8125" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">P4284 </tspan><tspan fill="#1B3550" font-weight="bold">根结点的</tspan><tspan fill="#1B3550" font-weight="bold"> up[1] </tspan><tspan fill="#1B3550" font-weight="bold">初值是什么？</tspan></tspan></text>
+    <text x="86" y="447.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="522"><tspan x="86" dy="0"><tspan fill="#1B3550">1.0</tspan><tspan fill="#1B3550">！因为根没有上方节点，来自上方的概率是</tspan><tspan fill="#1B3550"> 0</tspan><tspan fill="#1B3550">，</tspan></tspan><tspan x="86" dy="24.85" data-paragraph-join-space="0"><tspan fill="#1B3550">即“不通电概率”为</tspan><tspan fill="#1B3550"> 1.0</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <rect x="86" y="514" width="522" height="30" rx="15" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="347" y="534.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="347" dy="0"><tspan fill="#2563EB" font-weight="bold">吃透原理</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">告别背公式</tspan></tspan></text>
+    <rect x="650" y="366" width="566" height="196" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="650" y="378" width="5" height="172" rx="2.5" fill="#F59E0B" stroke="none" />
+    <circle cx="686.5" cy="396.5" r="16.5" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
+    <text x="686.5" y="402.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="686.5" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">4</tspan></tspan></text>
+    <text x="717" y="403.8125" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="717" dy="0"><tspan fill="#1B3550" font-weight="bold">概率</tspan><tspan fill="#1B3550" font-weight="bold"> DP </tspan><tspan fill="#1B3550" font-weight="bold">的期望可以用</tspan><tspan fill="#1B3550" font-weight="bold"> int </tspan><tspan fill="#1B3550" font-weight="bold">吗？</tspan></tspan></text>
+    <text x="672" y="447.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="522"><tspan x="672" dy="0"><tspan fill="#1B3550">不行，期望值普遍是小数（如</tspan><tspan fill="#1B3550"> 10/3 = 3.333</tspan><tspan fill="#1B3550">），</tspan></tspan><tspan x="672" dy="24.85" data-paragraph-join-space="0"><tspan fill="#1B3550">需全程使用</tspan><tspan fill="#1B3550"> double / long double</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <rect x="672" y="514" width="522" height="30" rx="15" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.2" />
+    <text x="933" y="534.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="933" dy="0"><tspan fill="#B45309" font-weight="bold">吃透原理</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan fill="#B45309" font-weight="bold">·</tspan><tspan fill="#B45309" font-weight="bold"> </tspan><tspan fill="#B45309" font-weight="bold">告别背公式</tspan></tspan></text>
+  </g>
+  <g id="s35-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="627.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">答对全部</tspan><tspan fill="#047857" font-weight="bold"> 4 </tspan><tspan fill="#047857" font-weight="bold">题，说明你已经打通了从“无环</tspan><tspan fill="#047857" font-weight="bold"> DP</tspan><tspan fill="#047857" font-weight="bold">”到“有环方程组”的全部关卡！</tspan></tspan></text>
+  </g>
+</svg>

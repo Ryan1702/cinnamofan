@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#E86CA0" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">核心机制</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">退费反悔边</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">反向边为什么要设费用</tspan><tspan fill="#1B3550" font-weight="bold"> -w</tspan><tspan fill="#1B3550" font-weight="bold">？因为撤销要退钱！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 67 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">05 / 50</tspan></tspan></text>
+  </g>
+  <g id="s5-vis" data-pptx-bounds="64 152 1152 418">
+    <rect x="64" y="152" width="1152" height="418" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="1120" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <text x="88" y="191" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan fill="#BE2E6B" font-weight="bold">正反边对称记账：正推收钱</tspan><tspan fill="#BE2E6B" font-weight="bold"> +w</tspan><tspan fill="#BE2E6B" font-weight="bold">，反退退钱</tspan><tspan fill="#BE2E6B" font-weight="bold"> -w</tspan></tspan></text>
+    <line x1="290" y1="306" x2="948" y2="306" fill="none" stroke="#4A90E2" stroke-width="3.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="520" y="268" width="200" height="30" rx="8" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.4" />
+    <text x="620" y="286.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="620" dy="0"><tspan fill="#2563EB" font-weight="bold">正边</tspan><tspan fill="#2563EB" font-weight="bold">: cap=c, cost=+w</tspan></tspan></text>
+    <line x1="950" y1="348" x2="292" y2="348" fill="none" stroke="#E86CA0" stroke-width="3" stroke-dasharray="7 5" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <rect x="520" y="358" width="200" height="30" rx="8" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.4" />
+    <text x="620" y="376.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="620" dy="0"><tspan fill="#BE2E6B" font-weight="bold">反边</tspan><tspan fill="#BE2E6B" font-weight="bold">: cap=0, cost=-w</tspan></tspan></text>
+    <circle cx="260" cy="326" r="26" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="260" y="332.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="260" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">u</tspan></tspan></text>
+    <circle cx="980" cy="326" r="26" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="980" y="332.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="980" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">v</tspan></tspan></text>
+    <rect x="96" y="444" width="512" height="42" rx="21" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="352" y="471" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="352" dy="0"><tspan fill="#2563EB" font-weight="bold">第一次走</tspan><tspan fill="#2563EB" font-weight="bold"> u</tspan><tspan fill="#2563EB" font-weight="bold">→</tspan><tspan fill="#2563EB" font-weight="bold">v </tspan><tspan fill="#2563EB" font-weight="bold">推</tspan><tspan fill="#2563EB" font-weight="bold"> 1 </tspan><tspan fill="#2563EB" font-weight="bold">单位：付钱</tspan><tspan fill="#2563EB" font-weight="bold"> +w</tspan><tspan fill="#2563EB" font-weight="bold">，给反边充容量</tspan><tspan fill="#2563EB" font-weight="bold"> 1</tspan></tspan></text>
+    <rect x="648" y="444" width="512" height="42" rx="21" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="904" y="471" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="904" dy="0"><tspan fill="#BE2E6B" font-weight="bold">后续走</tspan><tspan fill="#BE2E6B" font-weight="bold"> v</tspan><tspan fill="#BE2E6B" font-weight="bold">→</tspan><tspan fill="#BE2E6B" font-weight="bold">u </tspan><tspan fill="#BE2E6B" font-weight="bold">退</tspan><tspan fill="#BE2E6B" font-weight="bold"> 1 </tspan><tspan fill="#BE2E6B" font-weight="bold">单位：退钱</tspan><tspan fill="#BE2E6B" font-weight="bold"> -w</tspan><tspan fill="#BE2E6B" font-weight="bold">，总账净费用</tspan><tspan fill="#BE2E6B" font-weight="bold"> = 0</tspan><tspan fill="#BE2E6B" font-weight="bold">！</tspan></tspan></text>
+    <rect x="96" y="504" width="1064" height="38" rx="19" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.2" />
+    <text x="628" y="529" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="628" dy="0"><tspan fill="#B45309" font-weight="bold">正因反向边带负权</tspan><tspan fill="#B45309" font-weight="bold"> -w</tspan><tspan fill="#B45309" font-weight="bold">，普通</tspan><tspan fill="#B45309" font-weight="bold"> Dijkstra </tspan><tspan fill="#B45309" font-weight="bold">不能直接跑在初始图上，必须用</tspan><tspan fill="#B45309" font-weight="bold"> SPFA </tspan><tspan fill="#B45309" font-weight="bold">或加</tspan><tspan fill="#B45309" font-weight="bold"> Johnson </tspan><tspan fill="#B45309" font-weight="bold">势能！</tspan></tspan></text>
+  </g>
+  <g id="s5-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#E86CA0" stroke="none" />
+    <text x="642" y="627.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#BE2E6B" font-weight="bold">记法：</tspan><tspan fill="#BE2E6B" font-weight="bold">cap[i] </tspan><tspan fill="#BE2E6B" font-weight="bold">扣掉的每一分流量，都同时带着一张面值为</tspan><tspan fill="#BE2E6B" font-weight="bold"> -cost[i] </tspan><tspan fill="#BE2E6B" font-weight="bold">的全额退款券。</tspan></tspan></text>
+  </g>
+</svg>

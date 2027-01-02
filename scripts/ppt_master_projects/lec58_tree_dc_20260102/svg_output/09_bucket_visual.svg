@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">02 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">桶匹配图解</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">P3806</tspan><tspan fill="#1B3550" font-weight="bold">：先查旧桶、再入新桶，天然杜绝同子树！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 58 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">09 / 47</tspan></tspan></text>
+  </g>
+  <g id="s9-diag" data-pptx-bounds="64 166 1152 340">
+    <rect x="64" y="166" width="1152" height="340" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="166" width="1120" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <rect x="94" y="218" width="250" height="178" rx="14" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.4" />
+    <text x="219" y="254.15" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="219" dy="0"><tspan fill="#475569" font-weight="bold">初始</tspan></tspan></text>
+    <text x="219" y="295.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="219" dy="0"><tspan fill="#1B3550" font-weight="bold">exist = {0}</tspan></tspan></text>
+    <rect x="108" y="340" width="222" height="32" rx="16" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.2" />
+    <text x="219" y="361.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="219" dy="0"><tspan fill="#475569" font-weight="bold">只有重心自己</tspan></tspan></text>
+    <line x1="348" y1="307" x2="370" y2="307" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="374" y="218" width="250" height="178" rx="14" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.4" />
+    <text x="499" y="254.15" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="499" dy="0"><tspan fill="#2563EB" font-weight="bold">扫子树</tspan><tspan fill="#2563EB" font-weight="bold"> 2</tspan></tspan></text>
+    <text x="499" y="295.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="499" dy="0"><tspan fill="#1B3550" font-weight="bold">查</tspan><tspan fill="#1B3550" font-weight="bold"> {k - d} </tspan><tspan fill="#1B3550" font-weight="bold">→</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">再存</tspan></tspan></text>
+    <rect x="388" y="340" width="222" height="32" rx="16" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="499" y="361.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="499" dy="0"><tspan fill="#2563EB" font-weight="bold">exist = {0, d2, d5, d6}</tspan></tspan></text>
+    <line x1="628" y1="307" x2="650" y2="307" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="654" y="218" width="250" height="178" rx="14" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.4" />
+    <text x="779" y="254.15" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="779" dy="0"><tspan fill="#047857" font-weight="bold">扫子树</tspan><tspan fill="#047857" font-weight="bold"> 3</tspan></tspan></text>
+    <text x="779" y="295.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="779" dy="0"><tspan fill="#1B3550" font-weight="bold">只跟子树</tspan><tspan fill="#1B3550" font-weight="bold"> 2 </tspan><tspan fill="#1B3550" font-weight="bold">配对！</tspan></tspan></text>
+    <rect x="668" y="340" width="222" height="32" rx="16" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="779" y="361.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="779" dy="0"><tspan fill="#047857" font-weight="bold">exist = {0..d7}</tspan></tspan></text>
+    <line x1="908" y1="307" x2="930" y2="307" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="934" y="218" width="250" height="178" rx="14" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.4" />
+    <text x="1059" y="254.15" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1059" dy="0"><tspan fill="#6D28D9" font-weight="bold">扫子树</tspan><tspan fill="#6D28D9" font-weight="bold"> 4</tspan></tspan></text>
+    <text x="1059" y="295.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1059" dy="0"><tspan fill="#1B3550" font-weight="bold">只跟子树</tspan><tspan fill="#1B3550" font-weight="bold"> 2, 3 </tspan><tspan fill="#1B3550" font-weight="bold">配对！</tspan></tspan></text>
+    <rect x="948" y="340" width="222" height="32" rx="16" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="1059" y="361.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1059" dy="0"><tspan fill="#6D28D9" font-weight="bold">结束按</tspan><tspan fill="#6D28D9" font-weight="bold"> rec </tspan><tspan fill="#6D28D9" font-weight="bold">清空</tspan></tspan></text>
+    <text x="640" y="449.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#2563EB" font-weight="bold">关键：</tspan><tspan fill="#2563EB" font-weight="bold">exist[0] = true </tspan><tspan fill="#2563EB" font-weight="bold">保证“单链（重心到子树某点距离恰等于</tspan><tspan fill="#2563EB" font-weight="bold"> k</tspan><tspan fill="#2563EB" font-weight="bold">）”也能一次命中！</tspan></tspan></text>
+  </g>
+  <g id="s9-call" data-pptx-bounds="64 600 1152 54">
+    <rect x="64" y="600" width="1152" height="54" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.3" />
+    <rect x="64" y="608" width="5" height="38" rx="2.5" fill="#F59E0B" stroke="none" />
+    <text x="642" y="633.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#B45309" font-weight="bold">绝对不能边</tspan><tspan fill="#B45309" font-weight="bold"> dfs </tspan><tspan fill="#B45309" font-weight="bold">子树边更新</tspan><tspan fill="#B45309" font-weight="bold"> exist[]</tspan><tspan fill="#B45309" font-weight="bold">，必须整棵子树查完再统一入桶！</tspan></tspan></text>
+  </g>
+</svg>

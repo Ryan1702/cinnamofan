@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">01 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">复杂度证明</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">为什么块长</tspan><tspan fill="#1B3550" font-weight="bold"> B </tspan><tspan fill="#1B3550" font-weight="bold">刚好取</tspan><tspan fill="#1B3550" font-weight="bold"> sqrt(n) </tspan><tspan fill="#1B3550" font-weight="bold">最优？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 56 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">06 / 49</tspan></tspan></text>
+  </g>
+  <g id="s6-lad" data-pptx-bounds="64 158 1152 344">
+    <rect x="64" y="158" width="691.7" height="344" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="158" width="659.7" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <text x="86" y="188.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="86" dy="0"><tspan fill="#2563EB" font-weight="bold">最优块长</tspan><tspan fill="#2563EB" font-weight="bold"> AM-GM </tspan><tspan fill="#2563EB" font-weight="bold">推导阶梯</tspan></tspan></text>
+    <rect x="773.7" y="165" width="442.3" height="72" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="773.7" y="177" width="5" height="48" rx="2.5" fill="#4A90E2" stroke="none" />
+    <circle cx="801.7" cy="201" r="15" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="801.7" y="206.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="801.7" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="825.7" y="207.375" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="825.7" dy="0"><tspan fill="#1B3550">单次操作</tspan><tspan fill="#1B3550"> = </tspan><tspan fill="#1B3550">左右散块</tspan><tspan fill="#1B3550"> + </tspan><tspan fill="#1B3550">中间整块</tspan></tspan></text>
+    <rect x="773.7" y="251" width="442.3" height="72" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="773.7" y="263" width="5" height="48" rx="2.5" fill="#10B981" stroke="none" />
+    <circle cx="801.7" cy="287" r="15" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="801.7" y="292.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="801.7" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <text x="825.7" y="293.375" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="825.7" dy="0"><tspan fill="#1B3550">均值不等式</tspan><tspan fill="#1B3550"> AM-GM </tspan><tspan fill="#1B3550">求最小值</tspan></tspan></text>
+    <rect x="773.7" y="337" width="442.3" height="72" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="773.7" y="349" width="5" height="48" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <circle cx="801.7" cy="373" r="15" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="801.7" y="378.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="801.7" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">3</tspan></tspan></text>
+    <text x="825.7" y="379.375" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="825.7" dy="0"><tspan fill="#1B3550">取等号时得出最优块长</tspan><tspan fill="#1B3550"> B</tspan></tspan></text>
+    <rect x="773.7" y="423" width="442.3" height="72" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="773.7" y="435" width="5" height="48" rx="2.5" fill="#F59E0B" stroke="none" />
+    <circle cx="801.7" cy="459" r="15" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
+    <text x="801.7" y="464.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="801.7" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">4</tspan></tspan></text>
+    <text x="825.7" y="465.375" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="825.7" dy="0"><tspan fill="#1B3550">Q </tspan><tspan fill="#1B3550">次操作总时间稳落根号级</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="86 204 647.7 280" data-pptx-x="86" data-pptx-y="204" data-pptx-width="647.7" data-pptx-height="280" id="s6-lad-formula">
+    <metadata type="application/json">{"latex":"\\begin{aligned}T(B) &amp;= 2B + \\frac{n}{B} \\\\&amp;\\ge 2\\sqrt{2B \\cdot \\frac{n}{B}} = 2\\sqrt{2n} \\\\2B &amp;= \\frac{n}{B} \\iff B = \\Theta(\\sqrt{n}) \\\\T_{\\mathrm{total}} &amp;= O(Q\\sqrt{n})\\end{aligned}","display":"block","font_size":22.0,"color":"#1B3550","align":"center"}</metadata>
+    <text x="409.85" y="347.43114344" font-size="13.72457374" text-anchor="middle" fill="#1B3550">T(B)&amp;=2B+(n)/(B)  &amp;≥2√(2B⋅(n)/(B))=2√(2n)  2B&amp;=(n)/(B)⟺B=Θ(√(n))  T_(total)&amp;=O(Q√(n))</text>
+  </g>
+  <g id="s6-tip" data-pptx-bounds="64 520 1152 64">
+    <rect x="64" y="520" width="1152" height="62" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="532" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="92" y="553.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan fill="#1B3550" font-weight="bold">工程调参小技巧：若散块常数比整块大，适当调大</tspan><tspan fill="#1B3550" font-weight="bold"> B</tspan><tspan fill="#1B3550" font-weight="bold">（如</tspan><tspan fill="#1B3550" font-weight="bold"> 1.2 * sqrt(n)</tspan><tspan fill="#1B3550" font-weight="bold">）往往更快！</tspan></tspan></text>
+  </g>
+  <g id="s6-call" data-pptx-bounds="64 600 1152 54">
+    <rect x="64" y="600" width="1152" height="54" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="608" width="5" height="38" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="633.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">本质：令“散块成本”等于“整块成本”，二者交汇处就是全局最低谷！</tspan></tspan></text>
+  </g>
+</svg>

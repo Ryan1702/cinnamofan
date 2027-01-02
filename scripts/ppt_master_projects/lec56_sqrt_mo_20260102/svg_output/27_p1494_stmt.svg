@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">03 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">母题</tspan><tspan fill="#2563EB" font-weight="bold"> P1494</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">洛谷</tspan><tspan fill="#1B3550" font-weight="bold"> P1494</tspan><tspan fill="#1B3550" font-weight="bold">《小</tspan><tspan fill="#1B3550" font-weight="bold"> Z </tspan><tspan fill="#1B3550" font-weight="bold">的袜子》：同色抽样概率</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 56 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">27 / 49</tspan></tspan></text>
+  </g>
+  <g id="s27-stmt" data-pptx-bounds="64 152 1152 166">
+    <rect x="64" y="152" width="1152" height="164" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="164" width="5" height="140" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="92" y="189.425" font-size="20.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan fill="#2563EB" font-weight="bold">题意精简（</tspan><tspan fill="#2563EB" font-weight="bold">n, m &lt;= 5 </tspan><tspan fill="#2563EB" font-weight="bold">×</tspan><tspan fill="#2563EB" font-weight="bold"> 10</tspan><tspan fill="#2563EB" font-weight="bold" baseline-shift="super">4</tspan><tspan fill="#2563EB" font-weight="bold">）</tspan></tspan></text>
+    <text x="92" y="221.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.1" y="221.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.1" dy="0"><tspan fill="#1B3550">n </tspan><tspan fill="#1B3550">只袜子排成一列，每只有颜色</tspan><tspan fill="#1B3550"> c[i]</tspan></tspan></text>
+    <text x="92" y="253.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.1" y="253.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.1" dy="0"><tspan fill="#1B3550">m </tspan><tspan fill="#1B3550">次询问</tspan><tspan fill="#1B3550"> [l, r]</tspan><tspan fill="#1B3550">：随机抽</tspan><tspan fill="#1B3550"> 2 </tspan><tspan fill="#1B3550">只，抽到相同颜色的概率是多少？</tspan></tspan></text>
+    <text x="92" y="286.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.1" y="286.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.1" dy="0"><tspan fill="#1B3550">以最简分数</tspan><tspan fill="#1B3550"> p / q </tspan><tspan fill="#1B3550">输出；若无法抽两只（</tspan><tspan fill="#1B3550">l == r</tspan><tspan fill="#1B3550">），输出</tspan><tspan fill="#1B3550"> 0/1</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="64 342 1152 104" data-pptx-x="64" data-pptx-y="342" data-pptx-width="1152" data-pptx-height="104" id="s27-f1">
+    <metadata type="application/json">{"latex":"P([l, r]) = \\frac{\\sum_{x} \\binom{\\mathrm{cnt}[x]}{2}}{\\binom{\\mathrm{len}}{2}} = \\frac{\\sum_{x} \\mathrm{cnt}[x](\\mathrm{cnt}[x] - 1)}{\\mathrm{len}(\\mathrm{len} - 1)}","display":"block","font_size":24.0,"color":"#1B3550","align":"center"}</metadata>
+    <text x="640" y="400" font-size="24" text-anchor="middle" fill="#1B3550">P([l,r])=(∑_(x)C(cnt[x], 2))/(C(len, 2))=(∑_(x)cnt[x](cnt[x]−1))/(len(len−1))</text>
+  </g>
+  <g id="s27-note" data-pptx-bounds="64 466 1152 114">
+    <rect x="64" y="466" width="566" height="112" rx="14" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.4" />
+    <text x="90" y="499.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="90" dy="0"><tspan fill="#2563EB" font-weight="bold">为什么用分子“同色无序对数”？</tspan></tspan></text>
+    <text x="90" y="530.025" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="514"><tspan x="90" dy="0"><tspan fill="#1B3550">直接维护</tspan><tspan fill="#1B3550"> cur = sum C(cnt[x], 2)</tspan><tspan fill="#1B3550">，加减一个数时只需</tspan><tspan fill="#1B3550"> O(1) </tspan><tspan fill="#1B3550">改</tspan></tspan><tspan x="90" dy="22.275" data-paragraph-join-space="1"><tspan fill="#1B3550">cur</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <rect x="650" y="466" width="566" height="112" rx="14" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.4" />
+    <text x="676" y="499.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan fill="#BE2E6B" font-weight="bold">易错边界：</tspan><tspan fill="#BE2E6B" font-weight="bold">l == r</tspan></tspan></text>
+    <text x="676" y="530.025" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="676" dy="0"><tspan fill="#1B3550">当</tspan><tspan fill="#1B3550"> len = 1 </tspan><tspan fill="#1B3550">时分母</tspan><tspan fill="#1B3550"> len*(len-1)/2 = 0</tspan><tspan fill="#1B3550">，必须直接特判输出</tspan><tspan fill="#1B3550"> 0/1</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+  </g>
+  <g id="s27-call" data-pptx-bounds="64 600 1152 54">
+    <rect x="64" y="600" width="1152" height="54" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="608" width="5" height="38" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="633.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">分母只跟区间长度</tspan><tspan fill="#2563EB" font-weight="bold"> len </tspan><tspan fill="#2563EB" font-weight="bold">有关，莫队只需要死盯分子</tspan><tspan fill="#2563EB" font-weight="bold"> cur </tspan><tspan fill="#2563EB" font-weight="bold">即可！</tspan></tspan></text>
+  </g>
+</svg>

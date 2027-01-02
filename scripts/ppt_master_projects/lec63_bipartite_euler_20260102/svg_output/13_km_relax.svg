@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">03 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> KM </tspan><tspan fill="#2563EB" font-weight="bold">算法</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">顶标松弛图解：找不到增广路时，精准降低</tspan><tspan fill="#1B3550" font-weight="bold"> d = min slack</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 63 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">13 / 45</tspan></tspan></text>
+  </g>
+  <g id="s13-vis" data-pptx-bounds="64 152 1152 422">
+    <rect x="64" y="152" width="1152" height="422" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <text x="92" y="189.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan fill="#1B3550" font-weight="bold">把当前的交错树分成四块，观察「左树内」与「右树外」的差值</tspan><tspan fill="#1B3550" font-weight="bold"> slack[j] = lx[x] + ly[j] - w[x][j]</tspan><tspan fill="#1B3550" font-weight="bold">：</tspan></tspan></text>
+    <rect x="112" y="232" width="300" height="106" rx="14" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="262" y="276.225" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="262" dy="0"><tspan fill="#BE2E6B" font-weight="bold">S</tspan><tspan fill="#BE2E6B" font-weight="bold">：交错树内左点</tspan></tspan></text>
+    <text x="262" y="312.2" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="262" dy="0"><tspan fill="#526A85">顶标统一</tspan><tspan fill="#526A85"> -= d</tspan></tspan></text>
+    <rect x="868" y="232" width="300" height="106" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="1018" y="276.225" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1018" dy="0"><tspan fill="#047857" font-weight="bold">T</tspan><tspan fill="#047857" font-weight="bold">：交错树内右点</tspan></tspan></text>
+    <text x="1018" y="312.2" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1018" dy="0"><tspan fill="#526A85">顶标统一</tspan><tspan fill="#526A85"> += d</tspan></tspan></text>
+    <rect x="112" y="382" width="300" height="106" rx="14" fill="#F1F5F9" stroke="#64748B" stroke-width="1.8" />
+    <text x="262" y="426.225" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="262" dy="0"><tspan fill="#475569" font-weight="bold">未进树左点</tspan></tspan></text>
+    <text x="262" y="462.2" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="262" dy="0"><tspan fill="#526A85">保持不变</tspan></tspan></text>
+    <rect x="868" y="382" width="300" height="106" rx="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="1018" y="426.225" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1018" dy="0"><tspan fill="#2563EB" font-weight="bold">未进树右点</tspan></tspan></text>
+    <text x="1018" y="462.2" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1018" dy="0"><tspan fill="#526A85">slack[j] -= d</tspan></tspan></text>
+    <line x1="416" y1="285" x2="862" y2="285" fill="none" stroke="#10B981" stroke-width="2.6" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="536" y="242" width="208" height="30" rx="15" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="640" y="262.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#047857" font-weight="bold">(-d) + (+d) = 0 </tspan><tspan fill="#047857" font-weight="bold">保持不变</tspan></tspan></text>
+    <line x1="416" y1="306" x2="862" y2="422" fill="none" stroke="#4A90E2" stroke-width="2.8" stroke-dasharray="6 4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <rect x="498" y="444" width="284" height="32" rx="16" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="640" y="465.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#2563EB" font-weight="bold">斜线净降</tspan><tspan fill="#2563EB" font-weight="bold"> d</tspan><tspan fill="#2563EB" font-weight="bold">：新边变相等</tspan></tspan></text>
+    <text x="636" y="528.875" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="636" dy="0"><tspan fill="#526A85" font-weight="bold">选</tspan><tspan fill="#526A85" font-weight="bold"> d = min{ slack[j] | j </tspan><tspan fill="#526A85" font-weight="bold">不在</tspan><tspan fill="#526A85" font-weight="bold"> T </tspan><tspan fill="#526A85" font-weight="bold">中</tspan><tspan fill="#526A85" font-weight="bold"> }</tspan><tspan fill="#526A85" font-weight="bold">：既不破坏任何不等式，又保证至少有</tspan><tspan fill="#526A85" font-weight="bold"> 1 </tspan><tspan fill="#526A85" font-weight="bold">个新右点</tspan><tspan fill="#526A85" font-weight="bold"> j </tspan><tspan fill="#526A85" font-weight="bold">被拉进交错树！</tspan></tspan></text>
+  </g>
+  <g id="s13-call" data-pptx-bounds="64 598 1152 54">
+    <rect x="64" y="598" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="631.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">为什么不会破坏已匹配边？因为已匹配边都在</tspan><tspan fill="#047857" font-weight="bold"> S-T </tspan><tspan fill="#047857" font-weight="bold">内部，顶标一减一加刚好完全抵消！</tspan></tspan></text>
+  </g>
+</svg>

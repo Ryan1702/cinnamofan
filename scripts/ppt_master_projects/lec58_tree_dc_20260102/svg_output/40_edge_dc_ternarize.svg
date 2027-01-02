@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">04 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">三度化救星</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">菊花图死穴</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">→</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">加</tspan><tspan fill="#1B3550" font-weight="bold"> 0 </tspan><tspan fill="#1B3550" font-weight="bold">权虚点“三度化”！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 58 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">40 / 47</tspan></tspan></text>
+  </g>
+  <g id="s40-l" data-pptx-bounds="64 160 562 412">
+    <rect x="64" y="160" width="562" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="160" width="530" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <circle cx="100.5" cy="190.5" r="16.5" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="100.5" y="196.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan fill="#BE2E6B" font-weight="bold">×</tspan></tspan></text>
+    <text x="131" y="198.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">原菊花图：边分治直接退化</tspan><tspan fill="#1B3550" font-weight="bold"> O(n</tspan><tspan fill="#1B3550" font-weight="bold" baseline-shift="super">2</tspan><tspan fill="#1B3550" font-weight="bold">)</tspan></tspan></text>
+    <line x1="325.7038904" y1="302.51639542" x2="179.2961096" y2="397.48360458" fill="none" stroke="#E86CA0" stroke-width="2.4" stroke-opacity="1" />
+    <line x1="334.04548758" y1="310.22371523" x2="290.95451242" y2="389.77628477" fill="none" stroke="#E86CA0" stroke-width="2.4" stroke-opacity="1" />
+    <line x1="355.95451242" y1="310.22371523" x2="399.04548758" y2="389.77628477" fill="none" stroke="#E86CA0" stroke-width="2.4" stroke-opacity="1" />
+    <line x1="364.2961096" y1="302.51639542" x2="510.7038904" y2="397.48360458" fill="none" stroke="#E86CA0" stroke-width="2.4" stroke-opacity="1" />
+    <circle cx="345" cy="290" r="20" fill="#FDF0F6" stroke="#E86CA0" stroke-width="2.2" />
+    <text x="345" y="295.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="345" dy="0"><tspan fill="#BE2E6B" font-weight="bold">根</tspan></tspan></text>
+    <circle cx="160" cy="410" r="20" fill="#F1F5F9" stroke="#64748B" stroke-width="2.2" />
+    <text x="160" y="415.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="160" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="280" cy="410" r="20" fill="#F1F5F9" stroke="#64748B" stroke-width="2.2" />
+    <text x="280" y="415.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="280" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">2</tspan></tspan></text>
+    <circle cx="410" cy="410" r="20" fill="#F1F5F9" stroke="#64748B" stroke-width="2.2" />
+    <text x="410" y="415.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="410" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">3</tspan></tspan></text>
+    <circle cx="530" cy="410" r="20" fill="#F1F5F9" stroke="#64748B" stroke-width="2.2" />
+    <text x="530" y="415.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="530" dy="0"><tspan font-family="Menlo" fill="#475569" font-weight="bold">4</tspan></tspan></text>
+    <text x="345" y="480.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="345" dy="0"><tspan fill="#BE2E6B" font-weight="bold">度数</tspan><tspan fill="#BE2E6B" font-weight="bold"> = n-1</tspan><tspan fill="#BE2E6B" font-weight="bold">，任意割一条边都是</tspan><tspan fill="#BE2E6B" font-weight="bold"> (1, n-1) </tspan><tspan fill="#BE2E6B" font-weight="bold">极端失衡！</tspan></tspan></text>
+  </g>
+  <g id="s40-r" data-pptx-bounds="654 160 562 412">
+    <rect x="654" y="160" width="562" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="670" y="160" width="530" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="690.5" cy="190.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="690.5" y="196.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="690.5" dy="0"><tspan fill="#047857" font-weight="bold">√</tspan></tspan></text>
+    <text x="721" y="198.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="721" dy="0"><tspan fill="#1B3550" font-weight="bold">三度化：插入</tspan><tspan fill="#1B3550" font-weight="bold"> 0 </tspan><tspan fill="#1B3550" font-weight="bold">权虚点，度数全</tspan><tspan fill="#1B3550" font-weight="bold"> &lt;= 3</tspan></tspan></text>
+    <line x1="916.47002919" y1="251.85918132" x2="828.52997081" y2="308.14081868" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" />
+    <path fill="none" stroke="#4A90E2" stroke-width="2.4" d="M 926.2 260.2 Q 879.8 366.6 770.7 406.5" />
+    <line x1="953.52997081" y1="251.85918132" x2="1041.47002919" y2="308.14081868" fill="none" stroke="#F59E0B" stroke-width="2.6" stroke-dasharray="5 4" stroke-opacity="1" />
+    <line x1="1046.86014479" y1="337.64494843" x2="1003.13985521" y2="396.35505157" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" />
+    <line x1="1073.13985521" y1="337.64494843" x2="1116.86014479" y2="396.35505157" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" />
+    <circle cx="935" cy="240" r="19" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="935" y="245.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="935" dy="0"><tspan fill="#047857" font-weight="bold">根</tspan></tspan></text>
+    <circle cx="1060" cy="320" r="19" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="1060" y="325.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1060" dy="0"><tspan fill="#B45309" font-weight="bold">虚</tspan></tspan></text>
+    <circle cx="810" cy="320" r="19" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="810" y="325.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="810" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="750" cy="414" r="19" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="750" y="419.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="750" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">2</tspan></tspan></text>
+    <circle cx="990" cy="414" r="19" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="990" y="419.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="990" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">3</tspan></tspan></text>
+    <circle cx="1130" cy="414" r="19" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="1130" y="419.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1130" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">4</tspan></tspan></text>
+    <text x="935" y="480.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="935" dy="0"><tspan fill="#047857" font-weight="bold">虚边权</tspan><tspan fill="#047857" font-weight="bold"> = 0 </tspan><tspan fill="#047857" font-weight="bold">不改原节点距离，</tspan></tspan><tspan x="935" dy="22.275" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#047857" font-weight="bold">节点总数最多翻倍（</tspan><tspan fill="#047857" font-weight="bold">&lt;= 2n</tspan><tspan fill="#047857" font-weight="bold">）！</tspan></tspan></text>
+  </g>
+  <g id="s40-call" data-pptx-bounds="64 600 1152 54">
+    <rect x="64" y="600" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="608" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="633.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">数学保证：度数</tspan><tspan fill="#047857" font-weight="bold"> &lt;= 3 </tspan><tspan fill="#047857" font-weight="bold">的树上必有一条中心边，把点数切成</tspan><tspan fill="#047857" font-weight="bold"> [1/3, 2/3]</tspan><tspan fill="#047857" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

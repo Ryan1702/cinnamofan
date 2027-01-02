@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">流网络基础</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">数学定义</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">有向带权图里的三条硬性守恒约束</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 66 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">03 / 48</tspan></tspan></text>
+  </g>
+  <g id="s3-l" data-pptx-bounds="64 152 588 420">
+    <rect x="64" y="152" width="588" height="420" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="556" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="182.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="190.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">流网络</tspan><tspan fill="#1B3550" font-weight="bold"> G = (V, E, c, s, t) </tspan><tspan fill="#1B3550" font-weight="bold">的三条铁律</tspan></tspan></text>
+    <text x="88" y="231.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="231.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">容量限制：每条边流量</tspan><tspan fill="#1B3550"> f(u, v) </tspan><tspan fill="#1B3550">不超过管道上限</tspan><tspan fill="#1B3550"> c(u, v)</tspan></tspan></text>
+    <text x="88" y="271.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="271.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">反对称性：反向虚拟流满足</tspan><tspan fill="#1B3550"> f(v, u) = -f(u, v)</tspan></tspan></text>
+    <text x="88" y="311.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="311.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">流量守恒：除源</tspan><tspan fill="#1B3550"> s </tspan><tspan fill="#1B3550">和汇</tspan><tspan fill="#1B3550"> t </tspan><tspan fill="#1B3550">外，流入总量</tspan><tspan fill="#1B3550"> = </tspan><tspan fill="#1B3550">流出总量</tspan></tspan></text>
+    <text x="88" y="351.275" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="351.275" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">目标函数：最大化从源点</tspan><tspan fill="#1B3550"> s </tspan><tspan fill="#1B3550">净流出的总水量</tspan><tspan fill="#1B3550"> |f|</tspan></tspan></text>
+    <rect x="88" y="512" width="540" height="38" rx="19" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="358" y="537" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="358" dy="0"><tspan fill="#2563EB" font-weight="bold">管道模型：中间路口绝不存水，也不凭空造水</tspan></tspan></text>
+  </g>
+  <g id="s3-rcards" data-pptx-bounds="676 152 540 420" stroke-width="1.4">
+    <rect x="676" y="152" width="540" height="108" rx="14" fill="#EBF4FF" stroke="#B9D7FA" />
+    <rect x="676" y="280" width="540" height="134" rx="14" fill="#ECFDF5" stroke="#A7F3D0" />
+    <rect x="676" y="434" width="540" height="138" rx="14" fill="#F5F3FF" stroke="#DDD6FE" />
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="692 166 508 80" data-pptx-x="692" data-pptx-y="166" data-pptx-width="508" data-pptx-height="80" id="s3-f1">
+    <metadata type="application/json">{"latex":"0 \\le f(u, v) \\le c(u, v)","display":"block","font_size":24.0,"color":"#1B3550","align":"center"}</metadata>
+    <text x="946" y="212" font-size="24" text-anchor="middle" fill="#1B3550">0≤f(u,v)≤c(u,v)</text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="692 294 508 106" data-pptx-x="692" data-pptx-y="294" data-pptx-width="508" data-pptx-height="106" id="s3-f2">
+    <metadata type="application/json">{"latex":"\\sum_{u} f(u, v) = \\sum_{w} f(v, w), \\quad v \\notin \\{s, t\\}","display":"block","font_size":19.5,"color":"#1B3550","align":"center"}</metadata>
+    <text x="946" y="351.875" font-size="19.5" text-anchor="middle" fill="#1B3550">∑_(u)f(u,v)=∑_(w)f(v,w), v∉{s,t}</text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="692 448 508 110" data-pptx-x="692" data-pptx-y="448" data-pptx-width="508" data-pptx-height="110" id="s3-f3">
+    <metadata type="application/json">{"latex":"|f| = \\sum_{(s,v) \\in E} f(s, v) - \\sum_{(v,s) \\in E} f(v, s)","display":"block","font_size":19.0,"color":"#1B3550","align":"center"}</metadata>
+    <text x="946" y="507.75" font-size="19" text-anchor="middle" fill="#1B3550">|f|=∑_((s,v)∈E)f(s,v)−∑_((v,s)∈E)f(v,s)</text>
+  </g>
+  <g id="s3-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#F59E0B" stroke="none" />
+    <text x="642" y="627.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#B45309" font-weight="bold">注意：若图中存在自环</tspan><tspan fill="#B45309" font-weight="bold"> (u, u)</tspan><tspan fill="#B45309" font-weight="bold">，它不改变净流量，建图时可直接忽略。</tspan></tspan></text>
+  </g>
+</svg>

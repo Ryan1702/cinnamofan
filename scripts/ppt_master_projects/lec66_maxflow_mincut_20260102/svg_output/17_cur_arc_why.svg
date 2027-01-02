@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">核心优化</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">当前弧</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">不写</tspan><tspan fill="#1B3550" font-weight="bold"> int &amp;i = cur[u]</tspan><tspan fill="#1B3550" font-weight="bold">，</tspan><tspan fill="#1B3550" font-weight="bold">Dinic </tspan><tspan fill="#1B3550" font-weight="bold">会退化成指数级？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 66 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">17 / 48</tspan></tspan></text>
+  </g>
+  <g id="s17-tbl" data-pptx-bounds="64 152 1152 260">
+    <rect x="64" y="152" width="1152" height="48" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="152" width="1152" height="1.8" fill="#4A90E2" stroke="none" />
+    <rect x="64" y="198.4" width="1152" height="1.6" fill="#4A90E2" stroke="none" />
+    <text x="244" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="244" dy="0"><tspan fill="#2563EB" font-weight="bold">实现版本</tspan></tspan></text>
+    <text x="554" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="554" dy="0"><tspan fill="#2563EB" font-weight="bold">单轮最坏复杂度</tspan></tspan></text>
+    <text x="829" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="829" dy="0"><tspan fill="#2563EB" font-weight="bold">是否会重复扫死边</tspan></tspan></text>
+    <text x="1095" y="183.125" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1095" dy="0"><tspan fill="#2563EB" font-weight="bold">赛场评测结果</tspan></tspan></text>
+    <rect x="64" y="200" width="1152" height="70.66666667" fill="#FDF0F6" stroke="none" />
+    <rect x="64" y="269.66666667" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="244" y="242.08333333" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="244" dy="0"><tspan fill="#BE2E6B" font-weight="bold">无当前弧优化（</tspan><tspan fill="#BE2E6B" font-weight="bold">for int i = head[u]</tspan><tspan fill="#BE2E6B" font-weight="bold">）</tspan></tspan></text>
+    <text x="554" y="242.08333333" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="554" dy="0"><tspan fill="#1B3550">可能指数级</tspan><tspan fill="#1B3550"> / O(n</tspan><tspan fill="#1B3550" baseline-shift="super">2</tspan><tspan fill="#1B3550">m</tspan><tspan fill="#1B3550" baseline-shift="super">2</tspan><tspan fill="#1B3550">)</tspan></tspan></text>
+    <text x="829" y="242.08333333" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="829" dy="0"><tspan fill="#1B3550">是，反复重扫满流边</tspan></tspan></text>
+    <text x="1095" y="242.08333333" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1095" dy="0"><tspan fill="#1B3550">极易</tspan><tspan fill="#1B3550"> TLE </tspan><tspan fill="#1B3550">炸分</tspan></tspan></text>
+    <rect x="64" y="270.66666667" width="1152" height="70.66666667" fill="#ECFDF5" stroke="none" />
+    <rect x="64" y="340.33333333" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="244" y="312.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="244" dy="0"><tspan fill="#047857" font-weight="bold">当前弧优化（</tspan><tspan fill="#047857" font-weight="bold">for int &amp;i = cur[u]</tspan><tspan fill="#047857" font-weight="bold">）</tspan></tspan></text>
+    <text x="554" y="312.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="554" dy="0"><tspan fill="#1B3550">严格保证</tspan><tspan fill="#1B3550"> O(nm)</tspan></tspan></text>
+    <text x="829" y="312.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="829" dy="0"><tspan fill="#1B3550">否，每条边最多被推进一次</tspan></tspan></text>
+    <text x="1095" y="312.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1095" dy="0"><tspan fill="#1B3550">稳过</tspan><tspan fill="#1B3550"> P3376 / </tspan><tspan fill="#1B3550">省选标配</tspan></tspan></text>
+    <rect x="64" y="341.33333333" width="1152" height="70.66666667" fill="#EBF4FF" stroke="none" />
+    <rect x="64" y="411" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="244" y="383.41666667" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="244" dy="0"><tspan fill="#2563EB" font-weight="bold">当前弧</tspan><tspan fill="#2563EB" font-weight="bold"> + </tspan><tspan fill="#2563EB" font-weight="bold">炸点剪枝</tspan><tspan fill="#2563EB" font-weight="bold"> dep[v] = -1</tspan></tspan></text>
+    <text x="554" y="383.41666667" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="554" dy="0"><tspan fill="#1B3550">仍</tspan><tspan fill="#1B3550"> O(nm)</tspan><tspan fill="#1B3550">，常数大幅下降</tspan></tspan></text>
+    <text x="829" y="383.41666667" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="829" dy="0"><tspan fill="#1B3550">否，且彻底跳过废点</tspan></tspan></text>
+    <text x="1095" y="383.41666667" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1095" dy="0"><tspan fill="#1B3550">实战速度最优</tspan></tspan></text>
+  </g>
+  <g id="s17-bot" data-pptx-bounds="64 434 1152 136">
+    <rect x="64" y="434" width="1152" height="136" rx="16" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.4" />
+    <text x="88" y="471" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan fill="#2563EB" font-weight="bold">为什么引用符号</tspan><tspan fill="#2563EB" font-weight="bold"> &amp; </tspan><tspan fill="#2563EB" font-weight="bold">是生死线？</tspan></tspan></text>
+    <text x="88" y="505.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="1104"><tspan x="88" dy="0"><tspan fill="#1B3550">写</tspan><tspan fill="#1B3550"> int &amp;i = cur[u] </tspan><tspan fill="#1B3550">才能在循环推进</tspan><tspan fill="#1B3550"> i = nxt[i] </tspan><tspan fill="#1B3550">时同步修改数组</tspan><tspan fill="#1B3550"> cur[u]</tspan><tspan fill="#1B3550">！少写一个</tspan><tspan fill="#1B3550"> &amp;</tspan><tspan fill="#1B3550">，当前弧优化就静默失效，</tspan></tspan><tspan x="88" dy="24.3" data-paragraph-join-space="0"><tspan fill="#1B3550">代码能</tspan><tspan fill="#1B3550"> AC </tspan><tspan fill="#1B3550">小样例却在菊花图上直接</tspan><tspan fill="#1B3550"> TLE</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+  </g>
+  <g id="s17-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#E86CA0" stroke="none" />
+    <text x="642" y="627.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#BE2E6B" font-weight="bold">口诀：当前弧必须传引用</tspan><tspan fill="#BE2E6B" font-weight="bold"> &amp;</tspan><tspan fill="#BE2E6B" font-weight="bold">，且每轮</tspan><tspan fill="#BE2E6B" font-weight="bold"> BFS </tspan><tspan fill="#BE2E6B" font-weight="bold">成功后务必重新</tspan><tspan fill="#BE2E6B" font-weight="bold"> memcpy(cur, head, sizeof(head))</tspan><tspan fill="#BE2E6B" font-weight="bold">。</tspan></tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">12 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">课后训练</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">阶梯刷题路线：把三大优化真正练成肌肉记忆</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 62 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">48 / 49</tspan></tspan></text>
+  </g>
+  <g id="s48-cards" data-pptx-bounds="64 154 1152 418">
+    <rect x="64" y="154" width="560" height="416" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="154" width="528" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="184.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="190.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="192.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">必做基础题（</tspan><tspan fill="#1B3550" font-weight="bold">1:1 </tspan><tspan fill="#1B3550" font-weight="bold">对应本讲）</tspan></tspan></text>
+    <text x="92" y="240.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.1" y="240.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.1" dy="0"><tspan fill="#1B3550">洛谷</tspan><tspan fill="#1B3550"> P1776</tspan><tspan fill="#1B3550">《宝物筛选》（单调队列多重背包）。</tspan></tspan></text>
+    <text x="92" y="278.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.1" y="278.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.1" dy="0"><tspan fill="#1B3550">洛谷</tspan><tspan fill="#1B3550"> P3195</tspan><tspan fill="#1B3550">《玩具装箱》（斜率优化</tspan><tspan fill="#1B3550"> + __int128</tspan><tspan fill="#1B3550">）。</tspan></tspan></text>
+    <text x="92" y="317.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.1" y="317.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.1" dy="0"><tspan fill="#1B3550">洛谷</tspan><tspan fill="#1B3550"> P3628</tspan><tspan fill="#1B3550">《特别行动队》（上凸壳练习）。</tspan></tspan></text>
+    <text x="92" y="355.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.1" y="355.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.1" dy="0"><tspan fill="#1B3550">洛谷</tspan><tspan fill="#1B3550"> P1880</tspan><tspan fill="#1B3550">《石子合并》（四边形不等式验证）。</tspan></tspan></text>
+    <rect x="128" y="492" width="432" height="42" rx="21" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="344" y="519.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#2563EB" font-weight="bold">建议每题先写暴力再对拍</tspan><tspan fill="#2563EB" font-weight="bold"> AC</tspan></tspan></text>
+    <rect x="644" y="154" width="572" height="416" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="660" y="154" width="540" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="680.5" cy="184.5" r="16.5" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="680.5" y="190.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="680.5" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">2</tspan></tspan></text>
+    <text x="711" y="192.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="711" dy="0"><tspan fill="#1B3550" font-weight="bold">省选进阶挑战</tspan></tspan></text>
+    <text x="672" y="239.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="688.6" y="239.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.6" dy="0"><tspan fill="#1B3550">CF 868F</tspan><tspan fill="#1B3550">《</tspan><tspan fill="#1B3550">Yet Another Minimization Problem</tspan><tspan fill="#1B3550">》</tspan></tspan><tspan x="688.6" dy="23.8" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">（分治决策单调性</tspan><tspan fill="#1B3550"> + </tspan><tspan fill="#1B3550">双指针维护区间代价）。</tspan></tspan></text>
+    <text x="672" y="298.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="688.6" y="298.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="688.6" dy="0"><tspan fill="#1B3550">洛谷</tspan><tspan fill="#1B3550"> P4767</tspan><tspan fill="#1B3550">《邮局》（加强版四边形不等式）。</tspan></tspan></text>
+    <text x="672" y="336.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="688.6" y="336.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="499.4"><tspan x="688.6" dy="0"><tspan fill="#1B3550">洛谷</tspan><tspan fill="#1B3550"> P4655</tspan><tspan fill="#1B3550">《</tspan><tspan fill="#1B3550">Building Bridges</tspan><tspan fill="#1B3550">》（衔接第</tspan><tspan fill="#1B3550"> 64 </tspan><tspan fill="#1B3550">讲</tspan></tspan><tspan x="688.6" dy="23.8" data-paragraph-join-space="0"><tspan fill="#1B3550">李超树）。</tspan></tspan></text>
+    <rect x="728" y="492" width="404" height="42" rx="21" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="930" y="519.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="930" dy="0"><tspan fill="#6D28D9" font-weight="bold">冲击</tspan><tspan fill="#6D28D9" font-weight="bold"> CF 2200–2500 </tspan><tspan fill="#6D28D9" font-weight="bold">的必修关</tspan></tspan></text>
+  </g>
+  <g id="s48-call" data-pptx-bounds="64 598 1152 54">
+    <rect x="64" y="598" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="631.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">只要独立写通</tspan><tspan fill="#047857" font-weight="bold"> P1776</tspan><tspan fill="#047857" font-weight="bold">、</tspan><tspan fill="#047857" font-weight="bold">P3195 </tspan><tspan fill="#047857" font-weight="bold">与</tspan><tspan fill="#047857" font-weight="bold"> CF 868F </tspan><tspan fill="#047857" font-weight="bold">这三题，</tspan><tspan fill="#047857" font-weight="bold">DP </tspan><tspan fill="#047857" font-weight="bold">优化</tspan><tspan fill="#047857" font-weight="bold"> I </tspan><tspan fill="#047857" font-weight="bold">就彻底过关！</tspan></tspan></text>
+  </g>
+</svg>

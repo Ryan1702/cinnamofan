@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">04 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> IOI </tspan><tspan fill="#2563EB" font-weight="bold">视野</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">高阶启发：</tspan><tspan fill="#1B3550" font-weight="bold">IOI 2024</tspan><tspan fill="#1B3550" font-weight="bold">《</tspan><tspan fill="#1B3550" font-weight="bold">Tree</tspan><tspan fill="#1B3550" font-weight="bold">》与树分治思维</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 58 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">45 / 47</tspan></tspan></text>
+  </g>
+  <g id="s45-c" data-pptx-bounds="64 166 1152 404">
+    <rect x="64" y="166" width="1152" height="400" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="166" width="1120" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <text x="92" y="215.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.6" y="215.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.6" dy="0"><tspan fill="#1B3550">树上难题往往不是直接背模板，而是“按某种平衡方式把树拆成独立子问题”</tspan></tspan></text>
+    <text x="92" y="260.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.6" y="260.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.6" dy="0"><tspan fill="#1B3550">点分治</tspan><tspan fill="#1B3550"> / </tspan><tspan fill="#1B3550">边分治教会我们：只要保证每次切完规模乘以常数</tspan><tspan fill="#1B3550"> c &lt; 1</tspan><tspan fill="#1B3550">，递归树高必为</tspan><tspan fill="#1B3550"> O(log n)</tspan></tspan></text>
+    <text x="92" y="306.125" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.6" y="306.125" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.6" dy="0"><tspan fill="#1B3550">点分树教会我们：把静态分治的递归轨迹“物化”成一棵新树，就能优雅支持在线修改！</tspan></tspan></text>
+    <text x="92" y="351.325" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.6" y="351.325" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.6" dy="0"><tspan fill="#1B3550">拓展练习：尝试用点分治</tspan><tspan fill="#1B3550"> + </tspan><tspan fill="#1B3550">树状数组解决“边权带限制”的树上路径统计题</tspan></tspan></text>
+    <rect x="92" y="448" width="1096" height="86" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.4" />
+    <text x="640" y="491.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#6D28D9" font-weight="bold">核心迁移：无论是序列归并、</tspan><tspan fill="#6D28D9" font-weight="bold">CDQ </tspan><tspan fill="#6D28D9" font-weight="bold">分治还是树上点分治，本质都是“用</tspan><tspan fill="#6D28D9" font-weight="bold"> O(log n) </tspan><tspan fill="#6D28D9" font-weight="bold">层递归换取全局解耦”！</tspan></tspan></text>
+  </g>
+  <g id="s45-call" data-pptx-bounds="64 600 1152 54">
+    <rect x="64" y="600" width="1152" height="54" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="608" width="5" height="38" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="633.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">掌握了“切重心”与“物化分治树”，你就拿到了省选</tspan><tspan fill="#6D28D9" font-weight="bold">/NOI </tspan><tspan fill="#6D28D9" font-weight="bold">树上难题的万能钥匙！</tspan></tspan></text>
+  </g>
+</svg>

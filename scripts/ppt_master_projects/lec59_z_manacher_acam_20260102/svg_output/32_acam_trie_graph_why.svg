@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">03 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">细节揭秘</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">为什么补完虚拟边后</tspan><tspan fill="#1B3550" font-weight="bold"> ch[u][c] </tspan><tspan fill="#1B3550" font-weight="bold">不会破坏</tspan><tspan fill="#1B3550" font-weight="bold"> Trie</tspan><tspan fill="#1B3550" font-weight="bold">？</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 59 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">32 / 45</tspan></tspan></text>
+  </g>
+  <g id="s32-c" data-pptx-bounds="64 174 1152 370">
+    <rect x="64" y="174" width="1152" height="368" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="174" width="1120" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <text x="92" y="223.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.6" y="223.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.6" dy="0"><tspan fill="#1B3550">因为</tspan><tspan fill="#1B3550"> BFS </tspan><tspan fill="#1B3550">是按深度逐层处理的：当处理节点</tspan><tspan fill="#1B3550"> u </tspan><tspan fill="#1B3550">时，</tspan><tspan fill="#1B3550">fail[u] </tspan><tspan fill="#1B3550">的深度严格小于</tspan><tspan fill="#1B3550"> u</tspan></tspan></text>
+    <text x="92" y="266.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.6" y="266.925" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.6" dy="0"><tspan fill="#1B3550">也就是说，</tspan><tspan fill="#1B3550">ch[fail[u]][c] </tspan><tspan fill="#1B3550">早就已经处理完毕了（要么是真儿子，要么已压缩好了跳转终点！）</tspan></tspan></text>
+    <text x="92" y="310.125" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.6" y="310.125" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.6" dy="0"><tspan fill="#1B3550">所以一句</tspan><tspan fill="#1B3550"> ch[u][c] = ch[fail[u]][c] </tspan><tspan fill="#1B3550">实际上完成了“路径压缩”，直接一步到位跳到最终目的地！</tspan></tspan></text>
+    <text x="92" y="353.325" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="109.6" y="353.325" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="109.6" dy="0"><tspan fill="#1B3550">唯一要注意：若以后还需要遍历“原始</tspan><tspan fill="#1B3550"> Trie </tspan><tspan fill="#1B3550">树”，就必须在</tspan><tspan fill="#1B3550"> buildAC </tspan><tspan fill="#1B3550">前单独备份或标记真边</tspan></tspan></text>
+    <rect x="336" y="464" width="480" height="42" rx="21" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="576" y="491.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="576" dy="0"><tspan fill="#2563EB" font-weight="bold">路径压缩一步到位：</tspan><tspan fill="#2563EB" font-weight="bold">u = ch[u][c]</tspan></tspan></text>
+  </g>
+  <g id="s32-call" data-pptx-bounds="64 600 1152 54">
+    <rect x="64" y="600" width="1152" height="54" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="608" width="5" height="38" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="633.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">路径压缩让查询时永远只要</tspan><tspan fill="#2563EB" font-weight="bold"> u = ch[u][c] </tspan><tspan fill="#2563EB" font-weight="bold">一步到位，常数极小！</tspan></tspan></text>
+  </g>
+</svg>

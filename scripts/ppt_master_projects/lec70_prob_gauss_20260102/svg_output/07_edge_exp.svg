@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#F59E0B" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">期望拆解</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">点期望</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">→</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">边期望</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">一条无向边</tspan><tspan fill="#1B3550" font-weight="bold"> (u, v) </tspan><tspan fill="#1B3550" font-weight="bold">被走过多少次？只看两端点！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 70 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">07 / 46</tspan></tspan></text>
+  </g>
+  <g id="s7-fbg" data-pptx-bounds="64 152 1152 114">
+    <rect x="64" y="152" width="1152" height="114" rx="16" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.4" />
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="88 166 1104 86" data-pptx-x="88" data-pptx-y="166" data-pptx-width="1104" data-pptx-height="86" id="s7-f1">
+    <metadata type="application/json">{"latex":"E[\\text{edge}(u, v)] = [u \\neq n]\\frac{\\mathrm{val}[u]}{\\deg[u]} + [v \\neq n]\\frac{\\mathrm{val}[v]}{\\deg[v]}","display":"block","font_size":22.0,"color":"#1B3550","align":"center"}</metadata>
+    <text x="640" y="214.5" font-size="22" text-anchor="middle" fill="#1B3550">E[edge(u,v)]=[u≠n](val[u])/(deg[u])+[v≠n](val[v])/(deg[v])</text>
+  </g>
+  <g id="s7-vis" data-pptx-bounds="64 290 1152 280">
+    <rect x="64" y="290" width="1152" height="280" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="290" width="1120" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="280" cy="412" r="28" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="280" y="419.5" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="280" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">u</tspan></tspan></text>
+    <circle cx="980" cy="412" r="28" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="980" y="419.5" font-size="20" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="980" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">v</tspan></tspan></text>
+    <line x1="314" y1="396" x2="944" y2="396" fill="none" stroke="#4A90E2" stroke-width="3.2" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="944" y1="428" x2="314" y2="428" fill="none" stroke="#F59E0B" stroke-width="3.2" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <rect x="468" y="344" width="324" height="34" rx="17" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="630" y="366.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="630" dy="0"><tspan fill="#2563EB" font-weight="bold">从</tspan><tspan fill="#2563EB" font-weight="bold"> u </tspan><tspan fill="#2563EB" font-weight="bold">走过去：</tspan><tspan fill="#2563EB" font-weight="bold">val[u] / deg[u]</tspan></tspan></text>
+    <rect x="468" y="448" width="324" height="34" rx="17" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.2" />
+    <text x="630" y="470.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="630" dy="0"><tspan fill="#B45309" font-weight="bold">从</tspan><tspan fill="#B45309" font-weight="bold"> v </tspan><tspan fill="#B45309" font-weight="bold">走回来：</tspan><tspan fill="#B45309" font-weight="bold">val[v] / deg[v]</tspan></tspan></text>
+    <rect x="96" y="514" width="1060" height="34" rx="17" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="626" y="536.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="626" dy="0"><tspan fill="#BE2E6B" font-weight="bold">若其中一端是终点</tspan><tspan fill="#BE2E6B" font-weight="bold"> n</tspan><tspan fill="#BE2E6B" font-weight="bold">，则那一项贡献为</tspan><tspan fill="#BE2E6B" font-weight="bold"> 0</tspan><tspan fill="#BE2E6B" font-weight="bold">（因为到达</tspan><tspan fill="#BE2E6B" font-weight="bold"> n </tspan><tspan fill="#BE2E6B" font-weight="bold">后绝不再走回头路！）</tspan></tspan></text>
+  </g>
+  <g id="s7-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="627.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">小细节：在计算边期望前，用</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">sort(ev, greater&lt;double&gt;())</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">降序排列再乘</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17.5" font-weight="bold">1, 2, ..., m</tspan><tspan fill="#2563EB" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

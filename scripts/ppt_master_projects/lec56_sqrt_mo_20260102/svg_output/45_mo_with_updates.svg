@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+    <marker id="marker-3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8B5CF6" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">04 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">带修莫队</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">带单点修改怎么办？加一维时间</tspan><tspan fill="#1B3550" font-weight="bold"> t </tspan><tspan fill="#1B3550" font-weight="bold">变三维莫队！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 56 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">45 / 49</tspan></tspan></text>
+  </g>
+  <g id="s45-top" data-pptx-bounds="64 154 1152 238">
+    <rect x="64" y="154" width="1152" height="238" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="154" width="1120" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <text x="92" y="190.575" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan fill="#1B3550" font-weight="bold">每个询问扩展为三元组</tspan><tspan fill="#1B3550" font-weight="bold"> (l, r, t)</tspan><tspan fill="#1B3550" font-weight="bold">：第</tspan><tspan fill="#1B3550" font-weight="bold"> t </tspan><tspan fill="#1B3550" font-weight="bold">次修改之后的</tspan><tspan fill="#1B3550" font-weight="bold"> [l, r] </tspan><tspan fill="#1B3550" font-weight="bold">状态</tspan></tspan></text>
+    <rect x="110" y="222" width="160" height="36" rx="18" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="190" y="246.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="190" dy="0"><tspan fill="#2563EB" font-weight="bold">l </tspan><tspan fill="#2563EB" font-weight="bold">指针</tspan></tspan></text>
+    <line x1="286" y1="240" x2="690" y2="240" fill="none" stroke="#4A90E2" stroke-width="2.6" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <text x="718" y="242.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="718" dy="0"><tspan fill="#2563EB" font-weight="bold">按</tspan><tspan fill="#2563EB" font-weight="bold"> bel[l] </tspan><tspan fill="#2563EB" font-weight="bold">升序</tspan></tspan></text>
+    <rect x="110" y="274" width="160" height="36" rx="18" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="190" y="298.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="190" dy="0"><tspan fill="#047857" font-weight="bold">r </tspan><tspan fill="#047857" font-weight="bold">指针</tspan></tspan></text>
+    <line x1="286" y1="292" x2="690" y2="292" fill="none" stroke="#10B981" stroke-width="2.6" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <text x="718" y="294.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="718" dy="0"><tspan fill="#047857" font-weight="bold">按</tspan><tspan fill="#047857" font-weight="bold"> bel[r] </tspan><tspan fill="#047857" font-weight="bold">升序</tspan></tspan></text>
+    <rect x="110" y="326" width="160" height="36" rx="18" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="190" y="350.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="190" dy="0"><tspan fill="#6D28D9" font-weight="bold">t </tspan><tspan fill="#6D28D9" font-weight="bold">时间轴</tspan></tspan></text>
+    <line x1="286" y1="344" x2="690" y2="344" fill="none" stroke="#8B5CF6" stroke-width="2.6" stroke-opacity="1" marker-end="url(#marker-3)" />
+    <text x="718" y="346.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="718" dy="0"><tspan fill="#6D28D9" font-weight="bold">按</tspan><tspan fill="#6D28D9" font-weight="bold"> t </tspan><tspan fill="#6D28D9" font-weight="bold">升序（可执行</tspan><tspan fill="#6D28D9" font-weight="bold">/</tspan><tspan fill="#6D28D9" font-weight="bold">撤销修改）</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="64 412 1152 86" data-pptx-x="64" data-pptx-y="412" data-pptx-width="1152" data-pptx-height="86" id="s45-f1">
+    <metadata type="application/json">{"latex":"B = n^{2/3} \\implies T = O\\!\\left(n B + \\frac{n^{3}}{B^{2}}\\right) = O\\!\\left(n^{5/3}\\right)","display":"block","font_size":24.0,"color":"#6D28D9","align":"center"}</metadata>
+    <text x="640" y="461" font-size="24" text-anchor="middle" fill="#6D28D9">B=n^(2/3)⟹T=O​(nB+(n^(3))/(B^(2)))=O​(n^(5/3))</text>
+  </g>
+  <g id="s45-tip" data-pptx-bounds="64 514 1152 68">
+    <rect x="64" y="514" width="1152" height="66" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="526" width="5" height="42" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="92" y="548.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan fill="#1B3550" font-weight="bold">执行修改的小绝招：</tspan><tspan fill="#1B3550" font-weight="bold">swap(a[pos], mod[t].val) </tspan><tspan fill="#1B3550" font-weight="bold">——</tspan><tspan fill="#1B3550" font-weight="bold"> </tspan><tspan fill="#1B3550" font-weight="bold">下次撤销再</tspan><tspan fill="#1B3550" font-weight="bold"> swap </tspan><tspan fill="#1B3550" font-weight="bold">回来，写</tspan><tspan fill="#1B3550" font-weight="bold"> 1 </tspan><tspan fill="#1B3550" font-weight="bold">个函数正反通用！</tspan></tspan></text>
+  </g>
+  <g id="s45-call" data-pptx-bounds="64 600 1152 54">
+    <rect x="64" y="600" width="1152" height="54" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.3" />
+    <rect x="64" y="608" width="5" height="38" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <text x="642" y="633.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#6D28D9" font-weight="bold">记忆锚点：普通莫队</tspan><tspan fill="#6D28D9" font-weight="bold"> B = n</tspan><tspan fill="#6D28D9" font-weight="bold" baseline-shift="super">1/2</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">复杂度</tspan><tspan fill="#6D28D9" font-weight="bold"> n</tspan><tspan fill="#6D28D9" font-weight="bold" baseline-shift="super">3/2</tspan><tspan fill="#6D28D9" font-weight="bold">；带修莫队</tspan><tspan fill="#6D28D9" font-weight="bold"> B = n</tspan><tspan fill="#6D28D9" font-weight="bold" baseline-shift="super">2/3</tspan><tspan fill="#6D28D9" font-weight="bold"> </tspan><tspan fill="#6D28D9" font-weight="bold">复杂度</tspan><tspan fill="#6D28D9" font-weight="bold"> n</tspan><tspan fill="#6D28D9" font-weight="bold" baseline-shift="super">5/3</tspan><tspan fill="#6D28D9" font-weight="bold">！</tspan></tspan></text>
+  </g>
+</svg>

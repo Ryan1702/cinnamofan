@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="cover" font-family="Hiragino Sans GB">
+  <defs>
+    <clipPath id="clip-1" clipPathUnits="userSpaceOnUse">
+      <circle cx="114" cy="130" r="46" />
+    </clipPath>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="cover-bg-decor" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720" stroke="none">
+    <circle cx="1140" cy="110" r="260" fill="#E8F2FF" />
+    <circle cx="1080" cy="620" r="220" fill="#FCEFF6" />
+    <circle cx="60" cy="660" r="160" fill="#EFF6FF" />
+  </g>
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 6" stroke="none">
+    <rect x="0" y="0" width="960" height="6" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="6" fill="#F497BE" />
+  </g>
+  <g id="cover-left" data-pptx-bounds="68 84 640 586">
+    <image href="../images/logo_circle.png" x="68" y="84" width="92" height="92" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-1)" />
+    <rect x="178" y="111" width="276" height="38" rx="19" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="316" y="136.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="316" dy="0"><tspan fill="#2563EB" font-weight="bold">CinnamoFan </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">第</tspan><tspan fill="#2563EB" font-weight="bold"> 58 </tspan><tspan fill="#2563EB" font-weight="bold">讲</tspan></tspan></text>
+    <text x="72" y="257.9" font-size="54" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="72" dy="0"><tspan fill="#1B3550" font-weight="bold">树分治：点分治、</tspan></tspan></text>
+    <text x="72" y="324.86" font-size="54" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="72" dy="0"><tspan fill="#1B3550" font-weight="bold">点分树与边分治</tspan></tspan></text>
+    <text x="72" y="368.92" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="72" dy="0"><tspan font-family="Menlo" fill="#2563EB">Centroid Decomposition, Centroid Tree &amp; Edge D&amp;C</tspan></tspan></text>
+    <rect x="72" y="393.92" width="120" height="6" rx="3" fill="#4A90E2" stroke="none" />
+    <text x="72" y="437.77" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917" data-pptx-reflow-width="620"><tspan x="72" dy="0"><tspan fill="#526A85">把序列分治搬到树上！每次找“重心”切一刀，</tspan></tspan><tspan x="72" dy="29.82" data-paragraph-join-space="0"><tspan fill="#526A85">最大碎片至少减半，树高稳稳压在</tspan><tspan fill="#526A85"> O(log n)</tspan><tspan fill="#526A85">。</tspan></tspan></text>
+    <rect x="72" y="548" width="124" height="42" rx="21" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="134" y="575.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="134" dy="0"><tspan fill="#2563EB" font-weight="bold">静态点分治</tspan></tspan></text>
+    <rect x="210" y="548" width="124" height="42" rx="21" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="272" y="575.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="272" dy="0"><tspan fill="#6D28D9" font-weight="bold">动态点分树</tspan></tspan></text>
+    <rect x="348" y="548" width="139.97" height="42" rx="21" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="417.985" y="575.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="417.985" dy="0"><tspan fill="#047857" font-weight="bold">边分治三度化</tspan></tspan></text>
+    <text x="72" y="661.1875" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="72" dy="0"><tspan fill="#8FA3B8">C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">作者：</tspan><tspan fill="#8FA3B8">Wu Youfan (Ryan1702)</tspan></tspan></text>
+  </g>
+  <g id="cover-preview" data-pptx-bounds="736 128 480 474">
+    <rect x="736" y="128" width="480" height="474" rx="22" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.6" />
+    <rect x="752" y="128" width="448" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <text x="976" y="168.575" font-size="19.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="976" dy="0"><tspan fill="#1B3550" font-weight="bold">9 </tspan><tspan fill="#1B3550" font-weight="bold">点树：重心</tspan><tspan fill="#1B3550" font-weight="bold"> 1 </tspan><tspan fill="#1B3550" font-weight="bold">切出</tspan><tspan fill="#1B3550" font-weight="bold"> 3 </tspan><tspan fill="#1B3550" font-weight="bold">棵平衡子树</tspan></tspan></text>
+    <line x1="957.42647572" y1="232.12555181" x2="886.57352428" y2="283.87444819" fill="none" stroke="#4A90E2" stroke-width="2.8" stroke-opacity="1" />
+    <line x1="976" y1="241.56" x2="976" y2="274.44" fill="none" stroke="#10B981" stroke-width="2.8" stroke-opacity="1" />
+    <line x1="994.57352428" y1="232.12555181" x2="1065.42647572" y2="283.87444819" fill="none" stroke="#8B5CF6" stroke-width="2.8" stroke-opacity="1" />
+    <line x1="857.43327287" y1="317.86900579" x2="835.36672713" y2="360.53099421" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" />
+    <line x1="873.75880491" y1="319.70737897" x2="883.84119509" y2="358.69262103" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" />
+    <line x1="976" y1="320.44" x2="976" y2="357.96" fill="none" stroke="#10B981" stroke-width="2.4" stroke-opacity="1" />
+    <line x1="1076.50221428" y1="319.18357858" x2="1062.69778572" y2="359.21642142" fill="none" stroke="#8B5CF6" stroke-width="2.4" stroke-opacity="1" />
+    <line x1="1093.10407499" y1="318.56145399" x2="1110.89592501" y2="359.83854601" fill="none" stroke="#8B5CF6" stroke-width="2.4" stroke-opacity="1" />
+    <circle cx="976" cy="218.56" r="20" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="976" y="224.56" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="976" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="868" cy="297.44" r="20" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="868" y="303.44" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="868" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">2</tspan></tspan></text>
+    <circle cx="976" cy="297.44" r="20" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="976" y="303.44" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="976" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">3</tspan></tspan></text>
+    <circle cx="1084" cy="297.44" r="20" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="1084" y="303.44" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1084" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">4</tspan></tspan></text>
+    <circle cx="824.8" cy="380.96" r="20" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="824.8" y="386.96" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="824.8" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">5</tspan></tspan></text>
+    <circle cx="889.6" cy="380.96" r="20" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="889.6" y="386.96" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="889.6" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">6</tspan></tspan></text>
+    <circle cx="976" cy="380.96" r="20" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="976" y="386.96" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="976" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">7</tspan></tspan></text>
+    <circle cx="1055.2" cy="380.96" r="20" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="1055.2" y="386.96" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1055.2" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">8</tspan></tspan></text>
+    <circle cx="1120" cy="380.96" r="20" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="1120" y="386.96" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1120" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">9</tspan></tspan></text>
+    <rect x="774" y="434" width="126" height="28" rx="14" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="837" y="453.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="837" dy="0"><tspan fill="#2563EB" font-weight="bold">子树</tspan><tspan fill="#2563EB" font-weight="bold">2: 3</tspan><tspan fill="#2563EB" font-weight="bold">点</tspan></tspan></text>
+    <rect x="912" y="434" width="126" height="28" rx="14" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="975" y="453.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="975" dy="0"><tspan fill="#047857" font-weight="bold">子树</tspan><tspan fill="#047857" font-weight="bold">3: 2</tspan><tspan fill="#047857" font-weight="bold">点</tspan></tspan></text>
+    <rect x="1050" y="434" width="126" height="28" rx="14" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" />
+    <text x="1113" y="453.25" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1113" dy="0"><tspan fill="#6D28D9" font-weight="bold">子树</tspan><tspan fill="#6D28D9" font-weight="bold">4: 3</tspan><tspan fill="#6D28D9" font-weight="bold">点</tspan></tspan></text>
+    <rect x="766" y="476" width="420" height="96" rx="14" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.4" />
+    <text x="976" y="507.725" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="976" dy="0"><tspan fill="#B45309" font-weight="bold">最大子树</tspan><tspan fill="#B45309" font-weight="bold"> = 3 &lt;= 9 / 2</tspan></tspan></text>
+    <text x="976" y="539.175" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="976" dy="0"><tspan fill="#1B3550">每切一刀规模减半</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">总层数仅</tspan><tspan fill="#1B3550"> O(log n)</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+  </g>
+</svg>

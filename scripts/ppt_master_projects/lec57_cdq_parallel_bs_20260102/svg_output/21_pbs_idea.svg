@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#F59E0B" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">03 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">整体二分</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">从“</tspan><tspan fill="#1B3550" font-weight="bold">Q </tspan><tspan fill="#1B3550" font-weight="bold">次独立二分”到“一次共享值域分治”</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 57 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">21 / 44</tspan></tspan></text>
+  </g>
+  <g id="s21-l" data-pptx-bounds="64 156 562 420">
+    <rect x="64" y="156" width="562" height="420" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="156" width="530" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <circle cx="100.5" cy="186.5" r="16.5" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="100.5" y="192.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="194.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">独立二分：重复做</tspan><tspan fill="#1B3550" font-weight="bold"> Q </tspan><tspan fill="#1B3550" font-weight="bold">遍同样工作</tspan></tspan></text>
+    <rect x="92" y="233" width="118" height="36" rx="18" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="151" y="256.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="151" dy="0"><tspan fill="#BE2E6B" font-weight="bold">询问</tspan><tspan fill="#BE2E6B" font-weight="bold"> 1</tspan></tspan></text>
+    <rect x="224" y="239" width="352" height="24" rx="8" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.4" />
+    <text x="400" y="255.325" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="400" dy="0"><tspan fill="#BE2E6B">从头跑一遍修改</tspan><tspan fill="#BE2E6B"> mid </tspan><tspan fill="#BE2E6B">次</tspan><tspan fill="#BE2E6B"> + </tspan><tspan fill="#BE2E6B">判定</tspan></tspan></text>
+    <rect x="92" y="303" width="118" height="36" rx="18" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="151" y="326.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="151" dy="0"><tspan fill="#BE2E6B" font-weight="bold">询问</tspan><tspan fill="#BE2E6B" font-weight="bold"> 2</tspan></tspan></text>
+    <rect x="224" y="309" width="352" height="24" rx="8" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.4" />
+    <text x="400" y="325.325" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="400" dy="0"><tspan fill="#BE2E6B">从头跑一遍修改</tspan><tspan fill="#BE2E6B"> mid </tspan><tspan fill="#BE2E6B">次</tspan><tspan fill="#BE2E6B"> + </tspan><tspan fill="#BE2E6B">判定</tspan></tspan></text>
+    <rect x="92" y="373" width="118" height="36" rx="18" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="151" y="396.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="151" dy="0"><tspan fill="#BE2E6B" font-weight="bold">询问</tspan><tspan fill="#BE2E6B" font-weight="bold"> 3</tspan></tspan></text>
+    <rect x="224" y="379" width="352" height="24" rx="8" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.4" />
+    <text x="400" y="395.325" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="400" dy="0"><tspan fill="#BE2E6B">从头跑一遍修改</tspan><tspan fill="#BE2E6B"> mid </tspan><tspan fill="#BE2E6B">次</tspan><tspan fill="#BE2E6B"> + </tspan><tspan fill="#BE2E6B">判定</tspan></tspan></text>
+    <rect x="92" y="443" width="118" height="36" rx="18" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.2" />
+    <text x="151" y="466.8125" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="151" dy="0"><tspan fill="#BE2E6B" font-weight="bold">询问</tspan><tspan fill="#BE2E6B" font-weight="bold"> 4</tspan></tspan></text>
+    <rect x="224" y="449" width="352" height="24" rx="8" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.4" />
+    <text x="400" y="465.325" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="400" dy="0"><tspan fill="#BE2E6B">从头跑一遍修改</tspan><tspan fill="#BE2E6B"> mid </tspan><tspan fill="#BE2E6B">次</tspan><tspan fill="#BE2E6B"> + </tspan><tspan fill="#BE2E6B">判定</tspan></tspan></text>
+    <text x="345" y="516.875" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="345" dy="0"><tspan fill="#BE2E6B" font-weight="bold">总复杂度：</tspan><tspan fill="#BE2E6B" font-weight="bold">O(Q </tspan><tspan fill="#BE2E6B" font-weight="bold">·</tspan><tspan fill="#BE2E6B" font-weight="bold"> n log V) </tspan><tspan fill="#BE2E6B" font-weight="bold">——</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan fill="#BE2E6B" font-weight="bold">肯定</tspan><tspan fill="#BE2E6B" font-weight="bold"> TLE</tspan><tspan fill="#BE2E6B" font-weight="bold">！</tspan></tspan></text>
+  </g>
+  <g id="s21-r" data-pptx-bounds="654 156 562 420">
+    <rect x="654" y="156" width="562" height="420" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="670" y="156" width="530" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="690.5" cy="186.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="690.5" y="192.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="690.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <text x="721" y="194.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="721" dy="0"><tspan fill="#1B3550" font-weight="bold">整体二分：所有询问共用一次</tspan><tspan fill="#1B3550" font-weight="bold"> check(mid)</tspan></tspan></text>
+    <rect x="742" y="233" width="386" height="52" rx="10" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.4" />
+    <text x="935" y="263.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="935" dy="0"><tspan fill="#047857" font-weight="bold">值域</tspan><tspan fill="#047857" font-weight="bold"> [vl, vr]</tspan><tspan fill="#047857" font-weight="bold">，询问集合</tspan><tspan fill="#047857" font-weight="bold"> Q</tspan></tspan></text>
+    <line x1="845" y1="287" x2="780" y2="333" fill="none" stroke="#4A90E2" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="1025" y1="287" x2="1090" y2="333" fill="none" stroke="#F59E0B" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <rect x="682" y="337" width="232" height="86" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.4" />
+    <text x="798" y="366.175" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="798" dy="0"><tspan fill="#2563EB" font-weight="bold">已满足</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">→</tspan><tspan fill="#2563EB" font-weight="bold"> q1</tspan></tspan><tspan x="798" dy="20.925" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#2563EB" font-weight="bold">继续去左半</tspan><tspan fill="#2563EB" font-weight="bold"> [vl, mid]</tspan></tspan></text>
+    <rect x="956" y="337" width="232" height="86" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.4" />
+    <text x="1072" y="366.175" font-size="15.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1072" dy="0"><tspan fill="#B45309" font-weight="bold">不够！扣掉</tspan><tspan fill="#B45309" font-weight="bold"> cnt </tspan><tspan fill="#B45309" font-weight="bold">→</tspan><tspan fill="#B45309" font-weight="bold"> q2</tspan></tspan><tspan x="1072" dy="20.925" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#B45309" font-weight="bold">去右半</tspan><tspan fill="#B45309" font-weight="bold"> [mid+1, vr]</tspan></tspan></text>
+    <text x="935" y="516.875" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="935" dy="0"><tspan fill="#047857" font-weight="bold">总复杂度：</tspan><tspan fill="#047857" font-weight="bold">O((n + Q) log V </tspan><tspan fill="#047857" font-weight="bold">·</tspan><tspan fill="#047857" font-weight="bold"> log n) </tspan><tspan fill="#047857" font-weight="bold">——</tspan><tspan fill="#047857" font-weight="bold"> </tspan><tspan fill="#047857" font-weight="bold">飞快！</tspan></tspan></text>
+  </g>
+  <g id="s21-call" data-pptx-bounds="64 600 1152 54">
+    <rect x="64" y="600" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="608" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="633.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">精髓一句话：每层只扫描当前还挂在这层值域里的询问，绝不重复扫描全局！</tspan></tspan></text>
+  </g>
+</svg>

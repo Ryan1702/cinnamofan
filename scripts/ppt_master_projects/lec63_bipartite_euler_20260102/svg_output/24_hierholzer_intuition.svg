@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A90E2" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8B5CF6" />
+    </marker>
+    <marker id="marker-3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#E86CA0" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">04 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">欧拉路径与回路</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">为什么不能直接正序记录？会一头扎进死胡同漏掉支环！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 63 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">24 / 45</tspan></tspan></text>
+  </g>
+  <g id="s24-vis" data-pptx-bounds="64 152 1152 422">
+    <rect x="64" y="152" width="1152" height="422" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <line x1="230" y1="326" x2="434" y2="326" fill="none" stroke="#4A90E2" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="476" y1="310" x2="626" y2="224" fill="none" stroke="#8B5CF6" stroke-width="2.6" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <line x1="668" y1="224" x2="668" y2="412" fill="none" stroke="#8B5CF6" stroke-width="2.6" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <line x1="636" y1="418" x2="474" y2="342" fill="none" stroke="#8B5CF6" stroke-width="2.6" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <line x1="438" y1="348" x2="228" y2="348" fill="none" stroke="#E86CA0" stroke-width="2.6" stroke-dasharray="6 4" stroke-opacity="1" marker-end="url(#marker-3)" />
+    <circle cx="206" cy="336" r="24" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="206" y="342.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="206" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <circle cx="456" cy="326" r="24" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="456" y="332.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="456" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">2</tspan></tspan></text>
+    <circle cx="656" cy="210" r="22" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="656" y="216.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="656" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">3</tspan></tspan></text>
+    <circle cx="656" cy="432" r="22" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="656" y="438.375" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="656" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">4</tspan></tspan></text>
+    <rect x="744" y="198" width="444" height="312" rx="14" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.4" />
+    <text x="768" y="240.575" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="768" dy="0"><tspan fill="#2563EB" font-weight="bold">Hierholzer </tspan><tspan fill="#2563EB" font-weight="bold">倒序入答案思想：</tspan></tspan></text>
+    <text x="768" y="280.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="768" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="784.1" y="280.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="784.1" dy="0"><tspan fill="#1B3550">从</tspan><tspan fill="#1B3550"> 1 -&gt; 2 </tspan><tspan fill="#1B3550">直接回</tspan><tspan fill="#1B3550"> 1</tspan><tspan fill="#1B3550">，先遇到无边可走！</tspan></tspan></text>
+    <text x="768" y="314.55" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="768" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="784.1" y="314.55" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="784.1" dy="0"><tspan fill="#1B3550">把</tspan><tspan fill="#1B3550"> 1 </tspan><tspan fill="#1B3550">退栈写进答案末尾。</tspan></tspan></text>
+    <text x="768" y="348.65" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="768" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="784.1" y="348.65" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="784.1" dy="0"><tspan fill="#1B3550">回到节点</tspan><tspan fill="#1B3550"> 2 </tspan><tspan fill="#1B3550">时，发现还有支环</tspan><tspan fill="#1B3550"> 2-&gt;3-&gt;4-&gt;2</tspan><tspan fill="#1B3550">。</tspan></tspan></text>
+    <text x="768" y="382.75" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="768" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="784.1" y="382.75" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="784.1" dy="0"><tspan fill="#1B3550">先把支环递归走完并压入答案，最后</tspan><tspan fill="#1B3550"> reverse</tspan><tspan fill="#1B3550">！</tspan></tspan></text>
+    <rect x="780" y="446" width="372" height="34" rx="17" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="966" y="468.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="966" dy="0"><tspan fill="#047857" font-weight="bold">结果</tspan><tspan fill="#047857" font-weight="bold">: 1 -&gt; 2 -&gt; 3 -&gt; 4 -&gt; 2 -&gt; 1</tspan></tspan></text>
+  </g>
+  <g id="s24-call" data-pptx-bounds="64 598 1152 54">
+    <rect x="64" y="598" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="631.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">本质就是“先走完绕回起点的支环，再接回主干”，后序</tspan><tspan fill="#047857" font-weight="bold"> push_back + reverse </tspan><tspan fill="#047857" font-weight="bold">完美实现！</tspan></tspan></text>
+  </g>
+</svg>

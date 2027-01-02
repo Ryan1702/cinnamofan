@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">05 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">四边形不等式</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">几何图解：包含</tspan><tspan fill="#1B3550" font-weight="bold"> [a,d]+[b,c] vs </tspan><tspan fill="#1B3550" font-weight="bold">交叉</tspan><tspan fill="#1B3550" font-weight="bold"> [a,c]+[b,d]</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 62 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">26 / 49</tspan></tspan></text>
+  </g>
+  <g id="s26-vis" data-pptx-bounds="64 152 1152 424">
+    <rect x="64" y="152" width="560" height="420" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="528" height="4" rx="2" fill="#E86CA0" stroke="none" />
+    <circle cx="100.5" cy="182.5" r="16.5" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="100.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#BE2E6B" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="190.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">包含（外大内小）：</tspan><tspan fill="#1B3550" font-weight="bold">w(a,d) + w(b,c)</tspan></tspan></text>
+    <line x1="108" y1="360" x2="580" y2="360" fill="none" stroke="#8FA3B8" stroke-width="1.8" stroke-opacity="1" />
+    <circle cx="136" cy="360" r="6" fill="#1B3550" stroke="none" />
+    <text x="136" y="388.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="136" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">a</tspan></tspan></text>
+    <circle cx="272" cy="360" r="6" fill="#1B3550" stroke="none" />
+    <text x="272" y="388.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="272" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">b</tspan></tspan></text>
+    <circle cx="416" cy="360" r="6" fill="#1B3550" stroke="none" />
+    <text x="416" y="388.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="416" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">c</tspan></tspan></text>
+    <circle cx="552" cy="360" r="6" fill="#1B3550" stroke="none" />
+    <text x="552" y="388.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="552" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">d</tspan></tspan></text>
+    <rect x="136" y="260" width="416" height="28" rx="8" fill="#FDF0F6" stroke="#E86CA0" stroke-width="2" />
+    <text x="344" y="278.325" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#BE2E6B" font-weight="bold">[a, d] (</tspan><tspan fill="#BE2E6B" font-weight="bold">最大区间</tspan><tspan fill="#BE2E6B" font-weight="bold">)</tspan></tspan></text>
+    <rect x="272" y="306" width="144" height="28" rx="8" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2" />
+    <text x="344" y="324.325" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#B45309" font-weight="bold">[b, c]</tspan></tspan></text>
+    <text x="344" y="448.875" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="344" dy="0"><tspan fill="#526A85">例：平方代价</tspan><tspan fill="#526A85"> (sum)</tspan><tspan fill="#526A85" baseline-shift="super">2</tspan><tspan fill="#526A85">：</tspan></tspan><tspan x="344" dy="26.25" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">大区间的平方非常巨大，</tspan></tspan><tspan x="344" dy="26.25" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">使得</tspan><tspan fill="#526A85"> (a..d)</tspan><tspan fill="#526A85" baseline-shift="super">2</tspan><tspan fill="#526A85"> + (b..c)</tspan><tspan fill="#526A85" baseline-shift="super">2</tspan><tspan fill="#526A85"> </tspan><tspan fill="#526A85">远大于交叉和！</tspan></tspan></text>
+    <rect x="644" y="152" width="572" height="420" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="660" y="152" width="540" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="680.5" cy="182.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="680.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="680.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <text x="711" y="190.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="711" dy="0"><tspan fill="#1B3550" font-weight="bold">交叉（半重叠）：</tspan><tspan fill="#1B3550" font-weight="bold">w(a,c) + w(b,d)</tspan></tspan></text>
+    <line x1="688" y1="360" x2="1172" y2="360" fill="none" stroke="#8FA3B8" stroke-width="1.8" stroke-opacity="1" />
+    <circle cx="716" cy="360" r="6" fill="#1B3550" stroke="none" />
+    <text x="716" y="388.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="716" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">a</tspan></tspan></text>
+    <circle cx="856" cy="360" r="6" fill="#1B3550" stroke="none" />
+    <text x="856" y="388.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="856" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">b</tspan></tspan></text>
+    <circle cx="1000" cy="360" r="6" fill="#1B3550" stroke="none" />
+    <text x="1000" y="388.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1000" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">c</tspan></tspan></text>
+    <circle cx="1144" cy="360" r="6" fill="#1B3550" stroke="none" />
+    <text x="1144" y="388.025" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1144" dy="0"><tspan font-family="Menlo" fill="#1B3550" font-weight="bold">d</tspan></tspan></text>
+    <rect x="716" y="260" width="284" height="28" rx="8" fill="#ECFDF5" stroke="#10B981" stroke-width="2" />
+    <text x="858" y="278.325" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="858" dy="0"><tspan fill="#047857" font-weight="bold">[a, c]</tspan></tspan></text>
+    <rect x="856" y="306" width="288" height="28" rx="8" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2" />
+    <text x="1000" y="324.325" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1000" dy="0"><tspan fill="#2563EB" font-weight="bold">[b, d]</tspan></tspan></text>
+    <text x="930" y="448.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="930" dy="0"><tspan fill="#526A85">两段区间长度更均衡，</tspan></tspan><tspan x="930" dy="25.5" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">平方之和严格</tspan><tspan fill="#526A85"> &lt;= </tspan><tspan fill="#526A85">包含之和！</tspan></tspan><tspan x="930" dy="25.5" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#526A85">验证：</tspan><tspan fill="#526A85">(1+2+3)</tspan><tspan fill="#526A85" baseline-shift="super">2</tspan><tspan fill="#526A85">+2</tspan><tspan fill="#526A85" baseline-shift="super">2</tspan><tspan fill="#526A85">=40 &gt;= (1+2)</tspan><tspan fill="#526A85" baseline-shift="super">2</tspan><tspan fill="#526A85">+(2+3)</tspan><tspan fill="#526A85" baseline-shift="super">2</tspan><tspan fill="#526A85">=34</tspan><tspan fill="#526A85">。</tspan></tspan></text>
+  </g>
+  <g id="s26-call" data-pptx-bounds="64 598 1152 54">
+    <rect x="64" y="598" width="1152" height="54" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="38" rx="2.5" fill="#F59E0B" stroke="none" />
+    <text x="642" y="631.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#B45309" font-weight="bold">考场最强玄学技巧：写不出证明？写个</tspan><tspan fill="#B45309" font-weight="bold"> 10 </tspan><tspan fill="#B45309" font-weight="bold">行</tspan><tspan fill="#B45309" font-weight="bold"> Python/C++ </tspan><tspan fill="#B45309" font-weight="bold">脚本打表验证</tspan><tspan fill="#B45309" font-weight="bold"> opt[l][r] </tspan><tspan fill="#B45309" font-weight="bold">是否单调！</tspan></tspan></text>
+  </g>
+</svg>

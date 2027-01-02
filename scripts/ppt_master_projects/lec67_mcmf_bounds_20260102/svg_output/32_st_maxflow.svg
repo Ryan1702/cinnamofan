@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1B3550" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">有源汇上下界最大流</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> LOJ 116</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">两阶段</tspan><tspan fill="#1B3550" font-weight="bold"> Dinic</tspan><tspan fill="#1B3550" font-weight="bold">：先找可行流，再沿残量图榨干</tspan><tspan fill="#1B3550" font-weight="bold"> s </tspan><tspan fill="#1B3550" font-weight="bold">→</tspan><tspan fill="#1B3550" font-weight="bold"> t</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 67 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">32 / 50</tspan></tspan></text>
+  </g>
+  <g id="s32-flow" data-pptx-bounds="64 168 1152 160">
+    <rect x="64" y="192" width="256" height="98" rx="14" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="192" y="233.425" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="192" dy="0"><tspan fill="#2563EB" font-weight="bold">1. </tspan><tspan fill="#2563EB" font-weight="bold">加</tspan><tspan fill="#2563EB" font-weight="bold"> t</tspan><tspan fill="#2563EB" font-weight="bold">→</tspan><tspan fill="#2563EB" font-weight="bold">s (Inf)</tspan></tspan></text>
+    <text x="192" y="266.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="192" dy="0"><tspan fill="#526A85">转为无源汇图</tspan></tspan></text>
+    <line x1="324" y1="241" x2="356" y2="241" fill="none" stroke="#1B3550" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="360" y="192" width="256" height="98" rx="14" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="488" y="233.425" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="488" dy="0"><tspan fill="#6D28D9" font-weight="bold">2. dinic(S', T')</tspan></tspan></text>
+    <text x="488" y="266.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="488" dy="0"><tspan fill="#526A85">满流则存在可行流</tspan></tspan></text>
+    <line x1="620" y1="241" x2="652" y2="241" fill="none" stroke="#1B3550" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="656" y="192" width="256" height="98" rx="14" fill="#FDF0F6" stroke="#E86CA0" stroke-width="1.8" />
+    <text x="784" y="233.425" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="784" dy="0"><tspan fill="#BE2E6B" font-weight="bold">3. </tspan><tspan fill="#BE2E6B" font-weight="bold">删</tspan><tspan fill="#BE2E6B" font-weight="bold"> t</tspan><tspan fill="#BE2E6B" font-weight="bold">→</tspan><tspan fill="#BE2E6B" font-weight="bold">s </tspan><tspan fill="#BE2E6B" font-weight="bold">双边</tspan></tspan></text>
+    <text x="784" y="266.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="784" dy="0"><tspan fill="#526A85">记</tspan><tspan fill="#526A85"> base=cap[backE]</tspan></tspan></text>
+    <line x1="916" y1="241" x2="948" y2="241" fill="none" stroke="#1B3550" stroke-width="2.8" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="952" y="192" width="256" height="98" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="1080" y="233.425" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1080" dy="0"><tspan fill="#047857" font-weight="bold">4. dinic(s, t)</tspan></tspan></text>
+    <text x="1080" y="266.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1080" dy="0"><tspan fill="#526A85">答案</tspan><tspan fill="#526A85"> = base + </tspan><tspan fill="#526A85">增量</tspan></tspan></text>
+  </g>
+  <g id="s32-bot" data-pptx-bounds="64 356 1152 214">
+    <rect x="64" y="356" width="1152" height="214" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="368" width="5" height="190" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="88" y="393" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan fill="#047857" font-weight="bold">为什么删边时只需把</tspan><tspan fill="#047857" font-weight="bold"> t</tspan><tspan fill="#047857" font-weight="bold">→</tspan><tspan fill="#047857" font-weight="bold">s </tspan><tspan fill="#047857" font-weight="bold">正反容量设为</tspan><tspan fill="#047857" font-weight="bold"> 0</tspan><tspan fill="#047857" font-weight="bold">，不用管</tspan><tspan fill="#047857" font-weight="bold"> S'/T'</tspan><tspan fill="#047857" font-weight="bold">？</tspan></tspan></text>
+    <text x="88" y="426.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="426.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">第一阶段结束时，</tspan><tspan fill="#1B3550">S' </tspan><tspan fill="#1B3550">出边已全部满流（</tspan><tspan fill="#1B3550">cap = 0</tspan><tspan fill="#1B3550">），根本走不进去</tspan></tspan></text>
+    <text x="88" y="461.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="461.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">T' </tspan><tspan fill="#1B3550">没有出边且与</tspan><tspan fill="#1B3550"> T' </tspan><tspan fill="#1B3550">相连的反向边不会破坏</tspan><tspan fill="#1B3550"> s</tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550">t </tspan><tspan fill="#1B3550">流量守恒</tspan></tspan></text>
+    <text x="88" y="496.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="496.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">因此只需把</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">cap[backE] = 0; cap[backE ^ 1] = 0;</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">彻底切断回边</tspan></tspan></text>
+    <text x="88" y="531.275" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="104.6" y="531.275" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="104.6" dy="0"><tspan fill="#1B3550">随后再跑一次普通</tspan><tspan fill="#1B3550"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="17">dinic(s, t)</tspan><tspan fill="#1B3550">，直接榨干所有剩余弹性空间！</tspan></tspan></text>
+    <rect x="88" y="526" width="1104" height="30" rx="15" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="640" y="546.4375" font-size="14.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#2563EB" font-weight="bold">注意：</tspan><tspan font-family="Menlo" fill="#2563EB" font-size="14" font-weight="bold">dinic(s, t)</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">若写死全局</tspan><tspan fill="#2563EB" font-weight="bold"> s/t </tspan><tspan fill="#2563EB" font-weight="bold">容易出错，传参</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#2563EB" font-size="14" font-weight="bold">dinic(src, snk)</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">最清爽！</tspan></tspan></text>
+  </g>
+  <g id="s32-call" data-pptx-bounds="64 594 1152 54">
+    <rect x="64" y="594" width="1152" height="54" rx="12" fill="#FDF0F6" stroke="#F5B7D2" stroke-width="1.3" />
+    <rect x="64" y="602" width="5" height="38" rx="2.5" fill="#E86CA0" stroke="none" />
+    <text x="642" y="627.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#BE2E6B" font-weight="bold">千万别忘了把</tspan><tspan fill="#BE2E6B" font-weight="bold"> base </tspan><tspan fill="#BE2E6B" font-weight="bold">存下来再清零</tspan><tspan fill="#BE2E6B" font-weight="bold"> </tspan><tspan font-family="Menlo" fill="#BE2E6B" font-size="17.5" font-weight="bold">cap[backE]</tspan><tspan fill="#BE2E6B" font-weight="bold">！先后顺序写反直接输出</tspan><tspan fill="#BE2E6B" font-weight="bold"> 0</tspan><tspan fill="#BE2E6B" font-weight="bold">。</tspan></tspan></text>
+  </g>
+</svg>

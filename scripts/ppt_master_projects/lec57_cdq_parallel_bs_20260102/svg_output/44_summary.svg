@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">04 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">本讲总结</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">第</tspan><tspan fill="#1B3550" font-weight="bold"> 57 </tspan><tspan fill="#1B3550" font-weight="bold">讲核心收获与下一讲预告</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 57 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">44 / 44</tspan></tspan></text>
+  </g>
+  <g id="s44-c0" data-pptx-bounds="64 152 566 200">
+    <rect x="64" y="152" width="566" height="200" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="534" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="182.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="190.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">CDQ </tspan><tspan fill="#1B3550" font-weight="bold">分治</tspan></tspan></text>
+    <text x="86" y="226.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="86" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="103.1" y="226.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="103.1" dy="0"><tspan fill="#1B3550">sort </tspan><tspan fill="#1B3550">消</tspan><tspan fill="#1B3550"> a </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> </tspan><tspan fill="#1B3550">归并消</tspan><tspan fill="#1B3550"> b </tspan><tspan fill="#1B3550">→</tspan><tspan fill="#1B3550"> BIT </tspan><tspan fill="#1B3550">维护</tspan><tspan fill="#1B3550"> c</tspan></tspan></text>
+    <text x="86" y="260.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="86" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="103.1" y="260.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="103.1" dy="0"><tspan fill="#1B3550">相同三元组必须去重合并权值</tspan><tspan fill="#1B3550"> w</tspan></tspan></text>
+    <text x="86" y="295.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="86" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="103.1" y="295.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="103.1" dy="0"><tspan fill="#1B3550">结束前逐项</tspan><tspan fill="#1B3550"> add(c, -w) </tspan><tspan fill="#1B3550">绝不</tspan><tspan fill="#1B3550"> memset</tspan></tspan></text>
+  </g>
+  <g id="s44-c1" data-pptx-bounds="650 152 566 200">
+    <rect x="650" y="152" width="566" height="200" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="666" y="152" width="534" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="686.5" cy="182.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="686.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="686.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <text x="717" y="190.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="717" dy="0"><tspan fill="#1B3550" font-weight="bold">CDQ </tspan><tspan fill="#1B3550" font-weight="bold">优化</tspan><tspan fill="#1B3550" font-weight="bold"> DP</tspan></tspan></text>
+    <text x="672" y="226.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="689.1" y="226.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="689.1" dy="0"><tspan fill="#1B3550">后序（左</tspan><tspan fill="#1B3550">-</tspan><tspan fill="#1B3550">右</tspan><tspan fill="#1B3550">-</tspan><tspan fill="#1B3550">合）只适用于静态贡献统计</tspan></tspan></text>
+    <text x="672" y="260.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="689.1" y="260.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="689.1" dy="0"><tspan fill="#1B3550">DP </tspan><tspan fill="#1B3550">存在先后依赖，必须用中序（左</tspan><tspan fill="#1B3550">-</tspan><tspan fill="#1B3550">合</tspan><tspan fill="#1B3550">-</tspan><tspan fill="#1B3550">右）</tspan></tspan></text>
+    <text x="672" y="295.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="689.1" y="295.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="689.1" dy="0"><tspan fill="#1B3550">合并后保持原数组下标顺序不被打乱</tspan></tspan></text>
+  </g>
+  <g id="s44-c2" data-pptx-bounds="64 370 566 200">
+    <rect x="64" y="370" width="566" height="200" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="370" width="534" height="4" rx="2" fill="#8B5CF6" stroke="none" />
+    <circle cx="100.5" cy="400.5" r="16.5" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.8" />
+    <text x="100.5" y="406.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">3</tspan></tspan></text>
+    <text x="131" y="408.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">整体二分</tspan></tspan></text>
+    <text x="86" y="444.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="86" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="103.1" y="444.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="103.1" dy="0"><tspan fill="#1B3550">切分答案值域</tspan><tspan fill="#1B3550"> [vl, vr]</tspan><tspan fill="#1B3550">，共享一棵</tspan><tspan fill="#1B3550"> BIT</tspan></tspan></text>
+    <text x="86" y="478.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="86" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="103.1" y="478.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="103.1" dy="0"><tspan fill="#1B3550">去右半必扣除已算贡献</tspan><tspan fill="#1B3550"> k -= cnt</tspan></tspan></text>
+    <text x="86" y="513.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="86" dy="0"><tspan font-family="Menlo" fill="#8B5CF6" font-weight="bold">•</tspan></tspan></text>
+    <text x="103.1" y="513.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="103.1" dy="0"><tspan fill="#1B3550">修改拆为删旧</tspan><tspan fill="#1B3550"> (-1) </tspan><tspan fill="#1B3550">与增新</tspan><tspan fill="#1B3550"> (+1) </tspan><tspan fill="#1B3550">统一流</tspan></tspan></text>
+  </g>
+  <g id="s44-c3" data-pptx-bounds="650 370 566 200">
+    <rect x="650" y="370" width="566" height="200" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="666" y="370" width="534" height="4" rx="2" fill="#F59E0B" stroke="none" />
+    <circle cx="686.5" cy="400.5" r="16.5" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8" />
+    <text x="686.5" y="406.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="686.5" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">4</tspan></tspan></text>
+    <text x="717" y="408.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="717" dy="0"><tspan fill="#1B3550" font-weight="bold">下一讲：第</tspan><tspan fill="#1B3550" font-weight="bold"> 58 </tspan><tspan fill="#1B3550" font-weight="bold">讲预告</tspan></tspan></text>
+    <text x="672" y="444.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#F59E0B" font-weight="bold">•</tspan></tspan></text>
+    <text x="689.1" y="444.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="689.1" dy="0"><tspan fill="#1B3550">树分治：点分治、点分树与边分治直觉</tspan></tspan></text>
+    <text x="672" y="478.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#F59E0B" font-weight="bold">•</tspan></tspan></text>
+    <text x="689.1" y="478.8" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="689.1" dy="0"><tspan fill="#1B3550">序列分治切中点，树上分治切“重心”！</tspan></tspan></text>
+    <text x="672" y="513.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="672" dy="0"><tspan font-family="Menlo" fill="#F59E0B" font-weight="bold">•</tspan></tspan></text>
+    <text x="689.1" y="513.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="689.1" dy="0"><tspan fill="#1B3550">掌握</tspan><tspan fill="#1B3550"> P3806</tspan><tspan fill="#1B3550">、</tspan><tspan fill="#1B3550">P4178</tspan><tspan fill="#1B3550">、</tspan><tspan fill="#1B3550">P6329 </tspan><tspan fill="#1B3550">震波三连杀</tspan></tspan></text>
+  </g>
+  <g id="s44-call" data-pptx-bounds="64 600 1152 54">
+    <rect x="64" y="600" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="608" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="633.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">恭喜完成第</tspan><tspan fill="#047857" font-weight="bold"> 57 </tspan><tspan fill="#047857" font-weight="bold">讲！下一讲我们将把“分治”从序列搬到整棵树上！</tspan></tspan></text>
+  </g>
+</svg>

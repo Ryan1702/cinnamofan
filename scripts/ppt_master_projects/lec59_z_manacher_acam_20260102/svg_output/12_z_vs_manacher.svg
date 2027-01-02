@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">01 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">思维桥接</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">Z </tspan><tspan fill="#1B3550" font-weight="bold">函数</tspan><tspan fill="#1B3550" font-weight="bold"> vs Manacher</tspan><tspan fill="#1B3550" font-weight="bold">：一模一样的窗口套路！</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 59 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">12 / 45</tspan></tspan></text>
+  </g>
+  <g id="s12-main" data-pptx-bounds="64 174 1152 384">
+    <rect x="64" y="174" width="530" height="380" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="174" width="498" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="204.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="210.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">Z</tspan></tspan></text>
+    <text x="131" y="212.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">Z </tspan><tspan fill="#1B3550" font-weight="bold">函数：平移复用</tspan></tspan></text>
+    <text x="329" y="268.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="329" dy="0"><tspan fill="#1B3550">已知窗口：</tspan><tspan fill="#1B3550">[l, r] = s[0 .. r-l]</tspan></tspan><tspan x="329" dy="57.6" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">镜像位置：</tspan><tspan fill="#1B3550">i - l</tspan><tspan fill="#1B3550">（向左平移</tspan><tspan fill="#1B3550"> l</tspan><tspan fill="#1B3550">）</tspan></tspan><tspan x="329" dy="57.6" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">保底公式：</tspan></tspan><tspan x="329" dy="28.8" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">z[i] = min(r - i + 1, z[i - l])</tspan></tspan></text>
+    <line x1="604" y1="364" x2="676" y2="364" fill="none" stroke="#10B981" stroke-width="3.2" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="686" y="174" width="530" height="380" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="702" y="174" width="498" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="722.5" cy="204.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="722.5" y="210.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="722.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">M</tspan></tspan></text>
+    <text x="753" y="212.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="753" dy="0"><tspan fill="#1B3550" font-weight="bold">Manacher</tspan><tspan fill="#1B3550" font-weight="bold">：镜像复用</tspan></tspan></text>
+    <text x="951" y="268.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="951" dy="0"><tspan fill="#1B3550">已知窗口：</tspan><tspan fill="#1B3550">[2mid - r, r] </tspan><tspan fill="#1B3550">关于</tspan><tspan fill="#1B3550"> mid </tspan><tspan fill="#1B3550">对称</tspan></tspan><tspan x="951" dy="57.6" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">镜像位置：</tspan><tspan fill="#1B3550">2 * mid - i</tspan><tspan fill="#1B3550">（关于</tspan><tspan fill="#1B3550"> mid </tspan><tspan fill="#1B3550">翻折）</tspan></tspan><tspan x="951" dy="57.6" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">保底公式：</tspan></tspan><tspan x="951" dy="28.8" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#1B3550">d[i] = min(r - i, d[2 * mid - i])</tspan></tspan></text>
+  </g>
+  <g id="s12-call" data-pptx-bounds="64 600 1152 54">
+    <rect x="64" y="600" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="608" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="633.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">本质完全互通：维护最右边界</tspan><tspan fill="#047857" font-weight="bold"> r</tspan><tspan fill="#047857" font-weight="bold">，在</tspan><tspan fill="#047857" font-weight="bold"> r </tspan><tspan fill="#047857" font-weight="bold">内抄历史答案，超过</tspan><tspan fill="#047857" font-weight="bold"> r </tspan><tspan fill="#047857" font-weight="bold">暴力扩！</tspan></tspan></text>
+  </g>
+</svg>

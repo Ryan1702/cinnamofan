@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">09 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">母题三</tspan><tspan fill="#2563EB" font-weight="bold"> P1829</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">P1829 </tspan><tspan fill="#1B3550" font-weight="bold">推导</tspan><tspan fill="#1B3550" font-weight="bold"> (1/2)</tspan><tspan fill="#1B3550" font-weight="bold">：提出</tspan><tspan fill="#1B3550" font-weight="bold"> gcd(i, j) = d</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 61 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">37 / 46</tspan></tspan></text>
+  </g>
+  <g id="s37-steps" data-pptx-bounds="64 150 1152 434">
+    <rect x="64" y="152" width="1152" height="88" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="164" width="5" height="64" rx="2.5" fill="#4A90E2" stroke="none" />
+    <circle cx="112" cy="196" r="18" fill="#EBF4FF" stroke="#4A90E2" stroke-width="2.2" />
+    <text x="112" y="202" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="112" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="148" y="195.575" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="148" dy="0"><tspan fill="#1B3550" font-weight="bold">lcm </tspan><tspan fill="#1B3550" font-weight="bold">改写为</tspan><tspan fill="#1B3550" font-weight="bold"> gcd</tspan></tspan></text>
+    <rect x="64" y="254" width="1152" height="88" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="266" width="5" height="64" rx="2.5" fill="#8B5CF6" stroke="none" />
+    <circle cx="112" cy="298" r="18" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2.2" />
+    <text x="112" y="304" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="112" dy="0"><tspan font-family="Menlo" fill="#6D28D9" font-weight="bold">2</tspan></tspan></text>
+    <text x="148" y="297.575" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="148" dy="0"><tspan fill="#1B3550" font-weight="bold">按</tspan><tspan fill="#1B3550" font-weight="bold"> d = gcd(i, j) </tspan><tspan fill="#1B3550" font-weight="bold">分类</tspan></tspan></text>
+    <rect x="64" y="356" width="1152" height="88" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="368" width="5" height="64" rx="2.5" fill="#F59E0B" stroke="none" />
+    <circle cx="112" cy="400" r="18" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.2" />
+    <text x="112" y="406" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="112" dy="0"><tspan font-family="Menlo" fill="#B45309" font-weight="bold">3</tspan></tspan></text>
+    <text x="148" y="399.575" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="148" dy="0"><tspan fill="#1B3550" font-weight="bold">令</tspan><tspan fill="#1B3550" font-weight="bold"> i = d i', j = d j'</tspan></tspan></text>
+    <rect x="64" y="458" width="1152" height="88" rx="14" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="64" y="470" width="5" height="64" rx="2.5" fill="#10B981" stroke="none" />
+    <circle cx="112" cy="502" r="18" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2" />
+    <text x="112" y="508" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="112" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">4</tspan></tspan></text>
+    <text x="148" y="501.575" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="148" dy="0"><tspan fill="#1B3550" font-weight="bold">定义内层子问题</tspan><tspan fill="#1B3550" font-weight="bold"> F</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="424 156 772 80" data-pptx-x="424" data-pptx-y="156" data-pptx-width="772" data-pptx-height="80" id="s37-f0">
+    <metadata type="application/json">{"latex":"\\sum_{i=1}^{n}\\sum_{j=1}^{m} \\frac{i \\cdot j}{\\gcd(i, j)}","display":"block","font_size":20.0,"color":"#2563EB","align":"center"}</metadata>
+    <text x="810" y="201" font-size="20" text-anchor="middle" fill="#2563EB">∑_(i=1)^(n)∑_(j=1)^(m)(i⋅j)/(gcd(i,j))</text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="424 258 772 80" data-pptx-x="424" data-pptx-y="258" data-pptx-width="772" data-pptx-height="80" id="s37-f1">
+    <metadata type="application/json">{"latex":"= \\sum_{d=1}^{\\min(n,m)} \\sum_{i=1}^{n}\\sum_{j=1}^{m} \\frac{i \\cdot j}{d} \\, [\\gcd(i,j)=d]","display":"block","font_size":20.0,"color":"#6D28D9","align":"center"}</metadata>
+    <text x="810" y="303" font-size="20" text-anchor="middle" fill="#6D28D9">=∑_(d=1)^(min(n,m))∑_(i=1)^(n)∑_(j=1)^(m)(i⋅j)/(d) [gcd(i,j)=d]</text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="424 360 772 80" data-pptx-x="424" data-pptx-y="360" data-pptx-width="772" data-pptx-height="80" id="s37-f2">
+    <metadata type="application/json">{"latex":"= \\sum_{d=1}^{\\min(n,m)} d \\sum_{i'=1}^{\\lfloor n/d \\rfloor}\\sum_{j'=1}^{\\lfloor m/d \\rfloor} i' j' \\, [\\gcd(i',j')=1]","display":"block","font_size":20.0,"color":"#B45309","align":"center"}</metadata>
+    <text x="810" y="405" font-size="20" text-anchor="middle" fill="#B45309">=∑_(d=1)^(min(n,m))d∑_(i'=1)^(⌊n/d⌋)∑_(j'=1)^(⌊m/d⌋)i'j' [gcd(i',j')=1]</text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="424 462 772 80" data-pptx-x="424" data-pptx-y="462" data-pptx-width="772" data-pptx-height="80" id="s37-f3">
+    <metadata type="application/json">{"latex":"= \\sum_{d=1}^{\\min(n,m)} d \\cdot F\\!\\left(\\left\\lfloor\\frac{n}{d}\\right\\rfloor,\\left\\lfloor\\frac{m}{d}\\right\\rfloor\\right)","display":"block","font_size":20.0,"color":"#047857","align":"center"}</metadata>
+    <text x="810" y="507" font-size="20" text-anchor="middle" fill="#047857">=∑_(d=1)^(min(n,m))d⋅F​(⌊(n)/(d)⌋,⌊(m)/(d)⌋)</text>
+  </g>
+  <g id="s37-call" data-pptx-bounds="64 598 1152 56">
+    <rect x="64" y="598" width="1152" height="56" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="40" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="632.75" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">这一步最关键：</tspan><tspan fill="#2563EB" font-weight="bold">i*j/d </tspan><tspan fill="#2563EB" font-weight="bold">代入</tspan><tspan fill="#2563EB" font-weight="bold"> (d*i')*(d*j')/d </tspan><tspan fill="#2563EB" font-weight="bold">后恰好只剩一个</tspan><tspan fill="#2563EB" font-weight="bold"> d </tspan><tspan fill="#2563EB" font-weight="bold">提在最外层！</tspan></tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#10B981" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">07 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> GCD </tspan><tspan fill="#2563EB" font-weight="bold">求和套路</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">推广到</tspan><tspan fill="#1B3550" font-weight="bold"> [gcd(i, j) = k]</tspan><tspan fill="#1B3550" font-weight="bold">：两边同除</tspan><tspan fill="#1B3550" font-weight="bold"> k </tspan><tspan fill="#1B3550" font-weight="bold">秒回互质模型</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 61 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">26 / 46</tspan></tspan></text>
+  </g>
+  <g id="s26-main" data-pptx-bounds="64 152 1152 422">
+    <rect x="64" y="152" width="550" height="240" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="152" width="518" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="182.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">1</tspan></tspan></text>
+    <text x="131" y="190.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">等价替换</tspan><tspan fill="#1B3550" font-weight="bold"> i = k*i', j = k*j'</tspan></tspan></text>
+    <text x="340" y="327.875" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="340" dy="0"><tspan fill="#526A85">新范围：</tspan><tspan fill="#526A85">1 &lt;= i' &lt;= floor(n/k)</tspan><tspan fill="#526A85">，</tspan><tspan fill="#526A85">1 &lt;= j' &lt;= floor(m/k)</tspan></tspan></text>
+    <line x1="620" y1="272" x2="658" y2="272" fill="none" stroke="#10B981" stroke-width="3" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="664" y="152" width="552" height="240" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="680" y="152" width="520" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="700.5" cy="182.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="700.5" y="188.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="700.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">2</tspan></tspan></text>
+    <text x="731" y="190.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="731" dy="0"><tspan fill="#1B3550" font-weight="bold">直接复用互质计算函数</tspan><tspan fill="#1B3550" font-weight="bold"> calc()</tspan></tspan></text>
+    <text x="940" y="333.875" font-size="17.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="940" dy="0"><tspan fill="#526A85">只需把上下界分别整除</tspan><tspan fill="#526A85"> k</tspan><tspan fill="#526A85">，一行代码不用改！</tspan></tspan></text>
+    <rect x="64" y="418" width="1152" height="152" rx="16" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.4" />
+    <text x="640" y="458.575" font-size="19.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#B45309" font-weight="bold">边界检查：当</tspan><tspan fill="#B45309" font-weight="bold"> k &gt; min(n, m) </tspan><tspan fill="#B45309" font-weight="bold">或</tspan><tspan fill="#B45309" font-weight="bold"> floor(n / k) == 0 </tspan><tspan fill="#B45309" font-weight="bold">时，直接返回</tspan><tspan fill="#B45309" font-weight="bold"> 0</tspan><tspan fill="#B45309" font-weight="bold">！</tspan></tspan></text>
+    <text x="640" y="507.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="640" dy="0"><tspan fill="#1B3550">例如</tspan><tspan fill="#1B3550"> P2522 </tspan><tspan fill="#1B3550">中若</tspan><tspan fill="#1B3550"> a = 1</tspan><tspan fill="#1B3550">，则</tspan><tspan fill="#1B3550"> (a - 1) / k = 0</tspan><tspan fill="#1B3550">，必须在</tspan><tspan fill="#1B3550"> calc(n, m) </tspan><tspan fill="#1B3550">开头写</tspan><tspan fill="#1B3550"> if (n &lt;= 0 || m &lt;= 0) return 0;</tspan></tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="86 223 506 76" data-pptx-x="86" data-pptx-y="223" data-pptx-width="506" data-pptx-height="76" id="s26-f1">
+    <metadata type="application/json">{"latex":"\\gcd(i, j) = k \\iff \\gcd(i', j') = 1","display":"block","font_size":21.0,"color":"#2563EB","align":"center"}</metadata>
+    <text x="339" y="266.25" font-size="21" text-anchor="middle" fill="#2563EB">gcd(i,j)=k⟺gcd(i',j')=1</text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="684 221 512 86" data-pptx-x="684" data-pptx-y="221" data-pptx-width="512" data-pptx-height="86" id="s26-f2">
+    <metadata type="application/json">{"latex":"\\sum_{i=1}^{n}\\sum_{j=1}^{m}[\\gcd(i,j)=k] = \\mathrm{calc}\\!\\left(\\left\\lfloor\\frac{n}{k}\\right\\rfloor,\\left\\lfloor\\frac{m}{k}\\right\\rfloor\\right)","display":"block","font_size":18.0,"color":"#047857","align":"center"}</metadata>
+    <text x="940" y="268.20755473" font-size="16.83021892" text-anchor="middle" fill="#047857">∑_(i=1)^(n)∑_(j=1)^(m)[gcd(i,j)=k]=calc​(⌊(n)/(k)⌋,⌊(m)/(k)⌋)</text>
+  </g>
+  <g id="s26-call" data-pptx-bounds="64 598 1152 56">
+    <rect x="64" y="598" width="1152" height="56" rx="12" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.3" />
+    <rect x="64" y="606" width="5" height="40" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="642" y="632.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#2563EB" font-weight="bold">口诀：遇</tspan><tspan fill="#2563EB" font-weight="bold"> gcd = k </tspan><tspan fill="#2563EB" font-weight="bold">先同除</tspan><tspan fill="#2563EB" font-weight="bold"> k</tspan><tspan fill="#2563EB" font-weight="bold">，一切立刻退化为</tspan><tspan fill="#2563EB" font-weight="bold"> gcd = 1 </tspan><tspan fill="#2563EB" font-weight="bold">的标准题。</tspan></tspan></text>
+  </g>
+</svg>

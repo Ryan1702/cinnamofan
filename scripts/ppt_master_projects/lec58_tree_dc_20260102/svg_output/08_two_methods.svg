@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Hiragino Sans GB">
+  <rect width="1280" height="720" fill="#F8FBFF" />
+  <g id="top-accent-bar" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 5" stroke="none">
+    <rect x="0" y="0" width="960" height="5" fill="#4A90E2" />
+    <rect x="960" y="0" width="320" height="5" fill="#F497BE" />
+  </g>
+  <g id="slide-header" data-pptx-role="header" data-pptx-bounds="64 29 1152 97">
+    <rect x="64" y="32" width="5" height="20" rx="2.5" fill="#4A90E2" stroke="none" />
+    <text x="78" y="48.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#2563EB" font-weight="bold">02 </tspan><tspan fill="#2563EB" font-weight="bold">·</tspan><tspan fill="#2563EB" font-weight="bold"> </tspan><tspan fill="#2563EB" font-weight="bold">两大法门</tspan></tspan></text>
+    <text x="64" y="99.7" font-size="38" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#1B3550" font-weight="bold">法门</tspan><tspan fill="#1B3550" font-weight="bold"> A</tspan><tspan fill="#1B3550" font-weight="bold">（桶匹配）</tspan><tspan fill="#1B3550" font-weight="bold">vs </tspan><tspan fill="#1B3550" font-weight="bold">法门</tspan><tspan fill="#1B3550" font-weight="bold"> B</tspan><tspan fill="#1B3550" font-weight="bold">（容斥双指针）</tspan></tspan></text>
+    <rect x="64" y="124" width="1152" height="1.8" fill="#DFECFB" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 34">
+    <rect x="64" y="672" width="1152" height="1" fill="#DFECFB" stroke="none" />
+    <text x="64" y="698.625" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="64" dy="0"><tspan fill="#8FA3B8">CinnamoFan </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> C++ </tspan><tspan fill="#8FA3B8">算法竞赛课程</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">·</tspan><tspan fill="#8FA3B8"> </tspan><tspan fill="#8FA3B8">第</tspan><tspan fill="#8FA3B8"> 58 </tspan><tspan fill="#8FA3B8">讲</tspan></tspan></text>
+    <text x="1216" y="698.625" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="1216" dy="0"><tspan font-family="Menlo" fill="#8FA3B8">08 / 47</tspan></tspan></text>
+  </g>
+  <g id="s8-l" data-pptx-bounds="64 160 562 412">
+    <rect x="64" y="160" width="562" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="80" y="160" width="530" height="4" rx="2" fill="#4A90E2" stroke="none" />
+    <circle cx="100.5" cy="190.5" r="16.5" fill="#EBF4FF" stroke="#4A90E2" stroke-width="1.8" />
+    <text x="100.5" y="196.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100.5" dy="0"><tspan font-family="Menlo" fill="#2563EB" font-weight="bold">A</tspan></tspan></text>
+    <text x="131" y="198.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="131" dy="0"><tspan fill="#1B3550" font-weight="bold">逐子树桶匹配（代表题</tspan><tspan fill="#1B3550" font-weight="bold"> P3806</tspan><tspan fill="#1B3550" font-weight="bold">）</tspan></tspan></text>
+    <text x="92" y="245.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="108.6" y="245.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="108.6" dy="0"><tspan fill="#1B3550">初始只往桶</tspan><tspan fill="#1B3550"> exist[] </tspan><tspan fill="#1B3550">放入距离</tspan><tspan fill="#1B3550"> 0</tspan><tspan fill="#1B3550">（重心自己）</tspan></tspan></text>
+    <text x="92" y="281.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="108.6" y="281.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="108.6" dy="0"><tspan fill="#1B3550">每遍历一棵新子树</tspan><tspan fill="#1B3550"> v</tspan><tspan fill="#1B3550">：</tspan></tspan></text>
+    <text x="92" y="317.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="108.6" y="317.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="108.6" dy="0"><tspan fill="#1B3550">① </tspan><tspan fill="#1B3550">先拿</tspan><tspan fill="#1B3550"> dist[i] </tspan><tspan fill="#1B3550">去查旧桶</tspan><tspan fill="#1B3550"> exist[k - dist[i]]</tspan></tspan></text>
+    <text x="92" y="353.275" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="108.6" y="353.275" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="108.6" dy="0"><tspan fill="#1B3550">② </tspan><tspan fill="#1B3550">全部查完后，再把</tspan><tspan fill="#1B3550"> dist[i] </tspan><tspan fill="#1B3550">放入</tspan><tspan fill="#1B3550"> exist[]</tspan></tspan></text>
+    <text x="92" y="389.075" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan font-family="Menlo" fill="#4A90E2" font-weight="bold">•</tspan></tspan></text>
+    <text x="108.6" y="389.075" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="108.6" dy="0"><tspan fill="#1B3550">优点：</tspan><tspan fill="#1B3550">100% </tspan><tspan fill="#1B3550">不碰同子树对，适合查“是否</tspan><tspan fill="#1B3550"> == k</tspan><tspan fill="#1B3550">”</tspan></tspan></text>
+    <rect x="92" y="508" width="280" height="34" rx="17" fill="#EBF4FF" stroke="#B9D7FA" stroke-width="1.2" />
+    <text x="232" y="530.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="232" dy="0"><tspan fill="#2563EB" font-weight="bold">rec[] </tspan><tspan fill="#2563EB" font-weight="bold">记录放入值，精准清零</tspan></tspan></text>
+  </g>
+  <g id="s8-r" data-pptx-bounds="654 160 562 412">
+    <rect x="654" y="160" width="562" height="412" rx="16" fill="#FFFFFF" stroke="#D6E6F8" stroke-width="1.4" />
+    <rect x="670" y="160" width="530" height="4" rx="2" fill="#10B981" stroke="none" />
+    <circle cx="690.5" cy="190.5" r="16.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" />
+    <text x="690.5" y="196.5" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="690.5" dy="0"><tspan font-family="Menlo" fill="#047857" font-weight="bold">B</tspan></tspan></text>
+    <text x="721" y="198.375" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="721" dy="0"><tspan fill="#1B3550" font-weight="bold">容斥减同子树（代表题</tspan><tspan fill="#1B3550" font-weight="bold"> P4178</tspan><tspan fill="#1B3550" font-weight="bold">）</tspan></tspan></text>
+    <text x="682" y="245.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="682" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="698.6" y="245.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="698.6" dy="0"><tspan fill="#1B3550">calc(u, initD)</tspan><tspan fill="#1B3550">：求子树内任意两点距离和</tspan><tspan fill="#1B3550"> &lt;= k</tspan></tspan></text>
+    <text x="682" y="281.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="682" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="698.6" y="281.675" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="698.6" dy="0"><tspan fill="#1B3550">先加整棵树：</tspan><tspan fill="#1B3550">ans += calc(rt, 0)</tspan></tspan></text>
+    <text x="682" y="317.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="682" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="698.6" y="317.475" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="698.6" dy="0"><tspan fill="#1B3550">再减每棵儿子子树多算的：</tspan><tspan fill="#1B3550">ans -= calc(v, w)</tspan></tspan></text>
+    <text x="682" y="353.275" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="682" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="698.6" y="353.275" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="698.6" dy="0"><tspan fill="#1B3550">排序</tspan><tspan fill="#1B3550"> dist[] </tspan><tspan fill="#1B3550">后用双指针</tspan><tspan fill="#1B3550"> l, r </tspan><tspan fill="#1B3550">一次扫描</tspan></tspan></text>
+    <text x="682" y="389.075" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="682" dy="0"><tspan font-family="Menlo" fill="#10B981" font-weight="bold">•</tspan></tspan></text>
+    <text x="698.6" y="389.075" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="698.6" dy="0"><tspan fill="#1B3550">优点：代码极短，适合统计“</tspan><tspan fill="#1B3550">&lt;= k </tspan><tspan fill="#1B3550">的对数”</tspan></tspan></text>
+    <rect x="682" y="508" width="280" height="34" rx="17" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <text x="822" y="530.625" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="822" dy="0"><tspan fill="#047857" font-weight="bold">无需大桶数组，不惧超大边权</tspan></tspan></text>
+  </g>
+  <g id="s8-call" data-pptx-bounds="64 600 1152 54">
+    <rect x="64" y="600" width="1152" height="54" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3" />
+    <rect x="64" y="608" width="5" height="38" rx="2.5" fill="#10B981" stroke="none" />
+    <text x="642" y="633.9375" font-size="18.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="642" dy="0"><tspan fill="#047857" font-weight="bold">问“存不存在</tspan><tspan fill="#047857" font-weight="bold"> == k</tspan><tspan fill="#047857" font-weight="bold">”用桶匹配；问“有多少</tspan><tspan fill="#047857" font-weight="bold"> &lt;= k</tspan><tspan fill="#047857" font-weight="bold">”用容斥</tspan><tspan fill="#047857" font-weight="bold"> + </tspan><tspan fill="#047857" font-weight="bold">排序双指针！</tspan></tspan></text>
+  </g>
+</svg>
